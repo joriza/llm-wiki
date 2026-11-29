@@ -39,7 +39,7 @@ for (const file of files) {
   const nuevo = /<body(\s[^>]*?)? data-pagefind-filter="[^"]*"/.test(html)
     ? html.replace(/(<body[^>]*?) data-pagefind-filter="[^"]*"/, `$1 data-pagefind-filter="Dominio: ${dominio}"`)
     : html.replace(/<body(\s|>)/, `<body data-pagefind-filter="Dominio: ${dominio}"$1`)
-  if (nuevo !== html) writeFileSync(file, html)
+  if (nuevo !== html) writeFileSync(file, nuevo)
   tagged++
 }
 console.log(`pagefind-postbuild: filtro Dominio inyectado en ${tagged} páginas`)
