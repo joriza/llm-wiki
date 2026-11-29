@@ -12,6 +12,13 @@ import { fileURLToPath } from "node:url"
 
 const ROOT = dirname(dirname(fileURLToPath(import.meta.url))) // site/
 const PUBLIC = join(ROOT, "public")
+const REPO = dirname(ROOT)
+// dominios reales = carpetas de primer nivel de wiki/ (excluye entidades, hubs, mapas y sueltos)
+const DOMINIOS = new Set(
+  readdirSync(join(REPO, "wiki"), { withFileTypes: true })
+    .filter(e => e.isDirectory() && !new Set(["entidades", "hubs", "mapas"]).has(e.name))
+    .map(e => e.name)
+)
 
 function walkHtml(dir, acc = []) {
   for (const entry of readdirSync(dir)) {
@@ -28,11 +35,11 @@ for (const file of files) {
   let html = readFileSync(file, "utf8")
   const rel = relative(PUBLIC, file).replaceAll("\\", "/")
   const segments = rel.split("/").slice(0, -1)
-  const dominio = segments.length > 0 ? segments[0] : "raiz"
-  if (!html.includes("data-pagefind-filter=")) {
-    html = html.replace(/<body(\s|>)/, `<body data-pagefind-filter="Dominio: ${dominio}"$1`)
-    writeFileSync(file, html)
-  }
+  const dominio = segments.length > 0 && DOMINIOS.has(segments[0]) ? segments[0] : "otros"
+  const nuevo = /<body(\s[^>]*?)? data-pagefind-filter="[^"]*"/.test(html)
+    ? html.replace(/(<body[^>]*?) data-pagefind-filter="[^"]*"/, `$1 data-pagefind-filter="Dominio: ${dominio}"`)
+    : html.replace(/<body(\s|>)/, `<body data-pagefind-filter="Dominio: ${dominio}"$1`)
+  if (nuevo !== html) writeFileSync(file, html)
   tagged++
 }
 console.log(`pagefind-postbuild: filtro Dominio inyectado en ${tagged} páginas`)
