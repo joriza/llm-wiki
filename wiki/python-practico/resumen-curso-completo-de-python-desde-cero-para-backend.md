@@ -1,6 +1,6 @@
 # Curso COMPLETO de PYTHON desde CERO para BACKEND
 
-- **Fuente**: [[../../raw/python-practico/2023-01-05-curso-completo-de-python-desde-cero-para-backend.md|2023-01-05-curso-completo-de-python-desde-cero-para-backend.md]]
+- **Fuente**: `python-practico/2023-01-05-curso-completo-de-python-desde-cero-para-backend.md`
 - **Canal**: MoureDev by Brais Moure (Brais Moure)
 - **Publicado**: 2023-01-05
 - **Dominio**: `python-practico/`

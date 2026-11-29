@@ -2,7 +2,7 @@
 
 - **Tipo**: página de entidad (canal).
 - **Dominio**: `entidades/` (creada en la consolidación T89, 2026-11-16 — umbral ≥2: WL-477/479 en el mismo pedido L37).
-- **Fuentes (2)**: [[../ciencias-tierra/resumen-WL477-antartida-homosapiens]] (WL-477, 2026-11-01) · [[../ciencias-tierra/resumen-WL479-fosa-marianas-homosapiens]] (WL-479, 2026-09-16).
+- **Fuentes (2)**: [[resumen-WL477-antartida-homosapiens]] (WL-477, 2026-11-01) · [[resumen-WL479-fosa-marianas-homosapiens]] (WL-479, 2026-09-16).
 
 Canal de divulgación de geografía/geología marina y polar en español (2.ª mano, con estudios y cifras concretas sin enlaces al pie — verificar puntuales). Formato videoensayo narrativo de ~20-26 min que combina historia de la exploración (Trieste/Piccard-Walsh 1960; Tratado Antártico 1959) con desmonte de mitos (Base 211 nazi sin evidencia; «océano en formación») y datos científicos recientes (Bedmap3, expedición Whillans).
 

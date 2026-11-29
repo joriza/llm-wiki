@@ -1,6 +1,6 @@
 # La Estrategia de PYTHON para Freelance MILLONARIA del 2026
 
-- **Fuente**: [[../../raw/python-practico/2026-01-13-la-estrategia-de-python-para-freelance-millonaria-del-2026.md|2026-01-13-la-estrategia-de-python-para-freelance-millonaria-del-2026.md]]
+- **Fuente**: `python-practico/2026-01-13-la-estrategia-de-python-para-freelance-millonaria-del-2026.md`
 - **Canal**: Código Espinoza - Automatiza tu Vida
 - **Publicado**: 2026-01-13
 - **Dominio**: `python-practico/`

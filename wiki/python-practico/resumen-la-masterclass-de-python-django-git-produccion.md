@@ -1,6 +1,6 @@
 # La Masterclass de Python que cambiará tu carrera (Django + Git + Producción)
 
-- **Fuente**: [[../../raw/python-practico/2025-12-09-la-masterclass-de-python-que-cambiara-tu-carrera-django-git-produccion.md|2025-12-09-la-masterclass-de-python-que-cambiara-tu-carrera-django-git-produccion.md]]
+- **Fuente**: `python-practico/2025-12-09-la-masterclass-de-python-que-cambiara-tu-carrera-django-git-produccion.md`
 - **Canal**: Enrique Barros (Programación Fácil)
 - **Publicado**: 2025-12-09
 - **Dominio**: `python-practico/`

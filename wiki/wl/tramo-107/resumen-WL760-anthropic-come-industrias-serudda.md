@@ -19,6 +19,6 @@ Comentario sobre el lanzamiento de **«Finanzas personales en Claude» (beta, so
 
 ## Cruces
 
-- Entidad: [[serudda]] (3.ª fuente confirmadas WL-292 + WL-735; mantiene el registro crítico del ecosistema IA con registro coloquial y especulación etiquetada).
+- Entidad: `serudda` (3.ª fuente confirmadas WL-292 + WL-735; mantiene el registro crítico del ecosistema IA con registro coloquial y especulación etiquetada).
 - Concepto: [[paradoja-jevons-software]] y [[agentes-de-codigo]] (la verticalización de los labs como segunda etapa del negocio de tokens), [[ia-como-reconstruccion]] (ingeniería inversa de software por modelos, par directo con WL-315 del mismo canal de esa página), [[limites-de-los-llm]] (privacidad: los datos financieros fluyen al proveedor).
 - Nota de marco: afirmaciones sobre Anthropic/Silvia son de 2.ª mano (posteo de Pompliano reproducido) y la teoría central es especulación auto-declarada — señalado; nombres ASR no confirmados («Silvia», «Rea», «Five Ball 5»).

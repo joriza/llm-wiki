@@ -1,6 +1,6 @@
 # ¿Cómo Analizar Empresas usando Python? | Tutorial QuantStats
 
-- **Fuente**: [[../../raw/python-practico/2021-11-13-como-analizar-empresas-usando-python-tutorial-quantstats.md|2021-11-13-como-analizar-empresas-usando-python-tutorial-quantstats.md]]
+- **Fuente**: `python-practico/2021-11-13-como-analizar-empresas-usando-python-tutorial-quantstats.md`
 - **Canal**: PythonIA
 - **Publicado**: 2021-11-13
 - **Dominio**: `python-practico/`

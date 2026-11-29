@@ -1,6 +1,6 @@
 # Sistema de Inventario en Python con POO | Proyecto REAL de Entrevistas Técnicas
 
-- **Fuente**: [[../../raw/python-practico/2026-01-06-sistema-de-inventario-en-python-con-poo-proyecto-real-de-entrevistas-tecnicas.md|2026-01-06-sistema-de-inventario-en-python-con-poo-proyecto-real-de-entrevistas-tecnicas.md]]
+- **Fuente**: `python-practico/2026-01-06-sistema-de-inventario-en-python-con-poo-proyecto-real-de-entrevistas-tecnicas.md`
 - **Canal**: Código Espinoza - Automatiza tu Vida
 - **Publicado**: 2026-01-06
 - **Dominio**: `python-practico/`

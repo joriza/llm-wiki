@@ -29,4 +29,4 @@ Los «10 trucos» para alargar la vida de una batería de auto de 2 a 10 años �
 
 ## Cruces
 
-- Precedente del patrón content-farm-con-técnica-real (WL-627 impermeabilizante); hilo mantenimiento vehicular sin página (×1). Cruza [[electromecanica]] y tangencial WL-738 (trucos eléctricos con anti-consejos virales — contraste de calidad dentro del mismo género). Candidata a baja a evaluar por el usuario si prevalece el criterio estricto de evidencia.
+- Precedente del patrón content-farm-con-técnica-real (WL-627 impermeabilizante); hilo mantenimiento vehicular sin página (×1). Cruza el dominio `electromecanica` y tangencial WL-738 (trucos eléctricos con anti-consejos virales — contraste de calidad dentro del mismo género). Candidata a baja a evaluar por el usuario si prevalece el criterio estricto de evidencia.

@@ -32,4 +32,4 @@ Excelente divulgación narrativa con caso bien documentado; conservar.
 ## Consolidación (2026-11-16, T89 — relevo 1 del pedido L39)
 
 - Migrado a dominio definitivo y cableado:
-- - Par naufragios: [[resumen-WL480-tromelin-naufragos-secretos-vida-cosmica]] (arqueología de pecios, mismo tramo) · [[informatica-teoria/archivo-del-futuro|archivo-del-futuro]] afín en temática divulgativa
+- - Par naufragios: [[resumen-WL480-tromelin-naufragos-secretos-vida-cosmica]] (arqueología de pecios, mismo tramo) · `archivo-del-futuro` (informatica-teoria) afín en temática divulgativa

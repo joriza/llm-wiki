@@ -1,6 +1,6 @@
 # Flet + Python: Build a Cross-Platform App (Desktop | Mobile | Web) in 30 Minutes
 
-- **Fuente**: [[../../raw/python-practico/2025-10-30-flet-python-build-a-cross-platform-app-desktop-mobile-web-in-30-minutes.md|2025-10-30-flet-python-build-a-cross-platform-app-desktop-mobile-web-in-30-minutes.md]]
+- **Fuente**: `python-practico/2025-10-30-flet-python-build-a-cross-platform-app-desktop-mobile-web-in-30-minutes.md`
 - **Canal**: Code with Josh
 - **Publicado**: 2025-10-30
 - **Dominio**: `python-practico/`

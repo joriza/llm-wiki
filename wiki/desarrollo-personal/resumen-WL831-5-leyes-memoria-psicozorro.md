@@ -28,4 +28,4 @@ Divulgación de la ciencia del aprendizaje con fuentes citadas (Ebbinghaus, Bjor
 
 ## Cruces
 
-- **Espejo directo de WL-829/830** (docentes de 2020 con la herramienta; aquí la ciencia del aprender — mismo hilo educación ×3 con ángulos distintos: herramienta aula, herramienta síncrona, evidencia de aprendizaje). Cruza [[educacion-evidencia-vs-institucion]] (mito de estilos como caso de «evidencia vs institución») y [[ilusion-de-fluidez]]→no existe; candidata para consolidación: «aprendizaje basado en evidencia» (×1 nueva + anclaje educacion-evidencia).
+- **Espejo directo de WL-829/830** (docentes de 2020 con la herramienta; aquí la ciencia del aprender — mismo hilo educación ×3 con ángulos distintos: herramienta aula, herramienta síncrona, evidencia de aprendizaje). Cruza [[educacion-evidencia-vs-institucion]] (mito de estilos como caso de «evidencia vs institución») y `ilusion-de-fluidez` (aún no existe); candidata para consolidación: «aprendizaje basado en evidencia» (×1 nueva + anclaje educacion-evidencia).

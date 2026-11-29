@@ -1,6 +1,6 @@
 # FastAPI: De un Script a Microservicios en 5 Etapas (Y Dónde Parar)
 
-- **Fuente**: [[../../raw/python-practico/2026-10-13-fastapi-de-un-script-a-microservicios-en-5-etapas-y-donde-parar.md|2026-10-13-fastapi-de-un-script-a-microservicios-en-5-etapas-y-donde-parar.md]]
+- **Fuente**: `python-practico/2026-10-13-fastapi-de-un-script-a-microservicios-en-5-etapas-y-donde-parar.md`
 - **Canal**: Código Espinoza - Automatiza tu Vida
 - **Publicado**: 2026-10-13
 - **Dominio**: `python-practico/`

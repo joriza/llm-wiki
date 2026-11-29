@@ -23,4 +23,4 @@ Comparativa práctica de 3 librerías de parsing de documentos (el «primer paso
 
 ## Cruces
 
-- Cruza [[ia-uso-practico]] (RAG, parsing), el hub de agentes ([[agentes-de-codigo]] — parsing como tool de ingesta para agentes) y [[delegacion-cognitiva-ia]] tangencial; Docling/Unstructured como piezas self-hosted afines al hilo IA local. Candidata para consolidación: «parsing de documentos para RAG» (×1).
+- Cruza el dominio `ia-uso-practico` (RAG, parsing), el hub de agentes ([[agentes-de-codigo]] — parsing como tool de ingesta para agentes) y [[delegacion-cognitiva-ia]] tangencial; Docling/Unstructured como piezas self-hosted afines al hilo IA local. Candidata para consolidación: «parsing de documentos para RAG» (×1).

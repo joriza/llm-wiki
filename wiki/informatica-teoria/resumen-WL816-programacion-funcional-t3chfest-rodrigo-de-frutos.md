@@ -26,4 +26,4 @@ Charla divulgativa que desarma los tópicos de la programación funcional (FP) s
 
 ## Cruces
 
-- Cruza [[informatica-teoria]] (paradigmas), el hilo TypeScript/tipos (WL-789 tangencial), y el hilo FP/jq del tramo (WL-802 — jq como «SED+GREP+AWK funcional para JSON»); la inmutabilidad como fundamento del paralelismo cruza con el hilo data pipelines (WL-805). Candidata para consolidación: «FP pragmática: inmutabilidad y transparencia referencial» (×1).
+- Cruza el dominio `informatica-teoria` (paradigmas), el hilo TypeScript/tipos (WL-789 tangencial), y el hilo FP/jq del tramo (WL-802 — jq como «SED+GREP+AWK funcional para JSON»); la inmutabilidad como fundamento del paralelismo cruza con el hilo data pipelines (WL-805). Candidata para consolidación: «FP pragmática: inmutabilidad y transparencia referencial» (×1).

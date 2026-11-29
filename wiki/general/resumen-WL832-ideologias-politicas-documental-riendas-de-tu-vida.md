@@ -31,4 +31,4 @@ Documental narrado de 90 min que recorre **todas las grandes ideologías políti
 
 ## Cruces
 
-- Núcleo del hilo Argentina ya documentado (Milei/libertarismo WL-832 ↔ WL-696/697/681-687) y del hilo «negocio del odio» (WL-758); cruza [[historia-argentina]], [[gobernanza-ia]] tangencial (la certeza absoluta como riesgo — espejo del «iluminado que rehace todo de golpe» aplicado al tecno-oligarca de WL-721); candidata para consolidación: concepto «espectro político: mapa de ideologías» (×1, pieza central).
+- Núcleo del hilo Argentina ya documentado (Milei/libertarismo WL-832 ↔ WL-696/697/681-687) y del hilo «negocio del odio» (WL-758); cruza [[argentina]], [[gobernanza-ia]] tangencial (la certeza absoluta como riesgo — espejo del «iluminado que rehace todo de golpe» aplicado al tecno-oligarca de WL-721); candidata para consolidación: concepto «espectro político: mapa de ideologías» (×1, pieza central).

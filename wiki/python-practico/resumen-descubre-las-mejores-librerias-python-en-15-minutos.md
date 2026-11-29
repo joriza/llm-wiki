@@ -1,6 +1,6 @@
 # Descubre las Mejores Librerías Python en 15 Minutos
 
-- **Fuente**: [[../../raw/python-practico/2025-09-23-descubre-las-mejores-librerias-python-en-15-minutos.md|2025-09-23-descubre-las-mejores-librerias-python-en-15-minutos.md]]
+- **Fuente**: `python-practico/2025-09-23-descubre-las-mejores-librerias-python-en-15-minutos.md`
 - **Canal**: Codificando 01
 - **Publicado**: 2025-09-23
 - **Dominio**: `python-practico/`

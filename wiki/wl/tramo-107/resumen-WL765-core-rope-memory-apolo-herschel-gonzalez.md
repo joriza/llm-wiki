@@ -28,6 +28,6 @@ Explicación documental de la **core rope memory** — la memoria «tejida» del
 
 ## Cruces
 
-- Entidad: [[herschel-gonzalez]] (2.ª fuente —WL-699—, misma línea de historia tecnológica espacial/documental).
+- Entidad: `herschel-gonzalez` (2.ª fuente —WL-699—, misma línea de historia tecnológica espacial/documental).
 - Concepto: [[historia-software-corporativa]] y [[historia-de-la-tecnologia]] (software como artefacto físico, versiones definitivas «para fabricar», verificación pre-fabricación), par directo con WL-764 del mismo relevo (contraste perfecto: en Apolo el software se tejía porque no podía cambiarse; en Lazarus/Kylix el código abierto es precisamente lo que permite seguir cambiando) y con WL-759 (el «software invisible» cuya fabricación nadie entendía).
 - Nota de marco: divulgación histórica sobria con hechos bien establecidos (core rope, Raytheon, alarmas 1202, cifras del AGC); sin fuentes citadas explícitamente pero sin afirmaciones dudosas.

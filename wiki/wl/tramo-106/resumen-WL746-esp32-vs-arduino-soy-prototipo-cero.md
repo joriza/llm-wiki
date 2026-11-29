@@ -23,5 +23,5 @@ Contraejemplos del ESP32 señalados con honestidad: lógica a 5 V vs. 3,3 V (sen
 
 ## Cruces
 
-- Complemento en español del hilo ESP32 del dominio: [[resumen-FAV-359-de-arduino-a-esp32-iotlab]] (la misma migración contada como tutorial), [[resumen-FAV-353-esp-now-conectar-esp32-iotlab]] (la radio que este video presenta), [[resumen-FAV-355-freertos-multitarea-core-esp32-profe-garcia]] (los dos núcleos que aquí solo se mencionan). Sin página de concepto [[esp32]] aún — candidata fuerte para consolidación (≥10 fuentes en `microcontroladores/`).
+- Complemento en español del hilo ESP32 del dominio: [[resumen-FAV-359-de-arduino-a-esp32-iotlab]] (la misma migración contada como tutorial), [[resumen-FAV-353-esp-now-conectar-esp32-iotlab]] (la radio que este video presenta), [[resumen-FAV-355-freertos-multitarea-core-esp32-profe-garcia]] (los dos núcleos que aquí solo se mencionan). Sin página de concepto `esp32` aún — candidata fuerte para consolidación (≥10 fuentes en `microcontroladores/`).
 - El duelo Pico vs. Arduino ya cubierto en [[resumen-FAV-349-pico-vs-arduino-nano]]: tercer marco comparativo del dominio, mismo género didáctico.
