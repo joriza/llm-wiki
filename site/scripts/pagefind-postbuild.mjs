@@ -51,6 +51,9 @@ console.log("pagefind-postbuild: indexando con Pagefind…")
 execSync(`npx --yes pagefind --site public`, { cwd: ROOT, stdio: "inherit" })
 
 // La plantilla emite HTML literal: los ${} que pertenecen al script embebido van escapados (\${}).
+const config = readFileSync(join(ROOT, "quartz.config.ts"), "utf8")
+const baseUrlMatch = config.match(/baseUrl:\s*"([^"]+)"/)
+const BASE = baseUrlMatch ? `https://${baseUrlMatch[1]}/` : "/"  // eslint-disable-line no-template-curly-in-string
 const busqueda = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Búsqueda — wiki</title>
@@ -78,8 +81,8 @@ const busqueda = `<!doctype html>
 <p id="estado">Escribí para buscar…</p>
 <div id="res"></div>
 <script type="module">
-const pf = await import("/pagefind/pagefind.js");
-await pf.options({ bundlePath: "/pagefind/" });
+const pf = await import(BASE + "pagefind/pagefind.js");
+await pf.options({ bundlePath: BASE + "pagefind/" });
 const UMBRAL = 3; // caracteres mínimos para calcular conteos y mostrar el filtro
 const activos = new Set();
 const q = document.getElementById("q");
