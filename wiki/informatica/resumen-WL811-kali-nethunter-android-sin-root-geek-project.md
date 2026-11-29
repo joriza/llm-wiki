@@ -1,6 +1,6 @@
 # WL-811 — KALI LINUX NetHunter en ANDROID SIN ROOT
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-08-25-kali-linux-nethunter-en-android-sin-root.md`
+- **Fuente original (raw)**: `raw/informatica/2025-08-25-kali-linux-nethunter-en-android-sin-root.md`
 - **Video**: https://www.youtube.com/watch?v=f-pwT150opo
 - **Canal**: GEEK PROJECT (1.ª fuente del canal)
 - **Publicado**: 2025-08-24 · **Duración**: 09:14 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@ Tutorial (9 min) para instalar **Kali NetHunter** en un Android sin root, como p
 
 ## Cruces
 
-- Par móvil directo con WL-808 (Linux en Android sin root — la otra vía, sin Termux) y tangencial con [[self-hosting]] (el teléfono como equipo portable de cómputo); el aviso de responsabilidad lo alinea con el marco «hacking ético» (sin página propia aún). Candidata para consolidación: «Android como máquina Linux» (WL-808+811, ×2 — umbral alcanzado).
+- Par móvil directo con WL-808 (Linux en Android sin root — la otra vía, sin Termux) y tangencial con [[self-hosting]] (el teléfono como equipo portable de cómputo); el aviso de responsabilidad lo alinea con el marco «hacking ético» (sin página propia aún). Umbral alcanzado: página nueva [[android-como-linux]] creada en la consolidación T50 relevo 2 (WL-808+811, ×2).

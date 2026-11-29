@@ -1,6 +1,6 @@
 # WL-815 — Haz ESTO y Tu BATERÍA Durará una DÉCADA (Truco de Mecánicos Profesionales)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-06-06-haz-esto-y-tu-bateria-durara-una-decada-truco-de-mecanicos-profesionales.md`
+- **Fuente original (raw)**: `raw/electromecanica/2025-06-06-haz-esto-y-tu-bateria-durara-una-decada-truco-de-mecanicos-profesionales.md`
 - **Video**: https://www.youtube.com/watch?v=2PRwUvzMuoo
 - **Canal**: MotorTips (1.ª fuente del canal)
 - **Publicado**: 2025-06-06 · **Duración**: 12:45 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

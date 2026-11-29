@@ -1,6 +1,6 @@
 # WL-808 — Install Linux on Android Without Root, Without Termux (2026)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-02-27-install-linux-on-android-without-root-without-termux-2026-rootless-linux-install.md`
+- **Fuente original (raw)**: `raw/general/2025-02-27-install-linux-on-android-without-root-without-termux-2026-rootless-linux-install.md`
 - **Video**: https://www.youtube.com/watch?v=WICZCLT2dlE
 - **Canal**: Tech Jarves (1.ª fuente del canal)
 - **Publicado**: 2025-02-27 · **Duración**: 06:06 · **Idioma**: en (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -23,4 +23,4 @@ Micro-tutorial (6 min): instalar un escritorio Linux completo en un Android **si
 
 ## Cruces
 
-- Par móvil con el hilo Linux/escritorio del tramo (WL-756/776/789) y tangencial con [[self-hosting]] (un teléfono como terminal Linux portátil); candidata para consolidación solo si aparece una 2.ª fuente del truco ADB-wireless contra phantom processes (×1).
+- Par móvil con el hilo Linux/escritorio del tramo (WL-756/776/789) y tangencial con [[self-hosting]] (un teléfono como terminal Linux portátil); umbral alcanzado con WL-811: página nueva [[android-como-linux]] creada en la consolidación T50 relevo 2. Candidata pendiente: 2.ª fuente del truco ADB-wireless contra phantom processes (×1).

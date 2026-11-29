@@ -1,8 +1,8 @@
 # WL-819 — GPT-3: La nueva Inteligencia Artificial de OpenAI | Platzi LIVE
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2020-07-24-gpt-3-la-nueva-inteligencia-artificial-de-openai-platzi-live.md`
+- **Fuente original (raw)**: `raw/ia-critica-y-fronteras/2020-07-24-gpt-3-la-nueva-inteligencia-artificial-de-openai-platzi-live.md`
 - **Video**: https://www.youtube.com/watch?v=VJ2mIFLxVTk
-- **Canal**: Platzi (4.ª fuente — WL-31, WL-729, WL-732)
+- **Canal**: Platzi (4.ª fuente — WL-31, WL-729, WL-732; entidad [[platzi]] actualizada en la consolidación T50 relevo 2)
 - **Publicado**: 2020-07-24 · **Duración**: 25:40 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
 - **Dominio destino previsto**: ia-critica-y-fronteras/ (historia IA + sesgos) o informatica-teoria/ — decisorio en consolidación
 

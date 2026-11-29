@@ -1,6 +1,6 @@
 # WL-814 — CLOUDFLARE: La forma MÁS FÁCIL de acceder a tu NUBE CASERA | Odisea Homelab #2
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-05-25-cloudflare-la-forma-mas-facil-de-acceder-a-tu-nube-casera-odisea-homelab-2.md`
+- **Fuente original (raw)**: `raw/self-hosting/2025-05-25-cloudflare-la-forma-mas-facil-de-acceder-a-tu-nube-casera-odisea-homelab-2.md`
 - **Video**: https://www.youtube.com/watch?v=l3ot7jD7XOY
 - **Canal**: Hector Pulido (1.ª fuente del canal; declaradamente usuario intensivo de Cloudflare — «no me patrocina», excluido el chiste)
 - **Publicado**: 2025-05-25 · **Duración**: 16:16 · **Idioma**: es (subtítulos MANUALES)

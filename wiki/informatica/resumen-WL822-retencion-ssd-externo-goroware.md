@@ -1,6 +1,6 @@
 # WL-822 — Ni se te ocurra guardar datos en un SSD externo antes de ver este vídeo. ¿se pierden los datos?
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-02-06-ni-se-te-ocurra-guardar-datos-en-un-ssd-externo-antes-de-ver-este-video-se-pierd.md`
+- **Fuente original (raw)**: `raw/informatica/2026-02-06-ni-se-te-ocurra-guardar-datos-en-un-ssd-externo-antes-de-ver-este-video-se-pierd.md`
 - **Video**: https://www.youtube.com/watch?v=ohEI-cyFRSs
 - **Canal**: GOROWARE (1.ª fuente del canal)
 - **Publicado**: 2026-02-06 · **Duración**: 09:43 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@
 
 ## Cruces
 
-- **Hilo almacenamiento ×3** (WL-777 HDD, WL-821 SSD teoría, WL-822 SSD experimento — umbral superado con冗 redundancia de métodos: teoría + experimento); cruza [[self-hosting]] (estrategia 3-2-1 de WL-734) y WL-779 (PST/conservación de datos). Candidata para consolidación: concepto «almacenamiento: retención, desgaste y backups» con WL-777+821+822 como núcleo.
+- **Hilo almacenamiento ×3** (WL-777 HDD, WL-821 SSD teoría, WL-822 SSD experimento — umbral superado con redundancia de métodos: teoría + experimento); página nueva [[almacenamiento]] creada en la consolidación T50 relevo 2 con las tres fuentes como núcleo; cruza [[self-hosting]] (estrategia 3-2-1 de WL-734) y WL-779 (PST/conservación de datos).

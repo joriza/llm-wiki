@@ -1,6 +1,6 @@
 # WL-810 — GitHub Actions Self-hosted Runners | easy devops tutorial ci/cd
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2024-04-01-github-actions-selfhosted-runners-easy-devops-tutorial-ci-cd.md`
+- **Fuente original (raw)**: `raw/self-hosting/2024-04-01-github-actions-selfhosted-runners-easy-devops-tutorial-ci-cd.md`
 - **Video**: https://www.youtube.com/watch?v=aLHyPZO0Fy0
 - **Canal**: Tech with Marco (1.ª fuente del canal; dev con foco DevOps)
 - **Publicado**: 2024-04-01 · **Duración**: 08:29 · **Idioma**: en (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

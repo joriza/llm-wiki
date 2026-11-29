@@ -1,6 +1,6 @@
 # WL-806 — Build Fast and Smooth Web Apps from Feature Phone to Desktop (Google I/O '19)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2019-05-09-build-fast-and-smooth-web-apps-from-feature-phone-to-desktop-google-i-o-19.md`
+- **Fuente original (raw)**: `raw/informatica/2019-05-09-build-fast-and-smooth-web-apps-from-feature-phone-to-desktop-google-i-o-19.md`
 - **Video**: https://www.youtube.com/watch?v=w8P5HLxcIO4
 - **Canal**: Chrome for Developers (1.ª fuente del canal; ponentes: Mariko Kosaka y equipo del «Proxx project» — Jake Archibald, Surma, Kenji Baheux)
 - **Publicado**: 2019-05-09 · **Duración**: 39:05 · **Idioma**: en (subtítulos MANUALES)

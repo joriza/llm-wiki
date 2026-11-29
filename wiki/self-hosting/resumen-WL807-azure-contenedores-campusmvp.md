@@ -1,6 +1,6 @@
 # WL-807 — Azure: opciones para desplegar contenedores
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2023-05-06-azure-opciones-para-desplegar-contenedores.md`
+- **Fuente original (raw)**: `raw/self-hosting/2023-05-06-azure-opciones-para-desplegar-contenedores.md`
 - **Video**: https://www.youtube.com/watch?v=2hDOotY_3qw
 - **Canal**: campusMVP.es (1.ª fuente del canal; expositor: Eduardo, autor de su curso de Docker/Kubernetes)
 - **Publicado**: 2023-05-06 · **Duración**: 32:05 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

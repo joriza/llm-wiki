@@ -1,6 +1,6 @@
 # WL-821 — El GRAN PROBLEMA de LOS SSD
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-10-26-el-gran-problema-de-los-ssd.md`
+- **Fuente original (raw)**: `raw/informatica/2025-10-26-el-gran-problema-de-los-ssd.md`
 - **Video**: https://www.youtube.com/watch?v=LovGnSKMPhI
 - **Canal**: SHUX (1.ª fuente del canal; continuación de su análisis «SSD vs HDD»)
 - **Publicado**: 2025-10-26 · **Duración**: 13:46 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -26,4 +26,4 @@ Contraparte del análisis previo del canal (SSD «mejor opción»): cuánto fall
 
 ## Cruces
 
-- Par directo con WL-777 (HDD: clic de la muerte, curva de bañera de Backblaze — misma fuente citada) — **hilo almacenamiento ×2 (umbral alcanzado)**; cruza [[self-hosting]]/[[docker-homelab]] (estrategia 3-2-1 de WL-734) y WL-787 tangencial (remedios caseros). Candidata para consolidación: concepto «almacenamiento: SSD vida vs HDD conservación» (WL-777+821).
+- Par directo con WL-777 (HDD: clic de la muerte, curva de bañera de Backblaze — misma fuente citada) — hilo cerrado en la consolidación T50 relevo 2 con página nueva [[almacenamiento]] (WL-777+821+822, ×3); cruza [[self-hosting]]/[[docker-homelab]] (estrategia 3-2-1 de WL-734) y WL-787 tangencial (remedios caseros).

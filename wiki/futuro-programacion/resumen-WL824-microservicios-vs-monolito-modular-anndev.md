@@ -1,6 +1,6 @@
 # WL-824 — Microservicios vs Monolito Modular: el error que comete el 90% de los devs
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-02-04-microservicios-vs-monolito-modular-el-error-que-comete-el-90-de-los-devs.md`
+- **Fuente original (raw)**: `raw/futuro-programacion/2026-02-04-microservicios-vs-monolito-modular-el-error-que-comete-el-90-de-los-devs.md`
 - **Video**: https://www.youtube.com/watch?v=zprRuN9cBMQ
 - **Canal**: Anndev (1.ª fuente del canal)
 - **Publicado**: 2026-02-04 · **Duración**: 06:21 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

@@ -1,6 +1,6 @@
 # WL-813 — Aprende ANGULAR en 10 minutos — Tutorial desde Cero para Principiantes
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2023-09-08-aprende-angular-en-10-minutos-tutorial-desde-cero-para-principiantes.md`
+- **Fuente original (raw)**: `raw/futuro-programacion/2023-09-08-aprende-angular-en-10-minutos-tutorial-desde-cero-para-principiantes.md`
 - **Video**: https://www.youtube.com/watch?v=KAilbRX96-E
 - **Canal**: The Coder Cave | Programación y Tecnología (1.ª fuente del canal)
 - **Publicado**: 2023-09-08 · **Duración**: 18:43 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

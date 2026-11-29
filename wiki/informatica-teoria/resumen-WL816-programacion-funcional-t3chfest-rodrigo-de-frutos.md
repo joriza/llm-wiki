@@ -1,6 +1,6 @@
 # WL-816 — ¿Qué demonios es la programación funcional? (Rodrigo de Frutos | T3chFest 2018)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2018-03-09-que-demonios-es-la-programacion-funcional-rodrigo-de-frutos-t3chfest-2018.md`
+- **Fuente original (raw)**: `raw/informatica-teoria/2018-03-09-que-demonios-es-la-programacion-funcional-rodrigo-de-frutos-t3chfest-2018.md`
 - **Video**: https://www.youtube.com/watch?v=hzy4_K25h3U
 - **Canal**: T3chFest (1.ª fuente del canal; charla de la universidad UC3M; ponente: Rodrigo de Frutos, full stack developer, podcast de programación funcional)
 - **Publicado**: 2018-03-09 · **Duración**: 44:33 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

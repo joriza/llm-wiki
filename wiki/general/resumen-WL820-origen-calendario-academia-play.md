@@ -1,6 +1,6 @@
 # WL-820 — El Origen de nuestro Calendario
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2018-05-17-el-origen-de-nuestro-calendario.md`
+- **Fuente original (raw)**: `raw/general/2018-05-17-el-origen-de-nuestro-calendario.md`
 - **Video**: https://www.youtube.com/watch?v=ydJQX1fAIjM
 - **Canal**: Academia Play (1.ª fuente del canal)
 - **Publicado**: 2018-05-17 · **Duración**: 11:37 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

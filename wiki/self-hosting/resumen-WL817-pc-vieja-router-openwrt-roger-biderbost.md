@@ -1,6 +1,6 @@
 # WL-817 — Convertir PC VIEJA en un ROUTER POTENTE 🚀
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2020-08-20-convertir-pc-vieja-en-un-router-potente.md`
+- **Fuente original (raw)**: `raw/self-hosting/2020-08-20-convertir-pc-vieja-en-un-router-potente.md`
 - **Video**: https://www.youtube.com/watch?v=oPBlSpdY3k8
 - **Canal**: Roger Biderbost (1.ª fuente del canal)
 - **Publicado**: 2020-08-20 · **Duración**: 14:54 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -25,4 +25,4 @@ Tutorial paso a paso (2020): convertir una PC vieja con dos placas de red en un 
 
 ## Cruces
 
-- Núcleo [[self-hosting]] (router casero = homelab de red); par de red con WL-814 (túneles para exponer servicios — el router OpenWrt sería la base) y WL-810 (hardware propio como plataforma); espejo histórico del hilo «revivir hardware viejo» (PC vieja ×1; el hilo de la fuente siguiente del tramo — el tema se repite en la WL de PC vieja como NAS/server). Micro-concepto candidato: «x86 como router» (×1).
+- Núcleo [[self-hosting]] (router casero = homelab de red) y [[roger-biderbost]] (entidad del canal, creada por umbral ×2 con WL-825 en la consolidación T50 relevo 2); par de red con WL-814 (túneles para exponer servicios — el router OpenWrt sería la base) y WL-810 (hardware propio como plataforma); espejo histórico del hilo «revivir hardware viejo» (PC vieja ×1; el hilo de la fuente siguiente del tramo — el tema se repite en la WL de PC vieja como NAS/server). Micro-concepto candidato: «x86 como router» (×1; hilo router-propio ×3 con WL-825/826 — anotado para relevo 3).

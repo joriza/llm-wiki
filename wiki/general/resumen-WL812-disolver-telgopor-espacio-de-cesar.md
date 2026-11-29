@@ -1,6 +1,6 @@
 # WL-812 — CÓMO DISOLVER EL TELGOPOR SIN QUE SE FORME ESA MASA Y CON SOLVENTES MUY BARATOS
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-11-21-como-disolver-el-telgopor-sin-que-se-forme-esa-masa-y-con-solventes-muy-baratos.md`
+- **Fuente original (raw)**: `raw/general/2025-11-21-como-disolver-el-telgopor-sin-que-se-forme-esa-masa-y-con-solventes-muy-baratos.md`
 - **Video**: https://www.youtube.com/watch?v=q4WLgfGTp1c
 - **Canal**: Espacio de Cesar (4.ª fuente — FAV-512, estufa de aceite, WL-735)
 - **Publicado**: 2025-11-21 · **Duración**: 08:56 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -25,4 +25,4 @@ Mejora del clásico «pegamento de telgopor» (poliestireno disuelto en solvente
 
 ## Cruces
 
-- 4.ª fuente de [[espacio-de-cesar]] (entidad ×4 para actualizar en consolidación); se integra al hilo taller/reparación (WL-735 plástico líquido odontológico — mismo canal, misma familia «reciclar plástico en disolventes»); par de química doméstica con WL-787 (remedios de botiquín). Hilo taller ×2 para consolidación.
+- 4.ª fuente de [[espacio-de-cesar]] (entidad actualizada a ×4 en la consolidación T50 relevo 2); se integra al hilo taller/reparación (WL-735 plástico líquido odontológico — mismo canal, misma familia «reciclar plástico en disolventes»); par de química doméstica con WL-787 (remedios de botiquín). Hilo taller ×2 para consolidación.
