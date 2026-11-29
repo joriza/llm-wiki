@@ -1,6 +1,6 @@
 # WL-800 — Curso Completo de Terraform | De Principiante a Profesional (IaC)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2023-06-13-curso-completo-de-terraform-de-principiante-a-profesional-aprende-infraestructur.md`
+- **Fuente original (raw)**: `raw/self-hosting/2023-06-13-curso-completo-de-terraform-de-principiante-a-profesional-aprende-infraestructur.md`
 - **Video**: https://www.youtube.com/watch?v=Z94DYoF5ufg
 - **Canal**: Javier Pinilla (1.ª fuente del canal; se presenta como ingeniero)
 - **Publicado**: 2023-06-13 · **Duración**: 42:27 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

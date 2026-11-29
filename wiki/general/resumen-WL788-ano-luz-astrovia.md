@@ -1,6 +1,6 @@
 # WL-788 — Un año luz es tan inmenso que ni siquiera podemos concebirlo
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-09-30-un-ano-luz-es-tan-inmenso-que-ni-siquiera-podemos-concebirlo.md`
+- **Fuente original (raw)**: `raw/general/2026-09-30-un-ano-luz-es-tan-inmenso-que-ni-siquiera-podemos-concebirlo.md`
 - **Video**: https://www.youtube.com/watch?v=flNh80QXQH8
 - **Canal**: Astrovía (1.ª fuente del canal)
 - **Publicado**: 2026-09-30 · **Duración**: 20:16 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

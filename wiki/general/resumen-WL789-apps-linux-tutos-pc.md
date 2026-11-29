@@ -1,6 +1,6 @@
 # WL-789 — APPS muy Útiles para LINUX (las uso TODAS)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-09-28-apps-muy-utiles-para-linux-las-uso-todas.md`
+- **Fuente original (raw)**: `raw/general/2026-09-28-apps-muy-utiles-para-linux-las-uso-todas.md`
 - **Video**: https://www.youtube.com/watch?v=6dOIbnX0MeI
 - **Canal**: Tutos PC (1.ª fuente del canal)
 - **Publicado**: 2026-09-28 · **Duración**: 14:37 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

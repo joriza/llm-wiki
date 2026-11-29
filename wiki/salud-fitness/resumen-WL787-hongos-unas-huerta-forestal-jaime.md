@@ -1,6 +1,6 @@
 # WL-787 — ESTO es 100 veces + EFECTIVO que otros remedios caseros para acabar con los Hongos en las Uñas
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2023-12-17-esto-es-100-veces-efectivo-que-otros-remedios-caseros-para-acabar-con-los-hongos.md`
+- **Fuente original (raw)**: `raw/salud-fitness/2023-12-17-esto-es-100-veces-efectivo-que-otros-remedios-caseros-para-acabar-con-los-hongos.md`
 - **Video**: https://www.youtube.com/watch?v=qm3x9CO0zsk
 - **Canal**: Huerta Forestal De Jaime (1.ª fuente del canal)
 - **Publicado**: 2023-12-17 · **Duración**: 08:05 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

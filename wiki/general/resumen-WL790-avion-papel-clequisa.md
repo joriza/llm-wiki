@@ -1,6 +1,6 @@
 # WL-790 — Cómo crear un avión de papel más rápido y estable (#shorts)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-07-09-como-crear-un-avion-de-papel-mas-rapido-y-estable-shorts.md`
+- **Fuente original (raw)**: `raw/general/2026-07-09-como-crear-un-avion-de-papel-mas-rapido-y-estable-shorts.md`
 - **Video**: https://www.youtube.com/watch?v=Yqd67oZSHuo
 - **Canal**: Clequisa (1.ª fuente del canal)
 - **Publicado**: 2026-07-09 · **Duración**: 00:22 · **Idioma**: es (subtítulos automáticos)

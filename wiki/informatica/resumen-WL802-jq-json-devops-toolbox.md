@@ -1,6 +1,6 @@
 # WL-802 — You've been parsing JSON Wrong
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-10-10-you-ve-been-parsing-json-wrong.md`
+- **Fuente original (raw)**: `raw/informatica/2025-10-10-you-ve-been-parsing-json-wrong.md`
 - **Video**: https://www.youtube.com/watch?v=YrVR09v78Dc
 - **Canal**: DevOps Toolbox (1.ª fuente del canal)
 - **Publicado**: 2025-10-10 · **Duración**: 13:27 · **Idioma**: en (subtítulos MANUALES)

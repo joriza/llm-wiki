@@ -1,6 +1,6 @@
 # WL-799 — ¿Por qué nadie te contó esto? Funciones CUBO en Excel
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-12-29-por-que-nadie-te-conto-esto-funciones-cubo-en-excel.md`
+- **Fuente original (raw)**: `raw/general/2025-12-29-por-que-nadie-te-conto-esto-funciones-cubo-en-excel.md`
 - **Video**: https://www.youtube.com/watch?v=eT7JrNfE5vw
 - **Canal**: Influexcel (1.ª fuente del canal)
 - **Publicado**: 2025-12-29 · **Duración**: 30:21 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

@@ -1,6 +1,6 @@
 # WL-791 — Americanos super Clásicos para Recordar
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2020-10-27-americanos-super-clasicos-para-recordar.md`
+- **Fuente original (raw)**: `raw/general/2020-10-27-americanos-super-clasicos-para-recordar.md`
 - **Video**: https://www.youtube.com/watch?v=9eTyt57l1uc
 - **Canal**: Ernesto Olivera (1.ª fuente del canal)
 - **Publicado**: 2020-10-27 · **Duración**: 64:51 · **Idioma**: en (subtítulos automáticos)

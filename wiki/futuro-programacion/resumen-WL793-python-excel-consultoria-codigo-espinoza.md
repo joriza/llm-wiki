@@ -1,6 +1,6 @@
 # WL-793 — Python + Excel: el combo que puede pagar $80/hora en consultoría
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-02-24-python-excel-el-combo-que-puede-pagar-80-hora-en-consultoria.md`
+- **Fuente original (raw)**: `raw/futuro-programacion/2026-02-24-python-excel-el-combo-que-puede-pagar-80-hora-en-consultoria.md`
 - **Video**: https://www.youtube.com/watch?v=Y2HxIerdLAQ
 - **Canal**: Código Espinoza - Automatiza tu Vida (2.ª fuente — WL-778 PyWebView)
 - **Publicado**: 2026-02-24 · **Duración**: 15:34 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -26,4 +26,4 @@ Argumento de mercado: la automatización de Excel con Python como nicho freelanc
 
 ## Cruces
 
-- Par directo con WL-778 (mismo canal, PyWebView — «Python para resolver el problema del cliente»); cruza [[brecha-junior-ia]] (revalorización por IA) y el hilo Python ecosistema (WL-748, DuckDB/Polars); micro-hilo «Excel como infraestructura crítica oculta» ya registrado en WL-729 — candidata a consolidación (WL-729+793, umbral ≥2).
+- Par directo con WL-778 (mismo canal, PyWebView — «Python para resolver el problema del cliente»); cruza [[codigo-espinoza]] (entidad del canal, actualizada a 11 fuentes), [[brecha-junior-ia]] (revalorización por IA) y el hilo Python ecosistema (WL-748, DuckDB/Polars); micro-hilo «Excel como infraestructura crítica oculta» ya registrado en WL-729 — candidata a consolidación (WL-729+793, umbral ≥2; con WL-799 → ×3, anotado para relevo 3 del tramo 111).

@@ -1,6 +1,6 @@
 # WL-798 — Pruebo La Nueva App Que Paga Por Ver YouTube
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-12-09-pruebo-la-nueva-app-que-paga-por-ver-youtube.md`
+- **Fuente original (raw)**: `raw/estafas-y-consumidor/2025-12-09-pruebo-la-nueva-app-que-paga-por-ver-youtube.md`
 - **Video**: https://www.youtube.com/watch?v=4vrsafivGyg
 - **Canal**: Adrián Sáenz (1.ª fuente del canal)
 - **Publicado**: 2025-12-09 · **Duración**: 19:47 · **Idioma**: es (subtítulos MANUALES)

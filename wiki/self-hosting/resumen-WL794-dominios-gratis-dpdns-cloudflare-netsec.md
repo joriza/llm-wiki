@@ -1,6 +1,6 @@
 # WL-794 — Get Free Forever Domains (dpdns.org) & Hosting in Cloudflare
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-05-11-get-free-forever-domains-dpdns-org-hosting-in-cloudflare.md`
+- **Fuente original (raw)**: `raw/self-hosting/2025-05-11-get-free-forever-domains-dpdns-org-hosting-in-cloudflare.md`
 - **Video**: https://www.youtube.com/watch?v=7kfsTsTKYBs
 - **Canal**: NetSec (1.ª fuente del canal; el propio canal se presenta como «NetSec» — garbiñeos «Johnny's Nsac» señalados)
 - **Publicado**: 2025-05-10 (metadatos) · **Duración**: 12:23 · **Idioma**: es-US (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

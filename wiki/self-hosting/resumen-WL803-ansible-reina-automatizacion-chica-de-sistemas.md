@@ -1,6 +1,6 @@
 # WL-803 — ANSIBLE: LA REINA DE LA AUTOMATIZACIÓN
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2023-09-18-ansible-la-reina-de-la-automatizacion.md`
+- **Fuente original (raw)**: `raw/self-hosting/2023-09-18-ansible-la-reina-de-la-automatizacion.md`
 - **Video**: https://www.youtube.com/watch?v=yB7oWJbMd3A
 - **Canal**: La Chica de Sistemas (5.ª fuente — WL-708 Debian)
 - **Publicado**: 2023-09-18 · **Duración**: 15:51 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

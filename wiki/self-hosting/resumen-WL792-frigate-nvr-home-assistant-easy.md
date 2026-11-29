@@ -1,6 +1,6 @@
 # WL-792 — NO compres un NVR: monta Frigate y dota de IA a tus cámaras
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-08-06-no-compres-un-nvr-monta-frigate-y-dota-de-ia-a-tus-camaras.md`
+- **Fuente original (raw)**: `raw/self-hosting/2026-08-06-no-compres-un-nvr-monta-frigate-y-dota-de-ia-a-tus-camaras.md`
 - **Video**: https://www.youtube.com/watch?v=2LC653Mecz8
 - **Canal**: Home Assistant Easy (1.ª fuente del canal)
 - **Publicado**: 2026-08-06 · **Duración**: 22:17 · **Idioma**: es-ES (subtítulos MANUALES; garbiñeos del ASR normalizados solo aquí)

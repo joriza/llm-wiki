@@ -15,3 +15,9 @@ Dos fuentes nuevas del canal en el tramo 98, ambas versionando artículos clave 
 - **WL-614** ([[resumen-WL614-arnes-de-agentes-articulator-osmani]], tramo 98): síntesis del artículo de Addy Osmani sobre **harness engineering** (trinquete, diseño hacia atrás, context rot, bucle Ralph, contrato de sprint, bucle arnés↔entrenamiento) con la cadena de fuentes completa (Trivedi, Horthy/HumanLayer, Willison, Anthropic, Böckeler) y el dato de Terminal Bench 2 (top 30→5 cambiando solo el arnés). La fuente central del tramo para el dominio; cableada a [[odd-metodologia]] (el trinquete ≈ «un error se arregla una sola vez») y [[obsidian-memoria-agentes]].
 
 El canal confirma su rol de puerta de entrada en español de artículos canónicos del ecosistema (HTML de Anthropic → Sequoia → NapMem → Dabit → Osmani).
+
+## Actualización 2026-11-29 (consolidación T50 relevo 1, tramo 111 — total 6 fuentes)
+
+- **WL-836** ([[resumen-WL836-agent-lake-langchain-articulator-es]], tramo 111, `agentes-de-codigo/`): agent lake de LangChain — las trazas de agentes como activo de datos (SmithDB), evaluadores/modelos de decisión/AI Search, Engine/SmithTune (Kimi K3 ajustado a 96 en su propio benchmark), «ser dueño de tu inteligencia». Tercera fuente WL del canal (×3, umbral superado); hilo agent-lake (WL-836 con parientes WL-772/782) anotado para el relevo 3 del tramo 111.
+
+El canal mantiene el sello: versión en español de material canónico de terceros con transcripción manual y honestidad de atribución.
