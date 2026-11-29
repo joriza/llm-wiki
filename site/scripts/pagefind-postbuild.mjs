@@ -81,8 +81,8 @@ const busqueda = `<!doctype html>
 <p id="estado">Escribí para buscar…</p>
 <div id="res"></div>
 <script type="module">
-const pf = await import(BASE + "pagefind/pagefind.js");
-await pf.options({ bundlePath: BASE + "pagefind/" });
+const pf = await import("${BASE}pagefind/pagefind.js");
+await pf.options({ bundlePath: "${BASE}pagefind/" });
 const UMBRAL = 3; // caracteres mínimos para calcular conteos y mostrar el filtro
 const activos = new Set();
 const q = document.getElementById("q");
