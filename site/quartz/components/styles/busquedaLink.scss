@@ -1,0 +1,9 @@
+.busqueda-link {
+  color: var(--dark);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  &:hover {
+    color: var(--tertiary);
+  }
+}

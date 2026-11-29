@@ -15,6 +15,7 @@ import TagList from "./TagList"
 import Graph from "./Graph"
 import Backlinks from "./Backlinks"
 import Search from "./Search"
+import BusquedaLink from "./BusquedaLink"
 import Footer from "./Footer"
 import FooterCustom from "./FooterCustom"
 import DesktopOnly from "./DesktopOnly"
@@ -42,6 +43,7 @@ export {
   Graph,
   Backlinks,
   Search,
+  BusquedaLink,
   Footer,
   FooterCustom,
   DesktopOnly,
