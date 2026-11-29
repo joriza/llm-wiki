@@ -1,0 +1,76 @@
+---
+title: "Estado de la wiki"
+subtitle: "Reporte vivido calculado contra index.md y log.md"
+format: html
+echo: false
+---
+
+Este documento es un `.qmd`: la prosa está escrita una vez, pero **los números se calculan cada vez que se renderiza** (`quarto render`). Si la wiki crece, el reporte queda actualizado sin editar nada a mano.
+
+## Fuentes por dominio
+
+Conteo de entradas de `index.md` agrupadas por la columna de dominio.
+
+```{python}
+import os
+ROOT = os.path.dirname(os.getcwd())
+import re, collections
+dominios = collections.Counter()
+filas = 0
+with open(ROOT + "/index.md", encoding="utf-8") as f:
+    for line in f:
+        if not line.startswith("| "):
+            continue
+        partes = [p.strip() for p in line.strip().strip("|").split("|")]
+        if len(partes) >= 3:
+            filas += 1
+            dominios[partes[-1]] += 1
+
+print(f"**Entradas en index.md: {filas}**, en {len(dominios)} dominios.\n")
+print("| Dominio | Fuentes |")
+print("|---|---|")
+for d, n in dominios.most_common():
+    print(f"| `{d}` | {n} |")
+```
+
+## Backlog de ingesta
+
+Archivos pendientes en `raw/wl/` (fuente sin consolidar en su dominio definitivo).
+
+```{python}
+import os
+ROOT = os.path.dirname(os.getcwd())
+import os
+backlog = 0
+for root, _, files in os.walk(ROOT + "/raw/wl"):
+    backlog += sum(1 for f in files if f.endswith(".md"))
+print(f"**{backlog} archivos** en `raw/wl/` pendientes de triage/consolidación.")
+```
+
+## Salud de enlaces
+
+Wikilinks `[[...]]` y cuántos destinos únicos alcanzan (densidad de cruces).
+
+```{python}
+import os
+ROOT = os.path.dirname(os.getcwd())
+import os, re
+refs = set()
+total = 0
+for root, _, files in os.walk(ROOT + "/wiki"):
+    for fn in files:
+        if not fn.endswith(".md"):
+            continue
+        text = open(os.path.join(root, fn), encoding="utf-8").read()
+        for m in re.findall(r"\[\[[^\]]+\]\]", text):
+            total += 1
+            dest = m[2:-2].split("|")[0].split("#")[0].strip()
+            if dest:
+                refs.add(dest.rsplit("/", 1)[-1])
+print(f"**{total} wikilinks** hacia **{len(refs)} destinos únicos** "
+      f"({total / max(len(refs),1):.1f} enlaces por destino en promedio).")
+```
+
+---
+
+*Generado por Quarto. Fuente: `reportes/estado-wiki.qmd`. La wiki no se modifica.*

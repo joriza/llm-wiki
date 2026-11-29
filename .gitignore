@@ -4,3 +4,7 @@ site/content/
 
 # Exports para pruebas de chat (regenerables)
 resumen/
+.tools/
+reportes/estado-wiki.html
+reportes/estado-wiki_files/
+reportes/*.quarto_ipynb
