@@ -1,6 +1,6 @@
 # WL-838 — El "espejo invisible" de $2 que baja 18°C el calor de tu casa AL INSTANTE
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-06-04-el-espejo-invisible-de-2-que-baja-18c-el-calor-de-tu-casa-al-instante-el-secreto.md`
+- **Fuente original (raw)**: `raw/casa-calefaccion/2026-06-04-el-espejo-invisible-de-2-que-baja-18c-el-calor-de-tu-casa-al-instante-el-secreto.md`
 - **Video**: https://www.youtube.com/watch?v=pLio3IsbbIg
 - **Canal**: El Manual Clandestino (4.ª fuente — WL-630 buena, WL-629/631 candidatas a baja; nota de calidad heterogénea del canal ya registrada)
 - **Publicado**: 2026-06-04 · **Duración**: 16:48 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@ Pintura reflectante casera para techos de lámina de zinc, basada en física de 
 
 ## Cruces
 
-- **El Manual Clandestino ×4** (calidad heterogénea confirmada de nuevo: esta es buena, como WL-630 — refuerza la nota para consolidación); **núcleo de [[casa-calefaccion]]** (versión «verano» del dominio — par inverso de WL-496/592: mismas técnicas térmicas, dirección opuesta); cruza WL-753 (cisterna — agua/pluvial en azotea tangencial) y el hilo vivienda-sustentable. Candidata para consolidación: «control térmico pasivo de techos de zinc» (WL-838 ×1 nuevo; la familia de la estufa/estufas pirolíticas ya vive en el dominio).
+- **El Manual Clandestino ×4** (calidad heterogénea confirmada de nuevo: esta es buena, como WL-630 — refuerza la nota para consolidación); **núcleo de [[casa-calefaccion]]** (versión «verano» del dominio — par inverso de WL-496/592: mismas técnicas térmicas, dirección opuesta); cruza WL-753 (cisterna — agua/pluvial en azotea tangencial) y el hilo vivienda-sustentable. Entidad [[el-manual-clandestino]] actualizada a 4 fuentes WL en el relevo 3; umbral cerrado: página nueva [[climatizacion-pasiva]] (WL-838..842, ×5).

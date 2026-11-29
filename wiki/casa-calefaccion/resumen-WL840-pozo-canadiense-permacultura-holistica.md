@@ -1,6 +1,6 @@
 # WL-840 — ⚒️ Así CONSTRUÍ MI POZO CANADIENSE o PROVENZAL PASO a PASO — ENFRÍA tu CASA GRATIS
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2024-11-09-asi-construi-mi-pozo-canadiense-o-provenzal-paso-a-paso-enfria-tu-casa-gratis.md`
+- **Fuente original (raw)**: `raw/casa-calefaccion/2024-11-09-asi-construi-mi-pozo-canadiense-o-provenzal-paso-a-paso-enfria-tu-casa-gratis.md`
 - **Video**: https://www.youtube.com/watch?v=F_ccxidyiBU
 - **Canal**: Permacultura Holistica (3.ª fuente — WL-496, WL-621)
 - **Publicado**: 2024-11-09 · **Duración**: 12:16 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@ Construcción paso a paso de un **pozo canadiense/provenzal** (tubo enterrado qu
 
 ## Cruces
 
-- **Permacultura Holistica ×3** (WL-496, WL-621 — entidad para actualizar en consolidación); **núcleo [[casa-calefaccion]]** (climatización pasiva); **el tercer pilar térmico del tramo** con WL-838 (verano: reflectancia) y WL-839 (invierno: estufa eficiente) — el tramo 111 cerró el ciclo completo del confort térmico; cruza [[permacultura-holistica]] (entidad) y WL-840↔WL-496/592. Candidata para consolidación: concepto «climatización pasiva» (pozo canadiense + pintura reflectante + estufa eficiente — WL-838/839/840, ×3 — umbral fuerte).
+- **Permacultura Holistica ×3** (WL-496, WL-621 — entidad actualizada en relevo 3); **núcleo [[casa-calefaccion]]** (climatización pasiva); **el tercer pilar térmico del tramo** con WL-838 (verano: reflectancia) y WL-839 (invierno: estufa eficiente) — el tramo 111 cerró el ciclo completo del confort térmico; cruza [[permacultura-holistica]] (entidad) y WL-840↔WL-496/592. Umbral cerrado en relevo 3: página nueva [[climatizacion-pasiva]] (WL-838..842, ×5).

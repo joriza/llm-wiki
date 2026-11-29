@@ -1,6 +1,6 @@
 # WL-828 — Lee a Cualquiera en 10 Segundos (Lenguaje Corporal)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-10-15-lee-a-cualquiera-en-10-segundos-lenguaje-corporal.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2025-10-15-lee-a-cualquiera-en-10-segundos-lenguaje-corporal.md`
 - **Video**: https://www.youtube.com/watch?v=nSGNn9VAb3s
 - **Canal**: Mejora Diaria (1.ª fuente del canal)
 - **Publicado**: 2025-10-15 · **Duración**: 17:44 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

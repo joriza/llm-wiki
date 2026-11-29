@@ -25,4 +25,4 @@ Curso condensed (42 min) de Terraform: concepto, ciclo de comandos, variables, f
 
 ## Cruces
 
-- Cruza [[self-hosting]] (IaC como disciplina contigua al homelab), [[docker-homelab]] (mismo espíritu declarativo/Compose), WL-683 (carrera cloud); candidata para consolidación: hilo «infraestructura como código» (WL-800 única pieza; el patrón declarativo lo comparte Docker Compose WL-769).
+- Cruza [[self-hosting]] (IaC como disciplina contigua al homelab), [[docker-homelab]] (mismo espíritu declarativo/Compose), WL-683 (carrera cloud); umbral IaC cerrado en relevo 3: página nueva [[infraestructura-como-codigo]] (WL-800/801/803; el patrón declarativo lo comparte Docker Compose WL-769).

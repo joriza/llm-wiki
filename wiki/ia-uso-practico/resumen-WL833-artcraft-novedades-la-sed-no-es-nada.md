@@ -1,6 +1,6 @@
 # WL-833 — El futuro de Artcraft
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-11-25-el-futuro-de-artcraft.md`
+- **Fuente original (raw)**: `raw/ia-uso-practico/2026-11-25-el-futuro-de-artcraft.md`
 - **Video**: https://www.youtube.com/watch?v=X8cpezsVkRQ
 - **Canal**: La Sed No Es Nada (1.ª fuente del canal; Germán)
 - **Publicado**: 2026-11-24 · **Duración**: 15:25 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

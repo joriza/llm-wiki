@@ -25,4 +25,4 @@ Clase completa (33 min) sobre el patrón **CQRS** (Command Query Responsibility 
 
 ## Cruces
 
-- Cruza el hilo arquitectura (WL-726 aDevSays — crítica del SDD, hexagonal), [[informatica-teoria]], y el hilo datos/pipelines del tramo (WL-805 Kafka como mecanismo natural de la sincronización por eventos del CQRS); par conceptual con WL-816 (inmutabilidad/eventos vs estado mutable). Candidata para consolidación: «consistencia eventual como cambio de mentalidad» (×1).
+- Cruza el hilo arquitectura (WL-726 aDevSays — crítica del SDD, hexagonal), [[informatica-teoria]], y el hilo datos/pipelines del tramo (WL-805 Kafka como mecanismo natural de la sincronización por eventos del CQRS); par conceptual con WL-816 (inmutabilidad/eventos vs estado mutable) y [[resumen-WL824-microservicios-vs-monolito-modular-anndev]] (la misma decisión vista desde el patrón); hilo arquitectura (WL-726+823+824) cableado sin página nueva (criterio T32/T37).

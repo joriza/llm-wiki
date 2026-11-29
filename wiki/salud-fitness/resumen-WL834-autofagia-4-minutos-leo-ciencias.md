@@ -1,6 +1,6 @@
 # WL-834 — La Ciencia Descubrió un Truco de 4 Minutos que Activa la Autofagia
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-06-04-la-ciencia-descubrio-un-truco-de-4-minutos-que-activa-la-autofagia.md`
+- **Fuente original (raw)**: `raw/salud-fitness/2026-06-04-la-ciencia-descubrio-un-truco-de-4-minutos-que-activa-la-autofagia.md`
 - **Video**: https://www.youtube.com/watch?v=c42irGBk8CY
 - **Canal**: Leo Ciencias sin Filtros (1.ª fuente del canal)
 - **Publicado**: 2026-06-04 · **Duración**: 11:30 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -23,4 +23,4 @@ Divulgación-style sobre **autofagia** (la «limpieza celular») y la afirmació
 
 ## Cruces
 
-- Hilo salud/ejercicio breve: par con WL-717/718 (Mr. Creatina — 20 sentadillas/flexiones diarias) — mismo género «X minutos al día» con evidencia más honesta en aquellos; cruza [[educacion-evidencia-vs-institucion]] tangencial (evidencia vs promesa). Para consolidación: «micro-ejercicio diario» (WL-717/718/834 ×3, con notas de calidad heterogénea).
+- Hilo salud/ejercicio breve: par con WL-717/718 (Mr. Creatina — 20 sentadillas/flexiones diarias) — mismo género «X minutos al día» con evidencia más honesta en aquellos; cruza [[educacion-evidencia-vs-institucion]] tangencial (evidencia vs promesa). Hilo micro-ejercicio ×3 cableado sin página nueva (criterio T32/T37): [[resumen-WL717-20-sentadillas-al-dia-mr-creatina]], [[resumen-WL718-20-flexiones-al-dia-mr-creatina]] y la entidad [[mr-creatina]] (par del relevo; evidencia más honesta que esta fuente).

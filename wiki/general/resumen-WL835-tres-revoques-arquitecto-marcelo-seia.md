@@ -1,6 +1,6 @@
 # WL-835 — ✅ Por qué se hacen 3 REVOQUES en una PARED? (Y cuándo NO hacen falta)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-11-28-por-que-se-hacen-3-revoques-en-una-pared-y-cuando-no-hacen-falta.md`
+- **Fuente original (raw)**: `raw/general/2026-11-28-por-que-se-hacen-3-revoques-en-una-pared-y-cuando-no-hacen-falta.md`
 - **Video**: https://www.youtube.com/watch?v=CIiwwWHVbpQ
 - **Canal**: Arquitecto Marcelo Seia (1.ª fuente del canal)
 - **Publicado**: 2026-11-28 · **Duración**: 10:01 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

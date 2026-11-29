@@ -1,6 +1,6 @@
 # WL-831 — Cómo aprender tan rápido que parece trampa: 5 leyes de la memoria comprobadas por la ciencia
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-11-19-como-aprender-tan-rapido-que-parece-trampa-5-leyes-de-la-memoria-comprobadas-por.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-19-como-aprender-tan-rapido-que-parece-trampa-5-leyes-de-la-memoria-comprobadas-por.md`
 - **Video**: https://www.youtube.com/watch?v=Vw00J5kaQiU
 - **Canal**: PsicoZorro (1.ª fuente del canal)
 - **Publicado**: 2026-11-19 · **Duración**: 17:42 · **Idioma**: es-419 (subtítulos MANUALES)

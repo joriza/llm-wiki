@@ -1,6 +1,6 @@
 # WL-825 — Configurar ONT en MODO PUENTE o BRIDGE | Fibra Óptica
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2023-04-08-configurar-ont-en-modo-puente-o-bridge-fibra-optica.md`
+- **Fuente original (raw)**: `raw/self-hosting/2023-04-08-configurar-ont-en-modo-puente-o-bridge-fibra-optica.md`
 - **Video**: https://www.youtube.com/watch?v=B-DzMD5xmDQ
 - **Canal**: Roger Biderbost (2.ª fuente — WL-817 OpenWrt)
 - **Publicado**: 2023-04-08 · **Duración**: 11:30 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@ Segunda parte del tutorial de router propio (WL-817): poner la ONT del ISP en **
 
 ## Cruces
 
-- **Par directo con WL-817** (mismo canal: PPPoE/OpenWrt ↔ DHCP/bridge — «la lógica es la misma», router propio como serie); cruza [[self-hosting]] y **WL-814** (túneles Cloudflare: la respuesta a la advertencia CGNAT — si no tenés IP pública real, el túnel es LA solución); el diagrama internet/LAN refuerza el hilo redes domésticas. Candidata para consolidación: «IP pública propia vs CGNAT → bridge vs túnel» (WL-814+817+825).
+- **Par directo con WL-817** (mismo canal: PPPoE/OpenWrt ↔ DHCP/bridge — «la lógica es la misma», router propio como serie); cruza [[self-hosting]] y **WL-814** (túneles Cloudflare: la respuesta a la advertencia CGNAT — si no tenés IP pública real, el túnel es LA solución); el diagrama internet/LAN refuerza el hilo redes domésticas. Entidad del canal: [[roger-biderbost]] (creada en el relevo 2 con esta fuente); umbral cerrado en relevo 3: página nueva [[router-propio]] (WL-817+825+826, ×3).

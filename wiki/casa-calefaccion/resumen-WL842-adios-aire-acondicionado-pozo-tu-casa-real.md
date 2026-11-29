@@ -1,6 +1,6 @@
 # WL-842 — "¡Adiós al Aire Acondicionado! ❄️ El Truco de la Tierra para Enfriar tu Casa GRATIS"
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-03-29-adios-al-aire-acondicionado-el-truco-de-la-tierra-para-enfriar-tu-casa-gratis.md`
+- **Fuente original (raw)**: `raw/casa-calefaccion/2026-03-29-adios-al-aire-acondicionado-el-truco-de-la-tierra-para-enfriar-tu-casa-gratis.md`
 - **Video**: https://www.youtube.com/watch?v=H2257DPyN0U
 - **Canal**: Tu Casa Real (1.ª fuente del canal; parte 4 de la serie «Baja la temperatura 15°» — «Biotrongia» ASR)
 - **Publicado**: 2026-03-29 · **Duración**: 14:50 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@ Tercera versión del pozo canadiense en el tramo — esta desde **el proyecto de
 
 ## Cruces
 
-- **Cierre del ciclo térmico del tramo** (WL-838 reflectancia → WL-839 estufa invierno → WL-840 obra manual → WL-841 diseño calculado → WL-842 diseño según clima): **climatización pasiva ×5**, la candidata más fuerte de consolidación del tramo; añade el eje latitud/clima ausente en las otras; par de cálculo con WL-841 (Ø 21 cm vs 20 cm según caudal/velocidad — coherent). Cruza [[casa-calefaccion]], [[permacultura-holistica]], WL-765 (historia de la técnica — persas) tangencial.
+- **Cierre del ciclo térmico del tramo** (WL-838 reflectancia → WL-839 estufa invierno → WL-840 obra manual → WL-841 diseño calculado → WL-842 diseño según clima): **climatización pasiva ×5** — cerrada en relevo 3 con la página nueva [[climatizacion-pasiva]] (WL-838..842); añade el eje latitud/clima ausente en las otras; par de cálculo con WL-841 (Ø 21 cm vs 20 cm según caudal/velocidad — coherent). Cruza [[casa-calefaccion]], [[permacultura-holistica]], WL-765 (historia de la técnica — persas) tangencial.

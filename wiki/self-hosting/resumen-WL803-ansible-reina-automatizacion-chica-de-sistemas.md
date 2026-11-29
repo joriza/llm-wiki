@@ -26,4 +26,4 @@ Charla introductoria a Ansible: origen del nombre, comparación con otros automa
 
 ## Cruces
 
-- Cruza [[self-hosting]] (automatización de parque), [[la-chica-de-sistemas]] (entidad ×5 a actualizar en consolidación), y el hilo IaC del tramo (WL-800/801 Terraform — contraste declarativo-infra vs configuración-imperativa declarada); WL-802 (jq en pipelines). Cand para consolidación: hilo «automatización/IaC» ya con 3 piezas.
+- Cruza [[self-hosting]] (automatización de parque), [[la-chica-de-sistemas]] (entidad ×5 a actualizar en consolidación), y el hilo IaC del tramo (WL-800/801 Terraform — contraste declarativo-infra vs configuración-imperativa declarada); WL-802 (jq en pipelines). Umbral IaC ×3 cerrado en relevo 3: página nueva [[infraestructura-como-codigo]].

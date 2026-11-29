@@ -1,6 +1,6 @@
 # WL-841 — ¿Cómo Diseñé un Pozo Canadiense para Climatizar mi Casa de 100 m²? | Diseño, Cálculos y Resultados
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-09-07-como-disene-un-pozo-canadiense-para-climatizar-mi-casa-de-100-m2-diseno-calculos.md`
+- **Fuente original (raw)**: `raw/casa-calefaccion/2026-09-07-como-disene-un-pozo-canadiense-para-climatizar-mi-casa-de-100-m2-diseno-calculos.md`
 - **Video**: https://www.youtube.com/watch?v=yj7TuMqm-lU
 - **Canal**: Green Work Matters (1.ª fuente del canal; ASR «Grrin Work Matter»)
 - **Publicado**: 2026-09-07 · **Duración**: 11:25 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -27,4 +27,4 @@ La versión de ingeniería del pozo canadiense (WL-840 fue la obra manual): el d
 
 ## Cruces
 
-- **Par directo con WL-840** (mismo sistema: obra vs diseño) — «pozo canadiense ×2» mismo relevo; **hilo climatización pasiva ×4** con WL-838/839 (umbral superado con redundancia teoría+obra+reflectancia+estufa); cruza [[casa-calefaccion]], [[permacultura-holistica]] (WL-496/621/840) y la nota de radón compartida con WL-840 (ambos la mencionan — señal de tema para la consolidación). Candidata para consolidación: concepto «climatización pasiva de la tierra» (WL-838-841).
+- **Par directo con WL-840** (mismo sistema: obra vs diseño) — «pozo canadiense ×2» mismo relevo; **hilo climatización pasiva ×4** con WL-838/839 (umbral superado con redundancia teoría+obra+reflectancia+estufa); cruza [[casa-calefaccion]], [[permacultura-holistica]] (WL-496/621/840) y la nota de radón compartida con WL-840 (ambos la mencionan — señal de tema para la consolidación). Página [[climatizacion-pasiva]] creada en relevo 3 (WL-838..842, ×5).

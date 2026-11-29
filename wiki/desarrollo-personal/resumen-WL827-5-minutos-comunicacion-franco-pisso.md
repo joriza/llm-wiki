@@ -1,6 +1,6 @@
 # WL-827 — 5 MINUTOS por día que cambiarán cómo te escuchan
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-09-29-5-minutos-por-dia-que-cambiaran-como-te-escuchan.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2025-09-29-5-minutos-por-dia-que-cambiaran-como-te-escuchan.md`
 - **Video**: https://www.youtube.com/watch?v=w-E9kyPpNOA
 - **Canal**: Franco Pisso (2.ª fuente — WL-773 «El pececito rojo»)
 - **Publicado**: 2025-09-29 · **Duración**: 12:41 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

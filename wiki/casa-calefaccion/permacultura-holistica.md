@@ -3,7 +3,7 @@
 - **Tipo**: página de entidad (canal/persona — Martín).
 - **Dominio**: `casa-calefaccion/`.
 - **Creada**: 2026-11-17 (consolidación T6, tramo 98 — umbral ≥2: 2 fuentes); actualizada 2026-11-21 (lote casa-2: +2 fuentes — f42 adquirir terreno y f51 quincha; cruce con dominio construccion-y-vivienda); actualizada 2026-11-22 (consolidación tramo TMP01 — +1 fuente heredada pendiente del log 4889: f57 pozo canadiense, 5.ª fuente).
-- **Fuentes**: [[resumen-WL496-chimenea-negra-pozo-provenzal-permacultura]] (WL-496) · [[resumen-WL621-techo-arido-permacultura-holistica]] (WL-621, tramo 98) · [[resumen-2020-05-29-adquirir-terreno-permacultura]] (casa-2 f42) · [[resumen-2023-02-04-quincha-encofrada]] (casa-2 f51) · [[resumen-2025-04-04-pozo-canadiense-casero]] (casa-2 f57).
+- **Fuentes**: [[resumen-WL496-chimenea-negra-pozo-provenzal-permacultura]] (WL-496) · [[resumen-WL621-techo-arido-permacultura-holistica]] (WL-621, tramo 98) · [[resumen-2020-05-29-adquirir-terreno-permacultura]] (casa-2 f42) · [[resumen-2023-02-04-quincha-encofrada]] (casa-2 f51) · [[resumen-2025-04-04-pozo-canadiense-casero]] (casa-2 f57) · [[resumen-WL840-pozo-canadiense-permacultura-holistica]] (WL-840, tramo 111 — pozo canadiense por obra manual con 18,7 °C medidos; 6.ª fuente).
 
 ## Identidad
 

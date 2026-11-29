@@ -1,6 +1,6 @@
 # WL-837 — ✝️ ¿Y si la BIBLIA está MAL traducida?
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2022-10-16-y-si-la-biblia-esta-mal-traducida.md`
+- **Fuente original (raw)**: `raw/general/2022-10-16-y-si-la-biblia-esta-mal-traducida.md`
 - **Video**: https://www.youtube.com/watch?v=L2e8VEaBxEo
 - **Canal**: Linguriosa (1.ª fuente del canal; Elena, lingüista — con la voz de «Dorotea», su personificación de la IA del editor)
 - **Publicado**: 2022-10-16 · **Duración**: 13:20 · **Idioma**: es-ES (subtítulos MANUALES)

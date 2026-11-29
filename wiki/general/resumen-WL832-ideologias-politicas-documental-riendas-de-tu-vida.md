@@ -1,6 +1,6 @@
 # WL-832 — Todas las ideologías políticas explicadas: Documental completo 📚
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-11-24-todas-la-ideologias-politicas-explicadas-documental-completo.md`
+- **Fuente original (raw)**: `raw/general/2026-11-24-todas-la-ideologias-politicas-explicadas-documental-completo.md`
 - **Video**: https://www.youtube.com/watch?v=NtKfA9RItDg
 - **Canal**: Las riendas de tu vida (1.ª fuente del canal)
 - **Publicado**: 2026-11-24 · **Duración**: 90:28 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)

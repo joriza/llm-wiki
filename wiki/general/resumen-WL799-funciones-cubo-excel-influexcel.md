@@ -25,4 +25,4 @@ Microlección larga (30 min) sobre las funciones CUBO de Excel: cómo consultar 
 
 ## Cruces
 
-- Par técnico directo con WL-729 (Excel como infraestructura crítica oculta) y WL-793 (Python+Excel): aquí la versión «modelo de datos interno» de Excel. Umbral «ecosistema Excel avanzado» = 3 fuentes — candidata para consolidación.
+- Par técnico directo con WL-729 (Excel como infraestructura crítica oculta) y WL-793 (Python+Excel): aquí la versión «modelo de datos interno» de Excel. Umbral Excel ×3 cerrado en relevo 3: página nueva [[excel-infraestructura-critica]] (WL-729/793/799).

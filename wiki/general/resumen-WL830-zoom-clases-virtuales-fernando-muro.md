@@ -1,6 +1,6 @@
 # WL-830 — 🚀 Cómo Usar ZOOM Para Dar Clases Virtuales | CONSEJOS
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2020-03-28-como-usar-zoom-para-dar-clases-virtuales-consejos.md`
+- **Fuente original (raw)**: `raw/general/2020-03-28-como-usar-zoom-para-dar-clases-virtuales-consejos.md`
 - **Video**: https://www.youtube.com/watch?v=bfrpUAspBAI
 - **Canal**: Fernando Muro (1.ª fuente del canal; docente)
 - **Publicado**: 2020-03-28 · **Duración**: 28:41 · **Idioma**: es (subtítulos MANUALES; garbiñeos del ASR normalizados solo aquí)
@@ -23,4 +23,4 @@ Tutorial paso a paso (marzo 2020, confinamiento) para docentes que recibían «i
 
 ## Cruces
 
-- **Par pandemia-docencia con WL-829** (Classroom parte 1) — el mismo momento histórico desde la herramienta complementaria (asincrónica vs síncrona); cruza tangencial [[pantallas-y-educacion]]. Para consolidación: «la migración docente de marzo 2020» (WL-829+830, ×2 — umbral).
+- **Par pandemia-docencia con WL-829** (Classroom parte 1) — el mismo momento histórico desde la herramienta complementaria (asincrónica vs síncrona); cruza tangencial [[pantallas-y-educacion]]. Hilo pandemia-docencia ×2 cableado sin página nueva (criterio T32/T37) con [[resumen-WL829-classroom-docentes-parte1-luis-edgar-sanchez]].

@@ -24,4 +24,4 @@ Guía de Terraform orientada a Azure con laboratorio práctico (resource group +
 
 ## Cruces
 
-- Par directo con WL-800 (Terraform AWS) — «IaC» pasa a ×2, umbral de concepto alcanzado para la consolidación; cruza [[self-hosting]], [[docker-homelab]]; los plugins tfsec/infracost como micro-concepto «IaC con guardarraíles».
+- Par directo con WL-800 (Terraform AWS) — «IaC» ×3 con WL-803; página nueva [[infraestructura-como-codigo]] creada en relevo 3; cruza [[self-hosting]], [[docker-homelab]]; los plugins tfsec/infracost como micro-concepto «IaC con guardarraíles».

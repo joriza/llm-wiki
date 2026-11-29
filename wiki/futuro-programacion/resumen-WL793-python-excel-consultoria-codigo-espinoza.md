@@ -26,4 +26,4 @@ Argumento de mercado: la automatización de Excel con Python como nicho freelanc
 
 ## Cruces
 
-- Par directo con WL-778 (mismo canal, PyWebView — «Python para resolver el problema del cliente»); cruza [[codigo-espinoza]] (entidad del canal, actualizada a 11 fuentes), [[brecha-junior-ia]] (revalorización por IA) y el hilo Python ecosistema (WL-748, DuckDB/Polars); micro-hilo «Excel como infraestructura crítica oculta» ya registrado en WL-729 — candidata a consolidación (WL-729+793, umbral ≥2; con WL-799 → ×3, anotado para relevo 3 del tramo 111).
+- Par directo con WL-778 (mismo canal, PyWebView — «Python para resolver el problema del cliente»); cruza [[codigo-espinoza]] (entidad del canal, actualizada a 11 fuentes), [[brecha-junior-ia]] (revalorización por IA) y el hilo Python ecosistema (WL-748, DuckDB/Polars); micro-hilo «Excel como infraestructura crítica oculta» ya registrado en WL-729 — candidata a consolidación (WL-729+793+799, ×3 — página nueva [[excel-infraestructura-critica]] creada en relevo 3 del tramo 111).

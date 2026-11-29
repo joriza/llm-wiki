@@ -1,6 +1,6 @@
 # WL-826 — Así he montado mi nuevo router BESTIA con OPNSense y Proxmox 🔥 (Más AliExpress que nunca)
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2025-03-17-asi-he-montado-mi-nuevo-router-bestia-con-opnsense-y-proxmox-mas-aliexpress-que-.md`
+- **Fuente original (raw)**: `raw/self-hosting/2025-03-17-asi-he-montado-mi-nuevo-router-bestia-con-opnsense-y-proxmox-mas-aliexpress-que-.md`
 - **Video**: https://www.youtube.com/watch?v=0hb16nuJCaA
 - **Canal**: Un loco y su tecnología (1.ª fuente del canal)
 - **Publicado**: 2025-03-17 · **Duración**: 13:20 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -24,4 +24,4 @@ Montaje de un router «bestia» casero: **mini PC x86 de AliExpress** (fanless, 
 
 ## Cruces
 
-- **Trilogía de router propio del tramo** (WL-817 OpenWrt en PC vieja → WL-825 ONT bridge → WL-826 OPNSense+Proxmox en mini PC) — «router propio» ×3, umbral superado con tres vías distintas; cruza [[self-hosting]], [[docker-homelab]] (Proxmox cluster), WL-814 (Tailscale — misma herramienta), WL-743 (Triple Play/Jellyfin tangencial). Candidata para consolidación: concepto «router propio: OpenWrt/OPNSense/bridge» (WL-817+825+826).
+- **Trilogía de router propio del tramo** (WL-817 OpenWrt en PC vieja → WL-825 ONT bridge → WL-826 OPNSense+Proxmox en mini PC) — «router propio» ×3, umbral superado con tres vías distintas; cruza [[self-hosting]], [[docker-homelab]] (Proxmox cluster), WL-814 (Tailscale — misma herramienta), WL-743 (Triple Play/Jellyfin tangencial). Umbral cerrado en el relevo 3 del tramo 111: página nueva [[router-propio]] (WL-817+825+826, ×3).

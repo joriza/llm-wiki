@@ -25,4 +25,4 @@ Conversación sobre el agotamiento colectivo en la fase tardía de la pandemia (
 
 ## Cruces
 
-- Par directo con WL-731 (ansiedad del domingo — temor anticipatorio y rumiación, mismo fenómeno con otra puerta) y WL-713/714/715 (bloque salud mental); cruza el hilo «delegación/erasmo» no aplica — mejor: [[pantallas-y-educacion]] tangencial (inputs negativos de noticias). Candidata para consolidación: «fatiga por rumiación» (WL-731+818, ×2 — umbral alcanzado).
+- Par directo con WL-731 (ansiedad del domingo — temor anticipatorio y rumiación, mismo fenómeno con otra puerta) y WL-713/714/715 (bloque salud mental); cruza el hilo «delegación/erasmo» no aplica — mejor: [[pantallas-y-educacion]] tangencial (inputs negativos de noticias). Hilo rumiación ×2 cableado sin página nueva (criterio T32/T37) con [[resumen-WL731-ansiedad-domingo-noche-cabeza-calla]].

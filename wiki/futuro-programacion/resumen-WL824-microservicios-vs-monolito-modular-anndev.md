@@ -23,4 +23,4 @@ Microlección (6 min) de decisión arquitectónica con analogías: monolito, mic
 
 ## Cruces
 
-- **Par directo con WL-823** (CQRS en microservicios — la misma decisión vista desde el patrón) — hilo arquitectura ×2 del relevo; cruza el hilo «ya no escribo código»/orden-sobre-hype (WL-739/740) y [[paradoja-jevons-software]] tangencial. Candidata para consolidación: «arquitectura: orden antes que moda» (WL-726+823+824).
+- **Par directo con WL-823** (CQRS en microservicios — la misma decisión vista desde el patrón) — hilo arquitectura ×2 del relevo; cruza el hilo «ya no escribo código»/orden-sobre-hype (WL-739/740) y [[paradoja-jevons-software]] tangencial. Hilo arquitectura (WL-726+823+824) cableado sin página nueva (criterio T32/T37).

@@ -1,6 +1,6 @@
 # WL-829 — Tutorial Classroom para docentes — Parte 1
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2020-04-07-tutorial-classroom-para-docentes-parte-1.md`
+- **Fuente original (raw)**: `raw/general/2020-04-07-tutorial-classroom-para-docentes-parte-1.md`
 - **Video**: https://www.youtube.com/watch?v=bDmfFOLvrG8
 - **Canal**: Luis Edgar Sánchez Ludeña (1.ª fuente del canal; docente)
 - **Publicado**: 2020-04-07 · **Duración**: 19:34 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -27,4 +27,4 @@ Tutorial pantalla-en-pantalla para docentes sobre **Google Classroom** (parte 1)
 
 ## Cruces
 
-- Cableado honesto vacío: primera fuente educativa-herramientas de la wiki (afín tangencial a [[pantallas-y-educacion]] por el contexto pandemia — pero trata la herramienta, no las pantallas). Candidata para consolidación solo si aparece material educativo afín.
+- Par pandemia-docencia con [[resumen-WL830-zoom-clases-virtuales-fernando-muro]] (WL-830 — Classroom/Zoom, marzo-abril 2020, el mismo momento desde la herramienta complementaria); hilo de 2 fuentes cableado sin página nueva (criterio T32/T37); afín tangencial a [[pantallas-y-educacion]] por el contexto pandemia (trata la herramienta, no las pantallas).

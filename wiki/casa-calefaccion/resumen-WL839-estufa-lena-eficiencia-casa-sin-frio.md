@@ -1,6 +1,6 @@
 # WL-839 — En los Pueblos Hemos OLVIDADO Este Truco de la Estufa de Leña y DESPERDICIAMOS Calor
 
-- **Fuente original (raw)**: `raw/wl/tramo-111/2026-11-19-en-los-pueblos-hemos-olvidado-este-truco-de-la-estufa-de-lena-y-desperdiciamos-c.md`
+- **Fuente original (raw)**: `raw/casa-calefaccion/2026-11-19-en-los-pueblos-hemos-olvidado-este-truco-de-la-estufa-de-lena-y-desperdiciamos-c.md`
 - **Video**: https://www.youtube.com/watch?v=l1Ut5kbmwHE
 - **Canal**: Casa Sin Frío (1.ª fuente del canal; Antonio — «hablamos de frío y calefacción en las casas de España con fuentes»)
 - **Publicado**: 2026-11-19 · **Duración**: 09:32 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
@@ -25,4 +25,4 @@ Tesis «menos fuga, no más fuego»: tres fugas de calor con estufa de leña (ai
 
 ## Cruces
 
-- **Núcleo de [[casa-calefaccion]]** (el dominio fundacional del protocolo): par directo con WL-496/592 (permacultura/estufas), WL-753 (cisterna — vida rural sustentable) y ahora WL-838 (la otra cara térmica: verano); con WL-838 cierra el ciclo verano+invierno del control térmico pasivo. Candidata para consolidación: concepto «estufa de leña: eficiencia y seguridad» (WL-839 ×1, con parientes WL-496/592).
+- **Núcleo de [[casa-calefaccion]]** (el dominio fundacional del protocolo): par directo con WL-496/592 (permacultura/estufas), WL-753 (cisterna — vida rural sustentable) y ahora WL-838 (la otra cara térmica: verano); con WL-838 cierra el ciclo verano+invierno del control térmico pasivo. Umbral cerrado en relevo 3: página nueva [[climatizacion-pasiva]] (WL-838..842, ×5).

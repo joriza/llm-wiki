@@ -24,4 +24,4 @@ Tutorial corto (8 min) para montar **self-hosted runners** de GitHub Actions en 
 
 ## Cruces
 
-- Cruza [[self-hosting]] (runner self-hosted como pieza del homelab), [[agentes-de-codigo]]/hilo DevOps del tramo (WL-800/801/803/807 — CI/CD junto a IaC/Ansible), y WL-802 (jq en pipelines); candidato para consolidación: «homelab como plataforma de CI» (×1; espejo con [[docker-homelab]]).
+- Cruza [[self-hosting]] (runner self-hosted como pieza del homelab), [[agentes-de-codigo]]/hilo DevOps del tramo (WL-800/801/803/807 — CI/CD junto a IaC/Ansible), y WL-802 (jq en pipelines); espejo homelab-CI con [[resumen-WL814-cloudflare-tuneles-homelab-hector-pulido]] (exponer servicios vs ejecutar CI en casa) — hilo ×2 cableado sin página nueva (criterio T32/T37).
