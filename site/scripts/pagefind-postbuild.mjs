@@ -16,8 +16,8 @@ const REPO = dirname(ROOT)
 // dominios reales = carpetas de primer nivel de wiki/ (excluye entidades, hubs, mapas y sueltos)
 const DOMINIOS = new Set(
   readdirSync(join(REPO, "wiki"), { withFileTypes: true })
-    .filter(e => e.isDirectory() && !new Set(["entidades", "hubs", "mapas"]).has(e.name))
-    .map(e => e.name)
+    .filter((e) => e.isDirectory() && !new Set(["entidades", "hubs", "mapas"]).has(e.name))
+    .map((e) => e.name),
 )
 
 function walkHtml(dir, acc = []) {
@@ -37,7 +37,10 @@ for (const file of files) {
   const segments = rel.split("/").slice(0, -1)
   const dominio = segments.length > 0 && DOMINIOS.has(segments[0]) ? segments[0] : "otros"
   const nuevo = /<body(\s[^>]*?)? data-pagefind-filter="[^"]*"/.test(html)
-    ? html.replace(/(<body[^>]*?) data-pagefind-filter="[^"]*"/, `$1 data-pagefind-filter="Dominio: ${dominio}"`)
+    ? html.replace(
+        /(<body[^>]*?) data-pagefind-filter="[^"]*"/,
+        `$1 data-pagefind-filter="Dominio: ${dominio}"`,
+      )
     : html.replace(/<body(\s|>)/, `<body data-pagefind-filter="Dominio: ${dominio}"$1`)
   if (nuevo !== html) writeFileSync(file, nuevo)
   tagged++
@@ -77,6 +80,7 @@ const busqueda = `<!doctype html>
 <script type="module">
 const pf = await import("/pagefind/pagefind.js");
 await pf.options({ bundlePath: "/pagefind/" });
+const UMBRAL = 3; // caracteres mínimos para calcular conteos y mostrar el filtro
 const activos = new Set();
 const q = document.getElementById("q");
 const filtrosBox = document.getElementById("filtros");
@@ -84,20 +88,32 @@ const res = document.getElementById("res");
 const estado = document.getElementById("estado");
 let timer = null;
 
-async function renderFiltros(otrosFiltros) {
-  const filtros = await pf.filters(otrosFiltros);
-  const dominio = (filtros && filtros.Dominio) ? filtros.Dominio : {};
+async function contarDominios(busqueda) {
+  await pf.preload(busqueda.query || "");
+  const conteo = {};
+  const datos = await Promise.all(busqueda.results.map(function (r) { return r.data(); }));
+  for (const d of datos) {
+    const dominios = (d.filters && d.filters.Dominio) ? d.filters.Dominio : [];
+    for (const v of dominios) {
+      conteo[v] = (conteo[v] || 0) + 1;
+    }
+  }
+  return conteo;
+}
+
+function renderFiltros(conteo) {
   filtrosBox.textContent = "";
-  const pares = Object.entries(dominio).filter(function (par) { return par[1] > 0; });
-  pares.sort(function (a, b) { return b[1] - a[1]; });
+  const pares = Object.entries(conteo).sort(function (a, b) { return b[1] - a[1]; });
   for (const par of pares) {
     const v = par[0];
+    const n = par[1];
+    if (n === 0 && !activos.has(v)) continue; // solo dominios con conteo distinto de cero
     const boton = document.createElement("button");
     boton.className = "chip" + (activos.has(v) ? " on" : "");
     boton.appendChild(document.createTextNode(v));
     const contador = document.createElement("span");
     contador.className = "n";
-    contador.textContent = String(par[1]);
+    contador.textContent = String(n);
     boton.appendChild(contador);
     boton.onclick = function () {
       if (activos.has(v)) { activos.delete(v); } else { activos.add(v); }
@@ -108,21 +124,24 @@ async function renderFiltros(otrosFiltros) {
 }
 
 async function correr() {
-  const filtros = { Dominio: Array.from(activos) };
   const t = q.value.trim();
-  if (!t && activos.size === 0) {
-    estado.textContent = "Escribí para buscar…";
+  if (t.length < UMBRAL && activos.size === 0) {
+    estado.textContent = t.length === 0
+      ? "Escribí para buscar…"
+      : "Escribí al menos " + UMBRAL + " letras para activar el filtro por dominio…";
     res.textContent = "";
     filtrosBox.textContent = "";
     return;
   }
-  const busqueda = await pf.search(t, { filters: filtros });
+  // conteos por dominio derivados de los resultados de ESTA búsqueda (sin filtro)
+  const base = await pf.search(t);
+  const conteo = await contarDominios(base);
+  renderFiltros(conteo);
+  // resultados efectivos: acotados a los dominios activos si los hay
+  const busqueda = activos.size > 0
+    ? await pf.search(t, { filters: { Dominio: Array.from(activos) } })
+    : base;
   estado.textContent = busqueda.results.length + " resultado(s)";
-  const otros = {};
-  for (const clave of Object.keys(filtros)) {
-    if (filtros[clave].length > 0) otros[clave] = filtros[clave];
-  }
-  await renderFiltros(otros);
   res.textContent = "";
   const top = busqueda.results.slice(0, 20);
   const datos = await Promise.all(top.map(function (r) { return r.data(); }));
@@ -152,7 +171,6 @@ q.addEventListener("input", function () {
   clearTimeout(timer);
   timer = setTimeout(correr, 200);
 });
-await renderFiltros({});
 </script></body></html>
 `
 writeFileSync(join(PUBLIC, "busqueda.html"), busqueda)
