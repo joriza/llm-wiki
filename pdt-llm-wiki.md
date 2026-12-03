@@ -8,16 +8,10 @@ con relevo cada 5 fuentes.
 Si  al verificar la cabeza de algún relevo la lista cambió respecto del cache, 
 re-listá y seguí desde la nueva cabeza.
 -
-dame hasta 65 de los videos que ya se procesaron o que no se van a procesar 
-(incluyendo los que quedaron en skip definitivo por no tener subtítulos o estar privados), 
-para poder eliminarlos de la lista y curarla. 
-Pasame los títulos tal cual los veo en YouTube y los números visibles de mi listado, 
-excluyendo los [Deleted video] y [Private video].
--
 Realiza consolidacion demorada. 
 Pushea a remoto.
 -
-Terminadas esas tareas, po último, dale la orden a windows para que se apague.
+Terminadas esas tareas, por último, dale la orden a windows para que se apague.
 -
 Sin push salvo orden, consolidación diferida, sin dominios nuevos.
 
@@ -30,7 +24,7 @@ dame hasta 60 de los videos que ya se procesaron o que no se van a procesar
 para poder eliminarlos de la lista y curarla. 
 Pasame los títulos tal cual los veo en YouTube y los números visibles de mi listado, 
 excluyendo los [Deleted video] y [Private video].
--
+$$-
 Realiza consolidacion demorada. 
 Pushea a remoto y 
 cierra acá.
