@@ -1,10 +1,10 @@
 # WL-860 — ¿Es Un cuento chino una historia real? Análisis y resumen
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-15-es-un-cuento-chino-una-historia-real-analisis-y-resumen.md`
+- **Fuente original (raw)**: `raw/general/2026-11-15-es-un-cuento-chino-una-historia-real-analisis-y-resumen.md`
 - **Video**: https://www.youtube.com/watch?v=GFzgfXPQFZE
 - **Canal**: Es Cine (1.ª fuente del canal; análisis cinematográfico argentino)
 - **Publicado**: 2026-11-15 · **Duración**: 37:43 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí — «Sebastián Borenstein»=Borensztein, «Clara y Fucheng»=la pareja del inicio, «Jun/Shun/Shun Hio»=Ignacio Huang, «Mario/Mari»=Muriel Santa Ana, «La Unità»=Il Popolo/periódico italiano)
-- **Dominio destino previsto**: general/ (cine/análisis)
+- **Dominio**: `general/`
 
 ## Qué trata
 

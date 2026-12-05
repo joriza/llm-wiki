@@ -1,10 +1,10 @@
 # WL-861 — ¿La química de Breaking Bad es real o una mentira de Hollywood?
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-10-13-la-quimica-de-breaking-bad-es-real-o-una-mentira-de-hollywood-mythbusters-cazado.md`
+- **Fuente original (raw)**: `raw/informatica/2026-10-13-la-quimica-de-breaking-bad-es-real-o-una-mentira-de-hollywood-mythbusters-cazado.md`
 - **Video**: https://www.youtube.com/watch?v=pm0JZFhpLcw
 - **Canal**: MythBusters: Cazadores de Mitos (1.ª fuente del canal; el especial colaborativo con Vince Gilligan y Aaron Paul — «con qué show le gustaría colaborar: Cazadores de Mitos»)
 - **Publicado**: 2026-10-13 · **Duración**: 32:41 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: informatica/ (o general/ — ciencia aplicada)
+- **Dominio**: `informatica/`
 
 ## Qué trata
 

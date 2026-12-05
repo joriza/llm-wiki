@@ -1,10 +1,10 @@
 # WL-857 — KOBO vs KINDLE vs ONYX BOOX: ¿Cuál COMPRAR?
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2025-03-07-kobo-vs-kindle-vs-onyx-boox-cual-comprar-en-el-2025.md`
+- **Fuente original (raw)**: `raw/general/2025-03-07-kobo-vs-kindle-vs-onyx-boox-cual-comprar-en-el-2025.md`
 - **Video**: https://www.youtube.com/watch?v=JYOYT_Pths8
 - **Canal**: Letras y Tabletas (1.ª fuente del canal; especializado en lectores e-ink, nacido de la migraña crónica del autor; ASR con muchas garbiñeos de nombres: «cobo/Book/BX»=Kobo/Boox)
 - **Publicado**: 2025-03-07 · **Duración**: 17:44 · **Idioma**: es (subtítulos automáticos)
-- **Dominio destino previsto**: general/ (consumo/hardware)
+- **Dominio**: `general/`
 
 ## Qué trata
 

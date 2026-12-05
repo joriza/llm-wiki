@@ -1,10 +1,10 @@
 # WL-863 — Esto es una locura… (Anthropic prohíbe la crueldad «sostenida» hacia Claude)
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-10-14-esto-es-una-locura.md`
+- **Fuente original (raw)**: `raw/ia-critica-y-fronteras/2026-10-14-esto-es-una-locura.md`
 - **Video**: https://www.youtube.com/watch?v=4era08kxDl0
 - **Canal**: Serudda (3.ª fuente — WL-292/760; «Yo y Rosita», su esposa que insulta a Claude)
 - **Publicado**: 2026-10-14 · **Duración**: 12:14 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí — «Chiric»=creador citado, «Clotopus/Clot»=Claude Opus)
-- **Dominio destino previsto**: ia-critica-y-fronteras/
+- **Dominio**: `ia-critica-y-fronteras/`
 
 ## Qué trata
 
@@ -25,3 +25,7 @@ Comentario-reacción a dos anuncios de Anthropic sobre el «bienestar potencial 
 ## Cruces
 
 - **Núcleo [[limites-de-los-llm]]** +WL-863 (consciencia simulada vs experimentada; incertidumbre simétrica) — par directo con **WL-856** (el «bienestar de los modelos» y los riesgos de tratarlos como criaturas: motín de 4o, preservación de pesos — Anthropic aparece en AMBAS fuentes como actor) → hilo **bienestar-de-los-modelos ×2, umbral** (candidata fuerte a concepto junto al clúster gobernanza WL-721/819). El cierre de conversaciones conecta con WL-850/855 (incertidumbre → precaución de bajo costo, el mismo patrón cripto). Previsto ia-critica-y-fronteras/.
+
+## Cableado
+
+Incluido en la entidad [[serudda]] (×4: WL-292/730/760/863) y anclado al umbral bienestar-de-modelos (con WL-856 y WL-868, relevo 3).

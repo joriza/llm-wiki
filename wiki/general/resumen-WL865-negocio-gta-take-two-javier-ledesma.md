@@ -1,10 +1,10 @@
 # WL-865 — Este es el verdadero negocio del GTA (#Bizelaneas 314)
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-23-este-es-el-verdadero-negocio-del-gta-bizelaneas-314.md`
+- **Fuente original (raw)**: `raw/general/2026-11-23-este-es-el-verdadero-negocio-del-gta-bizelaneas-314.md`
 - **Video**: https://www.youtube.com/watch?v=8FJ9y99PiUY
 - **Canal**: Javier Ledesma (2.ª fuente según censo; economía-negocios divulgativa rioplatense, sección «Bizelaneas»)
 - **Publicado**: 2026-11-23 · **Duración**: 12:50 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí — «Mandy»=protagonista de GTA 6)
-- **Dominio destino previsto**: general/ (negocios/gaming)
+- **Dominio**: `general/`
 
 ## Qué trata
 

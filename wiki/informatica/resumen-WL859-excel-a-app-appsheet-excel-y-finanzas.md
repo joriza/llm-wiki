@@ -1,10 +1,10 @@
 # WL-859 — Cómo transformar Excel en una App para tu móvil, sin código (AppSheet)
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2021-03-05-como-transformar-excel-en-una-app-para-tu-movil-sin-codigo-appsheet.md`
+- **Fuente original (raw)**: `raw/informatica/2021-03-05-como-transformar-excel-en-una-app-para-tu-movil-sin-codigo-appsheet.md`
 - **Video**: https://www.youtube.com/watch?v=aPnABXEtOlY
 - **Canal**: Excel y Finanzas (1.ª fuente del canal; microlección de 2021 — la más vieja del cache)
 - **Publicado**: 2021-03-05 · **Duración**: 17:36 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí — «apps it/app sí»=AppSheet, «dawar/dato»=dashboard)
-- **Dominio destino previsto**: informatica/
+- **Dominio**: `informatica/`
 
 ## Qué trata
 

@@ -1,10 +1,10 @@
 # WL-855 — Si la IA descifra ESTO, se cae tu banco, tu WhatsApp y tu Bitcoin
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-30-si-la-ia-descifra-esto-se-cae-tu-banco-tu-whatsapp-y-tu-bitcoin.md`
+- **Fuente original (raw)**: `raw/informatica/2026-11-30-si-la-ia-descifra-esto-se-cae-tu-banco-tu-whatsapp-y-tu-bitcoin.md`
 - **Video**: https://www.youtube.com/watch?v=jEk9ULhFEOs
 - **Canal**: Charlie Sebastián (1.ª fuente del canal; divulgador IA-LatAm con negocio de agentes, «Iterais», y comunidad de cursos — promos declaradas al final)
 - **Publicado**: 2026-11-29 · **Duración**: 25:18 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: informatica/ (o ia-critica-y-fronteras/)
+- **Dominio**: `informatica/`
 
 ## Qué trata
 
@@ -31,3 +31,7 @@ Tercera fuente de la ola cripto de la semana (tras WL-850/851): la más ambicios
 ## Cruces
 
 - **Cierre del trío cripto del cache**: WL-850 (fact-check sobrio) + WL-851 (Bitcoin técnico) + WL-855 (síntesis expansiva LatAm) — hilo **IA-seguridad-cripto ×3 confirmado, umbral fuerte**, candidata clara a concepto en consolidación (con WL-849 como cuarta voz: la IA-escudo). Datos cruzados consistentes entre las tres (Aaronson verbatim, récord bits ≈, Cloudflare ~70 %). **[[limites-de-los-llm]]** +WL-855 (0-de-0 con presupuesto limitado; verificación por máquina). Hilo **brecha-LatAm-IA** ×1 (converge con WL-744/745 arbitraje/fiscalidad AR — «región rezagada» como tema). La curva de costos cruza [[paradoja-jevons-software]] (13×/año). «Cosechar ahora» refuerza la agilidad criptográfica de WL-850. Previsto informatica/.
+
+## Cableado
+
+Incluido en [[ia-seguridad]] (×3 con WL-849/850 — este video es la síntesis que confirma los datos cruzados: Aaronson, ~896/862 bits, Cloudflare ~70 %, Claude-60h/Hawk) y [[soberania-computacional]] (la posesión amenazada por matemáticas-IA); hilo LatAm-IA ×1.

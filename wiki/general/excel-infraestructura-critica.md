@@ -18,3 +18,7 @@
 Las tres fuentes desmienten la lectura «Excel = juguete»: la competencia no es Excel-vs-Python sino planilla-sin-modelo vs planilla-con-modelo — Python entra alrededor de Excel (importar, limpiar, auditar) y el propio Excel incorpora el modelo (CUBO/Power Pivot). Coincide con [[platzi]] (WL-729, «habilidad blanda» por definición de Singapur) y con la nota transversal de WL-729: la divulgación de WL-799/793 también vive del ecosistema Excel.
 
 **Ver también**: [[historia-de-la-tecnologia]] · [[codigo-espinoza]] (WL-793) · [[platzi]] (WL-729).
+
+## WL-859 (tramo 112, 2026-12-05): la cuarta voz — Excel como origen de la app
+
+WL-859 ([[resumen-WL859-excel-a-app-appsheet-excel-y-finanzas]], informatica/ — Excel y Finanzas ×1, de 2021, documento histórico del flujo): AppSheet (Google) convierte la hoja con validación de datos en una app móvil en segundos (clave única para fechas repetidas), con sincronización de vuelta a la planilla y dashboard de tablas dinámicas + escala de tiempo — «TPV virtual a cero euros para negocios pequeños». No rompe el criterio compartido (la hoja sigue siendo el modelo: la app es solo la capa de captura), pero extiende la tesis al extremo móvil: Excel como infraestructura crítica también en el bolsillo. Nota: el flujo gratuito de AppSheet cambió desde 2021 — documento histórico, no guía vigente.

@@ -1,10 +1,10 @@
 # WL-858 — Después de 37 años la humanidad le ganó al Tetris
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-06-30-despues-de-37-anos-la-humanidad-le-gano-al-tetris.md`
+- **Fuente original (raw)**: `raw/general/2026-06-30-despues-de-37-anos-la-humanidad-le-gano-al-tetris.md`
 - **Video**: https://www.youtube.com/watch?v=5Yc3w4sEzps
 - **Canal**: Darkan (1.ª fuente del canal; ensayo-documental de gaming, subtítulos MANUALES)
 - **Publicado**: 2026-06-30 · **Duración**: 51:46 · **Idioma**: es (subtítulos manuales; garbiñeos del ASR normalizados solo aquí — «Cheis»=Cheese, «Dog/Doc»=el jugador, «Scatty/Scootie»=Blue Scuti)
-- **Dominio destino previsto**: general/ (o historia-de-la-tecnologia)
+- **Dominio**: `general/`
 
 ## Qué trata
 

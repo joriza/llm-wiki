@@ -1,10 +1,10 @@
 # WL-856 — Algo extraño está pasando
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-20-algo-extrano-esta-pasando.md`
+- **Fuente original (raw)**: `raw/ia-critica-y-fronteras/2026-11-20-algo-extrano-esta-pasando.md`
 - **Video**: https://www.youtube.com/watch?v=ejFq8l74VBk
 - **Canal**: Species (1.ª fuente del canal; «Drew», ensayo documental con subtítulos MANUALES)
 - **Publicado**: 2026-11-20 · **Duración**: 21:07 · **Idioma**: es (subtítulos manuales; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: ia-critica-y-fronteras/
+- **Dominio**: `ia-critica-y-fronteras/`
 
 ## Qué trata
 

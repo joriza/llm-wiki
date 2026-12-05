@@ -1,10 +1,10 @@
 # WL-862 — Se llevó todos los premios de $1.000.000 de McDonald's durante 12 años en el baño de un aeropuerto
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-27-se-llevo-todos-los-premios-de-1-000-000-de-mcdonald-s-durante-12-anos-en-el-bano.md`
+- **Fuente original (raw)**: `raw/estafas-y-consumidor/2026-11-27-se-llevo-todos-los-premios-de-1-000-000-de-mcdonald-s-durante-12-anos-en-el-bano.md`
 - **Video**: https://www.youtube.com/watch?v=GgLdu2BPjGQ
 - **Canal**: El Crimen Perfecto (1.ª fuente del canal; Miguel Amador Amador, crimen-real narrativo)
 - **Publicado**: 2026-11-26 · **Duración**: 21:30 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí — «Hoover»=Huber, «tapo»=shūfu/tío en chino)
-- **Dominio destino previsto**: estafas-y-consumidor/
+- **Dominio**: `estafas-y-consumidor/`
 
 ## Qué trata
 
