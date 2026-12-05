@@ -25,3 +25,7 @@ Receta paso a paso para fabricar bloques/tabiques de cemento en casa con molde m
 ## Cruces
 
 - Hilo **taller/construcción** +WL-867 (con WL-797 concreto celular, WL-835 revoques, WL-735/812 Espacio de Cesar — eje ×5 ya robusto para consolidación). La autoproducción-economía doméstica dialoga con WL-812 (telgopor/pintura) y WL-838-842 (climatización pasiva) como parte del clúster «hágalo-usted-mismo que sí enseña» vs content-farm (WL-815). Previsto general/.
+
+## Cableado
+
+Incluido en [[taller-casero]] (×5 con WL-797/735/812/835).

@@ -25,3 +25,7 @@ La paradoja del negocio GTA: el lanzamiento más exitoso de la historia (Metacri
 ## Cruces
 
 - Espejo directo de **WL-712** (TodoCode, GTA 6 IA generativa vs clásica — misma franquicia como objeto de análisis desde ángulos distintos → par temático GTA ×2). El modelo microtransacciones dialoga con [[paradoja-jevons-software]] inverso (el juego como suscripción disfrazada) y con [[la-etiqueta-miente]] débil (el «regalo» del online que amarra al gasto recurrente — misma mecánica del «regalo que se acaba cuando deja de convenir» de WL-843/DeepSeek). Hilo economía-gaming ×1. Previsto general/.
+
+## Cableado
+
+Incluido en [[gta-6]] (×3 con WL-712/866); [[paradoja-jevons-software]] invertido (el aire gratis que infla el producto).

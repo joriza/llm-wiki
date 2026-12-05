@@ -24,3 +24,7 @@ Video-reacción al ensayo de ShaunTrack contra el reggaetón: el autor acepta la
 ## Cruces
 
 - **Núcleo [[la-etiqueta-miente]]** variante industrial: «la industria no vende, impone» +WL-874 (espejo del «cada recorte es su propia tragedia» de WL-860 y del content-farm WL-815/627 — la producción del mínimo denominador común). El hilo «involución musical» del tramo 105 (WL-723 Serodino) gana su 2.ª voz → umbral. La regla del arte «capas que revelan en re-escucha» dialoga con WL-868 (phi de color: lo que el cerebro te muestra ya editado) y con WL-831 (aprendizaje con evidencia). Previsto general/.
+
+## Cableado
+
+Hilo «involución musical» cableado con WL-723 (Serodino, tramo 105) — ×2 sin página nueva (criterio T32/T37); [[la-etiqueta-miente]] variante industrial («la industria no vende: impone», ×2 con WL-875).

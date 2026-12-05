@@ -22,3 +22,7 @@ Reseña-taller del «plástico líquido» para clonar y reparar piezas, con la h
 - Hilo casero-vs-comercial: espejo invertido de la serie casera del canal (acetona+estireno, bicarbonato+superbonde) — aquí la recomendación honesta es el producto comercial tras probar el casero.
 
 Resuelto en consolidación T25: entidad [[espacio-de-cesar]] creada (×3: FAV-512 detector PI, estufa de aceite, esta — el censo previo lo tenía como canal de 1 fuente).
+
+## Cableado (relevo 3)
+
+Incluido en [[taller-casero]] (×5 con WL-797/812/835/867); [[espacio-de-cesar]] sede.

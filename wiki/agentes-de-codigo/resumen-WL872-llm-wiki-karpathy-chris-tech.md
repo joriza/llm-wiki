@@ -27,3 +27,7 @@ La explicación del hilo de Karpathy «LLM Knowledge Bases» (X, 2-abr-2026, ver
 ## Cruces
 
 - **La sede canónica del patrón LLM Wiki**: refuerza la página del patrón (ya con WL-611/614/620/624 + WL-846/849/871 como aplicaciones) — **×4+ aplicaciones, umbral sobradamente cerrado**; el encargo mismo la marca afín a [[agentes-de-codigo]]. Cruza [[obsidian-memoria-agentes]] (sede del patrón) y Memex (genealogía con WL-871 «llms.txt» como contra-ejemplo de Web-for-agents). Los riesgos (errores acumulados, deriva) dialogan con WL-869 (alucinación=probabilidad) y WL-863 (incertidumbre). Previsto agentes-de-codigo/ — prioridad de cableado en consolidación.
+
+## Cableado
+
+Sede del patrón: [[llm-wiki]] (creada en esta consolidación como página canónica, con esta fuente como origen); entidad [[chris-tech]] (parte 1).

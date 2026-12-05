@@ -26,3 +26,7 @@ Mejora del clásico «pegamento de telgopor» (poliestireno disuelto en solvente
 ## Cruces
 
 - 4.ª fuente de [[espacio-de-cesar]] (entidad actualizada a ×4 en la consolidación T50 relevo 2); se integra al hilo taller/reparación (WL-735 plástico líquido odontológico — mismo canal, misma familia «reciclar plástico en disolventes»); par de química doméstica con WL-787 (remedios de botiquín). Hilo taller ×2 para consolidación.
+
+## Cableado (relevo 3)
+
+Incluido en [[taller-casero]] (×5 con WL-797/735/835/867); [[espacio-de-cesar]] sede.

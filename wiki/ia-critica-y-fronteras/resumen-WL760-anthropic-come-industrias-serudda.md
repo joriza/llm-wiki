@@ -1,7 +1,7 @@
 # WL-760 — Te lo dije, intentarán comerse todas las industrias una por una (Serudda)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-12-te-lo-dije-intentaran-comerse-todas-las-industrias-una-por-una.md` ([YouTube](https://www.youtube.com/watch?v=y-6OidadxgE))
-- **Canal**: Serudda (3.ª fuente confirmadas WL-292 + WL-735)
+- **Fuente original**: `raw/ia-critica-y-fronteras/2026-11-12-te-lo-dije-intentaran-comerse-todas-las-industrias-una-por-una.md` ([YouTube](https://www.youtube.com/watch?v=y-6OidadxgE))
+- **Canal**: Serudda (3.ª fuente; hoy 4.ª con WL-863 — sede de entidad [[serudda]])
 - **Publicado**: 2026-11-12 · **Duración**: 11:34 · **Idioma**: es (ASR, garbiñeos señalados: «Five Ball 5»≈nombre de modelo no confirmado, «Silvia»≈startup de finanzas, «Rea»≈librería de clonación de apps, «Pampliano»=Pompliano, «arneses»=harness)
 - **Tramo**: 107 (relevo 2) · **Ingesta**: 2026-11-24
 

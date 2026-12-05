@@ -26,3 +26,7 @@ Ensayo filosófico contra el «funcionalismo computacional» a partir de dos esp
 ## Cruces
 
 - **Par histórico con WL-868**: el mismo debate (¿piensan/sienten las máquinas?) desde la filosofía continental 2022 (Searle/Putnam/Wittgenstein) y desde la neurociencia 2026 (Chalmers/Cogitate) — el eje «inteligencia≠consciencia» del tramo gana profundidad histórica; la conclusión de precaución coincide con WL-863/868. **[[limites-de-los-llm]]** +WL-876. La advertencia «gestión algorítmica sin comprensión» es la versión 2022 del «bienestar-de-modelos» y del «candado viejo» de WL-855. Empatía-vs-inteligencia (PKD) conecta con WL-856 (diadas). Previsto ia-critica-y-fronteras/.
+
+## Cableado
+
+El mismo debate en clave 2022 — par histórico de [[bienestar-de-modelos]] (WL-868/863); núcleo [[limites-de-los-llm]] y [[ia-critica-y-fronteras]].

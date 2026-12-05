@@ -29,3 +29,7 @@ Comentario-reacción a dos anuncios de Anthropic sobre el «bienestar potencial 
 ## Cableado
 
 Incluido en la entidad [[serudda]] (×4: WL-292/730/760/863) y anclado al umbral bienestar-de-modelos (con WL-856 y WL-868, relevo 3).
+
+## Cableado (relevo 3)
+
+Anclado a [[bienestar-de-modelos]] (×3 con WL-856/868) y [[serudda]] (entidad ×4).

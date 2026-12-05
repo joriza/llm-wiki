@@ -29,3 +29,7 @@ Tesis estructural: la crítica no es nostalgia — «si quitás músicos, armon�
 Sin páginas existentes afines en la wiki (no hay dominio de música ni páginas sobre cultura popular). Cableado honesto: ninguno forzado.
 
 Candidatas para consolidación (aplazada): **Leandro Serodino** entidad nueva ×1 (músico-divulgador con sello de análisis técnico musical); hilo «craft vs. atajo» que cruza con el hilo agentes/carreras (WL-709/710/719: la delegación que degrada la capacidad propia tiene espejo exacto en el autotune y el bit prestado) y con [[delegacion-cognitiva-ia]]; «involución cultural» como candidata a concepto si aparece una 2.ª fuente.
+
+## Cableado (relevo 3)
+
+Hilo «involución musical» cableado con WL-874 (respuesta a ShaunTrack, tramo 112) — ×2 sin página nueva (criterio T32/T37).

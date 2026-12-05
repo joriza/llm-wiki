@@ -25,3 +25,7 @@ Auditoría de la charla de Karpathy «Software Is Changing (Again)» (Y Combinat
 ## Cruces
 
 - **Núcleo [[agentes-de-codigo]]** +WL-871 — el documento histórico-continuo del patrón: con WL-846 (3 agentes), WL-870 (System One delante), WL-726 (crítica al SDD) y el espejo inverso WL-709/710 (par evidencia/teoría del tramo 104) → el eje agentes del corpus. «La memoria se guarda en archivos de texto» = **patrón LLM Wiki citado explícitamente** (AGENTS.md/autoresearch/la propia LLM Wiki de Karpathy) — refuerza la página del patrón (×3 con 846/849). «Automatiza lo que puedes verificar» cruza [[delegacion-cognitiva-ia]] y la verificación de WL-870 (97 % por respuesta ≠ por tarea). Inyección de prompt en llms.txt conecta con la seguridad de WL-843. Previsto agentes-de-codigo/.
+
+## Cableado
+
+Incluido en [[llm-wiki]] (AGENTS.md/autoresearch como memoria-de-agentes — patrón citado explícitamente) y en la entidad [[chris-tech]] (parte 4).

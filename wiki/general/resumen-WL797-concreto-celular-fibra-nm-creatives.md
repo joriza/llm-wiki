@@ -26,3 +26,7 @@ Demostración de fabricación de concreto celular (espuma) reforzado con fibra d
 ## Cruces
 
 - Cableado honesto vacío: primera fuente de concreto celular en la wiki (construcción sin dominio propio — patrón para lint). Candidata a baja a evaluar si la serie no entrega el resultado prometido.
+
+## Cableado (relevo 3)
+
+Incluido en [[taller-casero]] (×5 con WL-735/812/835/867).

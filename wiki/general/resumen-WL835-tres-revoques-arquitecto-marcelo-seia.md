@@ -28,3 +28,7 @@ Microlección constructiva con maqueta de ladrillos: por qué la pared exterior 
 ## Cruces
 
 - Par directo con WL-797 (construcción/autoconstrucción — aunque aquel era content-farm y este es microlección de oficio); hilo construcción (×2, calidad heterogénea para consolidación). Sin dominio propio de construcción — patrón para lint (WL-496 casa-calefaccion precedent).
+
+## Cableado (relevo 3)
+
+Incluido en [[taller-casero]] (×5 con WL-797/735/812/867).

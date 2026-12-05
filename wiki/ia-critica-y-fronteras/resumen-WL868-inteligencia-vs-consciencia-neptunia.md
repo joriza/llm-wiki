@@ -26,3 +26,7 @@ La distinción inteligencia (lo que un sistema hace) vs consciencia (lo que sien
 ## Cruces
 
 - **Núcleo [[limites-de-los-llm]]** +WL-868 — el marco teórico que sustenta la controversia práctica del tramo: WL-863 (bienestar-de-modelos) + WL-856 (sycophancy/motín) quedan ahora anclados al problema difícil de Chalmers → el umbral **bienestar-de-modelos ×2** se convierte en trío conceptual con esta base (candidata fuerte a concepto: «consciencia-y-IA» o ampliar limites-de-los-llm). El phi de color y las ilusiones conectan con WL-844 (presentismo de la memoria — el cerebro que reconstruye) y con [[sesgos-de-decision]]. Columbia/vegetativos dialoga con WL-731 (ansiedad/incertidumbre — mente sin conducta observable). Previsto ia-critica-y-fronteras/.
+
+## Cableado
+
+Ancla teórica de [[bienestar-de-modelos]] (×3 con WL-856/863); núcleo [[limites-de-los-llm]].

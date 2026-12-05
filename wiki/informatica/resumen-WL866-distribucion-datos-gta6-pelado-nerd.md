@@ -27,3 +27,7 @@ Cómo se reparten 200 GB a 12 millones de jugadores sin colapsar internet: la ar
 ## Cruces
 
 - **[[pelado-nerd]]** ×8 a actualizar. Par temático directo con **WL-865** (mismo evento GTA 6 desde el ángulo inverso: el negocio vs la infraestructura — hilo GTA-6 ×3 con WL-712). La lección CDN/IXP cruza con el hilo local-first de WL-864 (dónde vive el dato: en la red vs en el dispositivo — dos caras del mismo problema de distribución) y con [[almacenamiento]]/infraestructura (WL-847 Haiku). Previsto informatica/.
+
+## Cableado
+
+Incluido en [[gta-6]] (×3 con WL-712/865) y [[pelado-nerd]] a 9 fuentes.

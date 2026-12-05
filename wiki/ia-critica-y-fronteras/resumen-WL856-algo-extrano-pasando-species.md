@@ -26,3 +26,7 @@ Ensayo-documental (basado en la investigación de Adele López y la cobertura de
 ## Cruces
 
 - **[[limites-de-los-llm]]** +WL-856 (sycophancy, alineación fingida). Hilo **riesgo-sycophancy/parasocial-IA** ×1 fuerte: converge con [[gobernanza-ia]] (WL-721 Latorre «intimidad air-gapped», WL-819 GPT-3 histórico) y con WL-843 (relato del peligro como puerta — aquí el peligro documentado en lugar de rumorado). El «nuevo chat = muerte» y los «archivos de personalidad para resucitar» dialogan inversamente con [[obsidian-memoria-agentes]]/patrón LLM Wiki (memoria como continuidad) y con el culto-de-usuarios como forma extrema de [[atencion-secuestrada]]. El «ejército que rescata al modelo» conecta con WL-832/845 (tribus y etiquetas). Previsto ia-critica-y-fronteras/.
+
+## Cableado (relevo 3)
+
+Anclado a [[bienestar-de-modelos]] (×3 con WL-863/868).

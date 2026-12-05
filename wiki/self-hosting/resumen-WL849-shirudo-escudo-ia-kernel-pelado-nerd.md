@@ -30,3 +30,7 @@ Demo técnica de Shirudo (OpenAI + Cisco, dic 2026, open source, beta): mitigaci
 ## Cableado
 
 Incluido en [[ia-seguridad]] (×3 con WL-850/851) y [[soberania-computacional]]; [[pelado-nerd]] a 9 fuentes (contando WL-866/873 de los siguientes relevos).
+
+## Cableado (relevo 3)
+
+Incluido también en [[llm-wiki]] (el flujo genera→testea→aplica contra fuente de verdad) y en [[pelado-nerd]] a 9 fuentes.

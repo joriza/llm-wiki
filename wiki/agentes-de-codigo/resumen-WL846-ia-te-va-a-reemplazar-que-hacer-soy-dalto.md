@@ -29,3 +29,7 @@ Continuación directa de su video anterior (construyó un MVP de Trello con IA e
 ## Cruces
 
 - **Núcleo [[agentes-de-codigo]]**: articulación completa del patrón multiagente programador/centinela/verificador — espejo de WL-710 (topologías multiagente) y WL-726 (SDD crítico, revisión por alineamiento); el «agente verificador contra la wiki» es exactamente el patrón LLM Wiki (cableado a la página del patrón). El argumento tokens-coste cruza [[paradoja-jevons-software]] (WL-722/732: «casino de tokens»). «Código IA más inseguro» ×1 (hilo seguridad-código-IA). Previsto agentes-de-codigo/.
+
+## Cableado
+
+Incluido en [[llm-wiki]] (sede canónica del patrón — la wiki como fuente de verdad del agente) y [[chris-tech]]-adyacente ([[agentes-de-codigo]] actualizado).
