@@ -1,0 +1,29 @@
+# WL-875 — Cómo los mediocres hemos conquistado el mundo (Los engranajes de Occidente 2)
+
+- **Fuente original (raw)**: `raw/wl/tramo-112/2022-06-19-como-los-mediocres-hemos-conquistado-el-mundo-los-engranajes-de-occidente-2.md`
+- **Video**: https://www.youtube.com/watch?v=FjCkTBtz5iQ
+- **Canal**: Fabián C. Barrio (1.ª fuente del canal; serie «Los engranajes de Occidente» — mecanismos psicosociales de la «degradación de la civilización occidental»; de 2022)
+- **Publicado**: 2022-06-19 · **Duración**: 24:17 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí — «efecto de un incluir»=Dunning-Kruger, «danning y kruger»=Dunning/Kruger, «lawrence jota peter»=Laurence J. Peter, «atar y bulo»=Periandro/Batilo, «allan de no»=Alain Deneault)
+- **Dominio destino previsto**: general/ (o sociedad-argentina/)
+
+## Qué trata
+
+Ensayo-collage sobre por qué «asciende el menos capacitado»: cuatro mecanismos encadenados — efecto Dunning-Kruger, principio de Peter, mito de Procusto/síndrome de la amapola alta y «mediocracia» (Deneault) — aplicados a empresas, partidos, universidades, burocracia y ocio.
+
+## Contenido
+
+- **Dunning-Kruger (Dunning & Kruger, Cornell 1999)**: «las personas de baja capacidad no poseen las habilidades para reconocer su propia incompetencia»; efecto corrosivo en organizaciones (se sienten más preparados, consideran a los demás peores, no reconocen errores); consecuencia secundaria: **el experto se infravalora** (el músico de conservatorio obsesionado con detalles imperceptibles) y **la competencia no se traslada** («un científico brillante puede ser un escritor mediocre — y creer que sus escritos son brillantes»); el ejemplo de los programas de talento.
+- **El principio de Peter (Laurence J. Peter, 1968 — «en sus orígenes una broma»)**: «en una jerarquía, cada empleado tiende a subir hasta su nivel de incompetencia» y se queda atrapado; daño doble: mando no cualificado + el mejor vendedor retirado de la venta. **Evidencia**: Benson/El-Haitami/Strahilevitz (Minnesota, 2018) — >50.000 vendedores en 214 empresas (2005-2011): los mejores vendedores eran los más promovidos y los peores gerentes → «el principio de Peter es real».
+- **Procusto y la amapola alta**: organizaciones procusianas — el líder castiga a quien destaca por miedo a ser superado; en partidos: «principio de selección selectiva» (represión de los carismáticos); cascada: los subordinados limitan al líder y replican hacia abajo → «arriba solo mediocres, abajo gente capacitada frustrada». Nombres del fenómeno: tall poppy syndrome (UK/AU/NZ), «el clavo que sobresale se martilla» (Japón); genealogía clásica: Heródoto — Periandro y el mensajero de Thrasybulus cortando las mejores espigas del trigo (también Aristóteles y Livio).
+- **La mediocridad en el ocio**: «un entretenimiento mediocre es lo suficientemente bueno» — series que «parecen generadas por una no tan inteligencia artificial permutando 4-5 elementos», música de «4 bases y 56 riffs», Wattpad como folletín ortográfico; los 5 vídeos más vistos de YouTube (Baby Shark, Despacito…); la tesis del agregador-gana: «muchos mediocres son más rentables que unos pocos perfectos» — Facebook/Amazon/YouTube como «sombrero seleccionador» al estilo Harry Potter; los sustitutos buenos-suficientes de Amazon/Netflix.
+- **La política y la mediocracia**: barómetro Edelman 2022 — confianza en mínimos en democracias (Alemania −7 → 46, España 45, 4.º más desconfiado) y máximos en China 83/EAU 76; **«Mediocracia» de Alain Deneault**: la política como profesión curricular «no abierta al talento ni a los conocimientos» — priman sumisión, persistencia y «lealtad incondicional perruna»; currículums de político profesional desde el sindicato de estudiantes; «analfabetos secundarios» que viven de la infraestructura que custodian.
+- **La universidad como cadena alimentaria**: la cátedra favorece «a los pacientes» — suplentes/becarios que roban ideas a alumnos (que aceptan por la nota), capa tras capa, «portfolio de papers inútiles drenado de las capas inferiores» — «de templo del conocimiento a refugio de funcionarios adormecidos»; tecnocracia/burocracia hinchada camuflada de expertocracia.
+- **El cierre**: diagnóstico sin concesiones («un atajo de vagos anestesiados») pero con salida personal: instruirse, comprar con cautela, informarse en todas las fuentes, despreciar a la casta — «¿vale la pena? No lo sé, pero habrá que intentarlo».
+
+## Notas críticas
+
+- Ensayo-collage bien documentado en su capa académica (Dunning-Kruger 1999, Benson 2018 con muestra real, Peter 1968, Heródoto, Edelman 2022, Deneault) pero con el marco civilizacional-decadista presentado como certeza («nuestra civilización prometedora convertida en un atajo de vagos») — la nostalgia comparativa (películas de antaño vs series actuales, Shakespeare vs Wattpad) es el sesgo clásico del ensayismo de la decadencia, señalado. Anécdotas clásicas bien contadas. El dato Edelman es real; la interpretación «confianza crece en dictaduras porque no hay mediocres» es la más débil del ensayo. De 2022 (documento histórico de la ola «degradación de Occidente»). ASR con garbiñeos fuertes normalizados aquí. Sin patrocinios.
+
+## Cruces
+
+- **[[la-etiqueta-miente]]** variante institucional inversa: aquí la mediocridad es la que se disfraza de estabilidad/expertocracia (cruza WL-862 — «quién vigila al vigilante» aplicado a partidos y universidades; WL-860). El «agregador gana al individuo» conecta con [[atencion-secuestrada]] (WL-853) y con el streaming/contenido-mínimo del tramo (WL-854 Blotato como fabricante de mediocridad; WL-874: «la industria impone la basura porque es lo más fácil» — **misma tesis desde dos ángulos, ×2 con un solo tramo**). Dunning-Kruger conecta con WL-844/852 (etiquetas y autoevaluación). «El experto se infravalora» dialoga con WL-870 (calibración: la confianza mal calibrada es exactamente Dunning-Kruger operativo). Previsto general/.
