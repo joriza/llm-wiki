@@ -22,3 +22,5 @@
 ## Contraste con las fuentes críticas
 
 Los usuarios que abandonaron la plataforma (FAV-481) y el uso de Platzi como ejemplo de desfase educativo (WL-396) contrastan con la autopercepción del canal: la plataforma vende actualización permanente justo al público que el propio canal describe como expuesto a la obsolescencia.
+
+- **La crisis de atención** (WL-853, 2026): clase del CFO Daniel Salas — pantallas 2,7→4,1 h/día, dificultad de concentración 5→10 %, multitasking = task switching con −40 % y solo 2,5 % supertaskers; marco lagging/leading KPI, deep work + Mastery (Greene) y la auditoría de su propio calendario con Claude (256→100→77 h honestas). Promoción estructural del canal señalada; esta vez el contenido es sólido ([[resumen-WL853-ya-nadie-puede-concentrarse-platzi]], desarrollo-personal/ — cruza [[atencion-secuestrada]] y [[pantallas-y-educacion]]).

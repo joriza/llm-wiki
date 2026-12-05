@@ -1,10 +1,10 @@
 # WL-848 — Por qué los HELADOS de hoy son una PORQUERÍA
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-29-por-que-los-helados-de-hoy-son-una-porqueria.md`
+- **Fuente original (raw)**: `raw/cocina/2026-11-29-por-que-los-helados-de-hoy-son-una-porqueria.md`
 - **Video**: https://www.youtube.com/watch?v=U5499fCeYZo
 - **Canal**: Marcos Di Cesare (4.ª fuente según censo de consolidación — profesional de gastronomía con cursos propios; «siguiendo con los palos a la industria»)
 - **Publicado**: 2026-11-29 · **Duración**: 13:56 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: general/ (gastronomía)
+- **Dominio**: `cocina/`
 
 ## Qué trata
 

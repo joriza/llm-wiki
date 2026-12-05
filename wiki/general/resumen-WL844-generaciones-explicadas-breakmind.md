@@ -1,10 +1,10 @@
 # WL-844 — Boomers, Gen X, millennials y Gen Z: cada generación explicada
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-12-03-boomers-gen-x-millennials-y-gen-z-cada-generacion-explicada.md`
+- **Fuente original (raw)**: `raw/general/2026-12-03-boomers-gen-x-millennials-y-gen-z-cada-generacion-explicada.md`
 - **Video**: https://www.youtube.com/watch?v=-sBcbJKLpqE
 - **Canal**: BreakMind (1.ª fuente del canal; divulgación de psicología «cada día te explico algo de tu mente»)
 - **Publicado**: 2026-12-03 · **Duración**: 10:49 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: general/
+- **Dominio**: `general/`
 
 ## Qué trata
 

@@ -1,10 +1,10 @@
 # WL-846 — La IA te va a reemplazar pero aún podés hacer ESTO
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-12-03-la-ia-te-va-a-reemplazar-pero-aun-podes-hacer-esto.md`
+- **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-03-la-ia-te-va-a-reemplazar-pero-aun-podes-hacer-esto.md`
 - **Video**: https://www.youtube.com/watch?v=kCGV1yt-54o
 - **Canal**: Soy Dalto (2.ª fuente — WL-694 DonWeb Cloud/Dalto; Dalto, divulgador argentino de programación)
 - **Publicado**: 2026-12-03 · **Duración**: 14:35 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: agentes-de-codigo/
+- **Dominio**: `agentes-de-codigo/`
 
 ## Qué trata
 

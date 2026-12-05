@@ -1,10 +1,10 @@
 # WL-854 — Tu Cuento Infantil Animado en 3 MINUTOS sin Grabar (Blotato)
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2025-03-25-tu-cuento-infantil-animado-en-3-minutos-sin-grabar-blotato.md`
+- **Fuente original (raw)**: `raw/ia-uso-practico/2025-03-25-tu-cuento-infantil-animado-en-3-minutos-sin-grabar-blotato.md`
 - **Video**: https://www.youtube.com/watch?v=M9fsioOI5O4
 - **Canal**: Javier Amblar: Estrategia · IA · Negocio (1.ª fuente del canal)
 - **Publicado**: 2025-03-25 · **Duración**: 16:25 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: ia-uso-practico/
+- **Dominio**: `ia-uso-practico/`
 
 ## Qué trata
 

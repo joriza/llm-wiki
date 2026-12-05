@@ -1,10 +1,10 @@
 # WL-849 — SHIRUDO: el nuevo escudo IA para el kernel de Linux
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-12-01-shirudo-el-nuevo-escudo-ia-para-el-kernel-de-linux.md`
+- **Fuente original (raw)**: `raw/self-hosting/2026-12-01-shirudo-el-nuevo-escudo-ia-para-el-kernel-de-linux.md`
 - **Video**: https://www.youtube.com/watch?v=NLXZ3VEN4F0
 - **Canal**: Pelado Nerd (7.ª fuente — censo lo tenía a 6 tras WL-750/751)
 - **Publicado**: 2026-12-01 · **Duración**: 12:54 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: self-hosting/ (o informatica/)
+- **Dominio**: `self-hosting/`
 
 ## Qué trata
 
@@ -26,3 +26,7 @@ Demo técnica de Shirudo (OpenAI + Cisco, dic 2026, open source, beta): mitigaci
 ## Cruces
 
 - **[[pelado-nerd]]** ×7 a actualizar — línea homelab/Linux consistente. **[[agentes-de-codigo]]** +WL-849: el caso de uso más serio hasta ahora del patrón agéntico en infraestructura (agente genera→reproduce→testea→aplica, con firma criptográfica — espejo del verificador de WL-846 y de la «teoría» de WL-710). Hilo **seguridad-ofensiva-defensiva-agéntica** ×2 con WL-846 («código-IA más inseguro»: mismo arma, doble filo — aquí el arma se volvió escudo). Cruza [[self-hosting]] (parque de servidores doméstico/empresarial). El typosquatting del cierre dialoga con [[la-etiqueta-miente]]/estafas. Previsto self-hosting/ o informatica/.
+
+## Cableado
+
+Incluido en [[ia-seguridad]] (×3 con WL-850/851) y [[soberania-computacional]]; [[pelado-nerd]] a 9 fuentes (contando WL-866/873 de los siguientes relevos).

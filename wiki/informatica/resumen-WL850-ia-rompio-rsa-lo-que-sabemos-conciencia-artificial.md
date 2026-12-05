@@ -1,10 +1,10 @@
 # WL-850 — ¿La IA rompió RSA? Lo que sabemos y lo que no
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-30-la-ia-rompio-rsa-lo-que-sabemos-y-lo-que-no.md`
+- **Fuente original (raw)**: `raw/informatica/2026-11-30-la-ia-rompio-rsa-lo-que-sabemos-y-lo-que-no.md`
 - **Video**: https://www.youtube.com/watch?v=7q5Q2SVGZs0
 - **Canal**: Conciencia Artificial (1.ª fuente del canal; divulgación IA «con datos, sin miedo y sin humo»)
 - **Publicado**: 2026-11-29 · **Duración**: 12:16 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: informatica/ (seguridad)
+- **Dominio**: `informatica/`
 
 ## Qué trata
 
@@ -29,3 +29,7 @@ Fact-checking de la ola «la IA rompió RSA» (nov 2026): separa rumor de dato c
 ## Cruces
 
 - Par temático directo con **WL-849** (Shirudo: la IA defensiva en la ventana del parche — aquí la IA en criptoanálisis ofensivo/teórico; el eje «la IA acelera el ciclo ataque-parche» ×2 → umbral de hilo). **[[limites-de-los-llm]]** +WL-850 (qué sabe/no sabe la IA, verificación programa vs humana). Hilo criptografía-postcuántica ×1 (afín a WL-767 cuántica). La cronología del rumor es material canónico de [[la-etiqueta-miente]] (teléfono descompuesto, frase de Aaronson recortada) y del ecosistema «pánico IA» del tramo (WL-843 relato). Previsto informatica/.
+
+## Cableado
+
+Incluido en [[ia-seguridad]] (×3 con WL-849/851); [[limites-de-los-llm]] actualizado.

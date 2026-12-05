@@ -1,10 +1,10 @@
 # WL-847 — Haiku OS: el sistema operativo que ignora a Windows y Linux
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-12-01-haiku-os-el-sistema-operativo-que-ignora-a-windows-y-linux.md`
+- **Fuente original (raw)**: `raw/informatica/2026-12-01-haiku-os-el-sistema-operativo-que-ignora-a-windows-y-linux.md`
 - **Video**: https://www.youtube.com/watch?v=8ezBeW-Iegw
 - **Canal**: El Bit Informado (5.ª fuente — WL-653/756 y precedentes; censo de consolidación lo tenía a 4)
 - **Publicado**: 2026-12-01 · **Duración**: 27:17 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: informatica/
+- **Dominio**: `informatica/`
 
 ## Qué trata
 
@@ -29,3 +29,7 @@ Historia completa de Haiku (reimplementación open source de BeOS): genealogía 
 ## Cruces
 
 - **[[el-bit-informado]]** a actualizar (5.ª fuente WL; sigue el registro de calidad heterogéneo pero esta es de las sólidas — historia documentada, espejo de WL-776 Mint). **[[historia-software-corporativa]]**: Be/Apple/NeXT es un caso canónico del patrón «la decisión comercial que define dos décadas» (WL-764 Free Pascal, WL-765 core rope memory, WL-729 VisiCalc/Excel). Hilo **«SO como herramienta vs SO como servicio»** ×1 (converge con WL-770 TeleDrive/terceros, WL-843 IA local — soberanía computacional del relevo). La política anti-código-IA cruza [[agentes-de-codigo]] (WL-846: código-IA más inseguro) y abre hilo «licencias/procedencia del código IA» ×2 (WL-843 abliteration retirada de HF + Haiku). Previsto informatica/.
+
+## Cableado
+
+Incluido en [[soberania-computacional]] (×3 con WL-843/851); [[historia-software-corporativa]] y [[el-bit-informado]] actualizados.

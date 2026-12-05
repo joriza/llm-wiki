@@ -1,10 +1,10 @@
 # WL-851 — Dicen que la IA ha ROTO Bitcoin. ESTO es lo que encontró de verdad
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-12-01-dicen-que-la-ia-ha-roto-bitcoin-esto-es-lo-que-encontro-de-verdad.md`
+- **Fuente original (raw)**: `raw/general/2026-11-30-si-la-ia-descifra-esto-se-cae-tu-banco-tu-whatsapp-y-tu-bitcoin.md`
 - **Video**: https://www.youtube.com/watch?v=h8LrtVtz_0Q
 - **Canal**: Bitcoin con Jaime (1.ª fuente del canal; «explico bitcoin con datos, no con humo»)
 - **Publicado**: 2026-12-01 · **Duración**: 18:38 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: general/ (cripto/seguridad)
+- **Dominio**: `general/`
 
 ## Qué trata
 
@@ -31,3 +31,7 @@ La contraparte Bitcoin del rumor RSA de la semana (espejo directo de WL-850): qu
 ## Cruces
 
 - **Par directo con WL-850** (mismo rumor RSA/IA, misma semana, canal distinto y enfoque complementario) → el hilo **IA-seguridad-criptografía ×3** con WL-849 (umbral fuerte: arma→escudo→grieta-teórica). «Claude 60 h vs Hawk» aparece en AMBAS fuentes (WL-850/851) — dato cruzado consistente. [[limites-de-los-llm]] +WL-851 (verificación por máquina sin revisión humana — eco del «programa verifica» de WL-850 y del agente-testea de WL-846/849). Soberanía computacional (WL-843/847) +WL-851 (possesión amenazada por matemáticas-IA). Hilo «monedas congeladas/dead coins» ×1. Previsto general/.
+
+## Cableado
+
+Incluido en [[ia-seguridad]] (×3 con WL-849/850) y [[soberania-computacional]].

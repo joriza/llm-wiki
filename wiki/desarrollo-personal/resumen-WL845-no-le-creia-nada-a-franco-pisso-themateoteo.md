@@ -1,10 +1,10 @@
 # WL-845 — NO LE CREÍA NADA A FRANCO PISSO
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-30-no-le-creia-nada-a-franco-pisso.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-30-no-le-creia-nada-a-franco-pisso.md`
 - **Video**: https://www.youtube.com/watch?v=NeuCbRDkfWE
 - **Canal**: Themateoteo (1.ª fuente del canal; Mateo, ensayista argentino con tono argumental-profanity; canal nacido «bancando a Milei», luego autodeclarado fuera de la tribu)
 - **Publicado**: 2026-11-30 · **Duración**: 28:33 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: general/ (o sociedad-argentina/)
+- **Dominio**: `desarrollo-personal/`
 
 ## Qué trata
 

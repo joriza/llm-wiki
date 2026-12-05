@@ -1,10 +1,10 @@
 # WL-852 — ¿Qué dice la ciencia sobre quién eres?
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-28-que-dice-la-ciencia-sobre-quien-eres.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-28-que-dice-la-ciencia-sobre-quien-eres.md`
 - **Video**: https://www.youtube.com/watch?v=R6nadleU7fQ
 - **Canal**: Psicología para todos (1.ª fuente del canal; divulgación psicológica sobria)
 - **Publicado**: 2026-11-28 · **Duración**: 05:44 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: desarrollo-personal/ (o educacion-evidencia-vs-institucion)
+- **Dominio**: `desarrollo-personal/`
 
 ## Qué trata
 

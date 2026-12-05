@@ -1,10 +1,10 @@
 # WL-843 — Acaban de Prohibir la IA Local en Tu Casa (Sin Que Te Des Cuenta)
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-12-03-acaban-de-prohibir-la-ia-local-en-tu-casa-sin-que-te-des-cuenta.md`
+- **Fuente original (raw)**: `raw/self-hosting/2026-12-03-acaban-de-prohibir-la-ia-local-en-tu-casa-sin-que-te-des-cuenta.md`
 - **Video**: https://www.youtube.com/watch?v=bRJ93kpbgOA
 - **Canal**: Teo Tokens (1.ª fuente del canal; vigilancia semanal de «qué sigue siendo descargable»)
 - **Publicado**: 2026-12-03 · **Duración**: 35:07 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: self-hosting/
+- **Dominio**: `self-hosting/`
 
 ## Qué trata
 
@@ -35,3 +35,7 @@ Tesis «se prohíbe sin prohibir»: nadie firmó un decreto contra tu ordenador 
 ## Cruces
 
 - **Núcleo [[self-hosting]]** previsto: la cara «IA» del hilo soberanía-hogar (WL-743/734 NAS, WL-769/780 correo propio, WL-814 túneles). Par temático con [[paradoja-jevons-software]] (la memoria/GPU se va donde el dinero: espejo del almacenamiento WL-722 y data centers 415→945 TWh) y con [[gobernanza-ia]] (puerta 4). El eje «todo lo bueno se alquila» dialoga con WL-732 («IA = Excel de los noventas», Platzi). Consolidación aplazada: hilos «IA local/soberanía computacional» y «escasez de memoria/artificial» ×1 cada uno por ahora.
+
+## Cableado
+
+Incluido en [[soberania-computacional]] (×3 con WL-847/851) y [[ia-seguridad]] (procedencia de código, abliteration).

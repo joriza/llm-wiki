@@ -1,10 +1,10 @@
 # WL-853 — Por qué ya nadie puede concentrarse
 
-- **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-30-por-que-ya-nadie-puede-concentrarse.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-30-por-que-ya-nadie-puede-concentrarse.md`
 - **Video**: https://www.youtube.com/watch?v=V3ZWRsyEzFA
 - **Canal**: Platzi (5.ª fuente según censo — WL-31/729/732/819; clase de Daniel Salas, CFO de Platzi, en live)
 - **Publicado**: 2026-11-30 · **Duración**: 21:29 · **Idioma**: es (subtítulos automáticos; garbiñeos del ASR normalizados solo aquí)
-- **Dominio destino previsto**: desarrollo-personal/ (atención/deep work)
+- **Dominio**: `desarrollo-personal/`
 
 ## Qué trata
 
