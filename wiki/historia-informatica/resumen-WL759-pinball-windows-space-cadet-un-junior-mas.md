@@ -1,6 +1,6 @@
 # WL-759 — Pinball de Windows: Microsoft lo Borró Porque Nadie Entendía Cómo Funcionaba (Un Junior Más)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-23-pinball-de-windows-microsoft-lo-borro-porque-nadie-entendia-como-funcionaba.md` ([YouTube](https://www.youtube.com/watch?v=PldDHaMpwNQ))
+- **Fuente original**: `raw/historia-informatica/2026-11-23-pinball-de-windows-microsoft-lo-borro-porque-nadie-entendia-como-funcionaba.md` ([YouTube](https://www.youtube.com/watch?v=PldDHaMpwNQ))
 - **Canal**: Un Junior Más (1.ª fuente en la wiki)
 - **Publicado**: 2026-11-23 · **Duración**: 32:35 · **Idioma**: es (ASR, garbiñeos menores: «Cinematronics/Cineware»=Cinematronix?, «Kevin Gleaner/Liner»=Gliner, «el mirante»=almirante, «mamelucos» no aplica aquí; «Reiso»=rediseñó)
 - **Tramo**: 107 (relevo 2) · **Ingesta**: 2026-11-24

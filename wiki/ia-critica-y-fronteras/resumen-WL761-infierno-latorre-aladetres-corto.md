@@ -1,6 +1,6 @@
 # WL-761 — «He CONOCIDO el INFIERNO»: las CONFESIONES de las EMPRESAS de IA (Aladetres)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-24-he-conocido-el-infierno-las-confesiones-de-las-empresas-de-ia.md` ([YouTube](https://www.youtube.com/watch?v=p0IeN4OyPi4))
+- **Fuente original**: `raw/ia-critica-y-fronteras/2026-11-24-he-conocido-el-infierno-las-confesiones-de-las-empresas-de-ia.md` ([YouTube](https://www.youtube.com/watch?v=p0IeN4OyPi4))
 - **Canal**: Aladetres (2.ª aparición del podcast — espejo del episodio 210 con Latorre, WL-721)
 - **Publicado**: 2026-11-24 · **Duración**: 21:16 (corto del episodio completo) · **Idioma**: es (ASR, sin garbiñeos relevantes)
 - **Tramo**: 107 (relevo 2) · **Ingesta**: 2026-11-24
@@ -31,3 +31,7 @@ Corto con **José Ignacio Latorre** (físico teórico, director del Center for Q
 
 - Entidad/episodio: espejo directo de [[resumen-WL721-secretos-gigantes-ia-latorre-aladetres]] (misma entrevista, lados distintos: la visita a los gigantes aquí, la política IA allí).
 - Concepto: [[gobernanza-ia]] (tecno-oligarcas, transición lenta tipo Bostrom, «regular bien»), [[limites-de-los-llm]] (alucinaciones como exploración, contexto implícito), [[delegacion-cognitiva-ia]] (el límite de dar códigos al agente — par directo con la regla de no delegar transacciones), [[ia-y-sociedad]].
+
+## Cableado (T66 relevo 2)
+
+Hilo «intimidad y agentes» cableado con WL-760 ([[resumen-WL760-anthropic-come-industrias-serudda]] — «Finanzas personales en Claude» con acceso de lectura a tus cuentas: la intimidad financiera como vertical); cruza [[gobernanza-ia]], [[limites-de-los-llm]] y [[serudda]].

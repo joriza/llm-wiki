@@ -1,6 +1,6 @@
 # WL-765 — Cómo se TEJÍA el Software que Llevó al Hombre a la Luna (Herschel González.)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-24-como-se-tejia-el-software-que-llevo-al-hombre-a-la-luna.md` ([YouTube](https://www.youtube.com/watch?v=zP5FJckvMng))
+- **Fuente original**: `raw/historia-informatica/2026-11-24-como-se-tejia-el-software-que-llevo-al-hombre-a-la-luna.md` ([YouTube](https://www.youtube.com/watch?v=zP5FJckvMng))
 - **Canal**: Herschel González. (2.ª fuente en la wiki — WL-699, «los soviéticos clonaban microchips», misma línea de historia de la tecnología espacial)
 - **Publicado**: 2026-11-23 · **Duración**: 11:22 · **Idioma**: es (ASR, sin garbiñeos relevantes)
 - **Tramo**: 107 (relevo 3 FINAL) · **Ingesta**: 2026-11-24

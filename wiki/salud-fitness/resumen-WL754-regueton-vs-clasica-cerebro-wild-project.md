@@ -1,6 +1,6 @@
 # WL-754 — Qué sucede con el cerebro si escucha reguetón vs si escucha música clásica (The Wild Project)
 
-- **Fuente original**: `raw/wl/tramo-107/2023-03-17-que-sucede-con-el-cerebro-si-escucha-regueton-vs-si-escucha-musica-clasica-cient.md` ([YouTube](https://www.youtube.com/watch?v=Eq_L2vgMFho))
+- **Fuente original**: `raw/salud-fitness/2023-03-17-que-sucede-con-el-cerebro-si-escucha-regueton-vs-si-escucha-musica-clasica-cient.md` ([YouTube](https://www.youtube.com/watch?v=Eq_L2vgMFho))
 - **Canal**: The Wild Project (1.ª fuente en la wiki) · Invitado: neurocientífico/neurocirujano canario, autor del estudio (nombre no identificable en el ASR)
 - **Publicado**: 2023-03-17 · **Duración**: 10:57 · **Idioma**: es (ASR, garbiñeos menores)
 - **Tramo**: 107 (relevo 1) · **Ingesta**: 2026-11-24

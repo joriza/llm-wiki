@@ -1,6 +1,6 @@
 # WL-762 — Por qué TRUMP ha devuelto el trono de NVIDIA a Jensen Huang (Gustavo Entrala)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-23-por-que-trump-ha-devuelto-el-trono-de-nvidia-a-jensen-huang.md` ([YouTube](https://www.youtube.com/watch?v=jDEtAwgyyzo))
+- **Fuente original**: `raw/ia-critica-y-fronteras/2026-11-23-por-que-trump-ha-devuelto-el-trono-de-nvidia-a-jensen-huang.md` ([YouTube](https://www.youtube.com/watch?v=jDEtAwgyyzo))
 - **Canal**: Gustavo Entrala (1.ª fuente en la wiki; autor de *El Juego de Tronos de la Inteligencia Artificial*)
 - **Publicado**: 2026-11-23 · **Duración**: 18:35 · **Idioma**: es (ASR, garbiñeos sistemáticos señalados: «Envidia»=Nvidia, «Jensen Juan»=Jensen Huang, «Howard Latic/Lotnick»=Howard Lutnick, «Scott Besent»=Scott Bessent, «Sam Oldtman»=Sam Altman, «Darí Amode»=Dario Amodei, «Travis Calacnik»=Travis Kalanick, «Steve Eisner/Weisner»=Steve Eisman, «Corwid/Corwi»=CoreWeave, «Nevius»=Nebius, «Shjin Pin»=Xi Jinping; otros no confirmados: «Alice Juan», «Megasped», «Colet Cres»)
 - **Tramo**: 107 (relevo 2) · **Ingesta**: 2026-11-24
@@ -27,3 +27,7 @@ Crónica rápida (grabada "a toda velocidad") del **vaivén de Jensen Huang en N
 - Concepto: [[paradoja-jevons-software]] (el «banco de la IA» y el financiamiento circular como el eslabón frágil del ciclo), [[gobernanza-ia]] (poder político↔económico, China Hawks vs. pro-IA), [[historia-software-corporativa]] (gobernanza corporativa y sucesión en la empresa pivote del ciclo).
 - Par interno del tramo: WL-760 (Serudda sobre la máquina monetaria de los labs — el mismo ecosistema visto desde el financiamiento) y WL-755 (activos que caen cuando cambia la relación con el poder regulador).
 - Nota de marco: crónica de hechos muy recientes con nombres propios de 2.ª mano y varios no confirmables por el ASR («Alice Juan», «Megasped», «Colet Cres», inversores «Kevin Baker/Brad Gersners») — tomar la cronología como estructura, verificar nombres antes de citar.
+
+## Cableado (T66 relevo 2)
+
+Hilo «financiamiento circular de la IA» cableado con WL-763 ([[resumen-WL763-deepmind-institute-agi-ia-jon]] — «nadie sabe nada» + coordinación vs capacidades); cruza [[paradoja-jevons-software]] (el casino de tokens que se financia a sí mismo) y [[gobernanza-ia]].

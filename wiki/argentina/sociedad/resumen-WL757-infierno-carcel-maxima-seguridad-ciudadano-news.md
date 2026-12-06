@@ -1,6 +1,6 @@
 # WL-757 — Así es EL INFIERNO: la nueva cárcel de MÁXIMA SEGURIDAD para narcos en ARGENTINA (Ciudadano news)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-16-asi-es-el-infierno-la-nueva-carcel-de-maxima-seguridad-para-narcos-en-argentina.md` ([YouTube](https://www.youtube.com/watch?v=IJ7oigNhgcg))
+- **Fuente original**: `raw/argentina/sociedad/2026-11-16-asi-es-el-infierno-la-nueva-carcel-de-maxima-seguridad-para-narcos-en-argentina.md` ([YouTube](https://www.youtube.com/watch?v=IJ7oigNhgcg))
 - **Canal**: Ciudadano news (1.ª fuente en la wiki)
 - **Publicado**: 2026-11-16 · **Duración**: 03:37 · **Idioma**: es (ASR, sin garbiñeos relevantes)
 - **Tramo**: 107 (relevo 1) · **Ingesta**: 2026-11-24

@@ -1,6 +1,6 @@
 # WL-763 — Lo que he descubierto en Google DeepMind sobre el futuro de la AGI (Inteligencia Artificial / Jon Vägüé)
 
-- **Fuente original**: `raw/wl/tramo-107/2026-11-24-lo-que-he-descubierto-en-google-deepmind-sobre-el-futuro-de-la-agi.md` ([YouTube](https://www.youtube.com/watch?v=5LUxLcFs3us))
+- **Fuente original**: `raw/ia-critica-y-fronteras/2026-11-24-lo-que-he-descubierto-en-google-deepmind-sobre-el-futuro-de-la-agi.md` ([YouTube](https://www.youtube.com/watch?v=5LUxLcFs3us))
 - **Canal**: Inteligencia Artificial (Jon — «el que dice IA»; garbiñeos ASR señalados: «Dimma/Deepmine»=DeepMind, «Demis Hasabis»=Demis Hassabis, «Shane Lake/Shaleck/Shaneck»=Shane Legg, «Mustafa Suleiman»=Mustafa Suleyman, «Martin Ris/Reins»=Martin Rees, «debits de MK»=debates de Munk)
 - **Publicado**: 2026-11-24 · **Duración**: 18:37 · **Idioma**: es (ASR)
 - **Tramo**: 107 (relevo 2) · **Ingesta**: 2026-11-24
@@ -31,3 +31,7 @@ Vlog de la invitación del canal al primer evento del **DeepMind Institute** (or
 
 - Concepto: [[limites-de-los-llm]] (nadie sabe nada / disparidad interna en DeepMind), [[gobernanza-ia]] (preparación gubernamental, políticas anti-escenario, transición), par con la línea de renta básica ya tocada en la wiki (WL-676), [[paradoja-jevons-software]] (el valor por coordinación vs. capacidades individuales — conecta con el «banco de la IA» de WL-762 del mismo tramo).
 - Nota de marco: testimonio de experiencia propia con partes no verificables (la reunión privada) y autocita de archivos del canal; garbiñeos de nombres propios corregidos solo en el resumen; autopromoción menor declarada y señalada.
+
+## Cableado (T66 relevo 2)
+
+Hilo «financiamiento circular de la IA» cableado con WL-762 ([[resumen-WL762-nvidia-jensen-huang-vuelta-entrala]] — Eisman: la «empresa virtual integrada verticalmente» > $100.000M a CoreWeave/Anthropic/OpenAI); cruza [[limites-de-los-llm]] y [[gobernanza-ia]].
