@@ -22,3 +22,9 @@ Martín, constructor/permacultor argentino con canal de **bioconstrucción y cli
 **Registro**: 1.ª mano demostrada en ambos videos; humor de formato («me van a perseguir los fabricantes de chapa») sin conflicto de interés detectado; autopromoción leve de canal.
 
 **Ver también**: [[resumen-WL496-chimenea-negra-pozo-provenzal-permacultura]] · [[resumen-WL621-techo-arido-permacultura-holistica]] · [[resumen-2020-05-29-adquirir-terreno-permacultura]] · [[resumen-2023-02-04-quincha-encofrada]] · [[resumen-2025-04-04-pozo-canadiense-casero]] · [[solar-pasivo-y-ventilacion]] · [[el-faro-bioconstruccion]] · [[micro-viviendas]] · [[humedades]].
+
+## Actualización 2026-12-05 (consolidación T66 relevo 1, tramo 106 — +WL-752/753, 4.ª y 5.ª fuentes: umbral agro-integración cerrado)
+
+WL-752 ([[resumen-WL752-gallinero-cama-profunda-sabiduria-rural]] — Sabiduría Rural ×1, canal nuevo): cama profunda en el gallinero — compostaje in situ (amoníaco 25 ppm avícola vs 5 ppm nariz), las gallinas hacen la mezcla rascando, 3 fallos típicos (bebedero/densidad ⅓-½ m²/ventilación alta), prueba del puñado; ciclo cerrado huerta-gallina-estanque. Cruza [[permacultura-holistica]] (compostaje = el mismo principio de ciclo cerrado) y abre el hilo agro-integración con WL-753.
+
+WL-753 ([[resumen-WL753-cisterna-5000-litros-tierra-sabia]] — Tierra Sabia ×1, canal nuevo): cisterna de lluvia enterrada con base cuantitativa (1 mm/m² = 1 L; tejado 50 m² × 600 mm × 0,8 = 24.000 L/año), tamaño por días secos × consumo diario, 8 pasos con prueba de fuga de 7 días, 4 errores (luz/fondo/primera agua/desborde-malla), filtro de arena quita turbidez pero no bacterias (hervir/lejía), calendario anual de 6 tareas y regla de reserva al ¼ — marco honesto con cifras orientativas y laboratorio anual. Cruza [[resumen-2025-06-14-drenaje-frances-casero]] (agua en el terreno) y cierra con WL-752 el hilo agro-integración (gallina-estanque-huerta) cableado sin página nueva (criterio T32/T37).

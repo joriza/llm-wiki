@@ -21,3 +21,7 @@
 ## Evolución dentro del dominio
 
 El antecedente temprano (Pelado Nerd, 2019, sobre Raspberry Pi con 0,5 GB extra de RAM) y los despliegues recientes (2023-2026) sobre CasaOS/Compose muestran la misma herramienta estable mientras cambió el entorno: de instalar a mano a desplegarla como pieza estándar del homelab — y Felipe M. menciona **AdGuard Home** como equivalente con interfaz más moderna.
+
+## WL-747 (tramo 106, 2026-12-05 — T66)
+
+Pelado Nerd ([[resumen-WL747-isp-bittorrent-pelado-nerd]] — tramo 106, ya citado en [[pelado-nerd]]): BitTorrent cifra pero no anonimiza — demo en vivo de iknowwhatyoudownload.com con su IP real y las descargas que la página le atribuye; veredicto «no tiene solución» a nivel usuario. Complemento de privacidad del DNS-bloqueo: Pi-hole oculta dominios, no el tráfico torrent; el par DNS-limpio + VPN es la única vía que el video deja abierta.

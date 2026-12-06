@@ -32,3 +32,7 @@ Sin ABC estático: medir qué divisa tiene mayor spread, publicar (o no) anuncio
 
 - **Cableado honesto vacío**: la wiki no tiene aún páginas de arbitraje cripto, brecha cambiaria ni fiscalidad argentina de cripto (los dominios afines — [[dinero-conducta]], estafas-y-consumidor, argentina/ — tratan ángulos distintos). Candidatas para consolidación: hilo "brecha autodestructiva" (mecánica de mercado que castiga la oportunidad pública) y la condición fiscal como variable del arbitraje.
 - Tangencial con [[la-etiqueta-miente]]: el ecosistema de cursos/mentorías sobre arbitraje que cobra lo que este canal da por un like — no desarrollado en la fuente, solo insinuado.
+
+## Cableado (T66 relevo 1)
+
+Hilo arbitraje P2P cableado con WL-745 ([[resumen-WL745-arbitraje-p2p-impuestos-argentina-lara-catan]], argentina/sociedad/ — el ángulo fiscal: cedular 15 %, origen de fondos como documento, habitualidad → comerciante, caja negra bancaria; ×2 sin página nueva, criterio T32/T37).
