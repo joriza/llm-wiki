@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=ZnlLfKR-vDQ
 - **Canal**: Xavier Mitjana (×1)
-- **Publicado**: 2026-09-20 · **Duración**: 17:45 · **Raw**: `raw/wl/tramo-109/2026-09-20-crea-tu-primer-agente-de-ia-en-15-minutos-sin-programar.md`
+- **Publicado**: 2026-09-20 · **Duración**: 17:45 · **Raw**: `raw/agentes-de-codigo/2026-09-20-crea-tu-primer-agente-de-ia-en-15-minutos-sin-programar.md`
 
 ## Síntesis
 
@@ -27,3 +27,7 @@ Cierre: escalable por agente (más skills) y en conjunto (todos los agentes bajo
 - [[delegacion-cognitiva-ia]] — el humano hace la primera vez manual y delega la repetición.
 
 **Patrocinios excluidos**: bloque Mammoth AI (04:00–05:06).
+
+## Cableado (T66 relevo 3)
+
+Par agentes-carpetas con WL-772 ([[resumen-WL772-anthropic-skills-seis-niveles-xavier-mitjana]] — Skills en seis niveles; ×2 sin página nueva, criterio T32/T37); afín a [[agentes-de-codigo]], [[llm-wiki]] (el agente que ordena conocimiento) y [[xavier-mitjana]] (4.ª fuente).

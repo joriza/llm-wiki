@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=BNkKIzFvQSU
 - **Canal**: Franco Pisso (×1)
-- **Publicado**: 2026-11-24 · **Duración**: 18:48 · **Raw**: `raw/wl/tramo-109/2026-11-24-este-video-te-llegara-en-el-momento-que-necesites-verlo.md`
+- **Publicado**: 2026-11-24 · **Duración**: 18:48 · **Raw**: `raw/desarrollo-personal/2026-11-24-este-video-te-llegara-en-el-momento-que-necesites-verlo.md`
 
 ## Síntesis
 

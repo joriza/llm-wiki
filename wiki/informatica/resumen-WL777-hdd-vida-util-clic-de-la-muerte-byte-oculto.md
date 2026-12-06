@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=lRk-ysT4zNg
 - **Canal**: Byte Oculto (×1)
-- **Publicado**: 2026-11-23 · **Duración**: 18:40 · **Raw**: `raw/wl/tramo-109/2026-11-23-nunca-guardes-tus-fotos-en-un-ssd-desconectado-se-evaporan-solas.md`
+- **Publicado**: 2026-11-23 · **Duración**: 18:40 · **Raw**: `raw/informatica/2026-11-23-nunca-guardes-tus-fotos-en-un-ssd-desconectado-se-evaporan-solas.md`
 
 ## Síntesis
 

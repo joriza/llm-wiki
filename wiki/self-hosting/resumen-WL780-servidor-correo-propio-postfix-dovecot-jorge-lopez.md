@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=kpdkUq39MWQ
 - **Canal**: Jorge López (×1)
-- **Publicado**: 2026-04-13 · **Duración**: 06:33 · **Raw**: `raw/wl/tramo-109/2026-04-13-adios-a-gmail-crea-tu-propio-servidor-de-correo-100-privado-en-minutos.md`
+- **Publicado**: 2026-04-13 · **Duración**: 06:33 · **Raw**: `raw/self-hosting/2026-04-13-adios-a-gmail-crea-tu-propio-servidor-de-correo-100-privado-en-minutos.md`
 
 ## Síntesis
 
@@ -24,3 +24,7 @@ Cierre honesto: control y privacidad «increíbles» pero también la responsabi
 - [[self-hosting]] — par directo con WL-779 (migración Outlook→Linux: Thunderbird del lado cliente, este el lado servidor); hilo «correo soberano» WL-779+780 candidata para consolidación. Cruza WL-734/743 (home-lab) tangencialmente.
 
 **Sin patrocinios.**
+
+## Cableado (T66 relevo 3)
+
+Hilo correo-soberano cableado con WL-779 ([[resumen-WL779-migrar-outlook-a-linux-linux-takeaway]] — migración Outlook→Linux vía readpst→MBOX; ×2 sin página nueva, criterio T32/T37). El laboratorio interno de WL-780 sin MX/SPF/DKIM tiene su brecha señalada; cruza [[self-hosting]].

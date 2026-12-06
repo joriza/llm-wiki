@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=PNPRbeXtFEc
 - **Canal**: Código Espinoza - Automatiza tu Vida (×1)
-- **Publicado**: 2026-11-25 · **Duración**: 08:12 · **Raw**: `raw/wl/tramo-109/2026-11-26-python-web-la-mejor-app-de-escritorio-que-crearas.md`
+- **Publicado**: 2026-11-25 · **Duración**: 08:12 · **Raw**: `raw/python-practico/2026-11-26-python-web-la-mejor-app-de-escritorio-que-crearas.md`
 
 ## Síntesis
 

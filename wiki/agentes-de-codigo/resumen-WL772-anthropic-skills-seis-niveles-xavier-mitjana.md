@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=cx1hHeb-OMk
 - **Canal**: Xavier Mitjana (×2)
-- **Publicado**: 2026-11-26 · **Duración**: 16:21 · **Raw**: `raw/wl/tramo-109/2026-11-26-los-ingenieros-de-anthropic-ya-no-crean-agentes-hacen-esto.md`
+- **Publicado**: 2026-11-26 · **Duración**: 16:21 · **Raw**: `raw/agentes-de-codigo/2026-11-26-los-ingenieros-de-anthropic-ya-no-crean-agentes-hacen-esto.md`
 
 ## Síntesis
 
@@ -30,3 +30,7 @@ Los **seis niveles** de crear/gestionar skills:
 - [[delegacion-cognitiva-ia]] — el oficio se delega vía skills, no vía agentes especializados.
 
 **Patrocinios excluidos**: bloque Internxt (05:00–06:00, Black Friday).
+
+## Cableado (T66 relevo 3)
+
+Par agentes-carpetas con WL-771 ([[resumen-WL771-agente-carpeta-15-minutos-xavier-mitjana]] — agente de carpetas sin programar; ×2 sin página nueva, criterio T32/T37); afín a [[agentes-de-codigo]], [[llm-wiki]] y [[xavier-mitjana]] (5.ª fuente).

@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=7sOybSwgPPk
 - **Canal**: MENTES EXCEPCIONALES (×1)
-- **Publicado**: 2026-11-24 · **Duración**: 19:53 · **Raw**: `raw/wl/tramo-109/2026-11-24-quien-era-murphy-el-de-la-ley-de-murphy.md`
+- **Publicado**: 2026-11-24 · **Duración**: 19:53 · **Raw**: `raw/general/2026-11-24-quien-era-murphy-el-de-la-ley-de-murphy.md`
 
 ## Síntesis
 

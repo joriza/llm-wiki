@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=rSg-c2ur-TI
 - **Canal**: ARCHIVO DEL FUTURO (×2)
-- **Publicado**: 2026-11-26 · **Duración**: 19:50 · **Raw**: `raw/wl/tramo-109/2026-11-26-linux-mint-la-copia-de-ubuntu-que-le-gano-a-ubuntu.md`
+- **Publicado**: 2026-11-26 · **Duración**: 19:50 · **Raw**: `raw/historia-informatica/2026-11-26-linux-mint-la-copia-de-ubuntu-que-le-gano-a-ubuntu.md`
 
 ## Síntesis
 

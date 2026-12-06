@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=NOZeNY_2pnY
 - **Canal**: Linux TakeAway (×1)
-- **Publicado**: 2026-05-21 · **Duración**: 08:50 · **Raw**: `raw/wl/tramo-109/2026-05-21-miedo-a-perder-tus-correos-asi-de-facil-es-migrar-a-linux.md`
+- **Publicado**: 2026-05-21 · **Duración**: 08:50 · **Raw**: `raw/self-hosting/2026-05-21-miedo-a-perder-tus-correos-asi-de-facil-es-migrar-a-linux.md`
 
 ## Síntesis
 
@@ -26,3 +26,7 @@ Cierre ideológico: MBOX/ICS/CSV son formatos abiertos que te siguen a cualquier
 - [[self-hosting]] — la puerta de entrada natural al servidor de correo propio (que el propio video señala como siguiente paso; par directo con WL-780, índice 9); cruza con Thunderbird/formatos abiertos. El video cita Linux Mint como destino típico — cruce con WL-776 (historia de Mint).
 
 **Sin patrocinios**; lead magnet propio declarado, sin venta dura.
+
+## Cableado (T66 relevo 3)
+
+Hilo correo-soberano cableado con WL-780 ([[resumen-WL780-servidor-correo-propio-postfix-dovecot-jorge-lopez]] — Postfix/Dovecot/Thunderbird IMAP/SMTP; ×2 sin página nueva, criterio T32/T37); parte de la línea Linux-migración con [[resumen-WL756-linux-mint-abandona-gnome-el-bit-informado]] (escritorio) y [[resumen-WL776-linux-mint-historia-archivo-del-futuro]] (historia).

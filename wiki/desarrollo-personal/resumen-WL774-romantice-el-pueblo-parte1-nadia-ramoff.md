@@ -2,7 +2,7 @@
 
 - **Video**: https://www.youtube.com/watch?v=w2DMZSUqAas
 - **Canal**: Nadia Ramoff (×1)
-- **Publicado**: 2026-11-24 · **Duración**: 23:03 · **Raw**: `raw/wl/tramo-109/2026-11-25-romantice-el-pueblo-y-salio-mal-te-cuento-todo-parte-1-no-stars-hollow.md`
+- **Publicado**: 2026-11-24 · **Duración**: 23:03 · **Raw**: `raw/desarrollo-personal/2026-11-25-romantice-el-pueblo-y-salio-mal-te-cuento-todo-parte-1-no-stars-hollow.md`
 
 ## Síntesis
 
@@ -27,3 +27,7 @@ La Parte 1 cubre la logística y los servicios:
 - Sin páginas existentes afines en `wiki/` (cableado honesto vacío); posible cruce futuro con WL-681 (pueblos baratos) para consolidación — la Parte 2 está anunciada pero no está en la lista.
 
 **Sin patrocinios.**
+
+## Cableado (T66 relevo 3)
+
+Cruza WL-681 ([[resumen-WL681-pueblos-baratos-buenos-aires-argentina-sin-filtros]], argentina/sociedad/ — los pueblos «baratos» como espejo del pueblo romántico que Ramoff cuenta; ×2 sin página nueva, criterio T32/T37). Parte 1 de serie — la parte 2 no está en la lista (señalado).
