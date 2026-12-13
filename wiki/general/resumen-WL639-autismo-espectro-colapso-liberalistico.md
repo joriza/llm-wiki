@@ -1,6 +1,6 @@
 # WL-639 — «El AUTISMO ha colapsado»: investigadores se disculpan y advierten de los peligros del espectro (Liberalístico)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-08-02-el-autismo-ha-colapsado-investigadores-se-disculpan-y-advierten-de-los-peligros-.md` ([Vídeo](https://www.youtube.com/watch?v=91XWXI1aWIw))
+- **Fuente original**: `raw/general/2026-08-02-el-autismo-ha-colapsado-investigadores-se-disculpan-y-advierten-de-los-peligros-.md` ([Vídeo](https://www.youtube.com/watch?v=91XWXI1aWIw))
 - **Canal**: Liberalístico — Cristina Soto, neuropsicóloga (1.ª fuente del canal en la wiki)
 - **Publicado**: 2026-08-02 · **Duración**: 35:45
 - **Dominio**: ciencia/salud mental (divulgación crítica)
@@ -31,3 +31,6 @@ Ensayo crítico sobre la expansión del diagnóstico de TEA: historia del concep
 ## Veredicto de triage
 
 Fuente seria de divulgación crítica: historia del concepto verificable, cifras fechadas, hecho/opinión separados; la sección de opinión es polémica pero está marcada como tal. Útil como referencia del debate de expansión diagnóstica; conservar con la cautela señalada (una sola cara del debate citada).
+## Cableado
+
+Incluido en [[liberalistico]] (5.ª fuente) y en la serie diagnóstica WL-639/645/648.

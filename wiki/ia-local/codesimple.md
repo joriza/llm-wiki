@@ -21,3 +21,7 @@ perfil consolidado: análisis económico-técnico con datos de mercado reales (e
 - **Hardware/economía** (WL-640, [[resumen-WL640-gpu-p100-ia-local-codesimple]], tramo 100): la Tesla P100 de $78 que movió un 27B a 67 tokens/s — el truco real es software (llama.cpp parcheado por un joven de 17 años + spec decoding) y el precio triplicó en 9 semanas cuando el truco se hizo público: «quien cobra el conocimiento no es el programador, es quien vende la tarjeta». Encaja con el perfil económico-técnico del canal (precios eBay monitorizados, costos ocultos del local ~300 W).
 
 La entidad queda con **6 fuentes** y confirma su doble vertiente: «auditor de facturas» (economía) y «profesor con costos explícitos» (didáctica).
+
+## Actualización 2026-12-05 (consolidación T70 relevo 3, tramo 100 — WL-638/640, 4.ª y 5.ª fuentes)
+
+WL-638 ([[resumen-WL638-diseno-sistemas-senior-codesimple]], informatica-teoria/) — diseño de sistemas senior: cómo piensan los ingenieros senior el diseño de sistemas (arquitectura). WL-640 ([[resumen-WL640-gpu-p100-ia-local-codesimple]], ia-local/) — la GPU P100 de $78 para IA que triplicó su precio en 9 semanas: hardware IA local medido contra el mercado (el mismo sello cuantitativo de [[jorge-marfil]]). El canal entra en el territorio de ia-local (WL-640) y arquitectura (WL-638) además del código (WL-619 ya existía).

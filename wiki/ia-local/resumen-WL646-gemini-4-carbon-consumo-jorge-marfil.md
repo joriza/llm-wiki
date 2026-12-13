@@ -1,6 +1,6 @@
 # WL-646 — Gemini 4 Carbon es una LOCURA – Este modelo es brutal (Jorge Marfil)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-11-18-gemini-4-carbon-es-una-locura-este-modelo-es-brutal.md` ([Vídeo](https://www.youtube.com/watch?v=iA0awhjIsIc))
+- **Fuente original**: `raw/ia-local/2026-11-18-gemini-4-carbon-es-una-locura-este-modelo-es-brutal.md` ([Vídeo](https://www.youtube.com/watch?v=iA0awhjIsIc))
 - **Canal**: Jorge Marfil (1.ª fuente del canal en la wiki)
 - **Publicado**: 2026-11-18 · **Duración**: 36:04
 - **Dominio**: agentes-de-codigo (prueba de consumo de modelos de frontera)
@@ -32,3 +32,6 @@ Prueba pagada de 1.ª mano del lanzamiento de Gemini 4 Carbon (28 oct → dispon
 ## Veredicto de triage
 
 La mejor fuente del tramo para economía de agentes: prueba real, contabilidad explícita y veredicto condicionado; nombres de benchmarks con cautela de ASR. Sin consolidación (aplazada).
+## Cableado
+
+Incluido en [[jorge-marfil]] (el mismo sello cuantitativo que WL-781 AirLLM) y [[inferencia-local]].

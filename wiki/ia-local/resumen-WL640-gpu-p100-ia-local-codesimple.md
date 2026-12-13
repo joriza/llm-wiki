@@ -1,6 +1,6 @@
 # WL-640 — La GPU de $78 para IA que triplicó su precio en 9 semanas (CodeSimple)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-11-17-la-gpu-de-78-para-ia-que-triplico-su-precio-en-9-semanas.md` ([Vídeo](https://www.youtube.com/watch?v=yyDF1P4sU4w))
+- **Fuente original**: `raw/ia-local/2026-11-17-la-gpu-de-78-para-ia-que-triplico-su-precio-en-9-semanas.md` ([Vídeo](https://www.youtube.com/watch?v=yyDF1P4sU4w))
 - **Canal**: CodeSimple (2.ª fuente del canal en la wiki — tras WL-638; umbral de entidad alcanzado, pendiente de consolidación)
 - **Publicado**: 2026-11-17 · **Duración**: 13:10
 - **Dominio**: agentes-de-codigo / hardware-IA local (informatica-teoria adyacente)
@@ -30,3 +30,6 @@ Caso de estudio de la Nvidia Tesla P100 (2016, $5.699 de datacenter, chatarra de
 ## Veredicto de triage
 
 Excelente lección técnica-económica: corrige el clicbait viral que aprovecha, cuantifica los costos ocultos del local y da veredicto por perfil. Sin consolidación (aplazada); CodeSimple con 2 fuentes — candidata a entidad en la próxima consolidación.
+## Cableado
+
+Incluido en [[codesimple]] (5.ª fuente) y [[jorge-marfil]] (el mismo sello cuantitativo de hardware IA).

@@ -1,6 +1,6 @@
 # WL-647 — Terapeuta explica por qué el hombre deconstruido deja sola a su mujer (Rodrigo García Platas)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-09-03-terapeuta-explica-por-que-el-hombre-deconstruido-deja-sola-a-su-mujer-rodrigo-ga.md` ([Vídeo](https://www.youtube.com/watch?v=mSMhwrK_wD8))
+- **Fuente original**: `raw/general/2026-09-03-terapeuta-explica-por-que-el-hombre-deconstruido-deja-sola-a-su-mujer-rodrigo-ga.md` ([Vídeo](https://www.youtube.com/watch?v=mSMhwrK_wD8))
 - **Canal**: Gente Interesante con Oriol Roda (1.ª fuente del canal en la wiki)
 - **Publicado**: 2026-09-03 · **Duración**: 117:59
 - **Dominio**: general (psicología popular / hilo de género y terapia)

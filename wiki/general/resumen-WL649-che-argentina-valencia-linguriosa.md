@@ -1,6 +1,6 @@
 # WL-649 — ¿Por qué los ARGENTINOS y los VALENCIANOS dicen CHE? (Linguriosa)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-11-15-por-que-los-argentinos-y-los-valencianos-dicen-che.md` ([Vídeo](https://www.youtube.com/watch?v=ROPUn1qePcU))
+- **Fuente original**: `raw/general/2026-11-15-por-que-los-argentinos-y-los-valencianos-dicen-che.md` ([Vídeo](https://www.youtube.com/watch?v=ROPUn1qePcU))
 - **Canal**: Linguriosa (1.ª fuente del canal en la wiki)
 - **Publicado**: 2026-11-15 · **Duración**: 09:26
 - **Dominio**: general (lingüística / etimología)

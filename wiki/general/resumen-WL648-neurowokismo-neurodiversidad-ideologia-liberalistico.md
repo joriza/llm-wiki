@@ -1,6 +1,6 @@
 # WL-648 — El PELIGRO de esta nueva IDEOLOGÍA sociopolítica. #neurowokismo (Liberalístico)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-08-09-el-peligro-de-esta-nueva-ideologia-sociopolitica-neurowokismo.md` ([Vídeo](https://www.youtube.com/watch?v=FgFIdKU1U5c))
+- **Fuente original**: `raw/general/2026-08-09-el-peligro-de-esta-nueva-ideologia-sociopolitica-neurowokismo.md` ([Vídeo](https://www.youtube.com/watch?v=FgFIdKU1U5c))
 - **Canal**: Liberalístico (Cristina Soto — 3.ª fuente del canal)
 - **Publicado**: 2026-08-09 · **Duración**: 54:13
 - **Dominio**: general (crítica del discurso psicológico-identitario)
@@ -31,3 +31,6 @@ Ensayo de una sola voz (subtítulos manuales, guion cerrado) que acuña el térm
 ## Veredicto de triage
 
 Ensayo polémico bien argumentado dentro de su marco y con genealogía documentada del concepto, pero con equivalencias morales no matizadas y sin contraste de voces — tomar la crítica semántica (sólida) y la cautela ante el uso generalizado de la etiqueta, con reserva sobre la generalización política. Sin consolidación (aplazada).
+## Cableado
+
+Incluido en [[liberalístico]] (5.ª fuente) y en la serie diagnóstica WL-639/645/648.

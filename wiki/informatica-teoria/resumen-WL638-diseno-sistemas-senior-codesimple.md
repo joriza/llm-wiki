@@ -1,6 +1,6 @@
 # WL-638 — La forma real en que los ingenieros senior piensan el diseño de sistemas & arquitectura (CodeSimple)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-11-11-la-forma-real-en-que-los-ingenieros-senior-piensan-el-diseno-de-sistemas-arquite.md` ([Vídeo](https://www.youtube.com/watch?v=0GZF6iy9UZ8))
+- **Fuente original**: `raw/informatica-teoria/2026-11-11-la-forma-real-en-que-los-ingenieros-senior-piensan-el-diseno-de-sistemas-arquite.md` ([Vídeo](https://www.youtube.com/watch?v=0GZF6iy9UZ8))
 - **Canal**: CodeSimple (1.ª fuente del canal en la wiki)
 - **Publicado**: 2026-11-11 · **Duración**: 33:57
 - **Dominio**: informatica-teoria / arquitectura de software
@@ -34,3 +34,6 @@ Lección progresiva de diseño de sistemas: partir de un servidor + una base de 
 ## Veredicto de triage
 
 La mejor fuente técnica del relevo hasta ahora: lección de arquitectura con costos explícitos y una tesis útil para esta wiki (el juicio de producto/compromisos es lo que no se delega). Sin consolidación (aplazada).
+## Cableado
+
+Incluido en [[codesimple]] (4.ª y 5.ª fuentes con WL-640) y [[jorge-marfil]].

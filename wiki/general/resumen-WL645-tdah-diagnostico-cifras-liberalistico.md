@@ -1,6 +1,6 @@
 # WL-645 — ¿Por qué las CIFRAS no encajan? Neuropsicóloga explica la VERDAD sobre el diagnóstico del TDAH (Liberalístico)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-07-12-por-que-las-cifras-no-encajan-neuropsicologa-explica-la-verdad-sobre-el-diagnost.md` ([Vídeo](https://www.youtube.com/watch?v=T_mOhxIrT4s))
+- **Fuente original**: `raw/general/2026-07-12-por-que-las-cifras-no-encajan-neuropsicologa-explica-la-verdad-sobre-el-diagnost.md` ([Vídeo](https://www.youtube.com/watch?v=T_mOhxIrT4s))
 - **Canal**: Liberalístico — Cristina Soto, neuropsicóloga (2.ª fuente del canal — tras WL-639; canal con umbral de entidad, pendiente de consolidación)
 - **Publicado**: 2026-07-12 · **Duración**: 29:58
 - **Dominio**: ciencia/salud mental (divulgación crítica; parte 1 de 2 — anuncia continuación sobre neuroimagen)
@@ -31,3 +31,6 @@ Análisis crítico del diagnóstico del TDAH, espejo del tratamiento del espectr
 ## Veredicto de triage
 
 Consistente y metódica; el mejor material de la wiki hasta ahora sobre la mecánica socioeconómica del diagnóstico psiquiátrico. Esperar la parte 2 (neuroimagen) antes de consolidar el par; conservar con la cautela de parcialidad anotada.
+## Cableado
+
+Incluido en [[liberalistico]] (5.ª fuente) y en la serie diagnóstica WL-639/645/648.

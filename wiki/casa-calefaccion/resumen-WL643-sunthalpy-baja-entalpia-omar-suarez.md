@@ -1,6 +1,6 @@
 # WL-643 — Ingeniero inventa la casa más eficiente del mundo | Omar Suárez (Sunthalpy) (De Cero a Ingeniero)
 
-- **Fuente original**: `raw/wl/tramo-100/2026-10-29-ingeniero-inventa-la-casa-mas-eficiente-del-mundo-omar-suarez-sunthalpy.md` ([Vídeo](https://www.youtube.com/watch?v=FzibdGNyZdo))
+- **Fuente original**: `raw/casa-calefaccion/2026-10-29-ingeniero-inventa-la-casa-mas-eficiente-del-mundo-omar-suarez-sunthalpy.md` ([Vídeo](https://www.youtube.com/watch?v=FzibdGNyZdo))
 - **Canal**: De Cero a Ingeniero — Podcast (Javi y Rodri; 1.ª fuente del canal en la wiki) — invitado: Omar Suárez, ingeniero industrial (Oviedo), inventor de Sunthalpy
 - **Publicado**: 2026-10-29 · **Duración**: 93:46 (parte A técnica; anuncian parte B «filosófica» aparte)
 - **Dominio**: casa-calefaccion (climatización de baja entalpía)

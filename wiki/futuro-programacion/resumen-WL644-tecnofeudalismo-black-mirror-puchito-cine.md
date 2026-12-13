@@ -1,6 +1,6 @@
 # WL-644 — Por qué NO SOS DUEÑO de nada (Tecnofeudalismo) (Puchito Cine)
 
-- **Fuente original**: `raw/wl/tramo-100/2025-07-06-por-que-no-sos-dueno-de-nada-tecnofeudalismo.md` ([Vídeo](https://www.youtube.com/watch?v=eI93fIFdhtU))
+- **Fuente original**: `raw/futuro-programacion/2025-07-06-por-que-no-sos-dueno-de-nada-tecnofeudalismo.md` ([Vídeo](https://www.youtube.com/watch?v=eI93fIFdhtU))
 - **Canal**: Puchito Cine (1.ª fuente del canal en la wiki)
 - **Publicado**: 2025-07-06 · **Duración**: 18:45
 - **Dominio**: futuro-programacion / economía digital (ensayo)

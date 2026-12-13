@@ -34,3 +34,7 @@ Su servidor personal (RTX 3060 12 GB de segunda mano, Ryzen 6c, 61 GB RAM) es el
 ## WL-615 (tramo 98, 2026-12-05, T70)
 
 WL-615 ([[resumen-WL615-ram-barata-shock-dram-jorge-marfil]], ia-local/) — «por fin es barata la RAM»: el análisis del DRAM shock y la economía de la memoria, el mismo sello cuantitativo que WL-781 (AirLLM). Cruza WL-781 y [[inferencia-local]].
+
+## WL-646 (tramo 100, 2026-12-05, T70)
+
+WL-646 ([[resumen-WL646-gemini-4-carbon-consumo-jorge-marfil]], ia-local/) — Gemini 4 Carbon: «es una locura, este modelo es brutal» — la prueba de consumo de modelos de frontera, el mismo sello cuantitativo que WL-781 (AirLLM) y WL-615 (RAM). Cruza WL-781 y [[inferencia-local]].
