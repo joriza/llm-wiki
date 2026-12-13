@@ -18,3 +18,7 @@ Tomás, constructor argentino de **arreglos caseros de humedad y terminaciones c
 **Registro**: 1.ª mano demostrada en las tres fuentes; sin patrocinios externos (el producto vendido en WL-627 es su propio manual). Cruces: WL-626/627 ↔ [[permacultura-holistica]] (mismo género de consejo casero con física explicada); WL-627 ↔ WL-630 (El Manual Clandestino: mismo tema impermeabilización, calidad contrastante).
 
 **Ver también**: [[resumen-WL564-silicato-humedad-capilar-constructor-libre]] · [[resumen-WL626-moho-pared-alcohol-70-constructor-libre]] · [[resumen-WL627-impermeabilizante-2-constructor-libre]] · [[permacultura-holistica]] · [[la-etiqueta-miente]].
+
+## Actualización 2026-12-05 (consolidación T70 relevo 2, tramo 99 — WL-626/627, 2.ª y 3.ª fuentes del canal)
+
+WL-626 ([[resumen-WL626-moho-pared-alcohol-70-constructor-libre]]) — moho en pared: cómo matar el moho tóxico en menos de 5 minutos con alcohol al 70 % (10:34, ASR). WL-627 ([[resumen-WL627-impermeabilizante-2-constructor-libre]]) — impermeabilizante de $2 para cualquier azotea (10:12, ASR). El canal pasa del taller (WL-496) al hogar/mantenimiento con el mismo sello de técnica real + conflicto de interés comercial. La calidad es heterogénea (el patrón content-farm del tramo 99 está presente en algunos títulos).

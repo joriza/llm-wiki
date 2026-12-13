@@ -24,3 +24,7 @@ Las tres fuentes del tramo NO son del mismo nivel y debe leerse así en cualquie
 Cuando el contenido funciona, funciona por lo mismo que WL-626/621/630 de otros canales: diagnóstico correcto (la rigidez revienta pisos; la cal blanca reflecta), preparación como el 80 % del trabajo, y soluciones de materiales baratos. El diferencial de fiabilidad está en los límites: WL-630 los declara; WL-629/631 prometen «PARA SIEMPRE».
 
 **Ver también**: [[resumen-WL629-cristal-titanio-techo-lamina-manual-clandestino]] · [[resumen-WL630-zanja-escombro-wright-manual-clandestino]] · [[resumen-WL631-asfalto-casero-patio-manual-clandestino]] · [[resumen-WL637-liquido-3-lodo-concreto-frio-manual-clandestino]] · [[la-etiqueta-miente]] · [[constructor-libre]].
+
+## Actualización 2026-12-05 (consolidación T70 relevo 2, tramo 99 — WL-629/630/631, 3 fuentes del tramo)
+
+WL-629 ([[resumen-WL629-cristal-titanio-techo-lamina-manual-clandestino]]) — cristal titanio: el revestimiento reflectante para techos de chapa (2 ingredientes — el mismo patrón content-farm). WL-630 ([[resumen-WL630-zanja-escombro-wright-manual-clandestino]]) — zanja de escombro (Wright). WL-631 ([[resumen-WL631-asfalto-casero-patio-manual-clandestino]]) — asfalto casero (el mismo sello content-farm). Las 3 fuentes del tramo 99 son del cluster content-farm ya anotado en [[la-etiqueta-miente]] (WL-622/623/628/629/631). El canal mantiene su registro: contenido técnico real + promesa «PARA SIEMPRE» + industria oculta — la calidad es heterogénea (nota mantenida desde T50).

@@ -1,6 +1,6 @@
 # WL-629 — Esta mezcla de $3 ENFRÍA tu techo de lámina PARA SIEMPRE
 
-- **Fuente original**: `raw/wl/tramo-99/2026-08-05-esta-mezcla-de-3-enfria-tu-techo-de-lamina-para-siempre-las-grandes-marcas-ocult.md` ([Vídeo](https://www.youtube.com/watch?v=uw017W74bM8))
+- **Fuente original**: `raw/general/2026-08-05-esta-mezcla-de-3-enfria-tu-techo-de-lamina-para-siempre-las-grandes-marcas-ocult.md` ([Vídeo](https://www.youtube.com/watch?v=uw017W74bM8))
 - **Canal**: El Manual Clandestino (1.ª fuente; formato content-farm mexicano — «las grandes marcas OCULTARON el secreto»)
 - **Publicado**: 2026-08-05 · **Duración**: 15:52
 - **Dominio**: hogar/mantenimiento (registro del cluster content-farm del tramo)

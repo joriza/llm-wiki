@@ -1,6 +1,6 @@
 # WL-627 — El Líquido De $2 Que Impermeabiliza Cualquier Azotea PARA SIEMPRE
 
-- **Fuente original**: `raw/wl/tramo-99/2026-07-12-el-liquido-de-2-que-impermeabiliza-cualquier-azotea-para-siempre.md` ([Vídeo](https://www.youtube.com/watch?v=KqZx_DYNBxs))
+- **Fuente original**: `raw/general/2026-07-12-el-liquido-de-2-que-impermeabiliza-cualquier-azotea-para-siempre.md` ([Vídeo](https://www.youtube.com/watch?v=KqZx_DYNBxs))
 - **Canal**: El Constructor Libre (Tomás — 3.ª fuente del canal en la wiki: WL-315 + WL-626 + esta; formato de fórmulas caseras con funnel a manual pago)
 - **Publicado**: 2026-07-11 · **Duración**: 18:58
 - **Dominio**: hogar/mantenimiento (candidato a general en consolidación)

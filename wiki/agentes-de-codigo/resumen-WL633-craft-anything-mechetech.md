@@ -1,6 +1,6 @@
 # WL-633 — Probé CRAFT ANYTHING y entiendo por qué asusta a las EMPRESAS
 
-- **Fuente original**: `raw/wl/tramo-99/2026-11-17-probe-craft-anything-y-entiendo-por-que-asusta-a-las-empresas.md` ([Vídeo](https://www.youtube.com/watch?v=_NI9ugWkDaY))
+- **Fuente original**: `raw/agentes-de-codigo/2026-11-17-probe-craft-anything-y-entiendo-por-que-asusta-a-las-empresas.md` ([Vídeo](https://www.youtube.com/watch?v=_NI9ugWkDaY))
 - **Canal**: MecheTech (Mr. R — 1.ª fuente; «no programador», prueba de 1.ª mano con costos reales)
 - **Publicado**: 2026-11-17 · **Duración**: 15:11
 - **Dominio**: herramientas IA / agentes de código (candidato a agentes-de-codigo en consolidación)

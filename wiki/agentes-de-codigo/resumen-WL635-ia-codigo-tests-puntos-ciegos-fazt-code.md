@@ -1,6 +1,6 @@
 # WL-635 — La IA escribe tu código y tus tests (y los dos tienen los mismos puntos ciegos)
 
-- **Fuente original**: `raw/wl/tramo-99/2026-11-17-la-ia-escribe-tu-codigo-y-tus-tests-y-los-dos-tienen-los-mismos-puntos-ciegos.md` ([Vídeo](https://www.youtube.com/watch?v=uZ1QVeKvo_0))
+- **Fuente original**: `raw/agentes-de-codigo/2026-11-17-la-ia-escribe-tu-codigo-y-tus-tests-y-los-dos-tienen-los-mismos-puntos-ciegos.md` ([Vídeo](https://www.youtube.com/watch?v=uZ1QVeKvo_0))
 - **Canal**: Fazt Code (1.ª fuente; demo con Claude Code/Opus 5.5, proyecto generado en 1,5 min)
 - **Publicado**: 2026-11-17 · **Duración**: 20:49
 - **Dominio**: testing con IA (candidato a agentes-de-codigo en consolidación)

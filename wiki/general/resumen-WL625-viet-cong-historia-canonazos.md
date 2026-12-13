@@ -1,6 +1,6 @@
 # WL-625 — Cómo unos CAMPESINOS derrotaron a ESTADOS UNIDOS: el Viet Cong completo
 
-- **Fuente original**: `raw/wl/tramo-99/2026-11-17-como-unos-campesinos-derrotaron-a-estados-unidos-el-viet-cong-completo.md` ([Vídeo](https://www.youtube.com/watch?v=ZYPkJXgO93Q))
+- **Fuente original**: `raw/general/2026-11-17-como-unos-campesinos-derrotaron-a-estados-unidos-el-viet-cong-completo.md` ([Vídeo](https://www.youtube.com/watch?v=ZYPkJXgO93Q))
 - **Canal**: Historia a Cañonazos (1.ª fuente divulgativa)
 - **Publicado**: 2026-11-17 · **Duración**: 16:12
 - **Dominio**: historia militar/geopolítica (sin dominio propio; candidato a general en consolidación)

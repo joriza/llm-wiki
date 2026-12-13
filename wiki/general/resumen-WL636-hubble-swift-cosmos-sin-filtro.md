@@ -1,6 +1,6 @@
 # WL-636 — ¿Qué pasaría si el Hubble cayera a la Tierra? La NASA ya perdió otro telescopio este mes
 
-- **Fuente original**: `raw/wl/tramo-99/2026-11-17-que-pasaria-si-el-hubble-cayera-a-la-tierra-la-nasa-ya-perdio-otro-telescopio-es.md` ([Vídeo](https://www.youtube.com/watch?v=3TskD8kcHwA))
+- **Fuente original**: `raw/general/2026-11-17-que-pasaria-si-el-hubble-cayera-a-la-tierra-la-nasa-ya-perdio-otro-telescopio-es.md` ([Vídeo](https://www.youtube.com/watch?v=3TskD8kcHwA))
 - **Canal**: Cosmos Sin Filtro (1.ª fuente; formato «separar lo que se sabe de lo que solo se repite»)
 - **Publicado**: 2026-11-17 · **Duración**: 19:07
 - **Dominio**: espacio/aeronáutica (sin dominio propio; candidato a general en consolidación)
