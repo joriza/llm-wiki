@@ -22,3 +22,9 @@ Tres fuentes de la misma semana (nov-dic 2026) describen la IA en los tres papel
 ## Ver también
 
 [[agentes-de-codigo]] · [[limites-de-los-llm]] · [[soberania-computacional]] · [[la-etiqueta-miente]] (el rumor «la IA rompió RSA» como teléfono descompuesto documentado).
+
+## Actualización 2026-12-13 (consolidación T69 relevo 3, tramo 113 — WL-889 + cifra verificada)
+
+**Corrección de cifras (T68→T69)**: las cifras «896 bits» (WL-850) y «862 bits» (WL-855) son garbiñeos del ASR de los videos — **el récord real es RSA-260 ≈ 864 bits** (verificación del orquestador). Esta página cita el lado 896 de WL-850: la cifra queda corregida a RSA-260 ≈ 864 bits para futuras citas.
+
+WL-889 ([[resumen-WL889-crackeo-rsa-pelado-nerd]], informatica/ — Pelado Nerd ×10): la 4.ª voz del eje IA-seguridad y la que más se acerca al lenguaje técnico — lee el **PDF técnico de la NSA** al detalle (pide RSA 3072 o P384: «no nombra RSA 2048 porque da miedo, pero de facto te dice pasate»); «no es una amenaza inmediata ni generalizada»; «no estamos condenados, pero esto ya no es un simulacro»; Google deja de confiar en CAs ECDSA P256 desde mar 2027; modo híbrido; **Cloudflare 73 % exacto** del tráfico en postcuántico (cierra la cadena de varianza ~70 %/~3-4/73 %); las 3 teorías del canal (marketing / **mejora parcial — lo más probable** / plazo 2030 «ya era la sugerencia desde 2016, se adelantó»); el paper «galáctico» de Anthropic coincide con WL-851/855 («necesitaría más átomos que los del universo observable»).

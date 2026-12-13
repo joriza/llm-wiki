@@ -27,3 +27,7 @@ La reconstrucción más completa de la semana de pánico cripto desde el canal q
 ## Cruces
 
 - **Par directo con [[ia-seguridad]]** (×4 con WL-849/850/851/889 — el cuádruple más completo del corpus: escudo-arma-criptoanálisis-teoría) y con WL-850/851/855 (mismo rumor, 4.ª voz — la que lee el documento técnico). El «galáctico» y «necesitaría más átomos que el universo» coinciden con WL-851/855. La cifra Cloudflare 73 % cierra la cadena de varianza (~70 %/~3-4/~73 % → 73 % exacto). Backlink a [[ia-seguridad]] añadido. Previsto informatica/ (ia-seguridad).
+
+## Cableado
+
+Par directo con [[ia-seguridad]] (×4 con WL-849/850/851 — la 4.ª voz y la que lee el PDF técnico de la NSA); **NOTA T68 resuelta**: las cifras 896/862 bits de WL-850/855 son garbiñeos del ASR — el récord real es **RSA-260 ≈ 864 bits** (verificación del orquestador).

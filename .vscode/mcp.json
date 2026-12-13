@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"mssql": {
+			"type": "stdio",
+			"command": "mssql_mcp_server",
+			"env": {
+				"MSSQL_DRIVER": "ODBC Driver 17 for SQL Server",
+				"MSSQL_SERVER": "lpc:localhost\\SQLEXPRESS",
+				"MSSQL_DATABASE": "master",
+				"Trusted_Connection": "yes"
+			}
+		}
+	}
+}
