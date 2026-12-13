@@ -5414,3 +5414,11 @@ Alcance: wiki/ + index.md sobre el estado consolidado (estaciones 106/107/109/11
 ## [2026-12-05] lint | Verificación de la contradicción 896 vs 862 bits (T67)
 
 Fuente primaria consultada: blog de Cognition (Eric Lu, 2026-09-09). El récord público de factorización asistida por agentes de IA es **RSA-260 = 260 dígitos ≈ 864 bits** (sep 2026, Cognition/Devin sobre CADO-NFS con criba de tamiz en GPU, ~$400k; RSA-1024 estimado ~$30M; RSA-2048 sin impacto). Las cifras «896 bits» (WL-850) y «862 bits» (WL-855) eran garbiñeos/errores de los videos. Corregidas [[ia-seguridad]], resumen-WL850 y resumen-WL855 con la cifra verificada y la referencia.
+
+## [2026-12-05] lint | Renumeración de Hilos en overview.md (mitad barata del pendiente)
+
+Hilo 35bis renumerado a Hilo 40 (colisión histórica con el Hilo 35 del Tramo 102 resuelta) y los Hilos 40-45 desplazados a 41-46; secuencia consecutiva 32-46. Las menciones históricas en log.md (solo-adición) se preservan sin reescribir.
+
+## [2026-12-05] ingesta | Refresh WL — 29 entradas pendientes (pre-ingesta tramo 113)
+
+Refresh del cache WL (py -3.11, salida 45.239.32.215, dedupe 1405 ids): **29 entradas, 29 pendientes**, cabeza índice 0 = HGKGbF-Bpgo («Así aprende una IA por dentro»). Queda anotado el arranque del tramo 113 (numeración WL-877+) bajo orden expresa del usuario; BUDGET-REACHED por contador acumulado → presupuesto suave sin rotar.
