@@ -267,3 +267,54 @@ Ingesta de la lista WL de YouTube tras el vaciado total de 2026-11-17: 22 entrad
 
 - L39: CIERRE DE RUEDA 2026-12-13 (pedido: «ventana restablecida, continue sin pausa todo lo pendiente»). Ejecutadas sin pausas: E1c (tramo-100 + cierre editorial, fix Hilo 46→47), E2 lint T68-bis (7 enlaces reales, WL-904/905 procesados), E1d T71 (tramo-113: 27 pares a dominios, raw ruso preservado), E3 T67-bis (totales 2.816 fuentes/27 dominios, Hilo 48, sintesis sección 44 + Próximas acciones), E4 push. Pendiente de triage del usuario: bajas WL-622/623/628/629-631/795/797/815/828/834/854, filas tramo-61 WL-377..381, 3 wikilinks candidatos mapa bilinkis, raw ruso YxKaECzQ4-4 (re-ingesta opcional). Próxima ronda WL = refresh (lista vacía tras el tramo 113). Rueda cerrada.
 - T72 (S1-S5): Push a origin por el orquestador al cierre de la rueda.
+
+- L40: PEDIDO 2026-12-13: lint de taxonomía — unión y división de dominios (op. 5 del AGENTS.md): SOLO análisis y propuesta, sin migraciones. Encargo al worker (T73).
+- T73 (S1-S5, worker): Lint de taxonomía — (a) conteo real de fuentes por dominio desde el disco y comparación contra umbral ~30; (b) propuestas de división para dominios que superan el umbral con subtemas diferenciados (nombres, alcances, conteos, costo); (c) detección de solapamientos con backlinks/wikilinks cruzados y propuestas de fusión justificadas; (d) verificación de colisiones de nombres con páginas existentes; (e) priorización. SIN commits, SIN mover archivos, SIN crear carpetas, SIN dominios nuevos, SIN bajas, clase-* intactos. Registro de la propuesta en log.md.
+  - **COMPLETADO 2026-12-13 (worker T73 — SOLO PROPUESTA, nada ejecutado)**:
+
+    ### (a) Conteo real desde el disco — prevalece sobre T67-bis
+
+    Conteo: `resumen-*.md` por carpeta de `wiki/` (excluidos `entidades/`, `hubs/`, `mapas/`, `wl/`, y archivos `clase-*`) → **1.469 fuentes en 27 dominios** (+ `wl/` a 0). **Desviación del refresco T67-bis (2.816/27), anotada según encargo**: T67-bis contó PARES raw+resumen (1.469 resúmenes + 1.441 raws ≈ 2.810), no fuentes únicas; prevalece el conteo de resúmenes 1.469. Totales: general 171, argentina 122 (historia/sociedad/economia), agentes-de-codigo 108, informatica 87, ia-local 85, informatica-teoria 74, electromecanica 66, ia-critica-y-fronteras 62, electronica-practica 62, construccion-y-vivienda 62, desarrollo-personal 61, ia-uso-practico 60, futuro-programacion 52, python-practico 51, self-hosting 41, microcontroladores 39, casa-calefaccion 38, historia-informatica 35, educacion-ia 35, salud-fitness 33, cocina 31, critica-tecnologica 23, leds-y-pantallas 22, ciencias-tierra 19, ia-media-generativa 17, estafas-y-consumidor 9, naufragios-y-exploracion 4.
+
+    Superan el umbral ~30: **20 dominios**. Pero el precedente lint 2026-11-21 (informatica ~72: NO se divide sin dolor de clasificación) y la regla 5 del AGENTS.md («migraciones globales solo por dolor») exigen divisiones SOLO con subtemas claramente diferenciados. `argentina/` (122) ya está dividida físicamente en `historia/sociedad/economia` → sin acción.
+
+    ### (b) PROPUESTA DE DIVISIÓN — P1: `general/` (171 fuentes, 5,7× umbral; la peor infractora)
+
+    Bucket residual con subtemas nítidos detectados por títulos de index y muestreo de filenames:
+    - **P1a `ciencia-y-naturaleza/`** — Alcance: «Divulgación científica dura: física, astronomía, química, biología, geología e historia de la ciencia». ~28-30 fuentes. Muestras: WL-198 (cuántica), WL-316 (James Webb), WL-636 (Hubble), WL-788 (año luz), WL-665/666 (física sin fórmulas ×2), WL-129 (Voyager), WL-720 (cámara gamma INVAP), WL-441 (gravedad), WL-212 (aluminio), WL-310 (sal fundida), WL-382 (mitos ciencia), WL-820 (calendario), WL-705/726 (tablillas cuneiformes/babilónicas), WL-263 (Guiza), FAV-485 (pirámides geopolímero), WL-767 (computadora cuántica), WL-837/FAV-484 (linguriosa traducción/biblia ×2).
+    - **P1b `taller-y-materiales/`** — Alcance: «Taller casero y materiales: técnicas de bricolaje, recubrimientos, concretos y reparaciones con receta reproducible». ~14 fuentes. Muestras: WL-626/627/628/629/630/631/637 (El Constructor Libre + El Manual Clandestino, cluster casero de tramos 99/100), WL-797 (concreto celular), WL-812 (telgopor), WL-835 (revoques), WL-867 (bloques cemento), WL-491 (aleros), WL-585 (cinta métrica). **Colisión resuelta**: existe la página de concepto `wiki/general/taller-casero.md` → el nombre kebab-case del subdominio debe ser `taller-y-materiales` (no `taller-casero`); la página de concepto se migraría junto al cluster o se queda (decisión en la ejecución).
+    - **P1c `historia-global/`** — Alcance: «Historia política, militar y civilizatoria global desde divulgación (no informática, no Argentina)». ~12-16 fuentes. Muestras: WL-072 (vikingos Córdoba), WL-075 (IA/tablillas), WL-076 (colapso economía Europa), WL-625 (Viet Cong), WL-619 (Magallanes/Panamá), WL-329 (homo sapiens), WL-071 (Einstein), WL-365 (costa esqueletos), WL-492 (geografía Cuba), WL-832 (ideologías), WL-146 (marxista vs libertarios), WL-897 (invento escuela). **Recomendación: ESPERAR** — frontera más difusa con sociedad/cultura-pop del remanente y con `argentina/historia`.
+    - **Remanente general/ ≈ 110-115**: cultura pop y medios (cine/música/series, ~25), sociedad y comportamiento global (~25), dinero personal (~10), tech-misc (~15), residual variado. Se re-evalúa tras P1a/P1b.
+    - **Costo estimado P1a+P1b**: ~42-44 pares (git mv de raw + resumen), ~42 filas de index.md, ~42 citas «Fuente original (raw)», tabla de `dominios.md`, refresh de overview (Estado) y hubs de presentación. Costo por unidad = patrón T66/T70/T71 ya rodado. Riesgo: frontera general↔construccion-y-vivienda en el cluster taller (WL-835 revoques podría ir a construcción) — decidir fuente por fuente en la ejecución.
+
+    ### (b) PROPUESTA DE DIVISIÓN — P2: `ia-critica-y-fronteras/` (62 fuentes, > umbral)
+
+    - **P2a `frontera-industria-ia/`** — Alcance: «Seguimiento de frontera: lanzamientos y capacidades de modelos, industria (OpenAI/Anthropic/DeepMind/Nvidia), benchmarks y demos». ~20-22 fuentes. Muestras: WL-040/048 (oficios/Sequoia), WL-332/408/414/416 (dot.csv ×4), WL-433 (MiniMax), WL-762/763 (Entrala/Jensen, DeepMind-Legg), WL-856 (Species), WL-863 (Anthropic/Serudda), WL-878 (Cwaik), WL-761/721 (Latorre), WL-785 (Bilinkis año agéntico).
+    - **ia-critica-y-fronteras/ queda ~30-32**: crítica filosófica y límites — WL-876 (máquinas no piensan), WL-868 (inteligencia vs consciencia), WL-366 (extinción), WL-409 (Asimov), WL-383/387 (frenar IA), WL-664 (Tegmark), WL-103/205/218 (crítica económica/dark knowledge), WL-121/327 (tecno-oligarcas), WL-210 (historia IA), WL-819 (GPT-3 histórico).
+    - **P2c (opción menor, a decisión del usuario) `asistentes-y-memoria/`** (~8): WL-326, NotebookLM/Surfsense, Clawdbot ×2, segundo cerebro Obsidian ×2, WL-742 (LLM Wiki), obsidian-memoria. Alternativa recomendada: NO crear dominio — absorber en `agentes-de-codigo/` (asistentes y memoria son arneses, no frontera) o dejar donde está (son pocas y ya cruzadas).
+    - **Costo estimado P2a**: ~20-22 pares, mismo costo unitario. Riesgo bajo: la frontera crítica-vs-frontera es la más clara de las dos mitades.
+
+    ### (c) FUSIONES — NINGUNA CUMPLE DISPARADOR HOY (evidencia: wikilinks compartidos entre dominios)
+
+    Métrica sobre-min = conceptos compartidos / targets del dominio más chico (disparador AGENTS.md: solapamiento >30 %):
+    - `leds-y-pantallas` (22) ↔ `microcontroladores` (39): **sobre-min 0,51 > 0,30** — PERO es reversión de la división deliberada del usuario (2026-11-16) y el hub `electronica-y-energia/` ya las agrupa para lectura. **RECOMENDACIÓN: NO fusionar**; re-evaluar solo si reaparece el dolor de clasificación.
+    - `ia-media-generativa` (17) ↔ `ia-uso-practico` (60): sobre-min 0,63 (jaccard 0,19) — al seguimiento; regla 4.3 (<5 sin crecimiento) no disparada (17 fuentes y crece). **ESPERAR**.
+    - `estafas-y-consumidor` (9): su solape alto con `general/` (0,75) es artefacto del bucket residual; dominio creciente (9→ cables WL-798/880). **MANTENER**.
+    - `naufragios-y-exploracion` (4): **único que toca disparador <5 fuentes**. Candidato a absorción (más natural: quedar en el hub `historia-y-archivo/` junto a historia-informatica; sobre-min con historia-informatica solo 0,11 — el lazo es de presentación, no de conceptos). **A TRIAGE DEL USUARIO**: fusionar, mover de hub, o dejar.
+    - `critica-tecnologica` (23) ↔ `ia-critica-y-fronteras`: sobre-min 0,26 < 0,30 → **NO**.
+    - `casa-calefaccion` ↔ `construccion-y-vivienda`: 0,16 → **NO**.
+
+    ### (d) Colisiones de nombres verificadas
+
+    Libres: `ciencia-y-naturaleza`, `historia-global`, `taller-y-materiales`, `frontera-industria-ia`, `asistentes-y-memoria`. Colisionan como nombre/substring de páginas existentes: `taller-casero` (página de concepto en general/), `sociedad`, `historia`, `ciencia` → usar los nombres largos listados.
+
+    ### (e) PRIORIZACIÓN
+
+    1. **P1a ciencia-y-naturaleza** (ejecutar primero): mayor dolor, frontera más nítida, ~30 fuentes.
+    2. **P1b taller-y-materiales**: cluster compacto y cohesionado, ~14 fuentes; mismo relevo que P1a.
+    3. **P2a frontera-industria-ia**: segunda prioridad; decide el usuario si incluye P2c o absorción en agentes-de-codigo.
+    4. **P1c historia-global**: esperar; re-evaluar tras P1a/P1b.
+    5. **Fusiones**: ninguna ejecutar; `naufragios-y-exploracion` a triage del usuario (única decisión pendiente de fusión/absorción).
+    6. Sin acción: argentina/, informatica/, ia-local/, informatica-teoria/, agentes-de-codigo/ (superan umbral pero con divisiones/estructuras recientes y sin dolor de clasificación medido; precedente lint 2026-11-21).
+
+    TODA decisión de división/fusión corresponde al usuario (AGENTS.md); este registro NO ejecuta nada. T73 COMPLETADO.
