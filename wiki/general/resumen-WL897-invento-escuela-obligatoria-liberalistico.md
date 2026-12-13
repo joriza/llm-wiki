@@ -1,6 +1,6 @@
 # WL-897 — Así se inventó la escuela obligatoria: el secreto mejor guardado de la educación
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2025-08-22-asi-se-invento-la-escuela-obligatoria-el-secreto-mejor-guardado-de-la-educacion-.md`
+- **Fuente original (raw)**: `raw/general/2025-08-22-asi-se-invento-la-escuela-obligatoria-el-secreto-mejor-guardado-de-la-educacion-.md`
 - **Video**: https://www.youtube.com/watch?v=rB3ex6b5H4A
 - **Canal**: Liberalístico (5.ª fuente — WL-639/645/648/652/653 + esta)
 - **Publicado**: 2025-08-22 · **Duración**: ~50 min · **Idioma**: es (ASR; garbiñeos menores)

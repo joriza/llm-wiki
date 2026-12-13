@@ -41,3 +41,7 @@ Los críticos de esta posición le atribuyen haber dicho «que no se podían usa
 ## Véase también
 
 - [[ia-y-sociedad]] — las consecuencias sociales, democráticas y económicas que Marcus deriva de estos límites.
+
+## WL-877/879 (tramo 113, 2026-12-13, T71)
+
+WL-877 (Variable Oculta ×1): la genealogía demostrada del entrenamiento — «por qué funciona tan bien sigue abierto» + ¿backprop en el cerebro? (Hinton 2020). WL-879 (Slezak ×2): «las IAs no tienen modelo del mundo» + la línea neurosimbólica como próximo salto + el experimento del chantaje de Claude (22 %→80 %→0 %) — el «sin modelo del mundo» es el hallazgo técnico más importante del tramo. Par didáctico con WL-869 (inferencia) y WL-868 (consciencia).

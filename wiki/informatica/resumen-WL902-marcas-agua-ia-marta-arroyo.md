@@ -1,6 +1,6 @@
 # WL-902 — Así pueden saber que usaste IA
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-02-asi-pueden-saber-que-usaste-ia.md`
+- **Fuente original (raw)**: `raw/informatica/2026-12-02-asi-pueden-saber-que-usaste-ia.md`
 - **Video**: https://www.youtube.com/watch?v=ZFzkZnJbxGI
 - **Canal**: Marta Arroyo 🥷 (1.ª fuente del canal; es)
 - **Publicado**: 2026-12-02 · **Duración**: ~12:40 · **Idioma**: es (subtítulos automáticos es)

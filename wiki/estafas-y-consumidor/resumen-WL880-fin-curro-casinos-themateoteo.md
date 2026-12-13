@@ -1,6 +1,6 @@
 # WL-880 — SE ACABÓ EL CURRO de promocionar CASINOS
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-10-se-acabo-el-curro-de-promocionar-casinos.md`
+- **Fuente original (raw)**: `raw/estafas-y-consumidor/2026-12-10-se-acabo-el-curro-de-promocionar-casinos.md`
 - **Video**: https://www.youtube.com/watch?v=AnL5QAdkjVA
 - **Canal**: Themateoteo (2.ª fuente — WL-845 retractación Pisso; Mateo, ensayista argentino)
 - **Publicado**: 2026-12-10 · **Duración**: 21:19 · **Idioma**: es (subtítulos automáticos; ASR con garbiñeos menores)

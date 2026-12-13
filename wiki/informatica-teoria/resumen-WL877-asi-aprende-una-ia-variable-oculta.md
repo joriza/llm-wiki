@@ -1,6 +1,6 @@
 # WL-877 — Así aprende una IA por dentro, explicado desde cero
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-03-asi-aprende-una-ia-por-dentro-explicado-desde-cero.md`
+- **Fuente original (raw)**: `raw/informatica-teoria/2026-12-03-asi-aprende-una-ia-por-dentro-explicado-desde-cero.md`
 - **Video**: https://www.youtube.com/watch?v=HGKGbF-Bpgo
 - **Canal**: Variable Oculta (1.ª fuente del canal; subtítulos MANUALES es-419)
 - **Publicado**: 2026-12-03 · **Duración**: 22:18 · **Idioma**: es (subtítulos manuales)

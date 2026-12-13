@@ -1,6 +1,6 @@
 # WL-888 — Graba tu primer vídeo con el móvil: prueba de 1 minuto
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-05-graba-tu-primer-video-con-el-movil-prueba-de-1-minuto.md`
+- **Fuente original (raw)**: `raw/general/2026-12-05-graba-tu-primer-video-con-el-movil-prueba-de-1-minuto.md`
 - **Video**: https://www.youtube.com/watch?v=KmgMvbqxKe4
 - **Canal**: Youtube Monetiz (1.ª fuente del canal; tutorial es-es; el propio canal declara: **1.310 suscriptores, 0 horas válidas** — «aún así cada vídeo se construye mirando, corrigiendo y volviendo a mirar, sin atajos»)
 - **Publicado**: 2026-12-05 · **Duración**: ~9:25 · **Idioma**: es (ASR)

@@ -1,6 +1,6 @@
 # WL-900 — ¿Por qué desapareció el freno de contrapedal de tu bici de niño?
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-11-24-por-que-desaparecio-el-freno-de-contrapedal-de-tu-bici-de-nino.md`
+- **Fuente original (raw)**: `raw/electromecanica/2026-11-24-por-que-desaparecio-el-freno-de-contrapedal-de-tu-bici-de-nino.md`
 - **Video**: https://www.youtube.com/watch?v=32fSTgGlqCE
 - **Canal**: Mecánica Olvidada (1.ª fuente del canal; es-ES)
 - **Publicado**: 2026-11-24 · **Duración**: ~15 min · **Idioma**: es (subtítulos automáticos es)

@@ -1,6 +1,6 @@
 # WL-887 — La IA destruyó mi futuro en China, y la de muchos jóvenes
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-09-la-ia-destruyo-mi-futuro-en-china-y-la-de-muchos-jovenes.md`
+- **Fuente original (raw)**: `raw/futuro-programacion/2026-12-09-la-ia-destruyo-mi-futuro-en-china-y-la-de-muchos-jovenes.md`
 - **Video**: https://www.youtube.com/watch?v=l6BXssmS9p0
 - **Canal**: Emily Hong (1.ª fuente del canal; testimonio en español — Emily es china residenciada fuera)
 - **Publicado**: 2026-12-09 · **Duración**: 10:53 · **Idioma**: es (subtítulos automáticos; garbiñeos menores — «vaina» chileno-colombiano del guion)

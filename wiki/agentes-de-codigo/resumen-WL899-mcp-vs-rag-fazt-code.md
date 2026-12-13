@@ -1,6 +1,6 @@
 # WL-899 — Las empresas pequeñas no quieren pagar API: por qué el MCP le ganó al RAG
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-05-las-empresas-pequenas-no-quieren-pagar-api-por-que-el-mcp-le-gano-al-rag.md`
+- **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-05-las-empresas-pequenas-no-quieren-pagar-api-por-que-el-mcp-le-gano-al-rag.md`
 - **Video**: https://www.youtube.com/watch?v=mX1DJ2g3pL4
 - **Canal**: Fazt Code (21.ª fuente — la entidad ya tiene sede agentes-de-codigo/)
 - **Publicado**: 2026-12-05 · **Duración**: ~17:45 · **Idioma**: es (ASR; garbiñeos: «MSP»=MCP — Model Context Protocol, «RAG» correcto)

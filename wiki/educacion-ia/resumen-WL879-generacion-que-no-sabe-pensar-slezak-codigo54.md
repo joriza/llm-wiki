@@ -1,6 +1,6 @@
 # WL-879 — Experto en IA: estamos creando una generación que no sabe pensar (Diego Fernández Slezak)
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-11-experto-en-ia-estamos-creando-una-generacion-que-no-sabe-pensar-diego-slezak.md`
+- **Fuente original (raw)**: `raw/educacion-ia/2026-12-11-experto-en-ia-estamos-creando-una-generacion-que-no-sabe-pensar-diego-slezak.md`
 - **Video**: https://www.youtube.com/watch?v=ReHz58RsdRU
 - **Canal**: Código 54 (podcast de Uki Onda; entrevistado: **Diego Fernández Slezak** — profesor UBA (Ciencias Exactas), investigador del Laboratorio de IA Aplicada, fundador de Entelai — IA en salud)
 - **Publicado**: 2026-12-11 · **Duración**: ~2:25 · **Idioma**: es (subtítulos automáticos; ASR con garbiñeos señalados: «Cloud»=Claude, «Chat Piti»=ChatGPT, «DF Slezak»)

@@ -1,6 +1,6 @@
 # WL-889 — Todo lo que tenés que saber sobre el crackeo a RSA está en este video
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-08-todo-lo-que-tenes-que-saber-sobre-el-crackeo-a-rsa-esta-en-este-video.md`
+- **Fuente original (raw)**: `raw/informatica/2026-12-08-todo-lo-que-tenes-que-saber-sobre-el-crackeo-a-rsa-esta-en-este-video.md`
 - **Video**: https://www.youtube.com/watch?v=Py19izduL9c
 - **Canal**: Pelado Nerd (10.ª fuente — WL-343/624/747/750/751/849/866/873/885/889; la 4.ª del tramo 112-113 sobre IA-seguridad)
 - **Publicado**: 2026-12-08 · **Duración**: ~20:30 · **Idioma**: es (ASR; garbiñeos señalados: «Laris Frontier»=Lattice Frontier? — nombre del grupo de criptógrafos sin confirmar; «Filippo»=criptógrafo citado)

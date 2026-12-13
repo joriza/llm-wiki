@@ -1,6 +1,6 @@
 # WL-886 — Vivimos en la mejor época para ser idiota
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-10-vivimos-en-la-mejor-epoca-para-ser-idiota.md`
+- **Fuente original (raw)**: `raw/critica-tecnologica/2026-12-10-vivimos-en-la-mejor-epoca-para-ser-idiota.md`
 - **Video**: https://www.youtube.com/watch?v=av7eBcsjAD4
 - **Canal**: Gilada (5.ª fuente — WL-722/732/762/833; el «repartiendo estupidez» es su registro de ensayo con humor)
 - **Publicado**: 2026-12-10 · **Duración**: ~30:45 · **Idioma**: es (ASR; garbiñeos menores)

@@ -1,6 +1,6 @@
 # WL-901 — Hice una fábrica de Distros Linux
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-05-hice-una-fabrica-de-distros-linux.md`
+- **Fuente original (raw)**: `raw/informatica/2026-12-05-hice-una-fabrica-de-distros-linux.md`
 - **Video**: https://www.youtube.com/watch?v=Kn1XSxOMVd0
 - **Canal**: La Chica de Sistemas (7.ª fuente — WL-708/803 + entidad consolidada a 6 en T66; Alexia)
 - **Publicado**: 2026-12-05 · **Duración**: ~9:20 · **Idioma**: es (subtítulos automáticos es)

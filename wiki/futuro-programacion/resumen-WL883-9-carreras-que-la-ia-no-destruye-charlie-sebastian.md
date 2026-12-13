@@ -1,6 +1,6 @@
 # WL-883 — Las ÚNICAS 9 carreras que la IA no va a destruir (Charlie Sebastián)
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-12-las-unicas-9-carreras-que-la-ia-no-va-a-destruir-la-tuya-probablemente-no-esta.md`
+- **Fuente original (raw)**: `raw/futuro-programacion/2026-12-12-las-unicas-9-carreras-que-la-ia-no-va-a-destruir-la-tuya-probablemente-no-esta.md`
 - **Video**: https://www.youtube.com/watch?v=K5hmsX4z0zw
 - **Canal**: Charlie Sebastián (2.ª fuente — WL-855; «le puse fecha a más de 30 carreras» = su video anterior)
 - **Publicado**: 2026-12-12 · **Duración**: ~43 min · **Idioma**: es (ASR; garbiñeos señalados)

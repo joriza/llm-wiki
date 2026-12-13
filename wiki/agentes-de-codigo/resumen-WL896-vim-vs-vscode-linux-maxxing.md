@@ -1,6 +1,6 @@
 # WL-896 — El editor de 1991 que sigue humillando a VS Code
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-01-el-editor-de-1991-que-sigue-humillando-a-vs-code-como-vim-hace-mi-vida-mas-facil.md`
+- **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-01-el-editor-de-1991-que-sigue-humillando-a-vs-code-como-vim-hace-mi-vida-mas-facil.md`
 - **Video**: https://www.youtube.com/watch?v=Poisgx74hoc
 - **Canal**: Linux Maxxing (1.ª fuente del canal; es-ES)
 - **Publicado**: 2026-12-01 · **Duración**: ~9:10 · **Idioma**: es (subtítulos automáticos es)

@@ -1,6 +1,6 @@
 # WL-903 — La IA China DeepSeek fuera de control
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-04-la-ia-china-deepseek-fuera-de-control-cobra-vida-y-hace-algo-mucho-peor.md`
+- **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-04-la-ia-china-deepseek-fuera-de-control-cobra-vida-y-hace-algo-mucho-peor.md`
 - **Video**: https://www.youtube.com/watch?v=PALCJXC1JRk
 - **Canal**: OJO AL FUTURO (1.ª fuente del canal; es con traducción — el video original es probablemente en inglés; ASR en es)
 - **Publicado**: 2026-12-04 · **Duración**: ~30 min · **Idioma**: es (ASR traducido; garbiñeos señalados: «arnés»=harness, «Cop Bench»=CooperBench)

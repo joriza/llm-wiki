@@ -1,6 +1,6 @@
 # WL-878 — Experto en IA explica IA desde cero y desmiente los mitos (Joan Cwaik, Código 54)
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-09-18-experto-en-inteligencia-artificial-explica-ia-desde-cero-y-desmiente-los-mitos-j.md`
+- **Fuente original (raw)**: `raw/ia-critica-y-fronteras/2026-09-18-experto-en-inteligencia-artificial-explica-ia-desde-cero-y-desmiente-los-mitos-j.md`
 - **Video**: https://www.youtube.com/watch?v=9zP7AIOP6cU
 - **Canal**: Código 54 (podcast de Uki Onda; entrevistado: **Joan Cwaik** — divulgador, profesor UdeSA y autor de «El algoritmo»)
 - **Publicado**: 2026-09-18 · **Duración**: 2:00:41 · **Idioma**: es (subtítulos automáticos; ASR con garbiñeos sistemáticos señalados: «Chachi Pit/Chat Piti»=ChatGPT, «Cloud/Claudio»=Claude, «Gemen»=Gemini, «Fable/Fabel 5»=modelo citado, «Antropic»=Anthropic)

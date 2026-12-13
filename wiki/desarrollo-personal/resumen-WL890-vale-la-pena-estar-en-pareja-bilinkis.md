@@ -1,6 +1,6 @@
 # WL-890 — ¿Vale la pena estar en pareja?
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-07-08-vale-la-pena-estar-en-pareja.md`
+- **Fuente original (raw)**: `raw/desarrollo-personal/2026-07-08-vale-la-pena-estar-en-pareja.md`
 - **Video**: https://www.youtube.com/watch?v=Zm70uYmPZpo
 - **Canal**: Santiago Bilinkis (11.ª fuente — la entera es de él; podcast «Futuro en Construcción»)
 - **Publicado**: 2026-07-08 · **Duración**: ~21 min · **Idioma**: es (ASR; garbiñeos menores)

@@ -1,6 +1,6 @@
 # WL-884 — Probé Qwen 4 en un procesador de 16 $ (sin gráfica)
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-11-probe-qwen-4-en-un-procesador-de-16-sin-grafica.md`
+- **Fuente original (raw)**: `raw/ia-local/2026-12-11-probe-qwen-4-en-un-procesador-de-16-sin-grafica.md`
 - **Video**: https://www.youtube.com/watch?v=CoTI6x9UHqw
 - **Canal**: Teo Tokens (2.ª fuente — WL-843; «Lo midié Junk GPU Lab, un canal pequeño, y los números no son míos»)
 - **Publicado**: 2026-12-11 · **Duración**: ~28 min · **Idioma**: es (ASR; garbiñeos señalados: «IK»=ik_llama.cpp fork, «Qen»=Qwen, «Gemen»=Gemini)

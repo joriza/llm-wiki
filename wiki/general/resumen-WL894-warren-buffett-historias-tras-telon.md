@@ -1,6 +1,6 @@
 # WL-894 — El CRUEL Destino de los 150 Mil Millones de Warren Buffett
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-02-el-cruel-destino-de-los-150-mil-millones-de-warren-buffett-la-verdad-que-dejo-si.md`
+- **Fuente original (raw)**: `raw/general/2026-12-02-el-cruel-destino-de-los-150-mil-millones-de-warren-buffett-la-verdad-que-dejo-si.md`
 - **Video**: https://www.youtube.com/watch?v=tKIbuYrBGkI
 - **Canal**: Historias Tras el Telón (1.ª fuente del canal; «este canal no hace santos, hace retratos»)
 - **Publicado**: 2026-12-02 · **Duración**: ~23:15 · **Idioma**: es (ASR; garbiñeos menores)

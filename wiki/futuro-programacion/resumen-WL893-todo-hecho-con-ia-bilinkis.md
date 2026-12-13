@@ -1,6 +1,6 @@
 # WL-893 — ¿Por qué diablos ahora TODO está hecho con IA?
 
-- **Fuente original (raw)**: `raw/wl/tramo-113/2026-12-04-por-que-diablos-ahora-todo-esta-hecho-con-ia.md`
+- **Fuente original (raw)**: `raw/futuro-programacion/2026-12-04-por-que-diablos-ahora-todo-esta-hecho-con-ia.md`
 - **Video**: https://www.youtube.com/watch?v=ABHR4NxBggg
 - **Canal**: Santiago Bilinkis (12.ª fuente — la 2.ª de la era 2026 junto a WL-890)
 - **Publicado**: 2026-12-04 · **Duración**: ~25:30 · **Idioma**: es (ASR; garbiñeos menores)
