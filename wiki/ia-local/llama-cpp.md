@@ -4,6 +4,7 @@
 - **Dominio**: `ia-local`.
 - **Actualizado**: 2026-11-11 (fuente 30/58 del lote ia-local — build CPU-only demostrado).
 - **Fuentes**: [[resumen-llama-cpp-como-instalar-ia-local-y-modelos-gguf-en-tu-pc]] · [[resumen-turboquant-en-llama-cpp-como-reducir-la-vram-de-tus-modelos-de-ia-sin-perder-calidad]] · [[resumen-modelos-de-lenguaje-en-cpu-como-ejecutarlos-con-llama-cpp-sin-una-gpu]].
+- **Ver también**: [[ia-local]] (página-hub del dominio).
 
 **llama.cpp** es el conjunto de herramientas y librerías open source (GitHub `ggml-org/llama.cpp`) que ejecuta modelos de lenguaje estilo GPT **en tu propia PC**, con GPU NVIDIA (CUDA), AMD/Intel (Vulkan) o CPU puro — con fallback automático a CPU si la GPU no está disponible.
 

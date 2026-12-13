@@ -5,6 +5,7 @@
 - **Actualizado**: 2026-11-11.
 - **Fuentes**: 5 resúmenes de la playlist «IA-Recursos» + 1 referencia crítica (marcas de agua) + 2 del corpus previo.
 - **Ver también**: [[limites-de-los-llm]] · [[agentes-de-codigo]].
+- **Ver también**: [[ia-uso-practico]] (página-hub del dominio).
 
 ## El concepto
 

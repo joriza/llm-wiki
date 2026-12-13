@@ -5,6 +5,7 @@
 - **Creada**: 2026-11-14 (consolidación de los tramos 5-6 del backlog «Ver más tarde»; completa el clúster Rust WL-14/WL-26).
 - **Fuentes**: [[resumen-WL080-rust-ascensor-graydon-hoare]] (WL-80, CodingBiceps — historia), [[resumen-como-aprender-rust-si-ya-sabes-programar-roadmap-2026]] (WL-14, canal CD — el cómo) y [[resumen-rust-no-viene-a-por-python-viene-a-por-algo-peor]] (WL-26, canal CD — el por qué). En tránsito (tramo 4): [[resumen-WL046-no-reescribo-todo-en-rust]] (cuándo NO) y [[resumen-WL055-gus-lenguaje-sin-heap]] (la alternativa sin borrow checker).
 - **Ver también**: [[generadores-4gl-1986-2026]] · dominio `informatica-teoria/`.
+- **Ver también**: [[informatica-teoria]] (página-hub del dominio).
 
 ## La historia en una línea (WL-80)
 

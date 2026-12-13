@@ -13,6 +13,7 @@ El experimento de la mini laptop de 4 GB (fanless, Windows, CPU sencilla, sin GP
 
 - **Piso realista**: una PC de 4 GB RAM sin GPU dedicada es inutilizable para LLMs, incluso con modelos de 0.8B y cuantización Q2 — y Windows + navegador ya consumen la mitad de esa memoria (Linux liberaría parte).
 - **GPU dedicada aunque sea chico**: VRAM rápida > RAM grande y lenta.
+- **Ver también**: [[ia-local]] (página-hub del dominio).
 - **Workaround válido**: `llama-server --host` para servir por red y usar el navegador de otra PC — la máquina débil solo ejecuta.
 - Los modelos ultra-chicos (SmallLM 0.135B) sacrifican justo lo que hace útil a un LLM: idiomas, visión, razonamiento, herramientas, contexto.
 

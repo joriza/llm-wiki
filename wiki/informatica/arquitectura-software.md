@@ -5,6 +5,7 @@
 - **Creada**: 2026-11-15 (consolidación de la ventana Vs + Docencia T4 — umbral ≥2 verificado por conteo real de fuentes; el clúster estaba deferido en los resúmenes FAV-440/448).
 - **Fuentes nucleares**: [[resumen-FAV-440-solid-en-5-minutos-torti-code]] (SOLID, Torti Code) · [[resumen-FAV-459-sabes-solid-te-faltan-4-principios-torti-code]] (DRY/KISS/YAGNI/acoplamiento, Torti Code — «set completo») · [[resumen-FAV-448-monolito-vs-microservicios-thedebugduck]] (monolito vs microservicios, TheDebugDuck).
 - **Ver también**: [[resumen-FAV-441-programar-10x-mas-rapido-torti-code]] (prácticas de velocidad) · [[resumen-FAV-458-ordenar-un-millon-de-datos-torti-code]] (algoritmos) · [[resumen-FAV-460-map-filter-reduce-torti-code]] (paradigma funcional) · [[resumen-FAV-434-vibe-coding-cinco-agujeros-otro-mas-de-sistemas]] (contra-punto IA).
+- **Ver también**: [[informatica]] (página-hub del dominio).
 
 ## El concepto
 

@@ -10,6 +10,7 @@ El clúster reúne las fuentes que explican **qué pasa entre el modelo y tu GPU
 - **La caché como protagonista** (WL-240, WL-254): la VRAM se agota por la **caché KV**, que crece con la conversación (~64 KB/token en Qwen 3.8 27B) — por eso el mismo archivo rinde 64k de contexto en una 5060 Ti y 262k en una 5090; el hot expert cache de llama.cpp trata la VRAM como caché LRU de expertos MoE (1,62×-2,2× en benchmarks oficiales).
 - **La logística del prefill** (WL-253): Strata reordena el pipeline (bloques de 6144 tokens + prefetch DMA + división GPU/PCIe/CPU por capa + MTP) y multiplica ×8 el prefill de llama.cpp — la métrica que importa en agentes; Cognix porta las optimizaciones a un fork de llama.cpp (120→620 tok/s).
 - **La arquitectura como ahorro** (WL-206): Qwen 3.8 Flash Next activa 125 B parámetros pero deja la tabla de embeddings (51 B) en SSD/RAM — «ya no necesitás una GPU enorme»; el umbral baja a 64 GB de RAM de sistema.
+- **Ver también**: [[ia-local]] (página-hub del dominio).
 
 **Actualización T48 (2026-11-16)**: [[resumen-WL283-compilar-llama-cpp-comparativa-nichonauta]] (WL-283, Nichonauta) añade la capa **runtime compilado vs precompilado**: compilar llama.cpp con CUDA vía agente Codex da ~5 % de ganancia (~9,5 vs ~9,2 tok/s, RTX 3060) — la velocidad la domina el tamaño del modelo frente a la VRAM, no el binario. Cruce agéntico: la compilación la ejecuta un agente de código con toolchain local sin sudo ([[agentes-de-codigo]]).
 

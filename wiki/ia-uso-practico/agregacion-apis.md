@@ -5,6 +5,7 @@
 - **Actualizado**: 2026-11-11.
 - **Fuentes**: 6 resúmenes de la playlist «IA-Recursos».
 - **Ver también**: [[agentes-de-codigo]] (la economía del agente) · [[ia-local-texto]] (Ollama como proveedor más) · [[ia-china]] (modelos gratuitos chinos).
+- **Ver también**: [[ia-uso-practico]] (página-hub del dominio).
 
 ## El concepto
 

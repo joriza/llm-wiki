@@ -4,6 +4,7 @@
 - **Dominio**: `informatica-teoria`.
 - **Creada**: 2026-11-14 (consolidación de los tramos 5-6 del backlog «Ver más tarde»).
 - **Fuentes**: 2 resúmenes — [[resumen-WL069-clarion-generador-aplicaciones]] (WL-69, Clarion) y [[resumen-WL079-logo-tortuga-escuela]] (WL-79, Logo). +3 de la ventana Vs + Docencia T4 (2026-11-15): **total 5 fuentes**.
+- **Ver también**: [[informatica-teoria]] (página-hub del dominio).
 
 ## Identidad
 

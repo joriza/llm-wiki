@@ -12,6 +12,7 @@
 - **HDD** (WL-777): la mortalidad es mecánica y predecible (curva de la bañera, 3-5 años fiables); los síntomas previos existen y se leen (SMART/CrystalDiskInfo) — el clic de la muerte obliga a apagar de inmediato.
 - **SSD** (WL-821): la teoría del riesgo en reposo — sin energía, la retención decae (2→1 año como orden de magnitud) y el FTL/PLP complica la recuperación forense (chip-off vs trasplantes); el «truco del idle» queda como folklore sin base.
 - **Contraste empírico** (WL-822): el experimento de 1,5 años en cajón con datos intactos matiza la teoría — el riesgo real de retención en reposo es más lento de lo que el título-miedo sugiere, sin invalidar la regla operativa.
+- **Ver también**: [[informatica]] (página-hub del dominio).
 
 ## Criterio compartido
 

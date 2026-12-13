@@ -5,6 +5,7 @@
 - **Creada**: 2026-11-15 (consolidación de la ventana Vs + Docencia T4 — umbral ≥2 verificado por conteo real; el clúster estaba deferido en los resúmenes).
 - **Fuentes**: [[resumen-FAV-452-sql-server-historia-sybase-archivo-del-futuro]] (historia cliente/servidor: Sybase → SQL Server) · [[resumen-FAV-463-anecdota-bd-sin-relaciones-sin-pk-tocode]] (anti-patrones: BD «relacional» sin PK/relaciones/tipos) · [[resumen-FAV-465-pool-conexiones-bd-escalar-usuarios-thedebugduck]] (connection pool: la fórmula real) · [[resumen-FAV-466-error-uuids-rendimiento-bd-thedebugduck]] (elección de PK: serial vs UUID).
 - **Ver también**: [[bases-de-datos-especializadas]] (dominio python-practico — nicho analítico DuckDB).
+- **Ver también**: [[informatica]] (página-hub del dominio).
 
 ## El concepto
 
