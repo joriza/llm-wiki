@@ -25,4 +25,4 @@ El ensayo más personal de Bilinkis hasta ahora: si el matrimonio monogámico es
 
 ## Cruces
 
-- **Núcleo [[desarrollo-personal]]** — par con WL-784 (Kahneman), WL-785 (commodity), WL-731 (rumiación — mismo hilo «emoción y decisión» ×3). Helen Fisher cruza con WL-868 (los 3 sistemas cerebrales vs la neurociencia de la consciencia) y con WL-875 (la «pareja» como institución que también tambalea). El «divorcio invisible» dialoga con WL-875 (mediocridad estructural: el matrimonio como parte del «engranaje»). Previsto desarrollo-personal/.
+- **Núcleo desarrollo-personal/** — par con WL-784 (Kahneman), WL-785 (commodity), WL-731 (rumiación — mismo hilo «emoción y decisión» ×3). Helen Fisher cruza con WL-868 (los 3 sistemas cerebrales vs la neurociencia de la consciencia) y con WL-875 (la «pareja» como institución que también tambalea). El «divorcio invisible» dialoga con WL-875 (mediocridad estructural: el matrimonio como parte del «engranaje»). Previsto desarrollo-personal/.

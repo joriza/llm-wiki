@@ -33,4 +33,4 @@ Ensayo de una sola voz (subtítulos manuales, guion cerrado) que acuña el térm
 Ensayo polémico bien argumentado dentro de su marco y con genealogía documentada del concepto, pero con equivalencias morales no matizadas y sin contraste de voces — tomar la crítica semántica (sólida) y la cautela ante el uso generalizado de la etiqueta, con reserva sobre la generalización política. Sin consolidación (aplazada).
 ## Cableado
 
-Incluido en [[liberalístico]] (5.ª fuente) y en la serie diagnóstica WL-639/645/648.
+Incluido en [[liberalistico]] (5.ª fuente) y en la serie diagnóstica WL-639/645/648.
