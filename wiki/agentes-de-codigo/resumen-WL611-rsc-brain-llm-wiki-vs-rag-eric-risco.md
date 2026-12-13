@@ -1,6 +1,6 @@
 # WL-611 — Cómo usar agentes de IA sin empezar de cero cada día (RSC Brain: LLM Wiki vs. RAG)
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-12-como-usar-agentes-de-ia-sin-empezar-de-cero-cada-dia.md` ([Vídeo](https://www.youtube.com/watch?v=XCaI7do8Nkk))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=XCaI7do8Nkk))
 - **Canal**: Eric Risco | Inteligencia Artificial (1.ª fuente; autor de RSC Brain, RSC Factory, docente)
 - **Publicado**: 2026-11-12 · **Duración**: 28:38
 - **Dominio**: memoria persistente de agentes (candidato a agentes-de-codigo en consolidación)

@@ -1,6 +1,6 @@
 # WL-606 — Cuando todo colapse, vas a necesitar estos libros
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-14-cuando-todo-colapse-vas-a-necesitar-estos-libros.md` ([Vídeo](https://www.youtube.com/watch?v=7QshmaX1-5U))
+- **Fuente original**: `raw/general/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=7QshmaX1-5U))
 - **Canal**: Estamos Tacticos (preparacionismo argentino, 1.ª fuente)
 - **Publicado**: 2026-11-13 (metadato del runner; el propio video menciona «tengo 50 años» y 30 años de Outlook) · **Duración**: 34:14
 - **Dominio**: preparacionismo / resiliencia offline (sin dominio propio; candidato a general en consolidación)

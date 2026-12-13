@@ -1,6 +1,6 @@
 # WL-605 — Microsoft Perdió Contra Lotus y Volvió con Excel por la Puerta de Apple
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-04-microsoft-perdio-contra-lotus-y-volvio-con-excel-por-la-puerta-de-apple.md` ([Vídeo](https://www.youtube.com/watch?v=poUx6yhbcfg))
+- **Fuente original**: `raw/historia-informatica/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=poUx6yhbcfg))
 - **Canal**: Un Junior Más (1.ª fuente)
 - **Publicado**: 2026-11-04 · **Duración**: 41:14
 - **Dominio**: historia de la informática (sin dominio propio; candidato para informatica en consolidación)

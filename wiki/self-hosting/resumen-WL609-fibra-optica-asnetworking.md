@@ -1,6 +1,6 @@
 # WL-609 — Todo Lo Que Necesitas Saber Sobre Fibra Óptica
 
-- **Fuente original**: `raw/wl/tramo-98/2026-10-25-todo-lo-que-necesitas-saber-sobre-fibra-optica.md` ([Vídeo](https://www.youtube.com/watch?v=f34u4ivZK8k))
+- **Fuente original**: `raw/self-hosting/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=f34u4ivZK8k))
 - **Canal**: ASNetworking (1.ª fuente)
 - **Publicado**: 2026-10-25 · **Duración**: 22:53
 - **Dominio**: redes/infraestructura (candidato a informatica o self-hosting en consolidación)

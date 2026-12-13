@@ -1,6 +1,6 @@
 # WL-624 — Openclaw vs Hermes: ¿cuál es MEJOR?
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-17-openclaw-vs-hermes-cual-es-mejor.md` ([Vídeo](https://www.youtube.com/watch?v=jmqq0ocRvNo))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=jmqq0ocRvNo))
 - **Canal**: Pelado Nerd (Pablo — 1.ª fuente; migración real tras 7 meses de uso de OpenClaw; veredicto: «ganó Hermes»)
 - **Publicado**: 2026-11-17 · **Duración**: 24:53
 - **Dominio**: agentes personales (candidato a agentes-de-codigo/self-hosting en consolidación)

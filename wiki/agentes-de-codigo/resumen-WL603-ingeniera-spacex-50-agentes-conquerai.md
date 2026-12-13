@@ -1,6 +1,6 @@
 # WL-603 — Así usa la IA una ingeniera de SpaceX
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-16-asi-usa-la-ia-una-ingeniera-de-spacex.md` ([Vídeo](https://www.youtube.com/watch?v=PXd2KzUhDUc))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=PXd2KzUhDUc))
 - **Canal**: ConquerAI (resumen de una entrevista ajena de 57 min — fuente 2.ª mano)
 - **Publicado**: 2026-11-16 · **Duración**: 11:13
 - **Dominio**: orquestación de agentes (candidato a agentes-de-codigo en consolidación)

@@ -1,6 +1,6 @@
 # WL-612 — Podrías haber inventado OpenClaw: cómo funciona un asistente de IA persistente, paso a paso
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-04-podrias-haber-inventado-openclaw-como-funciona-un-asistente-de-ia-persistente-pa.md` ([Vídeo](https://www.youtube.com/watch?v=5fjFsf3ZS2U))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=5fjFsf3ZS2U))
 - **Canal**: Articulator ES (españolización del artículo de Nader Dabit «You could have invented OpenClaw» — 2.ª mano didáctica del artículo, transcripción manual)
 - **Publicado**: 2026-11-04 · **Duración**: 16:36
 - **Dominio**: arquitectura de asistentes persistentes (candidato a agentes-de-codigo en consolidación)

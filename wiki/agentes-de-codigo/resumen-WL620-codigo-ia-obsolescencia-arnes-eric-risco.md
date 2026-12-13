@@ -1,6 +1,6 @@
 # WL-620 — Tu código de IA no es tan bueno como crees
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-17-tu-codigo-de-ia-no-es-tan-bueno-como-crees.md` ([Vídeo](https://www.youtube.com/watch?v=If_KIOuQTkM))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=If_KIOuQTkM))
 - **Canal**: Eric Risco | Inteligencia Artificial (1.ª fuente; autor de RSC Harness/RSC Brain — 2.ª pieza del tramo sobre su proyecto, tras WL-611)
 - **Publicado**: 2026-11-17 · **Duración**: 18:51
 - **Dominio**: metodología de desarrollo con agentes (candidato a agentes-de-codigo en consolidación)

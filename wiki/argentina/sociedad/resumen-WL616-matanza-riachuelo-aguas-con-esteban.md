@@ -1,6 +1,6 @@
 # WL-616 — Por Qué el Río Matanza-Riachuelo No Es Lo Que Crees
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-17-por-que-el-rio-matanza-riachuelo-no-es-lo-que-crees.md` ([Vídeo](https://www.youtube.com/watch?v=6KYLmZmJ9QA))
+- **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=6KYLmZmJ9QA))
 - **Canal**: Aguas Con Esteban (Esteban Montes, profesor de geografía jubilado — 1.ª fuente divulgativa)
 - **Publicado**: 2026-11-16 (metadato del runner) · **Duración**: 35:33
 - **Dominio**: geografía/ambiente argentino (candidato a sociedad-argentina en consolidación)

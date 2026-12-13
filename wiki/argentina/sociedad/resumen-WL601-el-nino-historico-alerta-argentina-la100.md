@@ -1,6 +1,6 @@
 # WL-601 — ⛈️ URGENTE! | EL NIÑO HISTÓRICO | ALERTA EN ARGENTINA ⛈️
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-11-urgente-el-nino-historico-alerta-en-argentina.md` ([Vídeo](https://www.youtube.com/watch?v=scuLj28t83k))
+- **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=scuLj28t83k))
 - **Canal**: La 100 (1.ª fuente)
 - **Publicado**: 2026-11-11 · **Duración**: 09:55
 - **Dominio**: clima/meteorología argentina (sin dominio propio; candidato para sociedad-argentina en consolidación)

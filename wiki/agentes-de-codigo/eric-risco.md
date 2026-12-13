@@ -19,3 +19,7 @@ Dos fuentes nuevas del autor en el tramo 98, ambas con su producto como destino 
 - **WL-620** ([[resumen-WL620-codigo-ia-obsolescencia-arnes-eric-risco]], tramo 98): la tesis fuerte del autor — el progreso del modelo devora el meta-arnés (su propia skill de diseño borrada → prompt simple ganó; SDD/ASDD/ODD/FTD «sin sentido en 6 meses»; ODD homónima ≠ la de esta wiki, aclarado); lo único estructuralmente no resoluble: memoria persistente y continua (prueba: 2 de 3 sesiones nuevas olvidaron decisiones; caché fría 1 h) → RSC Harness (OKF) y RSC Brain. La línea temporal del autor (WL-78 ASDD → WL-178/180 meta-arnés → WL-611 Brain → WL-620 «el andamiaje caduca, la memoria queda») es en sí misma un registro de iteración de producto — valiosa como fuente, con sesgo comercial permanente.
 
 **Autores citados por él en el tramo**: Karpathy (LLM Wiki), Engram de Gentleman Programming (competidor citado).
+
+## WL-620 (tramo 98, 2026-12-05, T70)
+
+WL-620 ([[resumen-WL620-codigo-ia-obsolescencia-arnes-eric-risco]], agentes-de-codigo/) — «tu código de IA no es tan bueno como crees»: el mismo registro del canal (criticar el auto-complacencia del dev que cree que el código de IA ya está listo). Cruza WL-611 (LLM Wiki) y WL-871 (Software 3.0).

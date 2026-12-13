@@ -1,6 +1,6 @@
 # WL-614 — No es el modelo, es el arnés: la ingeniería del arnés de agentes, explicada
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-16-no-es-el-modelo-es-el-arnes-la-ingenieria-del-arnes-de-agentes-explicada.md` ([Vídeo](https://www.youtube.com/watch?v=1teeq-GaiZE))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=1teeq-GaiZE))
 - **Canal**: Articulator ES (españolización del artículo de Addy Osmani sobre harness engineering; transcripción manual; hilos de Viv Trivedi, Dex Horthy/HumanLayer, Simon Willison, Anthropic, Birgitta Böckeler) — 2.ª mano didáctica
 - **Publicado**: 2026-11-16 · **Duración**: 19:06
 - **Dominio**: ingeniería del arnés de agentes (candidato a agentes-de-codigo en consolidación)

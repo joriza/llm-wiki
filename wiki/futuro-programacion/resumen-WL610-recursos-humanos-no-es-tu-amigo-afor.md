@@ -1,6 +1,6 @@
 # WL-610 — Recursos humanos NO es tu amigo
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-12-recursos-humanos-no-es-tu-amigo.md` ([Vídeo](https://www.youtube.com/watch?v=ZqbnQzskYOI))
+- **Fuente original**: `raw/futuro-programacion/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=ZqbnQzskYOI))
 - **Canal**: afor digital (1.ª fuente, con casos citados de un abogado laboralista y testimonios propios)
 - **Publicado**: 2026-11-12 · **Duración**: 14:47
 - **Dominio**: mundo laboral (sin dominio propio; candidato a general en consolidación)

@@ -1,6 +1,6 @@
 # WL-604 — Cómo crear software que de verdad aporte valor
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-02-como-crear-software-que-de-verdad-aporte-valor.md` ([Vídeo](https://www.youtube.com/watch?v=WIriMsfscYw))
+- **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=WIriMsfscYw))
 - **Canal**: Factoria de Agentes (School of Agents)
 - **Publicado**: 2026-11-02 · **Duración**: 10:44
 - **Dominio**: metodología de desarrollo con IA (candidato a agentes-de-codigo en consolidación)

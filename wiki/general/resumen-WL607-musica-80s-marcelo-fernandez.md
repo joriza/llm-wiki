@@ -1,6 +1,6 @@
 # WL-607 — ¿Por qué la MÚSICA de LOS 80s SUENA ASÍ?
 
-- **Fuente original**: `raw/wl/tramo-98/2026-10-06-por-que-la-musica-de-los-80s-suena-asi.md` ([Vídeo](https://www.youtube.com/watch?v=vJvKExiPllw))
+- **Fuente original**: `raw/general/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=vJvKExiPllw))
 - **Canal**: Marcelo Fernández (1.ª fuente)
 - **Publicado**: 2026-10-06 · **Duración**: 09:17
 - **Dominio**: música/tecnología musical (sin dominio propio; candidato a general en consolidación)

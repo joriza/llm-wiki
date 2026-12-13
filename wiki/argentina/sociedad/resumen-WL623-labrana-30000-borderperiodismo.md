@@ -1,6 +1,6 @@
 # WL-623 — Luis LABRAÑA contra 10 por los 30.000 DESAPARECIDOS | 10VS1
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-01-luis-labrana-contra-10-por-los-30-000-desaparecidos-10vs1-intenso.md` ([Vídeo](https://www.youtube.com/watch?v=4_OuLPIvkTk))
+- **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=4_OuLPIvkTk))
 - **Canal**: BorderPeriodismo (formato «10 vs. 1»: un protagonista + 10 inquisidores con «bala de oro»; horario y cronómetro)
 - **Publicado**: 2026-11-01 · **Duración**: 51:18
 - **Dominio**: memoria/derechos humanos argentina (sin dominio propio; registro neutral de un debate sobre la cifra de 30.000)

@@ -1,6 +1,6 @@
 # WL-615 — ¿Por Fin Es Barata La RAM?
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-14-por-fin-es-barata-la-ram.md` ([Vídeo](https://www.youtube.com/watch?v=QhWqDcA8fn8))
+- **Fuente original**: `raw/ia-local/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=QhWqDcA8fn8))
 - **Canal**: Jorge Marfil (1.ª fuente; respuesta al título: no — la RAM cuesta ~4× lo de hace un año)
 - **Publicado**: 2026-11-14 · **Duración**: 31:20
 - **Dominio**: hardware/economía de la memoria (candidato a ia-local/informatica en consolidación)

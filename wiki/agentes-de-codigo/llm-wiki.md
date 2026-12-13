@@ -45,3 +45,7 @@ RAG (2020; NotebookLM, subida de archivos de ChatGPT) hace que el modelo **redes
 ## Ver también
 
 [[agentes-de-codigo]] (el patrón en modo desarrollo: WL-846/849) · [[obsidian-memoria-agentes]] (sede histórica) · [[chris-tech]] (el canal que lo documenta) · [[delegacion-cognitiva-ia]] (el mantenimiento delegado como caso general) · [[ia-seguridad]]/[[soberania-computacional]] (procedencia y posesión del conocimiento).
+
+## WL-611 (tramo 98, 2026-12-05, T70)
+
+WL-611 ([[resumen-WL611-rsc-brain-llm-wiki-vs-rag-eric-risco]], agentes-de-codigo/) — Eric Risco: LLM Wiki vs RAG — la fuente del tramo 98 que anticipa el patrón LLM Wiki (WL-872 lo documenta completo). Es la 1.ª fuente del corpus en el tema. Cruza [[obsidian-memoria-agentes]].

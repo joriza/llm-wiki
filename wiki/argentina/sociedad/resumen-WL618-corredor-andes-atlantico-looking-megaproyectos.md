@@ -1,6 +1,6 @@
 # WL-618 — El Corredor de $7.000 Millones de EE. UU. para Redirigir el Comercio de Argentina (Andes-Atlántico)
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-16-el-corredor-de-7-000-millones-de-estados-unidos-para-redirigir-el-comercio-de-ar.md` ([Vídeo](https://www.youtube.com/watch?v=mkBz12HZ1Hw))
+- **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=mkBz12HZ1Hw))
 - **Canal**: Looking 4 Megaproyectos (1.ª fuente divulgativa; serie «megaproyectos vs. geografía»)
 - **Publicado**: 2026-11-16 · **Duración**: 14:05
 - **Dominio**: geopolítica/infraestructura argentina (candidato a sociedad-argentina en consolidación)

@@ -1,6 +1,6 @@
 # WL-619 — Por qué la sequía de Panamá llenó de barcos el estrecho chileno de Magallanes
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-15-por-que-la-sequia-de-panama-lleno-de-barcos-el-estrecho-chileno-de-magallanes.md` ([Vídeo](https://www.youtube.com/watch?v=HqKCcfIYwdc))
+- **Fuente original**: `raw/general/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=HqKCcfIYwdc))
 - **Canal**: La otra mitad del País (1.ª fuente; formato «seguir el dinero de cada crisis hasta donde cae, ciudad por ciudad»)
 - **Publicado**: 2026-11-15 · **Duración**: 23:57
 - **Dominio**: geografía/economía chilena-logística (sin dominio propio; candidato a general en consolidación)

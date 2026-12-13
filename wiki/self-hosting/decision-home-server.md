@@ -97,3 +97,7 @@ Comparación directa pedida por el usuario; no existe como página de concepto e
 **Desventajas**: no gestiona los servicios del hogar (3.1–3.4 seguirían con contenedores manuales/compose); requisitos más altos y compile-en-servidor — costo real con SSD de 240 GB y laptop 24/7 de consumo no medido; evidencia en la wiki mucho menor (×1).
 
 **Síntesis**: no son excluyentes — CasaOS/Portainer para los servicios del hogar, Dokploy como capa de despliegue de apps web (alternativa a NPM/Traefik + túnel, con CI/CD por push de yapa). Para arrancar con este hardware: reverse proxy + túnel; Dokploy cuando el despliegue por Git se vuelva uso central.
+
+## WL-617 (tramo 98, 2026-12-05, T70)
+
+WL-617 ([[resumen-WL617-servidor-casa-cancelado-pepotech]], self-hosting/) — «tras 273 días con mi propio servidor en casa, he cancelado todo»: el contrapeso honesto del self-hosting (cuando los servicios de pago resuelven lo que el servidor casero hace peor); refuerza el pilar 4 (crítica de la nube) desde la experiencia propia. Par con WL-734/770 (la contracara).

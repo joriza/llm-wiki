@@ -1,6 +1,6 @@
 # WL-602 — ¿Qué Está Pasando con el Mercado de Programación?
 
-- **Fuente original**: `raw/wl/tramo-98/2026-11-14-que-esta-pasando-con-el-mercado-de-programacion.md` ([Vídeo](https://www.youtube.com/watch?v=9iZRgCVcA6Q))
+- **Fuente original**: `raw/futuro-programacion/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=9iZRgCVcA6Q))
 - **Canal**: Yari Taft (ingeniero de sistemas, 10+ años; mentoría LatAm→EE. UU.)
 - **Publicado**: 2026-11-14 · **Duración**: 15:15
 - **Dominio**: mercado laboral de programación (candidato a agentes-de-codigo / general en consolidación)
