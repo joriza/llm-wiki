@@ -5422,3 +5422,5 @@ Hilo 35bis renumerado a Hilo 40 (colisión histórica con el Hilo 35 del Tramo 1
 ## [2026-12-05] ingesta | Refresh WL — 29 entradas pendientes (pre-ingesta tramo 113)
 
 Refresh del cache WL (py -3.11, salida 45.239.32.215, dedupe 1405 ids): **29 entradas, 29 pendientes**, cabeza índice 0 = HGKGbF-Bpgo («Así aprende una IA por dentro»). Queda anotado el arranque del tramo 113 (numeración WL-877+) bajo orden expresa del usuario; BUDGET-REACHED por contador acumulado → presupuesto suave sin rotar.
+## [2026-12-13] ingesta | WL-877 — Así aprende una IA por dentro (Variable Oculta)
+Fuente: HGKGbF-Bpgo (22:18, subtítulos MANUALES es-419, pub 2026-12-03). Tramo 113, relevo 1 del pedido L35 — WL-877, 1.ª fuente del canal Variable Oculta. Genealogía demostrada del aprendizaje de redes (Pitts/Rosenblatt/XOR-Minsky/Cauchy/backprop 1986/momentum/ReLU/AlexNet/Nobels 2024) con matices que corrigen la divulgación habitual. Par didáctico con WL-869 (inferencia). Raw en raw/wl/tramo-113/, resumen en wiki/wl/tramo-113/, fila en index.md. Dominio previsto: informatica-teoria/. Consolidación aplazada.
