@@ -206,8 +206,17 @@
             }
 
             @media all and not ($mobile) {
+              // local override: show the page description in result cards on
+              // desktop too (upstream hides it when preview is enabled)
               & > p.card-description {
-                display: none;
+                display: block;
+                font-size: 0.78rem;
+                opacity: 0.8;
+                margin-top: 0.3rem;
+                overflow: hidden;
+                display: -webkit-box;
+                -webkit-line-clamp: 3;
+                -webkit-box-orient: vertical;
               }
             }
 
