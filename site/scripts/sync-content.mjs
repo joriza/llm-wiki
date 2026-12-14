@@ -40,6 +40,30 @@ function walkMd(dir, base = dir) {
   return out
 }
 
+// Descripciones desde index.md (fuente de verdad): fila
+// `| [Título](wiki/ruta/resumen.md) | descripción | dominio |` → ruta relativa a wiki/ → descripción.
+function parseIndexDescriptions() {
+  const indexPath = path.resolve(siteDir, "..", "index.md")
+  const map = new Map()
+  let md
+  try {
+    md = fs.readFileSync(indexPath, "utf8")
+  } catch {
+    return map // sin index.md: sin descripciones (degradación silenciosa)
+  }
+  for (const line of md.split(/\r?\n/)) {
+    const m = line.match(/^\|\s*\[.*?\]\(([^)]+)\)\s*\|(.+)\|\s*[^|]+\|\s*$/)
+    if (!m) continue
+    const rel = m[1]
+      .replace(/\\/g, "/")
+      .replace(/^wiki\//, "")
+      .trim()
+    const desc = m[2].trim()
+    if (rel && desc) map.set(rel, desc)
+  }
+  return map
+}
+
 function extractTitle(md) {
   for (const line of md.split(/\r?\n/)) {
     const m = line.match(/^\s*#\s+(.+?)\s*$/)
@@ -59,11 +83,20 @@ function sanitizeRawLinks(md) {
   })
 }
 
-function withFrontmatter(md, relPath) {
+function withFrontmatter(md, relPath, description) {
   md = sanitizeRawLinks(md)
-  if (md.startsWith("---")) return md // ya tiene frontmatter
+  if (md.startsWith("---")) {
+    // Ya tiene frontmatter: inyectar description si hay fila en index.md y aún no la tiene.
+    if (!description) return md
+    const end = md.indexOf("\n---")
+    if (end === -1) return md
+    const block = md.slice(0, end)
+    if (/^description:/m.test(block)) return md
+    return `${block}\ndescription: ${JSON.stringify(description)}${md.slice(end)}`
+  }
   const title = extractTitle(md) ?? path.basename(relPath, ".md")
-  return `---\ntitle: ${JSON.stringify(title)}\n---\n\n${md}`
+  const descLine = description ? `\ndescription: ${JSON.stringify(description)}` : ""
+  return `---\ntitle: ${JSON.stringify(title)}${descLine}\n---\n\n${md}`
 }
 
 function clearContent() {
@@ -177,19 +210,23 @@ export const buildMeta: BuildMeta = ${JSON.stringify(meta, null, 2)}
 
 function sync() {
   const files = walkMd(WIKI)
+  const descriptions = parseIndexDescriptions()
   writeBuildMeta(collectBuildMeta(files))
   clearContent()
   let copied = 0
+  let described = 0
   for (const f of files) {
-    const rel = path.relative(WIKI, f)
+    const rel = path.relative(WIKI, f).replace(/\\/g, "/")
+    const desc = descriptions.get(rel)
+    if (desc) described++
     const dest = path.join(CONTENT, rel)
     fs.mkdirSync(path.dirname(dest), { recursive: true })
-    fs.writeFileSync(dest, withFrontmatter(fs.readFileSync(f, "utf8"), rel), "utf8")
+    fs.writeFileSync(dest, withFrontmatter(fs.readFileSync(f, "utf8"), rel, desc), "utf8")
     copied++
   }
   const stats = buildIndex()
   console.log(
-    `sync-content: ${copied} archivos copiados, ${stats.domains} dominios, portada generada.`,
+    `sync-content: ${copied} archivos copiados (${described} con description de index.md), ${stats.domains} dominios, portada generada.`,
   )
 }
 

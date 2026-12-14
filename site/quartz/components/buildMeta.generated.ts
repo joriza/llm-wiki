@@ -7,6 +7,6 @@ export interface BuildMeta {
 
 export const buildMeta: BuildMeta = {
   "commitDate": "2026-12-14",
-  "commitHash": "dc2dcb760",
+  "commitHash": "caf1d71eb",
   "fuentesProcesadas": 1469
 }
