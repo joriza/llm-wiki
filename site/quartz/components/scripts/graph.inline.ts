@@ -577,6 +577,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
   const slug = e.detail.url
   addToVisited(simplifySlug(slug))
 
+  let localGraphStarted = false
   async function renderLocalGraph() {
     cleanupLocalGraphs()
     const localGraphContainers = document.getElementsByClassName("graph-container")
@@ -585,9 +586,28 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     }
   }
 
-  await renderLocalGraph()
+  // T77: el grafo local NO se monta al cargar la página — costo de simulación
+  // cero por defecto (antecedente GPU del usuario, L44). Solo se monta la
+  // simulación d3 + PIXI cuando el usuario hace click en el toggle. El toggle
+  // es por página: cada navegación vuelve a requerir el click explícito.
+  const graphToggles = document.getElementsByClassName("graph-toggle")
+  Array.from(graphToggles).forEach((btn) => {
+    const start = async () => {
+      if (localGraphStarted) return
+      localGraphStarted = true
+      const outer = btn.nextElementSibling as HTMLElement | null
+      if (outer && outer.classList.contains("graph-outer")) {
+        outer.removeAttribute("hidden")
+      }
+      btn.parentElement?.removeChild(btn)
+      await renderLocalGraph()
+    }
+    btn.addEventListener("click", start)
+    window.addCleanup(() => btn.removeEventListener("click", start))
+  })
+
   const handleThemeChange = () => {
-    void renderLocalGraph()
+    if (localGraphStarted) void renderLocalGraph()
   }
 
   document.addEventListener("themechange", handleThemeChange)

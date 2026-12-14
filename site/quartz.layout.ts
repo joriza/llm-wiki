@@ -129,7 +129,10 @@ export const defaultContentPageLayout: PageLayout = {
     Component.Explorer(explorerOpts),
   ],
   right: [
-    // Component.Graph(), — desactivado 2026-11-14: grafo canvas animado congelaba la iGPU AMD del usuario (Kernel-Power 41 x2)
+    // T77: grafo local re-habilitado con toggle manual (L44: antecedente GPU
+    // — desactivado por defecto, el usuario debe hacer click para montar la
+    // simulación). Sin grafo global (~1905 páginas).
+    Component.Graph(),
     Component.DesktopOnly(Component.TableOfContents()),
     Component.Backlinks(),
   ],
