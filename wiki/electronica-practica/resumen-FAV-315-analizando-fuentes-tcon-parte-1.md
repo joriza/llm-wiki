@@ -1,4 +1,5 @@
 # Analizando fuentes en T-con, parte I (Fredy Restrepo)
+![Thumbnail](https://i.ytimg.com/vi/IJ4rSOYc2Vk/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=IJ4rSOYc2Vk)
 - **Canal**: Fredy Restrepo

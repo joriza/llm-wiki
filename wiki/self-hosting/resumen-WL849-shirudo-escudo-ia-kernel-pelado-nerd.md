@@ -1,4 +1,5 @@
 # WL-849 — SHIRUDO: el nuevo escudo IA para el kernel de Linux
+![Thumbnail](https://i.ytimg.com/vi/NLXZ3VEN4F0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2026-12-01-shirudo-el-nuevo-escudo-ia-para-el-kernel-de-linux.md`
 - **Video**: https://www.youtube.com/watch?v=NLXZ3VEN4F0

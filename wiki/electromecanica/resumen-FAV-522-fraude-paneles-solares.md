@@ -1,4 +1,5 @@
 # Resumen: El fraude de los paneles solares (Second Life Battery)
+![Thumbnail](https://i.ytimg.com/vi/PruvGT6pzIY/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-fraude-paneles-solares.md` ([YouTube](https://www.youtube.com/watch?v=PruvGT6pzIY), FAV-522, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Second Life Battery

@@ -1,4 +1,5 @@
 # Resumen: PC gamer y piso de tierra: el silencio de la marginalidad
+![Thumbnail](https://i.ytimg.com/vi/7OI2WzwwMZU/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-04-22-pc-gamer-y-piso-de-tierra-el-silencio-de-la-marginalidad.md](../../raw/argentina/sociedad/2026-04-22-pc-gamer-y-piso-de-tierra-el-silencio-de-la-marginalidad.md) ([vídeo](https://www.youtube.com/watch?v=7OI2WzwwMZU))
 - **Canal**: Themateoteo

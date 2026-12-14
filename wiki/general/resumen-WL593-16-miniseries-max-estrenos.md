@@ -1,4 +1,5 @@
 # WL-593 — 16 MINISERIES ADICTIVAS que PUEDES VER en 1 SOLO DIA
+![Thumbnail](https://i.ytimg.com/vi/x742Xw3H2vg/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-09-16-miniseries-adictivas-que-puedes-ver-en-1-solo-dia-en-netflix-hbo-max-prime-vi.md` ([Vídeo](https://www.youtube.com/watch?v=x742Xw3H2vg))
 - **Canal**: MAX Estrenos

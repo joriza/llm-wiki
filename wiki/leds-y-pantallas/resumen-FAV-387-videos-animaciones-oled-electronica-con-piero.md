@@ -1,4 +1,5 @@
 # Videos y animaciones en OLED con Arduino
+![Thumbnail](https://i.ytimg.com/vi/AXo3sLMQ89o/hqdefault.jpg)
 
 **Fuente**: [Videos y Animaciones en Oled con Arduino](https://www.youtube.com/watch?v=AXo3sLMQ89o)
 **Canal**: Electrónica Con Piero · **Publicado**: 2021-04-22 · **Duración**: 07:18

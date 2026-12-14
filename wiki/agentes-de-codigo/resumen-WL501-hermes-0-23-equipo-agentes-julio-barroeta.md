@@ -1,4 +1,5 @@
 # WL-501 — Hermes 0.23 CAMBIA TODO: tu primer EQUIPO de Agentes desde CERO
+![Thumbnail](https://i.ytimg.com/vi/mFuV9YYztjI/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-14-hermes-0-23-cambia-todo-tu-primer-equipo-de-agentes-desde-cero.md` ([Vídeo](https://www.youtube.com/watch?v=mFuV9YYztjI))
 - **Canal**: Julio Barroeta | IA & Ciber (1.ª fuente WL)

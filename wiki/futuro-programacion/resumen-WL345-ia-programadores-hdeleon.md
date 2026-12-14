@@ -1,4 +1,5 @@
 # WL-345 · La IA está cambiando TODO para los programadores
+![Thumbnail](https://i.ytimg.com/vi/3q3WqwxVbXY/hqdefault.jpg)
 
 - **Fuente**: [`raw/futuro-programacion/2026-09-22-la-ia-esta-cambiando-todo-para-los-programadores.md`](../../raw/ia-critica-y-fronteras/2026-09-22-la-ia-esta-cambiando-todo-para-los-programadores.md) — vídeo de YouTube `3q3WqwxVbXY`
 - **Canal**: hdeleon.net

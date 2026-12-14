@@ -1,4 +1,5 @@
 # Resumen: Receta de churros — Fundación Scout
+![Thumbnail](https://i.ytimg.com/vi/0X0JP8YNj6c/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2022-03-15-receta-de-churros-fundacion-scout.md](../../raw/cocina/2022-03-15-receta-de-churros-fundacion-scout.md) ([vídeo](https://www.youtube.com/watch?v=0X0JP8YNj6c))
 - **Canal**: Fundemos - Fundación Scout

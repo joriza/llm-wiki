@@ -1,4 +1,5 @@
 # WL-567 — 🔥 ¿Qué pasa si ganas DEMASIADO dinero en trading?
+![Thumbnail](https://i.ytimg.com/vi/4ufl6Azk8XM/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-07-23-que-pasa-si-ganas-demasiado-dinero-en-trading-nadie-te-lo-dice.md` ([Vídeo](https://www.youtube.com/watch?v=4ufl6Azk8XM))
 - **Canal**: Gabriel Parra

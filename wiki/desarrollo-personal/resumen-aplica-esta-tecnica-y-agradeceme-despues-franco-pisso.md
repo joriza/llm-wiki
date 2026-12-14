@@ -1,4 +1,5 @@
 # Resumen: Aplicá ÉSTA TECNICA y agradeceme después... (el rapport)
+![Thumbnail](https://i.ytimg.com/vi/HO44AtP0iVo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

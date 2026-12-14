@@ -1,4 +1,5 @@
 # WL-755 — El karma le pegó durísimo a las impresoras HP (The Infographics Show - Spanish)
+![Thumbnail](https://i.ytimg.com/vi/MCMhWofsvTI/hqdefault.jpg)
 
 - **Fuente original**: `raw/estafas-y-consumidor/2026-11-22-el-karma-le-pego-durisimo-a-las-impresoras-hp.md` ([YouTube](https://www.youtube.com/watch?v=MCMhWofsvTI))
 - **Canal**: The Infographics Show - Spanish (1.ª fuente en la wiki; versión en español del canal infotainment británico)

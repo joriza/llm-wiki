@@ -1,4 +1,5 @@
 # Dibujos y plantillas en pantalla OLED
+![Thumbnail](https://i.ytimg.com/vi/QJcN89AFxV0/hqdefault.jpg)
 
 **Fuente**: [Dibujos en Pantalla OLED, No creerás lo fácil que es crear plantillas](https://www.youtube.com/watch?v=QJcN89AFxV0)
 **Canal**: El profe García · **Publicado**: 2020-11-25 · **Duración**: 14:46

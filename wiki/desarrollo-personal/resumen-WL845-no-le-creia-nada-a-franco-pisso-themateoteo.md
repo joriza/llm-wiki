@@ -1,4 +1,5 @@
 # WL-845 — NO LE CREÍA NADA A FRANCO PISSO
+![Thumbnail](https://i.ytimg.com/vi/NeuCbRDkfWE/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-30-no-le-creia-nada-a-franco-pisso.md`
 - **Video**: https://www.youtube.com/watch?v=NeuCbRDkfWE

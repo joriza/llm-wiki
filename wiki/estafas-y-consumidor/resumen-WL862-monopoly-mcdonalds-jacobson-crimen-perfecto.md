@@ -1,4 +1,5 @@
 # WL-862 — Se llevó todos los premios de $1.000.000 de McDonald's durante 12 años en el baño de un aeropuerto
+![Thumbnail](https://i.ytimg.com/vi/GgLdu2BPjGQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/estafas-y-consumidor/2026-11-27-se-llevo-todos-los-premios-de-1-000-000-de-mcdonald-s-durante-12-anos-en-el-bano.md`
 - **Video**: https://www.youtube.com/watch?v=GgLdu2BPjGQ

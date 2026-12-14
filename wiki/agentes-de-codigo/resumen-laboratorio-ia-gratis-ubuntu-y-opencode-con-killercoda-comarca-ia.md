@@ -1,4 +1,5 @@
 # Resumen: Laboratorio IA GRATIS — Ubuntu y OpenCode con Killercoda desde tu navegador
+![Thumbnail](https://i.ytimg.com/vi/r8bJpmw19_s/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: laboratorio de IA en la nube con Killercoda + OpenCode).
 - **Canal**: Comarca IA (Hugo Paredes; entidad pendiente de consolidación).

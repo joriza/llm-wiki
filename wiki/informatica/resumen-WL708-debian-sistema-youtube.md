@@ -1,4 +1,5 @@
 # WL-708 — Debian: el sistema que corre YouTube, la ISS y el CERN
+![Thumbnail](https://i.ytimg.com/vi/AP8xOL1eubQ/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=AP8xOL1eubQ) · Canal: La Chica de Sistemas · 2026-04-21 · 32:04 · Raw: `raw/informatica/2026-04-21-el-sistema-que-usa-youtube-para-que-veas-este-video.md`
 

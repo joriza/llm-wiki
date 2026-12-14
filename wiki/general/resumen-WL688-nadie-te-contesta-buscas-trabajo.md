@@ -1,4 +1,5 @@
 # WL-688 — Por Qué Ya Nadie Te Contesta Cuando Buscas Trabajo
+![Thumbnail](https://i.ytimg.com/vi/U0wun_0l1Fg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=U0wun_0l1Fg) · Canal: Economía Sin Anestesia (3.ª fuente del canal, tras WL-673/674) · 2026-11-11 · 26:27 · Raw: `raw/general/2026-11-11-por-que-ya-nadie-te-contesta-cuando-buscas-trabajo.md`
 

@@ -1,4 +1,5 @@
 # FAV-470 — Sensor de distancia HC-SR04, curso Arduino desde cero cap. 15 (Edgar Pons)
+![Thumbnail](https://i.ytimg.com/vi/Oq2r66TLxZs/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Oq2r66TLxZs) — Canal **Edgar Pons**, publicado 2021-05-23, 18:45, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-sensor-distancia-hc-sr04-edgar-pons.md`

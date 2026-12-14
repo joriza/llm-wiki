@@ -1,4 +1,5 @@
 # Resumen: Máquina para churros casera
+![Thumbnail](https://i.ytimg.com/vi/7r7HKaqQ6pA/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-maquina-para-churros-casera.md](../../raw/cocina/UNKNOWN-fecha-maquina-para-churros-casera.md) ([vídeo](https://www.youtube.com/watch?v=7r7HKaqQ6pA))
 - **Canal**: UNKNOWN (el cierre del vídeo se autodenomina «Cocina y Rock and Roll»; el metadato de canal quedó vacío)

@@ -1,4 +1,5 @@
 # Resumen: Nuevo DeepSeek Harness completamente gratis usando Gemma 4
+![Thumbnail](https://i.ytimg.com/vi/15-3woX7mUE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

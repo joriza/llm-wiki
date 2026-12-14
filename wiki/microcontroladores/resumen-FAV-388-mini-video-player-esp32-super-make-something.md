@@ -1,4 +1,5 @@
 # Open Source Mini Video Player (Arduino, ESP32, PCB design)
+![Thumbnail](https://i.ytimg.com/vi/67RFm2RMjC4/hqdefault.jpg)
 
 **Fuente**: [Open Source Mini Video Player (Arduino, ESP32, Electronics, PCB Design)!](https://www.youtube.com/watch?v=67RFm2RMjC4)
 **Canal**: Super Make Something (Alex) · **Publicado**: 2022-08-14 · **Duración**: 12:41 (inglés, subs automáticos)

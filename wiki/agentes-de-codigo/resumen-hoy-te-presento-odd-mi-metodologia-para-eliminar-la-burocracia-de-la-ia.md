@@ -1,4 +1,5 @@
 # Resumen: HOY te presento ODD, mi metodología para eliminar la BUROCRACIA de la IA
+![Thumbnail](https://i.ytimg.com/vi/WM2JAuR-MOU/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=WM2JAuR-MOU) (fuente 52/57 del lote IA-Recursos)
 - **Canal**: Gentleman Programming Vods (stream) — [[gentleman-programming]].

@@ -1,4 +1,5 @@
 # Resumen: Los seres vivos están empezando a comerse nuestra basura plástica
+![Thumbnail](https://i.ytimg.com/vi/iTd93ZngVgc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra/2026-10-06-los-seres-vivos-estan-empezando-a-comerse-nuestra-basura-plastica.md` (WL-109, tramo 9)
 - **Canal**: Astrovía

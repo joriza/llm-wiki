@@ -1,4 +1,5 @@
 # WL-410 — SyQuest Facturó US$300 Millones… y Quebró 3 Años Después
+![Thumbnail](https://i.ytimg.com/vi/MM90CugduWc/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica-teoria/2026-09-10-syquest-facturo-us-300-millones-y-quebro-3-anos-despues.md` (`MM90CugduWc`, https://www.youtube.com/watch?v=MM90CugduWc)
 - **Canal**: ARCHIVO DEL FUTURO

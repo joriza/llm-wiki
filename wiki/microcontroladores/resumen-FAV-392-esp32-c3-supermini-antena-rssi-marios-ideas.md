@@ -1,4 +1,5 @@
 # ESP32-C3 SuperMini: modificación de antena y pruebas RSSI (follow-up)
+![Thumbnail](https://i.ytimg.com/vi/Vnm7jtjf0T4/hqdefault.jpg)
 
 **Fuente**: [ESP32-C3 Super Mini Follow-Up: Antenna Mods, RSSI Tests & Viewer Insights](https://www.youtube.com/watch?v=Vnm7jtjf0T4)
 **Canal**: Mario's Ideas · **Publicado**: 2026-01-23 · **Duración**: 15:08 · **Idioma**: en (subs automáticos)

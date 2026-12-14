@@ -1,4 +1,5 @@
 # WL-249 — Lo de hoy es una cosa de locos, yo que vos entro
+![Thumbnail](https://i.ytimg.com/vi/3Oxlzhk3pXA/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-08-lo-de-hoy-es-una-cosa-de-locos-yo-que-vos-entro.md`
 - **Video**: [Lo de hoy es una cosa de locos, yo que vos entro](https://www.youtube.com/watch?v=3Oxlzhk3pXA)

@@ -1,4 +1,5 @@
 # FAV-480 — ESP32 como NAT y repetidor WiFi (Computadoras y Sensores)
+![Thumbnail](https://i.ytimg.com/vi/1vbkmLB4Tr8/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=1vbkmLB4Tr8) — Canal **Computadoras y Sensores** (Carlos), publicado 2024-08-17, 15:17, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-esp32-nat-repetidor-wifi-alcance.md`

@@ -1,4 +1,5 @@
 # Pantallas OLED: el fin de las LCD
+![Thumbnail](https://i.ytimg.com/vi/a-p9uYt_Kp4/hqdefault.jpg)
 
 **Fuente**: [Pantallas OLED son el Fin para LCD se Quedaron Obsoletas](https://www.youtube.com/watch?v=a-p9uYt_Kp4)
 **Canal**: El profe García · **Publicado**: 2020-11-21 · **Duración**: 18:29

@@ -1,4 +1,5 @@
 # WL-882 — Así se recicla la batería de tu carro: cómo el ácido termina en tu detergente
+![Thumbnail](https://i.ytimg.com/vi/hFdHx2zgn9g/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/electromecanica/2026-12-09-asi-se-recicla-la-bateria-de-tu-carro-como-el-acido-termina-en-tu-detergente.md`
 - **Video**: https://www.youtube.com/watch?v=hFdHx2zgn9g

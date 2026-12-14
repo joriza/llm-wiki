@@ -1,4 +1,5 @@
 # WL-828 — Lee a Cualquiera en 10 Segundos (Lenguaje Corporal)
+![Thumbnail](https://i.ytimg.com/vi/nSGNn9VAb3s/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2025-10-15-lee-a-cualquiera-en-10-segundos-lenguaje-corporal.md`
 - **Video**: https://www.youtube.com/watch?v=nSGNn9VAb3s

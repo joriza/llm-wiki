@@ -1,4 +1,5 @@
 # Resumen: LDmicro con Arduino Nano — bootloader y grabación (El Profe Zurco)
+![Thumbnail](https://i.ytimg.com/vi/ieUgc414Et4/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-ldmicro-arduino-nano-bootloader.md` ([YouTube](https://www.youtube.com/watch?v=ieUgc414Et4), FAV-544, carpeta Electromecanica)
 - **Canal**: El Profe Zurco

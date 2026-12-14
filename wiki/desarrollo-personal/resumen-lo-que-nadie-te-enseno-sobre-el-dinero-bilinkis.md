@@ -1,4 +1,5 @@
 # Resumen: Lo que NADIE te enseñó sobre el DINERO
+![Thumbnail](https://i.ytimg.com/vi/PzWnojkylAI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

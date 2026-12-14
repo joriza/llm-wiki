@@ -1,4 +1,5 @@
 # WL-661 — El Presto explota: el legado de Lanusse y su bisnieta
+![Thumbnail](https://i.ytimg.com/vi/YyPmawOJ3Nw/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=YyPmawOJ3Nw) · Canal: El Presto · 2026-05-15 · 11:24 · Raw: `raw/argentina/sociedad/2026-05-15-el-presto-explota-el-legado-de-lanusse-manchado-por-su-bisnieta-y-una-generacion.md`
 

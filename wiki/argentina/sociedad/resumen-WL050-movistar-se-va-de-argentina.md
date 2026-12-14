@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué Movistar se va de Argentina?
+![Thumbnail](https://i.ytimg.com/vi/lTZwfgRmHY4/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-04-por-que-movistar-se-va-de-argentina.md` (WL-50, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=lTZwfgRmHY4

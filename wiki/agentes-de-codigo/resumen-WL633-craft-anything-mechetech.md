@@ -1,4 +1,5 @@
 # WL-633 — Probé CRAFT ANYTHING y entiendo por qué asusta a las EMPRESAS
+![Thumbnail](https://i.ytimg.com/vi/_NI9ugWkDaY/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-17-probe-craft-anything-y-entiendo-por-que-asusta-a-las-empresas.md` ([Vídeo](https://www.youtube.com/watch?v=_NI9ugWkDaY))
 - **Canal**: MecheTech (Mr. R — 1.ª fuente; «no programador», prueba de 1.ª mano con costos reales)

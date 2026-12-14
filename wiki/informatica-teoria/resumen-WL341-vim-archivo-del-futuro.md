@@ -1,4 +1,5 @@
 # WL-341 · Vim: la imitación gratuita que le ganó al original
+![Thumbnail](https://i.ytimg.com/vi/kMn9gZFeuS0/hqdefault.jpg)
 
 - **Fuente**: [`raw/informatica-teoria/2026-09-21-vim-la-imitacion-gratuita-que-le-gano-al-original.md`](../../raw/general/2026-09-21-vim-la-imitacion-gratuita-que-le-gano-al-original.md) — vídeo de YouTube `kMn9gZFeuS0`
 - **Canal**: Archivo del Futuro

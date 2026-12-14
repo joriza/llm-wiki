@@ -1,4 +1,5 @@
 # WL-398 — La IA Ya RECOMIENDA Negocios… ¿Sale el Tuyo?
+![Thumbnail](https://i.ytimg.com/vi/exCVbTQjIy0/hqdefault.jpg)
 
 - **Fuente**: `raw/ia-uso-practico/2026-09-11-la-ia-ya-recomienda-negocios-sale-el-tuyo.md` (`exCVbTQjIy0`, https://www.youtube.com/watch?v=exCVbTQjIy0)
 - **Canal**: Javier Amblar — Estrategia · IA · Negocio (1.ª fuente WL)

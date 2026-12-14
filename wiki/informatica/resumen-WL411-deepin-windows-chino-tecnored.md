@@ -1,4 +1,5 @@
 # WL-411 — Probé el «Windows Chino» en una PC Antigua… y Realmente me Sorprendió
+![Thumbnail](https://i.ytimg.com/vi/GiSBK-fK1b8/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica/2026-09-05-probe-el-windows-chino-en-una-pc-antigua-y-realmente-me-sorprendio.md` (`GiSBK-fK1b8`, https://www.youtube.com/watch?v=GiSBK-fK1b8)
 - **Canal**: TecnoRed (1.ª fuente WL)

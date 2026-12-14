@@ -1,4 +1,5 @@
 # FAV-372 — Problemas con NRF24: soluciones y mejoras
+![Thumbnail](https://i.ytimg.com/vi/8YIy0IyV4c4/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=8YIy0IyV4c4) · canal ELECTRONOOBS en Español · 2022-10-22 · 12:54 · FAV-372
 - **Transcripción**: `raw/microcontroladores/2022-10-22-nrf24-problemas-soluciones-electronoobs.md`

@@ -1,4 +1,5 @@
 # FAV-423 — Si sigues usando pip, estás perdiendo horas de tu vida (Código Espinoza)
+![Thumbnail](https://i.ytimg.com/vi/RFInJeuhiFk/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=RFInJeuhiFk) — Canal **Código Espinoza - Automatiza tu Vida**, publicado 2026-02-26, 11:30, ES (subtítulos automáticos).
 - **Raw**: `raw/electronica-practica/2026-11-15-pip-uv-gestor-paquetes-python.md`

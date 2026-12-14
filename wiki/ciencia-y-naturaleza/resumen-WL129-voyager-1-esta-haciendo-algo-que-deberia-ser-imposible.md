@@ -1,4 +1,5 @@
 # WL-129 — Voyager 1 está haciendo algo que debería ser IMPOSIBLE… ¡Pero está sucediendo!
+![Thumbnail](https://i.ytimg.com/vi/EB7Q0RZ48QY/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-10-28-voyager-1-esta-haciendo-algo-que-deberia-ser-imposible-pero-esta-sucediendo.md` (`EB7Q0RZ48QY`, [Abismo Cósmico](https://www.youtube.com/watch?v=EB7Q0RZ48QY), 2026-10-28, 31:00).
 - **Canal**: Abismo Cósmico

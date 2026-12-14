@@ -1,4 +1,5 @@
 # Resumen: Morning Chair Routine For Seniors Over 50
+![Thumbnail](https://i.ytimg.com/vi/4u-s1SDWLvw/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-06-21-morning-chair-routine-for-seniors-over-50.md](../../raw/salud-fitness/2026-06-21-morning-chair-routine-for-seniors-over-50.md) ([vídeo](https://www.youtube.com/watch?v=4u-s1SDWLvw))
 - **Canal**: ChairSensei (persona narradora de «73 años» no verificable; subtítulos automáticos es-US — vídeo original en inglés con narración sintética probable)

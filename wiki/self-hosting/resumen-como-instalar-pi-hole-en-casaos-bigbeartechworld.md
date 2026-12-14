@@ -1,4 +1,5 @@
 # How to install Pi-hole on CasaOS
+![Thumbnail](https://i.ytimg.com/vi/uOvB0CIhb5k/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=uOvB0CIhb5k)
 - **Resumen de**: `raw/self-hosting/2023-09-22-how-to-install-pi-hole-on-casa-os.md`

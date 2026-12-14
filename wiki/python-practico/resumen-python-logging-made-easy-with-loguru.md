@@ -1,4 +1,5 @@
 # Resumen: Python Logging Made EASY with Loguru
+![Thumbnail](https://i.ytimg.com/vi/y8qLhov8QU8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

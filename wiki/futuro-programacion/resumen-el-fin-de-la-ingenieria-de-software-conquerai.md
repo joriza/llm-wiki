@@ -1,4 +1,5 @@
 # Resumen: El Fin de la Ingeniería de Software (paper de Junfeng Xiao)
+![Thumbnail](https://i.ytimg.com/vi/wtahV7-N_b0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/` (transversal: arquitectura de sistemas con agentes).

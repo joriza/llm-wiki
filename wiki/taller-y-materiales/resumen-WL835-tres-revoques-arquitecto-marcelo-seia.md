@@ -1,4 +1,5 @@
 # WL-835 — ✅ Por qué se hacen 3 REVOQUES en una PARED? (Y cuándo NO hacen falta)
+![Thumbnail](https://i.ytimg.com/vi/CIiwwWHVbpQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/taller-y-materiales/2026-11-28-por-que-se-hacen-3-revoques-en-una-pared-y-cuando-no-hacen-falta.md`
 - **Video**: https://www.youtube.com/watch?v=CIiwwWHVbpQ

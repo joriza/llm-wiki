@@ -1,4 +1,5 @@
 # Resumen: The cloud is over-engineered and overpriced (no music)
+![Thumbnail](https://i.ytimg.com/vi/jFrGhodqC08/hqdefault.jpg)
 
 - **Fuente**: raw/self-hosting/2024-04-25-the-cloud-is-over-engineered-and-overpriced-no-music.md ([video](https://www.youtube.com/watch?v=jFrGhodqC08))
 - **Canal**: Tom Delalande

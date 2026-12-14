@@ -1,4 +1,5 @@
 # WL-557 — Proyecto Secuenciador - Res 100 - Símbolo / Footprint / 3d Model
+![Thumbnail](https://i.ytimg.com/vi/AtZhWNPGI7o/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2026-08-23-proyecto-secuenciador-res-100-simbolo-footprint-3d-model.md` ([Vídeo](https://www.youtube.com/watch?v=AtZhWNPGI7o))
 - **Canal**: ARDUINOLOVER

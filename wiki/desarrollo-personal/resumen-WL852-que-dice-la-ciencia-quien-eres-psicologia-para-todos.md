@@ -1,4 +1,5 @@
 # WL-852 — ¿Qué dice la ciencia sobre quién eres?
+![Thumbnail](https://i.ytimg.com/vi/R6nadleU7fQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-28-que-dice-la-ciencia-sobre-quien-eres.md`
 - **Video**: https://www.youtube.com/watch?v=R6nadleU7fQ

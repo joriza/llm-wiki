@@ -1,4 +1,5 @@
 # Resumen: Diseño de cocinas modernas — 5 errores para evitar
+![Thumbnail](https://i.ytimg.com/vi/zMvCVsBWBYs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

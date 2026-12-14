@@ -1,4 +1,5 @@
 # Resumen: Cómo Usar GPU Gratis en Kaggle: 30 Horas Semanales para Modelos de IA
+![Thumbnail](https://i.ytimg.com/vi/XL64zph9Chs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

@@ -1,4 +1,5 @@
 # WL-817 — Convertir PC VIEJA en un ROUTER POTENTE 🚀
+![Thumbnail](https://i.ytimg.com/vi/oPBlSpdY3k8/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2020-08-20-convertir-pc-vieja-en-un-router-potente.md`
 - **Video**: https://www.youtube.com/watch?v=oPBlSpdY3k8

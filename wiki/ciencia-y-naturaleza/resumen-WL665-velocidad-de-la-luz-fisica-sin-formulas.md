@@ -1,4 +1,5 @@
 # WL-665 — ¿De dónde sale REALMENTE la velocidad de la luz? (¡Es imposible!) (Física Sin Fórmulas)
+![Thumbnail](https://i.ytimg.com/vi/JDZyhGSv8XY/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=JDZyhGSv8XY) · Canal: Física Sin Fórmulas · 2026-11-12 · 23:06 · Raw: `raw/ciencia-y-naturaleza/2026-11-12-de-donde-sale-realmente-la-velocidad-de-la-luz-es-imposible.md`
 

@@ -1,4 +1,5 @@
 # WL-151 · Algo está FALLANDO a la vez en los TRENES y las CARRETERAS de ESPAÑA
+![Thumbnail](https://i.ytimg.com/vi/a8764s81INI/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-28-algo-esta-fallando-a-la-vez-en-los-trenes-y-las-carreteras-de-espana-visualpolit.md`
 - **Video**: [a8764s81INI](https://www.youtube.com/watch?v=a8764s81INI)

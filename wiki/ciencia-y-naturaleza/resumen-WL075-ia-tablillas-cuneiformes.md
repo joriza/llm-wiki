@@ -1,4 +1,5 @@
 # Resumen: Una IA leyó tablillas que nadie había leído en 2.000 años
+![Thumbnail](https://i.ytimg.com/vi/meFIFl8XNvY/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-11-06-una-ia-leyo-tablillas-que-nadie-habia-leido-en-2-000-anos-esto-es-lo-que-encontr.md` (WL-75, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=meFIFl8XNvY

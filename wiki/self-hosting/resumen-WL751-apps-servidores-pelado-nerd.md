@@ -1,4 +1,5 @@
 # WL-751 — Todas las aplicaciones que corro en mi SERVERS (Pelado Nerd)
+![Thumbnail](https://i.ytimg.com/vi/tSS6U4Dsgo4/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2022-10-18-todas-las-aplicaciones-que-corro-en-mi-servers.md` ([YouTube](https://www.youtube.com/watch?v=tSS6U4Dsgo4))
 - **Canal**: Pelado Nerd (7.ª fuente — [[pelado-nerd]]; la más antigua de la wiki, oct. 2022)

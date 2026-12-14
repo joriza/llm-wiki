@@ -1,4 +1,5 @@
 # WL-309 — 10 herramientas de la terminal que de verdad te sirven en Linux
+![Thumbnail](https://i.ytimg.com/vi/LbcyTbM38zQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-15-10-herramientas-de-la-terminal-que-de-verdad-te-sirven-en-linux.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=LbcyTbM38zQ

@@ -1,4 +1,5 @@
 # Resumen: Conceptos Básicos del Controlador de Lógica Programable (PLC)
+![Thumbnail](https://i.ytimg.com/vi/NPsepHRSCls/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-conceptos-basicos-plc.md` ([YouTube](https://www.youtube.com/watch?v=NPsepHRSCls), FAV-490, carpeta Electromecanica/PLC)
 - **Canal**: Engineering Mindset (español, ASR)

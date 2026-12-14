@@ -1,4 +1,5 @@
 # WL-731 — Por qué el domingo por la noche te da ansiedad (Lo Que Tu Cabeza Calla)
+![Thumbnail](https://i.ytimg.com/vi/GRIiR0ijmk8/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-11-22-por-que-el-domingo-por-la-noche-te-da-ansiedad-y-como-recuperarlo.md`
 - **Dominio definitivo**: `desarrollo-personal` (consolidación T25, tramo 105)

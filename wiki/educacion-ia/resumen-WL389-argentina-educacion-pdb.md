@@ -1,4 +1,5 @@
 # WL-389 — ARGENTINA NO APRENDE: ¿QUIÉN DESTRUYÓ LA EDUCACIÓN? | PAÍS DE BOLUDOS
+![Thumbnail](https://i.ytimg.com/vi/tPFLD9aKM0w/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-09-13-argentina-no-aprende-quien-destruyo-la-educacion-pais-de-boludos-pdb.md`
 - **Canal**: PDB (País de Boludos)

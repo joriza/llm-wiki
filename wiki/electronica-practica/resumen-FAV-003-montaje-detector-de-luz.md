@@ -1,4 +1,5 @@
 # Montaje detector de luz (ausencia de luz)
+![Thumbnail](https://i.ytimg.com/vi/4jUeKtnwzrs/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=4jUeKtnwzrs)
 - **Canal**: El profe García

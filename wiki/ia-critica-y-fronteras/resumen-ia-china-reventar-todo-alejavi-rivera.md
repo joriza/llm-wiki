@@ -1,4 +1,5 @@
 # Resumen: ¡La IA China acaba de Reventar TODO! Y esto es lo que puedes hacer
+![Thumbnail](https://i.ytimg.com/vi/W_RYfI8xxlg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (guía/novedades: plataformas de IA chinas con 11 casos de uso prácticos).
 - **Canal**: Alejavi Rivera ([[alejavi-rivera]]).

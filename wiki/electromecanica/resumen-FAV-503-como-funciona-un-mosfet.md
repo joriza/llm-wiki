@@ -1,4 +1,5 @@
 # Resumen: Cómo Funciona un MOSFET
+![Thumbnail](https://i.ytimg.com/vi/4Dnx5YR9k-8/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-como-funciona-un-mosfet.md` ([YouTube](https://www.youtube.com/watch?v=4Dnx5YR9k-8), FAV-503, carpeta Electromecanica/Electronica; `&t=569s` ignorado por S4)
 - **Canal**: Engineering Mindset (Mentalidad De Ingeniería)

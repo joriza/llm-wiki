@@ -1,4 +1,5 @@
 # Resumen: Paneles solares explicados (Mentalidad De Ingeniería)
+![Thumbnail](https://i.ytimg.com/vi/Mhvm9keeM5o/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-paneles-solares-explicados.md` ([YouTube](https://www.youtube.com/watch?v=Mhvm9keeM5o), FAV-521, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Mentalidad De Ingeniería (traducción de The Engineering Mindset)

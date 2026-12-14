@@ -1,4 +1,5 @@
 # WL-570 — HDD portatiles, CUIDADO
+![Thumbnail](https://i.ytimg.com/vi/dCC48CH-iL0/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2023-10-10-hdd-portatiles-cuidado.md` ([Vídeo](https://www.youtube.com/watch?v=dCC48CH-iL0))
 - **Canal**: David Lightman

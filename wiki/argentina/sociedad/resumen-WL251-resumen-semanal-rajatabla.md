@@ -1,4 +1,5 @@
 # WL-251 — MILEI ECHÓ A CAPUTO, ESTUDIANTES TERRORISTAS y PERDIMOS EL ORO [Resumen Semanal]
+![Thumbnail](https://i.ytimg.com/vi/9tFtNRzIjow/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-11-milei-echo-a-caputo-estudiantes-terroristas-y-perdimos-el-oro-resumen-semanal.md`
 - **Video**: [MILEI ECHÓ A CAPUTO, ESTUDIANTES TERRORISTAS y PERDIMOS EL ORO [Resumen Semanal]](https://www.youtube.com/watch?v=9tFtNRzIjow)

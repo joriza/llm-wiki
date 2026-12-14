@@ -1,4 +1,5 @@
 # Resumen: The Student Who Invented a Solar Panel That Works Without Sunlight
+![Thumbnail](https://i.ytimg.com/vi/qaT8GFsb_wc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

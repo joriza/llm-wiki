@@ -1,4 +1,5 @@
 # Resumen: ¡Obsidian reventó la IA con MEMORIA GRATIS e ILIMITADA! Esto puedes hacer
+![Thumbnail](https://i.ytimg.com/vi/J_cMk5zEThI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña-guía: Obsidian como memoria/segundo cerebro para agentes).
 - **Canal**: Alejavi Rivera (ver [[alejavi-rivera]], 5.ª fuente del lote).

@@ -1,4 +1,5 @@
 # Resumen: Suculento e muito macio! 7 quilos de pernil (pierna de cerdo, 7 kg)
+![Thumbnail](https://i.ytimg.com/vi/qSUflwpKAAs/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2022-11-20-suculento-e-muito-macio-7-quilos-de-pernil-feito-assim-voce-ainda-nao-viu.md](../../raw/cocina/2022-11-20-suculento-e-muito-macio-7-quilos-de-pernil-feito-assim-voce-ainda-nao-viu.md) ([vídeo](https://www.youtube.com/watch?v=qSUflwpKAAs))
 - **Canal**: Amo Receitas

@@ -1,4 +1,5 @@
 # FAV-429 — Aprende GIT ahora! curso completo GRATIS desde cero (HolaMundo)
+![Thumbnail](https://i.ytimg.com/vi/VdGzPZ31ts8/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=VdGzPZ31ts8) — Canal **HolaMundo**, publicado 2022-02-18, 66:41, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-git-curso-completo-holamundo.md`

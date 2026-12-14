@@ -1,4 +1,5 @@
 # WL-265 — Lone Survivor | Mark Wahlberg | Película Completa en Español Latino
+![Thumbnail](https://i.ytimg.com/vi/vbBVhmhQkBw/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-28-lone-survivor-mark-wahlberg-pelicula-completa-en-espanol-latino-accion.md`
 - **Video**: [Lone Survivor | Mark Wahlberg | Película Completa en Español Latino | Acción](https://www.youtube.com/watch?v=vbBVhmhQkBw)

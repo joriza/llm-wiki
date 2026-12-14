@@ -1,4 +1,5 @@
 # FAV-489 — Nadie gana dinero si tú entiendes (Lógica Globalizada)
+![Thumbnail](https://i.ytimg.com/vi/4t9FjjTiRzE/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=4t9FjjTiRzE) — Canal **Lógica Globalizada** (Moisés), publicado 2026-09-02, 22:47, ES (subtítulos automáticos).
 - **Raw**: `raw/general/2026-11-15-nadie-gana-dinero-si-tu-entiendes-logica-globalizada.md`

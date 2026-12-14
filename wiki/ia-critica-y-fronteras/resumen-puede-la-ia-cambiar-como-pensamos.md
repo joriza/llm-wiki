@@ -1,4 +1,5 @@
 # Resumen: ¿Puede la IA cambiar cómo pensamos?
+![Thumbnail](https://i.ytimg.com/vi/9Iet4dp6NiE/hqdefault.jpg)
 
 - **Fuente original**: [raw/ia-critica-y-fronteras/2026-10-24-puede-la-ia-cambiar-como-pensamos.md](../../raw/ia-critica-y-fronteras/2026-10-24-puede-la-ia-cambiar-como-pensamos.md) ([vídeo](https://www.youtube.com/watch?v=9Iet4dp6NiE))
 - **Canal**: ConquerAI

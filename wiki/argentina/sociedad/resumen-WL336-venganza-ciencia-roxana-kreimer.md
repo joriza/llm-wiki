@@ -1,4 +1,5 @@
 # WL-336 · ¿Y si la VENGANZA fuera algo bueno? Lo que la CIENCIA descubrió
+![Thumbnail](https://i.ytimg.com/vi/t5NBtNx06TY/hqdefault.jpg)
 
 - **Fuente**: [`raw/argentina/sociedad/2026-07-25-y-si-la-venganza-fuera-algo-bueno-lo-que-la-ciencia-descubrio.md`](../../raw/argentina/sociedad/2026-07-25-y-si-la-venganza-fuera-algo-bueno-lo-que-la-ciencia-descubrio.md) — vídeo de YouTube `t5NBtNx06TY`
 - **Canal**: Roxana Kreimer

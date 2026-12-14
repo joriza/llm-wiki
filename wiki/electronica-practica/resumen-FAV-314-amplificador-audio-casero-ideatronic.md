@@ -1,4 +1,5 @@
 # Amplificador de audio casero con LM386 (Ideatronic)
+![Thumbnail](https://i.ytimg.com/vi/aMgSYiiJ0rY/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=aMgSYiiJ0rY)
 - **Canal**: Ideatronic

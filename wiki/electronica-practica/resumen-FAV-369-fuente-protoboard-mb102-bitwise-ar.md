@@ -1,4 +1,5 @@
 # FAV-369 — Fuente de protoboard Arduino y electrónica MB102 (Arduino desde cero, cap. 62)
+![Thumbnail](https://i.ytimg.com/vi/tznNsm4ep8k/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=tznNsm4ep8k) · canal Bitwise Ar · 2020-10-17 · 10:23 · FAV-369
 - **Transcripción**: `raw/electronica-practica/2020-10-17-fuente-protoboard-mb102-bitwise-ar.md`

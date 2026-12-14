@@ -1,4 +1,5 @@
 # Resumen: Internet nunca volverá a ser como antes
+![Thumbnail](https://i.ytimg.com/vi/VqsmMAVeHco/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-11-01-internet-nunca-volvera-a-ser-como-antes.md` (WL-111, tramo 9)
 - **Canal**: Finanzas para todos

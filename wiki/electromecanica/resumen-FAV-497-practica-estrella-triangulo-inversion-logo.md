@@ -1,4 +1,5 @@
 # Resumen: Práctica 3.5 — LOGO! RS: arranque estrella-triángulo con inversión de giro
+![Thumbnail](https://i.ytimg.com/vi/OaqSaC__qnU/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-practica-35-logo-rs-estrella-triangulo-inversion.md` ([YouTube](https://www.youtube.com/watch?v=OaqSaC__qnU), FAV-497, carpeta Electromecanica/PLC)
 - **Canal**: José Miguel Pantoja Solano

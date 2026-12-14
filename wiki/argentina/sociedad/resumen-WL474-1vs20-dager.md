@@ -1,4 +1,5 @@
 # WL-474 — 1 EMPRESARIO vs. 20 TRABAJADORES | Reacción
+![Thumbnail](https://i.ytimg.com/vi/BXO8Gas3lQs/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-78/2026-08-27-1-empresario-vs-20-trabajadores-reaccion.md` ([Vídeo](https://www.youtube.com/watch?v=BXO8Gas3lQs))
 - **Canal**: Dos Dager

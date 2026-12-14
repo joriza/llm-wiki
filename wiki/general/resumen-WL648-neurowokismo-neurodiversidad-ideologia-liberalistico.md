@@ -1,4 +1,5 @@
 # WL-648 — El PELIGRO de esta nueva IDEOLOGÍA sociopolítica. #neurowokismo (Liberalístico)
+![Thumbnail](https://i.ytimg.com/vi/FgFIdKU1U5c/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-09-el-peligro-de-esta-nueva-ideologia-sociopolitica-neurowokismo.md` ([Vídeo](https://www.youtube.com/watch?v=FgFIdKU1U5c))
 - **Canal**: Liberalístico (Cristina Soto — 3.ª fuente del canal)

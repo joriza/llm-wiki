@@ -1,4 +1,5 @@
 # La planta nuclear secreta de Pilcaniyeu (Rastros Argentinos, 2026-10-18)
+![Thumbnail](https://i.ytimg.com/vi/YFbfJh0HMXQ/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2026-10-18-la-planta-nuclear-secreta-que-argentina-escondio-5-anos-rastros-argentinos.md`](../../raw/argentina/historia/2026-10-18-la-planta-nuclear-secreta-que-argentina-escondio-5-anos-rastros-argentinos.md) · **Video**: [youtube.com/watch?v=YFbfJh0HMXQ](https://www.youtube.com/watch?v=YFbfJh0HMXQ) · **Entidad**: [[rastros-argentinos]] · **Duración**: 28:28
 

@@ -1,4 +1,5 @@
 # Resumen: 20 trucos antiguos para sobrevivir al invierno cuando la red eléctrica deja de funcionar
+![Thumbnail](https://i.ytimg.com/vi/WlsMLeQE6WY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

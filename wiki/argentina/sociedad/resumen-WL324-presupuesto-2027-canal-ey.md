@@ -1,4 +1,5 @@
 # WL-324 — Presupuesto 2027: «La economía real NO FUNCIONA por una planilla de Excel» (Natalia…)
+![Thumbnail](https://i.ytimg.com/vi/_2rPqlw1H_o/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-09-24-presupuesto-2027-la-economia-real-no-funciona-por-una-planilla-de-excel-natalia-.md`
 - **Video**: [_2rPqlw1H_o](https://www.youtube.com/watch?v=_2rPqlw1H_o) (~15 min, publicado 2026-09-24)

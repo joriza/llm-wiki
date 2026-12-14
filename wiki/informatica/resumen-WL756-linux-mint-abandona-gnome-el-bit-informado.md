@@ -1,4 +1,5 @@
 # WL-756 — Linux Mint ABANDONA las aplicaciones de GNOME! ¿Pero por qué? (El Bit Informado)
+![Thumbnail](https://i.ytimg.com/vi/HNqXmmn-gEg/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-11-24-linux-mint-abandona-las-aplicaciones-de-gnome-pero-por-que.md` ([YouTube](https://www.youtube.com/watch?v=HNqXmmn-gEg))
 - **Canal**: El Bit Informado (4.ª fuente — [[el-bit-informado]])

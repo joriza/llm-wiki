@@ -1,4 +1,5 @@
 # Resumen: El experimento social que asusta — La Ola (Tercera Ola)
+![Thumbnail](https://i.ytimg.com/vi/ULEUa-Inl_0/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2024-09-07-el-experimento-social-que-asusta-la-ola.md](../../raw/general/2024-09-07-el-experimento-social-que-asusta-la-ola.md) ([vídeo](https://www.youtube.com/watch?v=ULEUa-Inl_0))
 - **Canal**: Puchito Cine

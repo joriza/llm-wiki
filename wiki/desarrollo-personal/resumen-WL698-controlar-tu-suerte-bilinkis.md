@@ -1,4 +1,5 @@
 # WL-698 — Podés controlar tu suerte y no lo sabías (Futuro en Construcción, Santiago Bilinkis)
+![Thumbnail](https://i.ytimg.com/vi/5KVeOu-JABg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=5KVeOu-JABg) · Canal: Santiago Bilinkis (Futuro en Construcción) · 2026-11-20 · 21:55 · Raw: `raw/desarrollo-personal/2026-11-20-por-que-a-algunos-todo-les-sale-bien.md`
 

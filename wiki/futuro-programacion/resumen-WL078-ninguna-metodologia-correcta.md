@@ -1,4 +1,5 @@
 # Resumen: Ninguna metodología de programación con IA es la correcta
+![Thumbnail](https://i.ytimg.com/vi/gQJbQUQFMXc/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-05-ninguna-metodologia-de-programacion-con-ia-es-la-correcta.md` (WL-78, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=gQJbQUQFMXc

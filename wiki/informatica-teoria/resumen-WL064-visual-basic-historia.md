@@ -1,4 +1,5 @@
 # Resumen: Visual Basic — Bill Gates lo compró, Microsoft lo abandonó y sus programas siguen vivos
+![Thumbnail](https://i.ytimg.com/vi/B8lII_cRmDM/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-12-visual-basic-bill-gates-lo-compro-microsoft-lo-abandono-y-sus-programas-siguen-v.md` (WL-64, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=B8lII_cRmDM

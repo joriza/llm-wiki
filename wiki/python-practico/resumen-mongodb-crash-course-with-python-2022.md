@@ -1,4 +1,5 @@
 # Resumen: MongoDB Crash Course With Python 2022
+![Thumbnail](https://i.ytimg.com/vi/qWYx5neOh2s/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

@@ -1,4 +1,5 @@
 # WL-442 — ¿3 Circuitos en un Caño? ¿Mezclar Luces con Tomas? (Rompemos la NORMA)
+![Thumbnail](https://i.ytimg.com/vi/p1i8EeWZUqk/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-73/2026-08-29-3-circuitos-en-un-cano-mezclar-luces-con-tomas-rompemos-la-norma.md` ([Vídeo](https://www.youtube.com/watch?v=p1i8EeWZUqk))
 - **Canal**: CapacitaPro (Centro Superior de Capacitación Técnica)

@@ -1,4 +1,5 @@
 # 💥 Ray Dalio ADVIERTE: «Se ACERCA algo PEOR que un COLAPSO económico y la GENTE no está PREPARADA»
+![Thumbnail](https://i.ytimg.com/vi/XTbg8rxy_V8/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-13-ray-dalio-advierte-se-acerca-algo-peor-que-un-colapso-economico-y-la-gente-no-es.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=XTbg8rxy_V8))
 - **Canal**: Arte de invertir

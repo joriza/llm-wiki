@@ -1,4 +1,5 @@
 # WL-275 — «Crea un gestor de inventario profesional en Python asíncrono en 150 líneas» (Código Espinoza)
+![Thumbnail](https://i.ytimg.com/vi/XC97Ck0c0fs/hqdefault.jpg)
 
 - **Fuente original**: `raw/python-practico/2026-10-03-crea-un-gestor-de-inventario-profesional-en-python-asincrono-en-150-lineas.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=XC97Ck0c0fs · Canal Código Espinoza - Automatiza tu Vida · Publicado 2026-10-03 · 10:02 · Subtítulos automáticos es

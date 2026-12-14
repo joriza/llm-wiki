@@ -1,4 +1,5 @@
 # WL-673 — No Eres Solo Tú: Ya Nadie Quiere Tener Hijos
+![Thumbnail](https://i.ytimg.com/vi/uvwSiwDQMqE/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=uvwSiwDQMqE) · Canal: Economía Sin Anestesia (1.ª fuente del canal) · 2026-11-03 · 35:17 · Raw: `raw/general/2026-11-03-no-eres-solo-tu-ya-nadie-quiere-tener-hijos.md`
 

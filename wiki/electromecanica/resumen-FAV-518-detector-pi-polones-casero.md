@@ -1,4 +1,5 @@
 # Resumen: Detector de metales casero «PI Polonés» (Karl Slion)
+![Thumbnail](https://i.ytimg.com/vi/KbE5qQztaBA/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-detector-pi-polones-casero.md` ([YouTube](https://www.youtube.com/watch?v=KbE5qQztaBA), FAV-518, carpeta Electromecanica/Proyectos)
 - **Canal**: Karl Slion

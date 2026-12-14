@@ -1,4 +1,5 @@
 # Resumen: Flyby11 acaba de vencer el nuevo bloqueo de Windows 11 (sin cuenta, sin TPM, sin problema)
+![Thumbnail](https://i.ytimg.com/vi/adv8HcRpcfc/hqdefault.jpg)
 
 - **Fuente original**: [raw/informatica-teoria/adv8HcRpcfc.md](../../raw/informatica-teoria/adv8HcRpcfc.md) ([vídeo](https://www.youtube.com/watch?v=adv8HcRpcfc))
 - **Canal**: no identificado en los metadatos (metadatos UNKNOWN; divulgación técnica de Windows con registro documental)

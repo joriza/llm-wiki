@@ -1,4 +1,5 @@
 # Resumen: Microsoft lanzó su propia distribución de Linux — lo que pasó después fue inesperado
+![Thumbnail](https://i.ytimg.com/vi/yvfRueBJyvQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-02-microsoft-lanzo-su-propia-distribucion-de-linux-lo-que-paso-despues-fue-inespera.md` (WL-92, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=yvfRueBJyvQ

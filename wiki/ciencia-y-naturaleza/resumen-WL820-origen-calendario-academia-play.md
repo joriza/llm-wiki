@@ -1,4 +1,5 @@
 # WL-820 — El Origen de nuestro Calendario
+![Thumbnail](https://i.ytimg.com/vi/ydJQX1fAIjM/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ciencia-y-naturaleza/2018-05-17-el-origen-de-nuestro-calendario.md`
 - **Video**: https://www.youtube.com/watch?v=ydJQX1fAIjM

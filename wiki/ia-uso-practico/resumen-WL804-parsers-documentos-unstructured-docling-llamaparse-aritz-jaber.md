@@ -1,4 +1,5 @@
 # WL-804 — Unstructured vs Docling vs LlamaParse: comparativa real para procesar documentos con IA
+![Thumbnail](https://i.ytimg.com/vi/N2vUe7LCRXs/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ia-uso-practico/2025-10-24-unstructured-vs-docling-vs-llamaparse-comparativa-real-para-procesar-documentos-.md`
 - **Video**: https://www.youtube.com/watch?v=N2vUe7LCRXs

@@ -1,4 +1,5 @@
 # WL-150 · Le pidió a una IA que HACKEARA su TV. Lo que quitó explica tu tele
+![Thumbnail](https://i.ytimg.com/vi/MK5ZPTC9gRg/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-28-le-pidio-a-una-ia-que-hackeara-su-tv-lo-que-quito-explica-tu-tele.md`
 - **Video**: [MK5ZPTC9gRg](https://www.youtube.com/watch?v=MK5ZPTC9gRg)

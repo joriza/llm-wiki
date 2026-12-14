@@ -1,4 +1,5 @@
 # Resumen: Gratis y sin límites — accesos API de GPT, Claude, Gemini y más 2026
+![Thumbnail](https://i.ytimg.com/vi/yucBRF3lSaQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

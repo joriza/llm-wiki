@@ -1,4 +1,5 @@
 # WL-640 — La GPU de $78 para IA que triplicó su precio en 9 semanas (CodeSimple)
+![Thumbnail](https://i.ytimg.com/vi/yyDF1P4sU4w/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-11-17-la-gpu-de-78-para-ia-que-triplico-su-precio-en-9-semanas.md` ([Vídeo](https://www.youtube.com/watch?v=yyDF1P4sU4w))
 - **Canal**: CodeSimple (2.ª fuente del canal en la wiki — tras WL-638; umbral de entidad alcanzado, pendiente de consolidación)

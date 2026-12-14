@@ -1,4 +1,5 @@
 # WL-811 — KALI LINUX NetHunter en ANDROID SIN ROOT
+![Thumbnail](https://i.ytimg.com/vi/f-pwT150opo/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2025-08-25-kali-linux-nethunter-en-android-sin-root.md`
 - **Video**: https://www.youtube.com/watch?v=f-pwT150opo

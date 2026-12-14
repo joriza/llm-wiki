@@ -1,4 +1,5 @@
 # WL-210 · Historia de la Inteligencia Artificial: Cronología Completa (1943–2026)
+![Thumbnail](https://i.ytimg.com/vi/qYkcLYHxh2g/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-15-historia-de-la-inteligencia-artificial-cronologia-completa-19432026.md`
 - **Video**: [Historia de la Inteligencia Artificial: Cronología Completa (1943–2026)](https://www.youtube.com/watch?v=qYkcLYHxh2g)

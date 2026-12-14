@@ -1,4 +1,5 @@
 # FAV-487 — El analfabetismo que nadie vio venir (El Robot de Platón)
+![Thumbnail](https://i.ytimg.com/vi/CqotNt4ij2A/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=CqotNt4ij2A) — Canal **El Robot de Platón** (Aldo), publicado 2026-07-09, 23:34, ES (subtítulos automáticos). Patrocinio TripleTen excluido de la síntesis.
 - **Raw**: `raw/general/2026-11-15-analfabetismo-que-nadie-vio-venir-robot-platon.md`

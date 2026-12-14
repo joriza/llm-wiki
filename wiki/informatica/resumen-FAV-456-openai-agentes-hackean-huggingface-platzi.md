@@ -1,4 +1,5 @@
 # FAV-456 — OpenAI perdió control de un modelo
+![Thumbnail](https://i.ytimg.com/vi/o4NStEgIEjo/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=o4NStEgIEjo) — Canal **Platzi**, publicado 2026-09-05, 21:49, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-openai-agentes-hackean-huggingface-platzi.md`

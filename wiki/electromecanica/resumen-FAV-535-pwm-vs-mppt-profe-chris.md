@@ -1,4 +1,5 @@
 # Resumen: PWM vs MPPT — cuál conviene (El profe chris)
+![Thumbnail](https://i.ytimg.com/vi/w5mOt0ramn4/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-pwm-vs-mppt-profe-chris.md` ([YouTube](https://www.youtube.com/watch?v=w5mOt0ramn4), FAV-535, carpeta Electromecanica/Energias Renovables)
 - **Canal**: El profe chris ⚡

@@ -1,4 +1,5 @@
 # Resumen: Despliega tu Agente de IA con Docker y Hugging Face Spaces (GRATIS)
+![Thumbnail](https://i.ytimg.com/vi/V9TcltcpkYY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial técnico: despliegue de agente RAG con Docker y Hugging Face Spaces).
 - **Canal**: Del Código a la Arquitectura (página de entidad pendiente de consolidación; misma serie que [[resumen-llmops-evaluar-agente-rag-ragas-del-codigo-a-la-arquitectura]]).

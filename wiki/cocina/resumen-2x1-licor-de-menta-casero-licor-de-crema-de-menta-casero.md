@@ -1,4 +1,5 @@
 # Resumen: 2x1 Licor de menta casero + Licor de crema de menta casero
+![Thumbnail](https://i.ytimg.com/vi/osXYBdzNe-0/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2022-11-01-2x1-licor-de-menta-casero-licor-de-crema-de-menta-casero.md](../../raw/cocina/2022-11-01-2x1-licor-de-menta-casero-licor-de-crema-de-menta-casero.md) ([vídeo](https://www.youtube.com/watch?v=osXYBdzNe-0))
 - **Canal**: NoSoyNormal Cerveceria

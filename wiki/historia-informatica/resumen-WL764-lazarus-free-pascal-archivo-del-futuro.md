@@ -1,4 +1,5 @@
 # WL-764 — Borland abandonó Delphi en Linux. Unos voluntarios construyeron Lazarus (ARCHIVO DEL FUTURO)
+![Thumbnail](https://i.ytimg.com/vi/kvqz_fltIU0/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/2026-11-23-borland-abandono-delphi-en-linux-unos-voluntarios-construyeron-lazarus.md` ([YouTube](https://www.youtube.com/watch?v=kvqz_fltIU0))
 - **Canal**: ARCHIVO DEL FUTURO (1.ª fuente en la wiki; serie de historia del software — precedentes Turbo Pascal/Delphi vistos «en este canal»)

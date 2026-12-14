@@ -1,4 +1,5 @@
 # WL-132 — ¿Es El Fin De Los LLM? (NCM)
+![Thumbnail](https://i.ytimg.com/vi/2BicjJgRkms/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-29-es-el-fin-de-los-llm-ncm.md` (`2BicjJgRkms`, [Jorge Marfil](https://www.youtube.com/watch?v=2BicjJgRkms), 2026-10-29, 33:37).
 - **Canal**: Jorge Marfil

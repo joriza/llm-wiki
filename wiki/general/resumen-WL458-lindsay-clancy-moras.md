@@ -1,4 +1,5 @@
 # WL-458 — 🚨 El MUNDO está ENFERMO 🕵️ LINDSAY CLANCY mató a sus HIJOS y un grupo de MONSTRUOS la quiere LIBRE
+![Thumbnail](https://i.ytimg.com/vi/W_ik4simHBk/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-28-el-mundo-esta-enfermo-lindsay-clancy-mato-a-sus-hijos-y-un-grupo-de-monstruos-la.md` ([Vídeo](https://www.youtube.com/watch?v=W_ik4simHBk))
 - **Canal**: Los Liberales 🗽 por Nicolás Morás

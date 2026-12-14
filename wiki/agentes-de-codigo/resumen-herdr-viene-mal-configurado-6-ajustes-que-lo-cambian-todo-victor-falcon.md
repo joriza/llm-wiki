@@ -1,4 +1,5 @@
 # Resumen: Herdr viene mal configurado: 6 ajustes que lo cambian todo
+![Thumbnail](https://i.ytimg.com/vi/evfpvmIUPUY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

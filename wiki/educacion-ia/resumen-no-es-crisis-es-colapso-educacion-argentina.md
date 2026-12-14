@@ -1,4 +1,5 @@
 # Resumen: No es crisis, es colapso (educación argentina)
+![Thumbnail](https://i.ytimg.com/vi/Z1Z8DziVhzo/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/UNKNOWN-fecha-no-es-crisis-es-colapso-educacion-argentina.md](../../raw/argentina/sociedad/UNKNOWN-fecha-no-es-crisis-es-colapso-educacion-argentina.md) ([vídeo](https://www.youtube.com/watch?v=Z1Z8DziVhzo))
 - **Canal**: no identificado (metadatos del raw: UNKNOWN; es una entrevista a Mariano Narodowski en un estudio — el contexto que se menciona es un coloquio de IDEA, «el día anterior del coloquio hubo varias discusiones»; completar identificación en re-pass)

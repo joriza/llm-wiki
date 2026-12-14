@@ -1,4 +1,5 @@
 # Resumen: ABANDONÁ las REDES | LOW-TECH, HIGH LIFE
+![Thumbnail](https://i.ytimg.com/vi/f_dzGFdH0UM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica tecnológica).
 - **Canal**: [[cafe-kyoto]].

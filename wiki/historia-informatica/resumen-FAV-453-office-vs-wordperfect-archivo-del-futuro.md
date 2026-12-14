@@ -1,4 +1,5 @@
 # FAV-453 — Microsoft Office vs. WordPerfect: cómo cayó un imperio de 1.400 millones (Archivo del Futuro)
+![Thumbnail](https://i.ytimg.com/vi/BxR7-vLVgPw/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=BxR7-vLVgPw) — Canal **Archivo del Futuro**, publicado 2026-08-27, 26:22, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-office-vs-wordperfect-caida-imperio-archivo-del-futuro.md`

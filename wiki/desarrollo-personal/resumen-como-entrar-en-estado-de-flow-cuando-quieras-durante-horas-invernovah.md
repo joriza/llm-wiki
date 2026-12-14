@@ -1,4 +1,5 @@
 # Resumen: Cómo Entrar en Estado de Flow Cuando Quieras Durante Horas
+![Thumbnail](https://i.ytimg.com/vi/sD-h9o-n8m4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/` (afín a productividad; patrocinio ASUS del video — segmento de producto excluido de la síntesis salvo los ejemplos de las condiciones).

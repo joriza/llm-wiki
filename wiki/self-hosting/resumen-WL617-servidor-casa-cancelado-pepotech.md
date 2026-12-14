@@ -1,4 +1,5 @@
 # WL-617 — Tras 273 días con mi propio servidor en casa, he cancelado todo
+![Thumbnail](https://i.ytimg.com/vi/YHvekRdVMLI/hqdefault.jpg)
 
 - **Fuente original**: `raw/self-hosting/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=YHvekRdVMLI))
 - **Canal**: PepoTech (1.ª fuente, experiencia propia; título dice 273 días, el cierre dice «9 meses» de convivencia y «hace dos meses» desenchufó — inconsistencia interna señalada)

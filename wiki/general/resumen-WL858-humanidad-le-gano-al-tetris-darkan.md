@@ -1,4 +1,5 @@
 # WL-858 — Después de 37 años la humanidad le ganó al Tetris
+![Thumbnail](https://i.ytimg.com/vi/5Yc3w4sEzps/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-06-30-despues-de-37-anos-la-humanidad-le-gano-al-tetris.md`
 - **Video**: https://www.youtube.com/watch?v=5Yc3w4sEzps

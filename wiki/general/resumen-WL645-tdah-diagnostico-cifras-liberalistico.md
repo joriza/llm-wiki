@@ -1,4 +1,5 @@
 # WL-645 — ¿Por qué las CIFRAS no encajan? Neuropsicóloga explica la VERDAD sobre el diagnóstico del TDAH (Liberalístico)
+![Thumbnail](https://i.ytimg.com/vi/T_mOhxIrT4s/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-07-12-por-que-las-cifras-no-encajan-neuropsicologa-explica-la-verdad-sobre-el-diagnost.md` ([Vídeo](https://www.youtube.com/watch?v=T_mOhxIrT4s))
 - **Canal**: Liberalístico — Cristina Soto, neuropsicóloga (2.ª fuente del canal — tras WL-639; canal con umbral de entidad, pendiente de consolidación)

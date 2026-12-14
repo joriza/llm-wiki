@@ -1,4 +1,5 @@
 # WL-662 — Napster: el chico que hizo temblar a la industria musical
+![Thumbnail](https://i.ytimg.com/vi/fdXl7tiSUtQ/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=fdXl7tiSUtQ) · Canal: SilicioReal · 2026-11-20 · 10:13 · Raw: `raw/historia-informatica/2026-11-20-napster-el-chico-que-hizo-temblar-a-la-industria-musical.md`
 

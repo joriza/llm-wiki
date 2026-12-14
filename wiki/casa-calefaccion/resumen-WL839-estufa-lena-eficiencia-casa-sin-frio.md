@@ -1,4 +1,5 @@
 # WL-839 — En los Pueblos Hemos OLVIDADO Este Truco de la Estufa de Leña y DESPERDICIAMOS Calor
+![Thumbnail](https://i.ytimg.com/vi/l1Ut5kbmwHE/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2026-11-19-en-los-pueblos-hemos-olvidado-este-truco-de-la-estufa-de-lena-y-desperdiciamos-c.md`
 - **Video**: https://www.youtube.com/watch?v=l1Ut5kbmwHE

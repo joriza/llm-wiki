@@ -1,4 +1,5 @@
 # Resumen: Mono vs Policristalino — diferencias en paneles solares (CIAE)
+![Thumbnail](https://i.ytimg.com/vi/Q6HNV_-jlsc/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-mono-vs-policristalino.md` ([YouTube](https://www.youtube.com/watch?v=Q6HNV_-jlsc), FAV-527, carpeta Electromecanica/Energias Renovables)
 - **Canal**: CIAE

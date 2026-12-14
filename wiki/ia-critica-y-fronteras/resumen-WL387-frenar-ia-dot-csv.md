@@ -1,4 +1,5 @@
 # WL-387 — Ahora TODOS quieren FRENAR la IA... ¿Por qué?
+![Thumbnail](https://i.ytimg.com/vi/t2DE62wxDxA/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-09-14-ahora-todos-quieren-frenar-la-ia-por-que.md`
 - **Canal**: Dot CSV Lab

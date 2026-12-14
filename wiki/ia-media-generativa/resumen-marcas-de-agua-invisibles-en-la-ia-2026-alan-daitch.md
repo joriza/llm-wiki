@@ -1,4 +1,5 @@
 # Resumen: Marcas de agua invisibles en la IA 2026: qué son y cómo evitarlas
+![Thumbnail](https://i.ytimg.com/vi/HGWozEps8L8/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=HGWozEps8L8) (fuente 48/57 del lote IA-Recursos)
 - **Canal**: Alan Daitch

@@ -1,4 +1,5 @@
 # Resumen: Compartir datos en hilos — 13 — Python Avanzado tutorial en español
+![Thumbnail](https://i.ytimg.com/vi/cFED4bHaK9I/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

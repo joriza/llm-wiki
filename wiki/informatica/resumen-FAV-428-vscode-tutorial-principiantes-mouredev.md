@@ -1,4 +1,5 @@
 # FAV-428 — Visual Studio Code: Tutorial para principiantes (MoureDev)
+![Thumbnail](https://i.ytimg.com/vi/CxF3ykWP1H4/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=CxF3ykWP1H4) — Canal **MoureDev by Brais Moure**, publicado 2023-10-13, 09:32, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-vscode-tutorial-principiantes-mouredev.md`

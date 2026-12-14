@@ -1,4 +1,5 @@
 # Resumen: Herramientas IA #12 — Creando vídeo con HyperFrames y OpenCode
+![Thumbnail](https://i.ytimg.com/vi/jYawp25fCzc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: vídeo programático con HyperFrames + agente).
 - **Canal**: [[darellanodev]].

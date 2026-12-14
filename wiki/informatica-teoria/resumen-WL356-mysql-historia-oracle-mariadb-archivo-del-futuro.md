@@ -1,4 +1,5 @@
 # WL-356 — MySQL: vendió su creación y tuvo que clonarla para salvarla
+![Thumbnail](https://i.ytimg.com/vi/pzeCFyhCuP8/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-16-mysql-vendio-su-creacion-y-tuvo-que-clonarla-para-salvarla.md` ([vídeo](https://www.youtube.com/watch?v=pzeCFyhCuP8))
 - **Canal**: Archivo del Futuro

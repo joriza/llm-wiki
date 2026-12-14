@@ -1,4 +1,5 @@
 # WL-314 — Argentina Esconde Algo Que La Mayoría de los Argentinos No Sabe Que Existe
+![Thumbnail](https://i.ytimg.com/vi/nQW0F1cRoTU/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-11-08-argentina-esconde-algo-que-la-mayoria-de-los-argentinos-no-sabe-que-existe.md`
 - **Video**: [nQW0F1cRoTU](https://www.youtube.com/watch?v=nQW0F1cRoTU) (35:10, publicado 2026-11-08)

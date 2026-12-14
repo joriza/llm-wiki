@@ -1,4 +1,5 @@
 # Resumen: 7 cosas que hacen los que SE HACEN RESPETAR (sin levantar la voz)
+![Thumbnail](https://i.ytimg.com/vi/SWyHoj5CRqs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

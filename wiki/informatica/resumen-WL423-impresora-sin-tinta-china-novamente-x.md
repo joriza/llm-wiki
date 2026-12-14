@@ -1,4 +1,5 @@
 # WL-423 — Cómo el Nuevo Invento de China Va a Reemplazar tu Impresora Para Siempre
+![Thumbnail](https://i.ytimg.com/vi/TmeGjF9GwBI/hqdefault.jpg)
 
 - **Fuente**: `2026-09-06-como-el-nuevo-invento-de-china-va-a-reemplazar-tu-impresora-para-siempre.md` (`TmeGjF9GwBI`, https://www.youtube.com/watch?v=TmeGjF9GwBI)
 - **Canal**: NovaMente X

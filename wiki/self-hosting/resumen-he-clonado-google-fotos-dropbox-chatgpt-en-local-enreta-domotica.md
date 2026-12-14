@@ -1,4 +1,5 @@
 # 🔴 He CLONADO Google Fotos, Dropbox y ChatGPT en Local (Geekom IT12)
+![Thumbnail](https://i.ytimg.com/vi/00ENzG5SCMM/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=00ENzG5SCMM)
 - **Resumen de**: `raw/self-hosting/2025-11-23-he-clonado-google-fotos-dropbox-y-chatgpt-en-local-geekom-it12.md`

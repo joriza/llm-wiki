@@ -1,4 +1,5 @@
 # WL-616 — Por Qué el Río Matanza-Riachuelo No Es Lo Que Crees
+![Thumbnail](https://i.ytimg.com/vi/6KYLmZmJ9QA/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=6KYLmZmJ9QA))
 - **Canal**: Aguas Con Esteban (Esteban Montes, profesor de geografía jubilado — 1.ª fuente divulgativa)

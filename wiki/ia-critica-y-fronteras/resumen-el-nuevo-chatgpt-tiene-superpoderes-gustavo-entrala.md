@@ -1,4 +1,5 @@
 # Resumen: El nuevo ChatGPT tiene SUPERPODERES y no los estás usando
+![Thumbnail](https://i.ytimg.com/vi/T-X4svhiVpk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (demo-reseña: ChatGPT de escritorio con voz + computer use).
 - **Canal**: Gustavo Entrala (ver [[gustavo-entrala]], 2.ª fuente del lote).

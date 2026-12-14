@@ -1,4 +1,5 @@
 # Como Conectar LEDs a 220V sin transformador
+![Thumbnail](https://i.ytimg.com/vi/MPydeX-V2n4/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=MPydeX-V2n4)
 - **Canal**: Electgpl

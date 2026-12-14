@@ -1,4 +1,5 @@
 # Resumen: ¡Así te pueden robar y vos ni te enterás! #cerrajería #robos #seguridaddelhogar
+![Thumbnail](https://i.ytimg.com/vi/AIGMJ_goz-0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

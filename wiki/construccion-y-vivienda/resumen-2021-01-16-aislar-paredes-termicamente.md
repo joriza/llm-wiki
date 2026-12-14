@@ -1,4 +1,5 @@
 # Resumen: Cómo aislar paredes térmicamente — 2 aislamientos efectivos
+![Thumbnail](https://i.ytimg.com/vi/Jcsbt7Zo9TQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

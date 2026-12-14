@@ -1,4 +1,5 @@
 # WL-572 — Lo PEOR que le ha pasado a Claude
+![Thumbnail](https://i.ytimg.com/vi/dqGnwoK9gsI/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-17-lo-peor-que-le-ha-pasado-a-claude.md` ([Vídeo](https://www.youtube.com/watch?v=dqGnwoK9gsI))
 - **Canal**: hdeleon.net (Héctor de León)

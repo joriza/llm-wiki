@@ -1,4 +1,5 @@
 # FAV-425 — Aprende Express.js en 10 minutos (Carlos González)
+![Thumbnail](https://i.ytimg.com/vi/6uDgb9hHz7I/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=6uDgb9hHz7I) — Canal **Carlos González**, publicado 2022-11-10, 08:47, ES (subtítulos automáticos).
 - **Raw**: `raw/electronica-practica/2026-11-15-express-js-10-minutos.md`

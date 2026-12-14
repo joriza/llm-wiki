@@ -1,4 +1,5 @@
 # WL-359 — El farmeo de aura se salió de control (Emmanuel Danann)
+![Thumbnail](https://i.ytimg.com/vi/Z01olHMHYkg/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-18-el-farmeo-de-aura-se-salio-de-control-emmanuel-danann.md` ([vídeo](https://www.youtube.com/watch?v=Z01olHMHYkg))
 - **Canal**: Danann

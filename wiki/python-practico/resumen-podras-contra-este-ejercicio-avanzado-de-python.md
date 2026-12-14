@@ -1,4 +1,5 @@
 # Resumen: ¿Podrás contra este ejercicio AVANZADO de PYTHON? 🐉🤺
+![Thumbnail](https://i.ytimg.com/vi/ckjUa76F9Vg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

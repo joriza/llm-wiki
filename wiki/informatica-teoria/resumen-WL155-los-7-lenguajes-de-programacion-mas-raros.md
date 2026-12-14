@@ -1,4 +1,5 @@
 # WL-155 · Los 7 lenguajes de programación MÁS RAROS
+![Thumbnail](https://i.ytimg.com/vi/ZlfY3tF3qBY/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-25-los-7-lenguajes-de-programacion-mas-raros.md`
 - **Video**: [ZlfY3tF3qBY](https://www.youtube.com/watch?v=ZlfY3tF3qBY)

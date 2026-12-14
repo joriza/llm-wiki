@@ -1,4 +1,5 @@
 # WL-361 — Truco para eliminar la obsolescencia programada en focos LED
+![Thumbnail](https://i.ytimg.com/vi/RSR-JaOYROo/hqdefault.jpg)
 
 - **Fuente original**: `raw/electromecanica/2026-09-18-truco-para-eliminar-la-obsolescencia-programada-en-focos.md` ([vídeo](https://www.youtube.com/watch?v=RSR-JaOYROo))
 - **Canal**: EL ANGELITO

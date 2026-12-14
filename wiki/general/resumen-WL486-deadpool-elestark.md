@@ -1,4 +1,5 @@
 # WL-486 — Ni siquiera Disney lo pudo frenar
+![Thumbnail](https://i.ytimg.com/vi/1XOI1rd5h_s/hqdefault.jpg)
 
 - **Fuente original**: `raw/general\2026-11-08-ni-siquiera-disney-lo-pudo-frenar.md` ([Vídeo](https://www.youtube.com/watch?v=1XOI1rd5h_s))
 - **Canal**: elestark (canal de cine/pop culture; «El Stark», 1.ª fuente WL)

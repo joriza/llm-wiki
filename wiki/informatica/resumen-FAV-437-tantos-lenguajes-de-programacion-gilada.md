@@ -1,4 +1,5 @@
 # FAV-437 — ¿Realmente Necesitamos Tantos Lenguajes de Programación?
+![Thumbnail](https://i.ytimg.com/vi/cwZc_5WrYP4/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=cwZc_5WrYP4) — Canal **Gilada**, publicado 2026-07-04, 28:05, ES-419 (subtítulos manuales).
 - **Raw**: `raw/informatica/2026-11-15-por-que-tantos-lenguajes-de-programacion-gilada.md`

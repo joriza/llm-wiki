@@ -1,4 +1,5 @@
 # Resumen: Explicando de forma sencilla las preguntas financieras que todos deben saber
+![Thumbnail](https://i.ytimg.com/vi/zdS9EGVqAz4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

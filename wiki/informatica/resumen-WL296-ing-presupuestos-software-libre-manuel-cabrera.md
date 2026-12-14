@@ -1,4 +1,5 @@
 # WL-296 — Adiós a las licencias caras: herramienta Open Source para ingenieros
+![Thumbnail](https://i.ytimg.com/vi/rZZJTF9IRjA/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-09-23-adios-a-las-licencias-caras-herramienta-open-source-para-ingenieros.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=rZZJTF9IRjA

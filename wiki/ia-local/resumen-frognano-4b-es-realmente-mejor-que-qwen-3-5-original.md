@@ -1,4 +1,5 @@
 # Resumen: FrogNano 4B 🚀 ¿Es REALMENTE mejor que el Qwen 3.5 Original?
+![Thumbnail](https://i.ytimg.com/vi/95vKXHnfwpA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

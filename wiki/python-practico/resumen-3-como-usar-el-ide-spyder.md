@@ -1,4 +1,5 @@
 # Resumen: 3. Cómo usar el IDE Spyder para programar en Python 3
+![Thumbnail](https://i.ytimg.com/vi/m6Ij39K-TPc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

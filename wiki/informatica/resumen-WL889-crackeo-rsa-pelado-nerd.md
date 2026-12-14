@@ -1,4 +1,5 @@
 # WL-889 — Todo lo que tenés que saber sobre el crackeo a RSA está en este video
+![Thumbnail](https://i.ytimg.com/vi/Py19izduL9c/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-12-08-todo-lo-que-tenes-que-saber-sobre-el-crackeo-a-rsa-esta-en-este-video.md`
 - **Video**: https://www.youtube.com/watch?v=Py19izduL9c

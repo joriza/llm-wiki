@@ -1,4 +1,5 @@
 # FAV-377 — Tiras WS2812 con Arduino y FastLED
+![Thumbnail](https://i.ytimg.com/vi/YKSFRmvA9A0/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=YKSFRmvA9A0) · canal Mario's Ideas · 2025-05-15 · 15:49 · FAV-377 (en inglés, subs auto)
 - **Transcripción**: `raw/leds-y-pantallas/2025-05-15-ws2812-strips-arduino-fastled-marios-ideas.md`

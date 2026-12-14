@@ -1,4 +1,5 @@
 # Resumen: FLUX KONTEXT EN LOCAL Y GRATIS
+![Thumbnail](https://i.ytimg.com/vi/qPtUhkAmZOc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial técnico de IA generativa de imágenes local).
 - **Canal**: Academia SD (página de entidad pendiente de consolidación).

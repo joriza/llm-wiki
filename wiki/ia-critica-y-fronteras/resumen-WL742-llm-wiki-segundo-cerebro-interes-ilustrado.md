@@ -1,4 +1,5 @@
 # WL-742 — LLM Wiki: tu segundo cerebro digital
+![Thumbnail](https://i.ytimg.com/vi/ZRddDLqTXq0/hqdefault.jpg)
 
 - **ID**: WL-742 · **Índice del cache**: 34/35 (relevo 7 FINAL, tramo 105).
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-04-30-llm-wiki-tu-segundo-cerebro-digital.md` (subtítulos automáticos; garbiñeos ASR señalados abajo, normalizados solo aquí).

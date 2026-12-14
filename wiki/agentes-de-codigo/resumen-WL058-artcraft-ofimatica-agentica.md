@@ -1,4 +1,5 @@
 # Resumen: 848 — ArtCraft: haz que la IA trabaje por ti
+![Thumbnail](https://i.ytimg.com/vi/I5D_lJjEqKk/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-12-848-artcraft-haz-que-la-ia-trabaje-por-ti.md` (WL-58, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=I5D_lJjEqKk

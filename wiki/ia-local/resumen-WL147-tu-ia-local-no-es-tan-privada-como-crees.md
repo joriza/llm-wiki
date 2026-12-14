@@ -1,4 +1,5 @@
 # Resumen: Tu IA Local No Es Tan Privada Como Crees
+![Thumbnail](https://i.ytimg.com/vi/NTO8_1b4LXk/hqdefault.jpg)
 
 | | |
 |---|---|

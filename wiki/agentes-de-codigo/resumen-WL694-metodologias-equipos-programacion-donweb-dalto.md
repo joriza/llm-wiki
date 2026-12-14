@@ -1,4 +1,5 @@
 # WL-694 — Esto ARRUINA tu equipo de programación... o eso dicen
+![Thumbnail](https://i.ytimg.com/vi/u_9J4OeJw2M/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=u_9J4OeJw2M) · Canal: Donweb Cloud (presentado por Dalto; 1.ª fuente del canal) · 2026-01-08 · 06:38 · Raw: `raw/agentes-de-codigo/2026-01-08-esto-arruina-tu-equipo-de-programacion-o-eso-dicen.md`
 

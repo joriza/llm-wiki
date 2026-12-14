@@ -1,4 +1,5 @@
 # WL-806 — Build Fast and Smooth Web Apps from Feature Phone to Desktop (Google I/O '19)
+![Thumbnail](https://i.ytimg.com/vi/w8P5HLxcIO4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2019-05-09-build-fast-and-smooth-web-apps-from-feature-phone-to-desktop-google-i-o-19.md`
 - **Video**: https://www.youtube.com/watch?v=w8P5HLxcIO4

@@ -1,4 +1,5 @@
 # WL-686 — El DESENGANCHE Argentino: el patrón oculto que NADIE te explica (con @laralopezcalvo)
+![Thumbnail](https://i.ytimg.com/vi/c1Jkm_sJLIQ/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=c1Jkm_sJLIQ) · Canal: Análisis Bien Argentino (2.ª fuente) · 2026-07-05 · 19:32 · Raw: `raw/argentina/economia/2026-07-05-el-desenganche-argentino-el-patron-oculto-que-nadie-te-explica-con-laralopezcalv.md` (ASR)
 

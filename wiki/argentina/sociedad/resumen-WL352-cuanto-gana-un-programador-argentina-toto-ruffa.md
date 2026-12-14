@@ -1,4 +1,5 @@
 # WL-352 — ¿Cuánto gana un programador en Argentina en 2026? (La realidad)
+![Thumbnail](https://i.ytimg.com/vi/1d6Bvo2GuNQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-09-16-cuanto-gana-un-programador-en-argentina-en-2026-la-realidad.md` ([vídeo](https://www.youtube.com/watch?v=1d6Bvo2GuNQ))
 - **Canal**: Toto Ruffa

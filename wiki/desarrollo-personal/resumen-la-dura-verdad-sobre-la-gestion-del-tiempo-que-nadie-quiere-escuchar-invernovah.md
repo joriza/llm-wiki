@@ -1,4 +1,5 @@
 # Resumen: La Dura Verdad Sobre la Gestión del Tiempo que Nadie Quiere Escuchar
+![Thumbnail](https://i.ytimg.com/vi/jhV91qbqe7U/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

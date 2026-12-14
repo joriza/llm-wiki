@@ -1,4 +1,5 @@
 # WL-796 — Los ERRORES que te hacen pasar FRÍO, aunque uses mucha ropa
+![Thumbnail](https://i.ytimg.com/vi/JzEaWKYFNrg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2026-06-07-los-errores-que-te-hacen-pasar-frio-aunque-uses-mucha-ropa.md`
 - **Video**: https://www.youtube.com/watch?v=JzEaWKYFNrg

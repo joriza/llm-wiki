@@ -1,4 +1,5 @@
 # Resumen: Secretos de PINTURA que los Pintores NO suelen Contar
+![Thumbnail](https://i.ytimg.com/vi/S3c6knZ8uN0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

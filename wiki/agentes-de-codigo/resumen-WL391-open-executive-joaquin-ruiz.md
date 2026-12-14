@@ -1,4 +1,5 @@
 # WL-391 — La IA que sustituye a tu jefe, no a ti ¿funciona?
+![Thumbnail](https://i.ytimg.com/vi/fSmJYsyz6kU/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-12-la-ia-que-sustituye-a-tu-jefe-no-a-ti-funciona.md`
 - **Canal**: Joaquín Ruiz — IA para Desarrolladores

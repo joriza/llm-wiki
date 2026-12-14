@@ -1,4 +1,5 @@
 # WL-478 — Entraron al Titanic y No Encontraron Ni Un Hueso | Los Robots del Titanic
+![Thumbnail](https://i.ytimg.com/vi/WD3e4ZQClmc/hqdefault.jpg)
 
 - **Fuente original**: `raw/naufragios-y-exploracion/2026-11-09-entraron-al-titanic-y-no-encontraron-ni-un-hueso-los-robots-del-titanic.md` ([Vídeo](https://www.youtube.com/watch?v=WD3e4ZQClmc))
 - **Canal**: Archivo Perdido (1.ª fuente WL; subtítulos manuales)

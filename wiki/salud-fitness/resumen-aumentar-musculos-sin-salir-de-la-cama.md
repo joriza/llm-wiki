@@ -1,4 +1,5 @@
 # Resumen: Es aburrido, pero aumentará tus músculos sin salir de la cama
+![Thumbnail](https://i.ytimg.com/vi/AFEvLyHJnyg/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-10-26-es-aburrido-pero-aumentara-tus-musculos-sin-salir-de-la-cama.md](../../raw/salud-fitness/2026-10-26-es-aburrido-pero-aumentara-tus-musculos-sin-salir-de-la-cama.md) ([vídeo](https://www.youtube.com/watch?v=AFEvLyHJnyg))
 - **Canal**: TRAB Academy (fisioterapia divulgativa con humor de sketch mexicano — personajes Moni, Yiyo, «sensualones»; NO es el canal de WL-30, ver parentesco en marca de sesgo)

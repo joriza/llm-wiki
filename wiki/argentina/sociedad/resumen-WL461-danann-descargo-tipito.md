@@ -1,4 +1,5 @@
 # WL-461 — "¡NO TE METAS CONMIGO!" | Danann le responde al youtuber mileísta Tipito Enojado
+![Thumbnail](https://i.ytimg.com/vi/vnIoW6dngHg/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-27-no-te-metas-conmigo-danann-le-responde-al-youtuber-mileista-tipito-enojado.md` ([Vídeo](https://www.youtube.com/watch?v=vnIoW6dngHg))
 - **Canal**: Canal EY! | Streaming

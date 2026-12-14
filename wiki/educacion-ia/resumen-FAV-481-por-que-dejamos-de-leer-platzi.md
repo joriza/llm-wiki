@@ -1,4 +1,5 @@
 # FAV-481 — Por qué dejamos de leer (Platzi)
+![Thumbnail](https://i.ytimg.com/vi/5X26m52lMwU/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=5X26m52lMwU) — Canal **Platzi** (con Freddy Vega), publicado 2026-04-03, 16:48, ES (subtítulos automáticos).
 - **Raw**: `raw/general/2026-11-15-por-que-dejamos-de-leer-platzi.md`

@@ -1,4 +1,5 @@
 # Resumen: 15 Docker Containers That Will Instantly Improve Your Home Lab (2025 Guide)
+![Thumbnail](https://i.ytimg.com/vi/CaEgrQaPNvQ/hqdefault.jpg)
 
 - **Fuente**: raw/self-hosting/2025-11-21-15-docker-containers-that-will-instantly-improve-your-home-lab-2025-guide.md ([video](https://www.youtube.com/watch?v=CaEgrQaPNvQ))
 - **Canal**: VirtualizationHowto (Brandon Lee)

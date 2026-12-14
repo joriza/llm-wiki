@@ -1,4 +1,5 @@
 # Resumen: La enfermedad silenciosa de los programadores — BURNOUT
+![Thumbnail](https://i.ytimg.com/vi/oM5JiMtzmts/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-05-la-enfermedad-silenciosa-de-los-programadores-burnout.md` (WL-68, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=oM5JiMtzmts

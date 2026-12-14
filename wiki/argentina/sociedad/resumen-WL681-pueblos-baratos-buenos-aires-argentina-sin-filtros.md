@@ -1,4 +1,5 @@
 # WL-681 — 10 Pueblos de Buenos Aires Provincia con Casas tan BARATAS que Parece Estafa
+![Thumbnail](https://i.ytimg.com/vi/NLv4alIJQdQ/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=NLv4alIJQdQ) · Canal: Argentina Sin Filtros (1.ª fuente) · 2026-05-05 · 18:38 · Raw: `raw/argentina/sociedad/2026-05-05-10-pueblos-de-buenos-aires-provincia-con-casas-tan-baratas-que-parece-estafa.md` (ASR)
 

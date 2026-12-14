@@ -1,4 +1,5 @@
 # Resumen: MinAgent - Mi Agente de Desarrollo 🚀 Cómo crear un Agente de IA SIMPLE y POTENTE
+![Thumbnail](https://i.ytimg.com/vi/DqXWZ4LB-20/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

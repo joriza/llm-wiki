@@ -1,4 +1,5 @@
 # Resumen: Dos trucos para huevos — «huevo nube» y huevos en salsa de tomate y queso
+![Thumbnail](https://i.ytimg.com/vi/_0V7uOzTjbo/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2026-06-06-stop-frying-eggs-the-old-way.md](../../raw/cocina/2026-06-06-stop-frying-eggs-the-old-way.md) ([vídeo](https://www.youtube.com/watch?v=_0V7uOzTjbo))
 - **Canal**: Cooking Daily (canal copycat viral de trucos de cocina; el título original del vídeo está en inglés y los subtítulos en español son manuales traducidos — patrón de granja de contenido)

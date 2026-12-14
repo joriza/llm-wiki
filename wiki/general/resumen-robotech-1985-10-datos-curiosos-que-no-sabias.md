@@ -1,4 +1,5 @@
 # Resumen: Robotech (1985): 10 datos curiosos que no sabías
+![Thumbnail](https://i.ytimg.com/vi/Mqh0q_Gr7m0/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-11-06-robotech-1985-10-datos-curiosos-que-no-sabias.md](../../raw/general/2026-11-06-robotech-1985-10-datos-curiosos-que-no-sabias.md) ([vídeo](https://www.youtube.com/watch?v=Mqh0q_Gr7m0))
 - **Canal**: Caricaturas del Baúl

@@ -1,4 +1,5 @@
 # WL-244 — Aprendé a decir que NO de una buena vez...
+![Thumbnail](https://i.ytimg.com/vi/rJf4QsL5C_k/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-12-aprende-a-decir-que-no-de-una-buena-vez.md`
 - **Video**: [Aprendé a decir que NO de una buena vez...](https://www.youtube.com/watch?v=rJf4QsL5C_k)

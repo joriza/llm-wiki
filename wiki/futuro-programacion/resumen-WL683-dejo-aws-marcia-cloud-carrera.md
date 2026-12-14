@@ -1,4 +1,5 @@
 # WL-683 — Dejo AWS después de 7 años
+![Thumbnail](https://i.ytimg.com/vi/7cu6OqwqkLE/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=7cu6OqwqkLE) · Canal: Marcia en Desplegando Cloud · 2026-11-18 · 16:48 · Raw: `raw/futuro-programacion/2026-11-18-dejo-aws-despues-de-7-anos.md` (subtítulos manuales)
 

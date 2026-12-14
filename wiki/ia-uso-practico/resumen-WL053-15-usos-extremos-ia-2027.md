@@ -1,4 +1,5 @@
 # Resumen: 15 usos extremos de la IA que cambiarán tu vida en 2027
+![Thumbnail](https://i.ytimg.com/vi/1stM4GBFeqQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-11-12-15-usos-extremos-de-la-ia-que-cambiaran-tu-vida-en-2027.md` (WL-53, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=1stM4GBFeqQ

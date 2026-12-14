@@ -1,4 +1,5 @@
 # Resumen WL-365: Por qué nadie vive en esta enorme parte de la costa de África — Geografía con Geoff
+![Thumbnail](https://i.ytimg.com/vi/RtxANcgG_Ig/hqdefault.jpg)
 
 **Fuente original:** `raw/ciencia-y-naturaleza/2026-09-12-por-que-nadie-vive-en-esta-enorme-parte-de-la-costa-de-africa.md` (YouTube: `RtxANcgG_Ig`, canal **Geografía con Geoff**, publicado 2026-09-12, 17:14).
 

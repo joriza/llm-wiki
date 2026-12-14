@@ -1,4 +1,5 @@
 # WL-534 — El CUENTO DEL ABUELITO: la nueva modalidad de ESTAFA VIRTUAL
+![Thumbnail](https://i.ytimg.com/vi/K5u5l2T5lJk/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-08-25-el-cuento-del-abuelito-la-nueva-modalidad-de-estafa-virtual-telefenoticias.md` ([Vídeo](https://www.youtube.com/watch?v=K5u5l2T5lJk))
 - **Canal**: Telefe Noticias (1.ª fuente WL)

@@ -1,4 +1,5 @@
 # WL-878 — Experto en IA explica IA desde cero y desmiente los mitos (Joan Cwaik, Código 54)
+![Thumbnail](https://i.ytimg.com/vi/9zP7AIOP6cU/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/frontera-industria-ia/2026-09-18-experto-en-inteligencia-artificial-explica-ia-desde-cero-y-desmiente-los-mitos-j.md`
 - **Video**: https://www.youtube.com/watch?v=9zP7AIOP6cU

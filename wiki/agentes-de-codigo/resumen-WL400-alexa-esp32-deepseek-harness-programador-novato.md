@@ -1,4 +1,5 @@
 # WL-400 — CREA TU ALEXA POR $10 USD CON ESP32 Y DEEPSEEK HARNESS
+![Thumbnail](https://i.ytimg.com/vi/r6S6w5H6FSE/hqdefault.jpg)
 
 - **Fuente**: `raw/agentes-de-codigo/2026-09-04-crea-tu-alexa-por-10-usd-con-esp32-y-deepseek-harness.md` (`r6S6w5H6FSE`, https://www.youtube.com/watch?v=r6S6w5H6FSE)
 - **Canal**: Programador Novato (1.ª fuente WL)

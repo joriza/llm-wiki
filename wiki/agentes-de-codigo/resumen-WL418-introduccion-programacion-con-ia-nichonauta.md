@@ -1,4 +1,5 @@
 # WL-418 — Introducción a la Programación con IA: GUÍA COMPLETA desde Cero
+![Thumbnail](https://i.ytimg.com/vi/GlRHi8SmmQ0/hqdefault.jpg)
 
 - **Fuente**: `2026-09-09-introduccion-a-la-programacion-con-ia-guia-completa-desde-cero.md` (`GlRHi8SmmQ0`, https://www.youtube.com/watch?v=GlRHi8SmmQ0)
 - **Canal**: Nichonauta

@@ -1,4 +1,5 @@
 # WL-891 — Por qué las civilizaciones siempre terminan en la decadencia
+![Thumbnail](https://i.ytimg.com/vi/piziEg6JpLM/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/historia-informatica/2026-11-21-por-que-las-civilizaciones-siempre-terminan-en-la-decadencia.md`
 - **Video**: https://www.youtube.com/watch?v=piziEg6JpLM

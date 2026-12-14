@@ -1,4 +1,5 @@
 # WL-190 · Por qué ser solo "BUENA PERSONA" te condena al fracaso (Teoría de Juegos)
+![Thumbnail](https://i.ytimg.com/vi/hBYxZP38kRE/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-18-por-que-ser-solo-buena-persona-te-condena-al-fracaso-teoria-de-juegos.md` (`hBYxZP38kRE`)
 - **Canal**: No es Posible · **Publicado**: 2026-10-18 · **Duración**: ~37 min · **Idioma**: español (subtítulos automáticos)

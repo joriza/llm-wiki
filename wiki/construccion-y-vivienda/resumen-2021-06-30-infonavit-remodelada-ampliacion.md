@@ -1,4 +1,5 @@
 # Resumen: Casa de Infonavit remodelada — ampliación de dos pisos (3 m de frente)
+![Thumbnail](https://i.ytimg.com/vi/9Pn1oaEnOno/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

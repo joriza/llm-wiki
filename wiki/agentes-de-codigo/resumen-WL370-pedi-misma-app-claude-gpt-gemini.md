@@ -1,4 +1,5 @@
 # Resumen WL-370: Pedí la misma app de escritorio a Claude, GPT y Gemini: solo una abrió sin tocar código — Código Espinoza
+![Thumbnail](https://i.ytimg.com/vi/KTp_fzlTKKM/hqdefault.jpg)
 
 **Fuente original:** `raw/agentes-de-codigo/2026-09-16-pedi-la-misma-app-de-escritorio-a-claude-gpt-y-gemini-solo-una-abrio-sin-tocar-c.md` (YouTube: `KTp_fzlTKKM`, canal **Código Espinoza - Automatiza tu Vida**, publicado 2026-09-16, 5:21).
 

@@ -1,4 +1,5 @@
 # Resumen: Las 4 Mejores IAs SIN CENSURA Para Crear Imágenes GRATIS e ILIMITADO
+![Thumbnail](https://i.ytimg.com/vi/12sBcsVMPVE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña de herramientas de IA generativa de imágenes).
 - **Canal**: CreaTuIA (página de entidad pendiente de consolidación).

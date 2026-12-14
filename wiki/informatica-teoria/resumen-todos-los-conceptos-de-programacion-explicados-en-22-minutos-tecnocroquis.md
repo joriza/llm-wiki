@@ -1,4 +1,5 @@
 # Resumen: Todos los conceptos de programación explicados en 22 minutos (esenciales)
+![Thumbnail](https://i.ytimg.com/vi/mY9XlcW5nSQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

@@ -1,4 +1,5 @@
 # Resumen: Mejor que GPT 6 🚀 Automatiza con Modelos LOCALES en Python
+![Thumbnail](https://i.ytimg.com/vi/Odk17Xwf5tQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

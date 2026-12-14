@@ -1,4 +1,5 @@
 # Resumen: Todo lo que Sabemos del Colapso de la AMOC — Y lo que le Haría a Tu País
+![Thumbnail](https://i.ytimg.com/vi/dF-9NaUot70/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo de divulgación científica).
 - **Canal**: [[coordenada-critica]].

@@ -1,4 +1,5 @@
 # WL-760 — Te lo dije, intentarán comerse todas las industrias una por una (Serudda)
+![Thumbnail](https://i.ytimg.com/vi/y-6OidadxgE/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-11-12-te-lo-dije-intentaran-comerse-todas-las-industrias-una-por-una.md` ([YouTube](https://www.youtube.com/watch?v=y-6OidadxgE))
 - **Canal**: Serudda (3.ª fuente; hoy 4.ª con WL-863 — sede de entidad [[serudda]])

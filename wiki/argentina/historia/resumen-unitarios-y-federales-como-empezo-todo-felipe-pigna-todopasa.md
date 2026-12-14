@@ -1,4 +1,5 @@
 # Unitarios y federales — ¿Cómo empezó todo? (Felipe Pigna en #TodoPasa, 2024-04-05)
+![Thumbnail](https://i.ytimg.com/vi/33qD8BvjKDc/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2024-04-05-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa.md`](../../raw/argentina/historia/2024-04-05-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa.md) · **Video**: [youtube.com/watch?v=33qD8BvjKDc](https://www.youtube.com/watch?v=33qD8BvjKDc) · **Canal/entidad**: [[felipe-pigna]] · **Duración**: 29:24
 

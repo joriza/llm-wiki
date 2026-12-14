@@ -1,4 +1,5 @@
 # WL-646 — Gemini 4 Carbon es una LOCURA – Este modelo es brutal (Jorge Marfil)
+![Thumbnail](https://i.ytimg.com/vi/iA0awhjIsIc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-11-18-gemini-4-carbon-es-una-locura-este-modelo-es-brutal.md` ([Vídeo](https://www.youtube.com/watch?v=iA0awhjIsIc))
 - **Canal**: Jorge Marfil (1.ª fuente del canal en la wiki)

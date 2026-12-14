@@ -1,4 +1,5 @@
 # Resumen: El caso más turbio de Dr. House
+![Thumbnail](https://i.ytimg.com/vi/Sh3I3npkgNQ/hqdefault.jpg)
 
 - **Fuente original**: [raw/2025-12-02-el-caso-mas-turbio-de-dr-house.md](../../raw/general/2025-12-02-el-caso-mas-turbio-de-dr-house.md) ([vídeo](https://www.youtube.com/watch?v=Sh3I3npkgNQ))
 - **Canal**: no identificado (metadatos UNKNOWN)

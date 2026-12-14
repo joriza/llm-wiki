@@ -1,4 +1,5 @@
 # WL-638 — La forma real en que los ingenieros senior piensan el diseño de sistemas & arquitectura (CodeSimple)
+![Thumbnail](https://i.ytimg.com/vi/0GZF6iy9UZ8/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-11-la-forma-real-en-que-los-ingenieros-senior-piensan-el-diseno-de-sistemas-arquite.md` ([Vídeo](https://www.youtube.com/watch?v=0GZF6iy9UZ8))
 - **Canal**: CodeSimple (1.ª fuente del canal en la wiki)

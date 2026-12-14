@@ -1,4 +1,5 @@
 # WL-866 — ¿Cómo se distribuyen los datos de GTA 6?
+![Thumbnail](https://i.ytimg.com/vi/sOrGL9OzEao/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-19-como-se-distribuyen-los-datos-de-gta-6.md`
 - **Video**: https://www.youtube.com/watch?v=sOrGL9OzEao

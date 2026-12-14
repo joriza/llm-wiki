@@ -1,4 +1,5 @@
 # WL-602 — ¿Qué Está Pasando con el Mercado de Programación?
+![Thumbnail](https://i.ytimg.com/vi/9iZRgCVcA6Q/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=9iZRgCVcA6Q))
 - **Canal**: Yari Taft (ingeniero de sistemas, 10+ años; mentoría LatAm→EE. UU.)

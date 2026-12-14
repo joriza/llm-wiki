@@ -1,4 +1,5 @@
 # WL-403 — Drive Design Tier List Ranked by Testing
+![Thumbnail](https://i.ytimg.com/vi/WiQiPFEy-b4/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-09-04-drive-design-tier-list-ranked-by-testing.md` (`WiQiPFEy-b4`, https://www.youtube.com/watch?v=WiQiPFEy-b4)
 - **Canal**: Torque Test Channel (1.ª fuente WL)

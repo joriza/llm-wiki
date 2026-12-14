@@ -1,4 +1,5 @@
 # WL-712 — GTA 6: ¿no utiliza inteligencia artificial?
+![Thumbnail](https://i.ytimg.com/vi/jAJPc6sgRUo/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-18-gta-6-no-utiliza-inteligencia-artificial.md` ([Vídeo](https://www.youtube.com/watch?v=jAJPc6sgRUo))
 - **Dominio definitivo**: `informatica-teoria` (consolidación T25, tramo 105)

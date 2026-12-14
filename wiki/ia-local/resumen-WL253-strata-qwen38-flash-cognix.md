@@ -1,4 +1,5 @@
 # WL-253 — Qwen 3.8B de 177B a TODA VELOCIDAD con solo 12 GB de VRAM
+![Thumbnail](https://i.ytimg.com/vi/Iy7kst7JbVs/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-11-qwen-3-8b-de-177b-a-toda-velocidad-con-solo-12-gb-de-vram.md`
 - **Video**: [Qwen 3.8B de 177B a TODA VELOCIDAD con solo 12 GB de VRAM](https://www.youtube.com/watch?v=Iy7kst7JbVs)

@@ -1,4 +1,5 @@
 # He Cancelado Todos mis Servicios de Streaming… Esto Es lo Que Hago Ahora
+![Thumbnail](https://i.ytimg.com/vi/8qxX43V2GCE/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=8qxX43V2GCE)
 - **Resumen de**: `raw/self-hosting/2025-12-12-he-cancelado-todos-mis-servicios-de-streaming-esto-es-lo-que-hago-ahora.md`

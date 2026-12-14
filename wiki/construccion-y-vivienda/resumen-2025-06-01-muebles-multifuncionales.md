@@ -1,4 +1,5 @@
 # Resumen: Space-saving furniture and smart home design ideas — edición 2025 (TechJoint)
+![Thumbnail](https://i.ytimg.com/vi/3UEieaTMQRs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

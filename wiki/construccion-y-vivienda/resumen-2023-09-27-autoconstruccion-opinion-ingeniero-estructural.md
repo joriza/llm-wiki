@@ -1,4 +1,5 @@
 # Resumen: Autoconstrucción. La opinión de un ingeniero Estructural
+![Thumbnail](https://i.ytimg.com/vi/XbscgIJRQOI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

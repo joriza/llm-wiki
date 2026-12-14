@@ -1,4 +1,5 @@
 # Resumen: Inteligencia Ilimitada con Atomic AI — cómo POTENCIAR Modelos de IA Pequeños
+![Thumbnail](https://i.ytimg.com/vi/tanYJCxZJr0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

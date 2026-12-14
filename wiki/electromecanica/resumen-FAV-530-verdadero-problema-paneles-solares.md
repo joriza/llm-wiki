@@ -1,4 +1,5 @@
 # Resumen: El verdadero problema de los paneles solares (Visual Tech)
+![Thumbnail](https://i.ytimg.com/vi/SK3eadxZ9Qo/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-verdadero-problema-paneles-solares.md` ([YouTube](https://www.youtube.com/watch?v=SK3eadxZ9Qo), FAV-530, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Visual Tech

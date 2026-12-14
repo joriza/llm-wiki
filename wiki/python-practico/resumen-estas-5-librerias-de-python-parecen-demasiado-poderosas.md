@@ -1,4 +1,5 @@
 # Resumen: Estas 5 librerías de Python parecen DEMASIADO PODEROSAS
+![Thumbnail](https://i.ytimg.com/vi/g9RVbXTrbSs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

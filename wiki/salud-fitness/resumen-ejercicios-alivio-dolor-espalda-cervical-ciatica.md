@@ -1,4 +1,5 @@
 # Resumen: Ejercicios para aliviar el dolor de espalda, cervical y ciática
+![Thumbnail](https://i.ytimg.com/vi/NtT1P6tu8yY/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2019-12-19-ejercicios-para-aliviar-el-dolor-de-espalda-cervical-y-ciatica.md](../../raw/salud-fitness/2019-12-19-ejercicios-para-aliviar-el-dolor-de-espalda-cervical-y-ciatica.md) ([vídeo](https://www.youtube.com/watch?v=NtT1P6tu8yY))
 - **Canal**: gymvirtual (Patry Jordania — ASR «patrick jordania»; canal histórico de fitness doméstico en español)

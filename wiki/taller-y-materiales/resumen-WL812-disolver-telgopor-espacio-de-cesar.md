@@ -1,4 +1,5 @@
 # WL-812 — CÓMO DISOLVER EL TELGOPOR SIN QUE SE FORME ESA MASA Y CON SOLVENTES MUY BARATOS
+![Thumbnail](https://i.ytimg.com/vi/q4WLgfGTp1c/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/taller-y-materiales/2025-11-21-como-disolver-el-telgopor-sin-que-se-forme-esa-masa-y-con-solventes-muy-baratos.md`
 - **Video**: https://www.youtube.com/watch?v=q4WLgfGTp1c

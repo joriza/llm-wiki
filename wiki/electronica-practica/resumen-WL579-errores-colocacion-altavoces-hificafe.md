@@ -1,4 +1,5 @@
 # WL-579 — El error #1 colocando altavoces (y otros 4 que casi todos cometemos)
+![Thumbnail](https://i.ytimg.com/vi/kUiWsY-QEbs/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-01-11-el-error-1-colocando-altavoces-y-otros-4-que-casi-todos-cometemos-guia-rapida-pa.md` ([Vídeo](https://www.youtube.com/watch?v=kUiWsY-QEbs))
 - **Canal**: HifiCafé Barcelona

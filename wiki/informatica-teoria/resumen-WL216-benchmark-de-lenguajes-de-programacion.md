@@ -1,4 +1,5 @@
 # WL-216 · Benchmark de lenguajes de programación: ¿cuál gana?
+![Thumbnail](https://i.ytimg.com/vi/y3Fjr2LGW_w/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-17-benchmark-de-lenguajes-de-programacion-cual-gana.md`
 - **Video**: [Benchmark de lenguajes de programación: ¿cuál gana?](https://www.youtube.com/watch?v=y3Fjr2LGW_w)

@@ -1,4 +1,5 @@
 # Resumen: Juan Oña, el creador de «Perfecto, caballero» — cómo nació el audio viral
+![Thumbnail](https://i.ytimg.com/vi/6EnPCFztlog/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-30-juan-ona-el-creador-de-pefeto-caballedo-cuenta-como-nacio-el-audio-viral.md` (WL-85, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=6EnPCFztlog

@@ -1,4 +1,5 @@
 # WL-565 — Por qué la Piratería está GANANDO la Guerra del Streaming 💸
+![Thumbnail](https://i.ytimg.com/vi/r6pBE_F3RxA/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-22-por-que-la-pirateria-esta-ganando-la-guerra-del-streaming.md` ([Vídeo](https://www.youtube.com/watch?v=r6pBE_F3RxA))
 - **Canal**: JONN DEZZ XP

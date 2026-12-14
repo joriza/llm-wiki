@@ -1,4 +1,5 @@
 # Resumen: Recorrida por obras en construcción — consejos para la construcción de casas
+![Thumbnail](https://i.ytimg.com/vi/A0-9wibnD3s/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

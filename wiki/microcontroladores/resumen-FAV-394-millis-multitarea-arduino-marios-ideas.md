@@ -1,4 +1,5 @@
 # millis() para multitarea en Arduino
+![Thumbnail](https://i.ytimg.com/vi/dCku8BabPx4/hqdefault.jpg)
 
 **Fuente**: [How to use millis() function to multitask in Arduino code](https://www.youtube.com/watch?v=dCku8BabPx4)
 **Canal**: Mario's Ideas · **Publicado**: 2020-10-16 · **Duración**: 10:33 · **Idioma**: es-US (subs automáticos)

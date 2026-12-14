@@ -1,4 +1,5 @@
 # Resumen: Diodos Explicados
+![Thumbnail](https://i.ytimg.com/vi/aPY3I8pG478/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-diodos-explicados.md` ([YouTube](https://www.youtube.com/watch?v=aPY3I8pG478), FAV-499, carpeta Electromecanica/Electronica)
 - **Canal**: Engineering Mindset (Mentalidad De Ingeniería)

@@ -1,4 +1,5 @@
 # Resumen: Despedí a mi editor y contraté a Claude Code
+![Thumbnail](https://i.ytimg.com/vi/QRhX4zU1jso/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial de sistema agéntico de producción de vídeo).
 - **Canal**: Santiago Munoz (página de entidad pendiente de consolidación).

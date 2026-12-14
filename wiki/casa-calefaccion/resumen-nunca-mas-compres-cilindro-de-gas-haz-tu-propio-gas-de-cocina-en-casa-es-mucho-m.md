@@ -1,4 +1,5 @@
 # Resumen: Nunca Más Compres Cilindro de Gas, Haz Tu Propio Gas de Cocina en Casa
+![Thumbnail](https://i.ytimg.com/vi/7GYNKzAjxcw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

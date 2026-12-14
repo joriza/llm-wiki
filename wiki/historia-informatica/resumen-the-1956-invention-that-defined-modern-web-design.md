@@ -1,4 +1,5 @@
 # Resumen: The 1956 Invention That Defined Modern Web Design
+![Thumbnail](https://i.ytimg.com/vi/bU7ehwW4pws/hqdefault.jpg)
 
 - **Fuente original**: [raw/2025-09-03-the-1956-invention-that-defined-modern-web-design.md](../../raw/historia-informatica/2025-09-03-the-1956-invention-that-defined-modern-web-design.md) ([vídeo](https://www.youtube.com/watch?v=bU7ehwW4pws))
 - **Canal**: Design Lovers

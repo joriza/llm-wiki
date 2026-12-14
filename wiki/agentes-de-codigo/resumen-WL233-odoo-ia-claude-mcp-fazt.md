@@ -1,4 +1,5 @@
 # WL-233 — ¡Por fin! Conecta Odoo a la IA con Claude MCP
+![Thumbnail](https://i.ytimg.com/vi/Wznzbz4rbtA/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-07-por-fin-conecta-odoo-a-la-ia-con-claude-mcp.md`
 - **Video**: [¡Por fin! Conecta Odoo a la IA con Claude MCP](https://www.youtube.com/watch?v=Wznzbz4rbtA)

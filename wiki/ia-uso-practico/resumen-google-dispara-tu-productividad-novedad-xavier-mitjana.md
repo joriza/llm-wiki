@@ -1,4 +1,5 @@
 # Resumen: GOOGLE dispara TU PRODUCTIVIDAD con esta NOVEDAD (¡GRATIS!) y muchas más NOVEDADES
+![Thumbnail](https://i.ytimg.com/vi/UWmXrqhfP4c/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (novedades de Google IA + tutorial de modelo open source de capas).
 - **Canal**: Xavier Mitjana ([[xavier-mitjana]]).

@@ -1,4 +1,5 @@
 # FAV-359 — De Arduino a ESP32: Como empezar!
+![Thumbnail](https://i.ytimg.com/vi/GFSmj-4rOgM/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=GFSmj-4rOgM) · canal IoT Lab · 2025-04-01 · 08:11 · FAV-359
 - **Transcripción**: `raw/microcontroladores/2025-04-01-de-arduino-a-esp32-iotlab.md`

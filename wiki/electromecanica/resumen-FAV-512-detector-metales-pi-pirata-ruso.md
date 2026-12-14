@@ -1,4 +1,5 @@
 # Resumen: Detector de metales PI «Pirata Ruso» (Espacio de Cesar)
+![Thumbnail](https://i.ytimg.com/vi/P6Yo4xhDs9k/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-detector-metales-pi-pirata-ruso.md` ([YouTube](https://www.youtube.com/watch?v=P6Yo4xhDs9k), FAV-512, carpeta Electromecanica/Proyectos)
 - **Canal**: Espacio de Cesar

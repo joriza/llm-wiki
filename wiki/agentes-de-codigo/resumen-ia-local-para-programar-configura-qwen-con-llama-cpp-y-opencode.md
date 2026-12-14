@@ -1,4 +1,5 @@
 # Resumen: IA Local para Programar — Qwen con llama.cpp y OpenCode
+![Thumbnail](https://i.ytimg.com/vi/I_kc873zAow/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

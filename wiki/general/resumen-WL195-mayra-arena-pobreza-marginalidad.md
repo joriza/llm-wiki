@@ -1,4 +1,5 @@
 # Resumen — Mayra Arena con Romina Manguel: pobreza, marginalidad y la nueva realidad social
+![Thumbnail](https://i.ytimg.com/vi/tCsMElWO_NQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-11-mayra-arena-con-romina-manguel-pobreza-marginalidad-y-la-nueva-realidad-social.md` (video `tCsMElWO_NQ`, canal Splendid AM 990, 2026-10-11, 51:11, subtítulos automáticos)
 - **Dominio provisional**: wl (tramo-25) — consolidación diferida (L12)

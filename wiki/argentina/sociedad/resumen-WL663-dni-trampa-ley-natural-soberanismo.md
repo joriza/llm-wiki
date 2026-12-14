@@ -1,4 +1,5 @@
 # WL-663 — Tu DNI es una TRAMPA del SISTEMA: lo que no te contaron (según la LEY NATURAL) — Juan Kalinga
+![Thumbnail](https://i.ytimg.com/vi/PF6JPcxUHs8/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=PF6JPcxUHs8) · Canal: CACHETADA · 2026-11-08 · 58:52 · Raw: `raw/argentina/sociedad/2026-11-08-tu-dni-es-una-trampa-del-sistema-lo-que-no-te-contaron-segun-la-ley-natural-juan.md`
 

@@ -1,4 +1,5 @@
 # WL-608 — Argentina tenía su propia marca de PC y casi nadie la recuerda
+![Thumbnail](https://i.ytimg.com/vi/XuB48p00Zrs/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=XuB48p00Zrs))
 - **Canal**: FABRICAS DESAPARECIDAS (1.ª fuente, con fuentes citadas: investigador Guido De Caso, historiador Bruno Masare, Museo de Informática de Argentina, diario de Paraná)

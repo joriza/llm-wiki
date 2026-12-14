@@ -1,4 +1,5 @@
 # FAV-461 — Susan Kare: la artista que enseñó a las computadoras a hacerse entender (Archivo del Futuro)
+![Thumbnail](https://i.ytimg.com/vi/ucnV6Ib5wCA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=ucnV6Ib5wCA) — Canal **Archivo del Futuro**, publicado 2026-09-08, 24:52, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-susan-kare-iconos-mac-archivo-del-futuro.md`

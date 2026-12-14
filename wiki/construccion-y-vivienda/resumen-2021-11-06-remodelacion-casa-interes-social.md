@@ -1,4 +1,5 @@
 # Resumen: Remodelación de casa de interés social — ampliación de dos pisos (COTAPAREDES)
+![Thumbnail](https://i.ytimg.com/vi/yT_ei2MXXYg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

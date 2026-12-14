@@ -1,4 +1,5 @@
 # Resumen: Capacidades estructurales de los paneles OSB para paneles SIP
+![Thumbnail](https://i.ytimg.com/vi/9ibvhzyL_lY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

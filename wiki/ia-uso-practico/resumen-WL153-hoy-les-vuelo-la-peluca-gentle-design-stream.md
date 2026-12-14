@@ -1,4 +1,5 @@
 # WL-153 · Hoy les vuelo la peluca — stream Gentleman Programming (Gentle Design, invitada, seguridad)
+![Thumbnail](https://i.ytimg.com/vi/_Ex50pLRnXY/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-26-hoy-les-vuelo-la-peluca-yo-que-vos-entro.md`
 - **Video**: [_Ex50pLRnXY](https://www.youtube.com/watch?v=_Ex50pLRnXY)

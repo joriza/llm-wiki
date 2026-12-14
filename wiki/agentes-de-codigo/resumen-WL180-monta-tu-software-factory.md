@@ -1,4 +1,5 @@
 # Programar con agentes ya no basta: monta tu Software Factory
+![Thumbnail](https://i.ytimg.com/vi/p6nnqerea7w/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-23-programar-con-agentes-ya-no-basta-monta-tu-software-factory.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=p6nnqerea7w))
 - **Canal**: Eric Risco | Inteligencia Artificial

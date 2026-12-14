@@ -1,4 +1,5 @@
 # FAV-408 — Amplificador sencillo de audio con un transistor 13003 (TOKIO-ELECTRONIC)
+![Thumbnail](https://i.ytimg.com/vi/GgRRr-RMiws/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=GgRRr-RMiws) · `raw/electronica-practica/2026-11-15-amplificador-audio-transistor-13003.md`
 - **Canal**: TOKIO-ELECTRONIC (ES, ASR)

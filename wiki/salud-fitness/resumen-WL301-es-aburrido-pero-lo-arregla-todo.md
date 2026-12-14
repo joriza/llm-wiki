@@ -1,4 +1,5 @@
 # WL-301 — Es aburrido pero lo Arregla Todo
+![Thumbnail](https://i.ytimg.com/vi/ohq0aleAXlg/hqdefault.jpg)
 
 - **Fuente original**: `raw/salud-fitness/2026-10-18-es-aburrido-pero-lo-arregla-todo.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=ohq0aleAXlg

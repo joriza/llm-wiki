@@ -1,4 +1,5 @@
 # WL-322 — CÓMO COLOCAR UN MOSQUITERO CON ADHESIVO — MUY FÁCIL
+![Thumbnail](https://i.ytimg.com/vi/Gj99E4ibeUE/hqdefault.jpg)
 
 - **Fuente original**: `raw/casa-calefaccion/2024-12-30-como-colocar-un-mosquitero-con-adhesivo-muy-facil.md`
 - **Video**: [Gj99E4ibeUE](https://www.youtube.com/watch?v=Gj99E4ibeUE) (12:35, publicado 2024-12-30)

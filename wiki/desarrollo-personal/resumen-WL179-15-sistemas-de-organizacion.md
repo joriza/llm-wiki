@@ -1,4 +1,5 @@
 # 15 Sistemas de Organización Que te Elevan del Caos al Top 1% Mundial
+![Thumbnail](https://i.ytimg.com/vi/uTlJlozyoNw/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-18-15-sistemas-de-organizacion-que-te-elevan-del-caos-al-top-1-mundial.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=uTlJlozyoNw))
 - **Canal**: InvernovAH - Álvaro H. Jarque

@@ -1,4 +1,5 @@
 # WL-885 — HOW ELECTRIC BIKES Are MADE: por qué son tan baratas
+![Thumbnail](https://i.ytimg.com/vi/dd4IXNn00Uc/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/electromecanica/2026-11-17-asi-se-fabrican-las-bicicletas-electricas-por-que-son-tan-baratas.md`
 - **Video**: https://www.youtube.com/watch?v=dd4IXNn00Uc

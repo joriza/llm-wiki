@@ -1,4 +1,5 @@
 # Resumen: TurboQuant en llama.cpp — Cómo Reducir la VRAM de tus Modelos de IA sin Perder Calidad
+![Thumbnail](https://i.ytimg.com/vi/ERNNwzXWoSg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

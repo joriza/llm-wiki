@@ -1,4 +1,5 @@
 # Resumen: Nunca volvió a Argentina… y es nuestra culpa
+![Thumbnail](https://i.ytimg.com/vi/0NhGS1j13Q0/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-13-nunca-volvio-a-argentina-y-es-nuestra-culpa.md` (WL-42, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=0NhGS1j13Q0

@@ -1,4 +1,5 @@
 # WL-621 — 🏠 CÓMO HACER un TECHO ÁRIDO paso a paso y ahorrar una fortuna
+![Thumbnail](https://i.ytimg.com/vi/tULqbx1Lw94/hqdefault.jpg)
 
 - **Fuente original**: `raw/casa-calefaccion/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=tULqbx1Lw94))
 - **Canal**: Permacultura Holistica (Martín — 1.ª fuente; construjo el techo propio; mismo canal de WL-496, chimenea negra)

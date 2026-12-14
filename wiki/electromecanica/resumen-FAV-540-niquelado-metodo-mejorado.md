@@ -1,4 +1,5 @@
 # Resumen: Niquelado casero — método mejorado (Haciendo Cosas Raras)
+![Thumbnail](https://i.ytimg.com/vi/0hNqim8l8aQ/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-niquelado-metodo-mejorado.md` ([YouTube](https://www.youtube.com/watch?v=0hNqim8l8aQ), FAV-540, carpeta Electromecanica/Otros)
 - **Canal**: Haciendo Cosas Raras

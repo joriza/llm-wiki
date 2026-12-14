@@ -1,4 +1,5 @@
 # WL-276 — «Hay algo que hacés al hablar y hace que te pierdan el respeto» (Franco Pisso)
+![Thumbnail](https://i.ytimg.com/vi/pM5VPKYp2Zk/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-09-24-hay-algo-que-haces-al-hablar-y-hace-que-te-pierdan-el-respeto.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=pM5VPKYp2Zk · Canal Franco Pisso · Publicado 2026-09-24 · 12:31 · Subtítulos automáticos es

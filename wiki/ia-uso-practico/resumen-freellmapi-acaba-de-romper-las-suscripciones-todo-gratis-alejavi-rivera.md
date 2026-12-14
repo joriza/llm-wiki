@@ -1,4 +1,5 @@
 # Resumen: ¡FreeLLMAPI acaba de romper las suscripciones de IA! TODO GRATIS y SIN límites
+![Thumbnail](https://i.ytimg.com/vi/7Oez8kmknOA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

@@ -1,4 +1,5 @@
 # WL-454 — "Si desconecto Meta, hoy no hay fraude en el país" | El duro análisis de Julio López
+![Thumbnail](https://i.ytimg.com/vi/TWkPVlM8cxQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-75/2026-08-27-si-desconecto-meta-hoy-no-hay-fraude-en-el-pais-el-duro-analisis-de-julio-lopez.md` ([Vídeo](https://www.youtube.com/watch?v=TWkPVlM8cxQ))
 - **Canal**: La Voz

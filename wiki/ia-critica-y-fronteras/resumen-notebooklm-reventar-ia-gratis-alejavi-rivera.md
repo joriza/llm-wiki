@@ -1,4 +1,5 @@
 # Resumen: ¡NotebookLM acaba de reventar la IA GRATIS! Y esto puedes hacer ahora
+![Thumbnail](https://i.ytimg.com/vi/SkuFcjfHWi4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: 11 casos de uso para potenciar NotebookLM con extensiones y herramientas).
 - **Canal**: Alejavi Rivera ([[alejavi-rivera]]).

@@ -1,4 +1,5 @@
 # WL-229 · ¿Vale la pena pagar cursos en la era de la IA?
+![Thumbnail](https://i.ytimg.com/vi/xWSSfrnk_eI/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-14-vale-la-pena-pagar-cursos-en-la-era-de-la-ia.md`
 - **Video**: [¿Vale la pena pagar cursos en la era de la IA?](https://www.youtube.com/watch?v=xWSSfrnk_eI)

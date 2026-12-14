@@ -1,4 +1,5 @@
 # Resumen: Casa 5×7 (video 11) — Regleado para un revoque de calidad
+![Thumbnail](https://i.ytimg.com/vi/av6sbLAThvc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

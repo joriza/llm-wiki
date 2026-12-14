@@ -1,4 +1,5 @@
 # FAV-416 — Atacando redes Wi-Fi con Wi-PWN ESP8266 NodeMCU — Alto Evolucionario
+![Thumbnail](https://i.ytimg.com/vi/HJ2jhVcDb5E/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-11-15-deauther-wifi-wipwn-esp8266-nodemcu.md (YouTube HJ2jhVcDb5E, canal Alto Evolucionario, 2021-10-27, ES con subs automáticos, 28:11).
 - **Dominio**: `electronica-practica/`.

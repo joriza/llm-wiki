@@ -1,4 +1,5 @@
 # WL-788 — Un año luz es tan inmenso que ni siquiera podemos concebirlo
+![Thumbnail](https://i.ytimg.com/vi/flNh80QXQH8/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ciencia-y-naturaleza/2026-09-30-un-ano-luz-es-tan-inmenso-que-ni-siquiera-podemos-concebirlo.md`
 - **Video**: https://www.youtube.com/watch?v=flNh80QXQH8

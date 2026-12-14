@@ -1,4 +1,5 @@
 # Resumen: 5 Cambios en el Desarrollo de Software que Están Pasando AHORA (2026)
+![Thumbnail](https://i.ytimg.com/vi/hKV5oAQlp2M/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

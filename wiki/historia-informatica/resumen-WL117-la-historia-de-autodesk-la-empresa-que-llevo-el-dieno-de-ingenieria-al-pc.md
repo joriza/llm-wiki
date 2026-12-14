@@ -1,4 +1,5 @@
 # Resumen: La Historia De AUTODESK — La Empresa Que Llevó el DISEÑO De INGENIERÍA Al PC
+![Thumbnail](https://i.ytimg.com/vi/bTCw5Dd6UMU/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/2026-10-16-la-historia-de-autodesk-la-empresa-que-llevo-el-dieno-de-ingenieria-al-pc.md` (WL-117, tramo 11)
 - **Canal**: Reliquias Tecnológicas

@@ -1,4 +1,5 @@
 # Resumen: DeepSeek Harness 🚀 conectar modelos locales de llama.cpp para programar con IA
+![Thumbnail](https://i.ytimg.com/vi/nYsJn7Fbj_c/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

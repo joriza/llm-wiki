@@ -1,4 +1,5 @@
 # WL-620 — Tu código de IA no es tan bueno como crees
+![Thumbnail](https://i.ytimg.com/vi/If_KIOuQTkM/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=If_KIOuQTkM))
 - **Canal**: Eric Risco | Inteligencia Artificial (1.ª fuente; autor de RSC Harness/RSC Brain — 2.ª pieza del tramo sobre su proyecto, tras WL-611)

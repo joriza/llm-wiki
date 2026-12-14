@@ -1,4 +1,5 @@
 # Resumen: Los resultados de la prueba PISA asustan
+![Thumbnail](https://i.ytimg.com/vi/mAIeFjkbQwA/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/UNKNOWN-fecha-los-resultados-de-la-prueba-pisa-asustan.md](../../raw/argentina/sociedad/UNKNOWN-fecha-los-resultados-de-la-prueba-pisa-asustan.md) ([vídeo](https://www.youtube.com/watch?v=mAIeFjkbQwA))
 - **Canal**: no identificado (metadatos del raw: UNKNOWN; el conductor se presenta como «Fran», docente universitario con canal educativo y libros propios, participante de la campaña «No entienden lo que leen» de Argentinos por la Educación — completar identificación en re-pass)

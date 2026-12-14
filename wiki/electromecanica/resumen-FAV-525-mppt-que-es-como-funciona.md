@@ -1,4 +1,5 @@
 # Resumen: MPPT — qué es y cómo funciona (ELECTRONOOBS)
+![Thumbnail](https://i.ytimg.com/vi/0Z52-wReNfY/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-mppt-que-es-como-funciona.md` ([YouTube](https://www.youtube.com/watch?v=0Z52-wReNfY), FAV-525, carpeta Electromecanica/Energias Renovables)
 - **Canal**: ELECTRONOOBS en Español

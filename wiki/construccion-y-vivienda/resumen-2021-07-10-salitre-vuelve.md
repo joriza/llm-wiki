@@ -1,4 +1,5 @@
 # Resumen: El error que hace que el salitre vuelva una y otra vez
+![Thumbnail](https://i.ytimg.com/vi/Azl6iwtc2dY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

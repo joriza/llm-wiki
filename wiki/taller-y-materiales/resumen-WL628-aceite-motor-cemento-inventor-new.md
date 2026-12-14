@@ -1,4 +1,5 @@
 # WL-628 — Mix USED MOTOR OIL with WHITE CEMENT (revestimiento de imitación de hormigón)
+![Thumbnail](https://i.ytimg.com/vi/h4TbFoYkcM4/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-07-28-mix-used-motor-oil-with-white-cement-and-see-the-amazing-results-that-shocked-ev.md` ([Vídeo](https://www.youtube.com/watch?v=h4TbFoYkcM4))
 - **Canal**: Inventor New (1.ª fuente; formato «experimento de bricolaje» con subtítulos manuales; en inglés el original, transcripción traducida)

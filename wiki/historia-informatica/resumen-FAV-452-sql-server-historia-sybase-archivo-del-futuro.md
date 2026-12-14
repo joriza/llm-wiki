@@ -1,4 +1,5 @@
 # FAV-452 — Microsoft no creó SQL Server desde cero: la historia olvidada de Sybase (Archivo del Futuro)
+![Thumbnail](https://i.ytimg.com/vi/sdrGJF0MUqs/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=sdrGJF0MUqs) — Canal **Archivo del Futuro**, publicado 2026-09-03, 27:23, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-sql-server-historia-sybase-archivo-del-futuro.md`

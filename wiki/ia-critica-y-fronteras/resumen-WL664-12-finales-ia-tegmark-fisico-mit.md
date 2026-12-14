@@ -1,4 +1,5 @@
 # WL-664 — Los 12 finales de la IA según un físico del MIT (Aprendizaje Supervisado)
+![Thumbnail](https://i.ytimg.com/vi/F_kGKDaXE1Y/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=F_kGKDaXE1Y) · Canal: Aprendizaje Supervisado · 2026-10-22 · 20:33 · Raw: `raw/ia-critica-y-fronteras/2026-10-22-los-12-finales-de-la-ia-segun-un-fisico-del-mit-el-ultimo-aterra.md`
 

@@ -1,4 +1,5 @@
 # Argentina es el próximo objetivo del poder anglosajón (Marcelo Gullo Omodeo, 2026-10-21)
+![Thumbnail](https://i.ytimg.com/vi/apz7zycYq5o/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2026-10-21-argentina-es-el-proximo-objetivo-del-poder-anglosajon-marcelo-gullo-omodeo.md`](../../raw/argentina/historia/2026-10-21-argentina-es-el-proximo-objetivo-del-poder-anglosajon-marcelo-gullo-omodeo.md) · **Video**: [youtube.com/watch?v=apz7zycYq5o](https://www.youtube.com/watch?v=apz7zycYq5o) · **Entidad**: [[marcelo-gullo-omodeo]] · **Duración**: 1:42:15
 

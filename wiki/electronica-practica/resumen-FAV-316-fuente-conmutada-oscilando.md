@@ -1,4 +1,5 @@
 # Cómo saber si una fuente conmutada está oscilando (Terrazocultor)
+![Thumbnail](https://i.ytimg.com/vi/U1LlPJg4e7Y/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=U1LlPJg4e7Y)
 - **Canal**: Terrazocultor jose manuel

@@ -1,4 +1,5 @@
 # WL-500 — DEJA de hervir los HUEVOS así: el truco japonés para que se pelen SOLOS
+![Thumbnail](https://i.ytimg.com/vi/lE5o1fxwhcE/hqdefault.jpg)
 
 - **Fuente original**: `raw/cocina/2026-11-09-deja-de-hervir-los-huevos-asi-el-truco-japones-para-que-se-pelen-solos-y-la-yema.md` ([Vídeo](https://www.youtube.com/watch?v=lE5o1fxwhcE))
 - **Canal**: Hiroshi Tanabe (1.ª fuente WL)

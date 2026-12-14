@@ -1,4 +1,5 @@
 # WL-735 — Plástico líquido para clonar piezas (Espacio de Cesar)
+![Thumbnail](https://i.ytimg.com/vi/uOeMKU7OY1o/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-11-20-plastico-liquido-para-clonar-piezas.md`
 - **Dominio definitivo**: `electromecanica` (consolidación T25, tramo 105)

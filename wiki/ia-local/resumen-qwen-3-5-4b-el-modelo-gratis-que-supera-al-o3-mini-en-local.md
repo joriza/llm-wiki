@@ -1,4 +1,5 @@
 # Resumen: Qwen 3.5 4B — el modelo gratis que supera al O3 Mini en local
+![Thumbnail](https://i.ytimg.com/vi/gYPX8NRg3vs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

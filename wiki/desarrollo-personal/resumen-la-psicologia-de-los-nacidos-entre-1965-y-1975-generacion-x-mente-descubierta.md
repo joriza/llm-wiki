@@ -1,4 +1,5 @@
 # Resumen: La Psicología de los Nacidos entre 1965 y 1975: la Generación Más Resiliente de la Historia
+![Thumbnail](https://i.ytimg.com/vi/J8CCv5zwBT0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

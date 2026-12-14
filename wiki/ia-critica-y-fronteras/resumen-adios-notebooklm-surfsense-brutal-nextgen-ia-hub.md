@@ -1,4 +1,5 @@
 # Resumen: ¿Adiós NotebookLM? Probé SurfSense y es BRUTAL (IA Gratis)
+![Thumbnail](https://i.ytimg.com/vi/cfNAIQtNbKY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña/tutorial: alternativa open source a NotebookLM).
 - **Canal**: NextGen IA Hub (página de entidad pendiente de consolidación).

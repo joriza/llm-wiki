@@ -1,4 +1,5 @@
 # Resumen: 1 MARXISTA vs 5 LIBERTARIOS | Reacción
+![Thumbnail](https://i.ytimg.com/vi/BRd-oFpYYKY/hqdefault.jpg)
 
 | | |
 |---|---|

@@ -1,4 +1,5 @@
 # Resumen: Logo — la tortuga que quiso cambiar la escuela
+![Thumbnail](https://i.ytimg.com/vi/Sj4LDrhQShU/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-01-logo-la-tortuga-que-quiso-cambiar-la-escuela.md` (WL-79, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=Sj4LDrhQShU

@@ -1,4 +1,5 @@
 # Resumen: 12 SITUACIONES EN LAS QUE DEBERÍAS HACERTE EL TONTO DESPUÉS DE LOS 60 | SABIDURÍA ESTOICA
+![Thumbnail](https://i.ytimg.com/vi/lDmGtFhdaJs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

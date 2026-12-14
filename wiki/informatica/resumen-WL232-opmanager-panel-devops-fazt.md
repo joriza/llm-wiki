@@ -1,4 +1,5 @@
 # WL-232 — OpManager: El Panel que Todo DevOps Debería Usar
+![Thumbnail](https://i.ytimg.com/vi/OZ3MNPZV6xc/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-13-opmanager-el-panel-que-todo-devops-deberia-usar.md`
 - **Video**: [OpManager: El Panel que Todo DevOps Debería Usar](https://www.youtube.com/watch?v=OZ3MNPZV6xc)

@@ -1,4 +1,5 @@
 # Resumen: Argentina: el país que no debería existir (Аргентина: страна, которой не должно существовать)
+![Thumbnail](https://i.ytimg.com/vi/0HzKjK62Cb0/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-10-27-.md` (WL-91, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=0HzKjK62Cb0

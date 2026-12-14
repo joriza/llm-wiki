@@ -1,4 +1,5 @@
 # Resumen: ¡Predicción exacta! 14 películas de los años 90 que adivinaron nuestro presente
+![Thumbnail](https://i.ytimg.com/vi/LgMY_rC3NV8/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-04-30-prediccion-exacta-14-peliculas-de-los-anos-90-que-adivinaron-nuestro-presente.md](../../raw/general/2026-04-30-prediccion-exacta-14-peliculas-de-los-anos-90-que-adivinaron-nuestro-presente.md) ([vídeo](https://www.youtube.com/watch?v=LgMY_rC3NV8))
 - **Canal**: Cine Leyendas Secretas

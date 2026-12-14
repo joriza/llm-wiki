@@ -1,4 +1,5 @@
 # WL-863 — Esto es una locura… (Anthropic prohíbe la crueldad «sostenida» hacia Claude)
+![Thumbnail](https://i.ytimg.com/vi/4era08kxDl0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/frontera-industria-ia/2026-10-14-esto-es-una-locura.md`
 - **Video**: https://www.youtube.com/watch?v=4era08kxDl0

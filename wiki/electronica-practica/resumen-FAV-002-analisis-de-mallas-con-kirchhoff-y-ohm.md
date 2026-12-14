@@ -1,4 +1,5 @@
 # Análisis de Mallas con Kirchhoff y Ohm
+![Thumbnail](https://i.ytimg.com/vi/LihRPe0zkGI/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=LihRPe0zkGI)
 - **Canal**: El profe García

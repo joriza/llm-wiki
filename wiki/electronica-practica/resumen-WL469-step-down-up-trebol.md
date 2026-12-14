@@ -1,4 +1,5 @@
 # WL-469 — Por qué dejamos las STEP DOWN y STEP UP
+![Thumbnail](https://i.ytimg.com/vi/7A3c34Nn_Ic/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-77/2026-08-28-por-que-dejamos-las-step-down-y-step-up.md` ([Vídeo](https://www.youtube.com/watch?v=7A3c34Nn_Ic))
 - **Canal**: TR3BOL ARGENTINA (Wá, fundadora/CEO; ~700 desarrollos industriales, normas IPC/CID — autofirmado)

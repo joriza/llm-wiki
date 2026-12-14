@@ -1,4 +1,5 @@
 # Resumen: La forma CORRECTA de programar con IA en 2027 — el método ODD
+![Thumbnail](https://i.ytimg.com/vi/MJelskUFTkk/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-29-la-forma-correcta-de-programar-con-ia-en-2027-el-metodo-odd.md` (WL-94, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=MJelskUFTkk

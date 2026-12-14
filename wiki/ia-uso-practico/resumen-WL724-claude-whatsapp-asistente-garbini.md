@@ -1,4 +1,5 @@
 # WL-724 — Claude + WhatsApp = $12,000/mes (Giuliana Garbini)
+![Thumbnail](https://i.ytimg.com/vi/cj0_w4NyRgs/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-11-21-claude-whatsapp-12-000-mes.md`
 - **Dominio definitivo**: `ia-uso-practico` (consolidación T25, tramo 105)

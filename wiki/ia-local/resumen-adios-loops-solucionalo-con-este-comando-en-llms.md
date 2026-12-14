@@ -1,4 +1,5 @@
 # Resumen: Adiós Loops — soluciónalo con este comando en LLMs
+![Thumbnail](https://i.ytimg.com/vi/pkXUnTO7Y9c/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

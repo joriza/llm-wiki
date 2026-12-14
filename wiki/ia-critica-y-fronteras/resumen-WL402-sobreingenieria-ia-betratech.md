@@ -1,4 +1,5 @@
 # WL-402 — ¿Estamos haciendo Sobreingeniería con la IA?
+![Thumbnail](https://i.ytimg.com/vi/T5E3HiHOBnY/hqdefault.jpg)
 
 - **Fuente**: `raw/ia-critica-y-fronteras/2026-09-06-estamos-haciendo-sobreingenieria-con-la-ia.md` (`T5E3HiHOBnY`, https://www.youtube.com/watch?v=T5E3HiHOBnY)
 - **Canal**: BettaTech (1.ª fuente WL)

@@ -1,4 +1,5 @@
 # WL-490 — El lago que se tragó todo desapareció en solo 3 horas — Lago Peigneur
+![Thumbnail](https://i.ytimg.com/vi/kDFUOIxxWvc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra\2026-10-12-el-lago-que-se-trago-todo-desaparecio-en-solo-3-horas-lago-peigneur.md` ([Vídeo](https://www.youtube.com/watch?v=kDFUOIxxWvc))
 - **Canal**: Global Archive (1.ª fuente WL; subtítulos manuales es-419)

@@ -1,4 +1,5 @@
 # Resumen: Desarrollo con Modelos IA Muy Pequeños — cómo programar con Gemma 4 E2B y Qwen 3.5 2B
+![Thumbnail](https://i.ytimg.com/vi/nDN9G6EsAfs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

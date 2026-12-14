@@ -1,4 +1,5 @@
 # CÓMO FUNCIONA UN CONDENSADOR | CURVAS DE CARGA-DESCARGA CON EL OSCILOSCOPIO
+![Thumbnail](https://i.ytimg.com/vi/3rBmi5CPCs0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=3rBmi5CPCs0)
 - **Canal**: Luis Carlos Galán

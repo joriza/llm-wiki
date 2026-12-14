@@ -1,4 +1,5 @@
 # WL-475 — Zip Drive Prometía Salvar tus Archivos… Hasta que Empezó a Hacer Click
+![Thumbnail](https://i.ytimg.com/vi/IqOLnQUgCZ0/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-78/2026-08-27-zip-drive-prometia-salvar-tus-archivos-hasta-que-empezo-a-hacer-clic.md` ([Vídeo](https://www.youtube.com/watch?v=IqOLnQUgCZ0))
 - **Canal**: ARCHIVO DEL FUTURO

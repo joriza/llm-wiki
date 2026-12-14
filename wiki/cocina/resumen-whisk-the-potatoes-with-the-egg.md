@@ -1,4 +1,5 @@
 # Resumen: Batir las patatas con el huevo — tortitas de patata y queso
+![Thumbnail](https://i.ytimg.com/vi/LiQYpVKUgys/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2025-05-10-whisk-the-potatoes-with-the-egg.md](../../raw/cocina/2025-05-10-whisk-the-potatoes-with-the-egg.md) ([vídeo](https://www.youtube.com/watch?v=LiQYpVKUgys))
 - **Canal**: MIRA GOTOVIT (canal de recetario viral de origen ruso; título original en inglés generado — «OH MY GOD IT'S DELICIOUS! WHISK THE POTATOES WITH THE EGG❗️I DON'T MAKE PIES ANYMORE!…» — con subtítulos manuales en español)

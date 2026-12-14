@@ -1,4 +1,5 @@
 # WL-813 — Aprende ANGULAR en 10 minutos — Tutorial desde Cero para Principiantes
+![Thumbnail](https://i.ytimg.com/vi/KAilbRX96-E/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/futuro-programacion/2023-09-08-aprende-angular-en-10-minutos-tutorial-desde-cero-para-principiantes.md`
 - **Video**: https://www.youtube.com/watch?v=KAilbRX96-E

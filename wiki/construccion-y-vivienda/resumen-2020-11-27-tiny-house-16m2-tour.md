@@ -1,4 +1,5 @@
 # Resumen: Vivirías en una casa de 16 m² — tour tiny house / minimalismo
+![Thumbnail](https://i.ytimg.com/vi/uMCLNB_cbe8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

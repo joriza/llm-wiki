@@ -1,4 +1,5 @@
 # Resumen: DHCP Explicado — por qué tu IP no es tuya (DORA, Lease y Wireshark)
+![Thumbnail](https://i.ytimg.com/vi/KmyzWUk_LdA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

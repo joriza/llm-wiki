@@ -1,4 +1,5 @@
 # WL-465 — "EL KAKAS": THERIAN Y CAMPEÓN DE FARMEAR AURA | Emmanuel Danann 🐍
+![Thumbnail](https://i.ytimg.com/vi/F06ClkdU64w/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-27-el-kakas-therian-y-campeon-de-farmear-aura-emmanuel-danann.md` ([Vídeo](https://www.youtube.com/watch?v=F06ClkdU64w))
 - **Canal**: Danann

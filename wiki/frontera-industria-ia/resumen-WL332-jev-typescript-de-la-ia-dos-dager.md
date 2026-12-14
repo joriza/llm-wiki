@@ -1,4 +1,5 @@
 # WL-332 — ¿Qué joraca es Jev? El TypeScript de la IA
+![Thumbnail](https://i.ytimg.com/vi/EejD_ojLYzc/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-09-21-que-joraca-es-jev-el-typescript-de-la-ia.md` ([vídeo](https://www.youtube.com/watch?v=EejD_ojLYzc))
 - **Canal**: Dos Dager

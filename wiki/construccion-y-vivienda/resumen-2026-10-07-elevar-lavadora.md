@@ -1,4 +1,5 @@
 # Resumen: Por qué nadie eleva la lavadora? #arquitectura #diseño #lavanderias
+![Thumbnail](https://i.ytimg.com/vi/hvCEXPhJDu0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

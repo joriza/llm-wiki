@@ -1,4 +1,5 @@
 # Resumen: Paredes súper lisas con piso autonivelante en tu proyecto de casa de 2 pisos
+![Thumbnail](https://i.ytimg.com/vi/ytCD4mxjK6s/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (fuente OFF-TOPIC para el dominio).
 - **Dominio**: `casa-calefaccion/` (por integrar la playlist canónica del lote; sin aporte directo a calefacción).

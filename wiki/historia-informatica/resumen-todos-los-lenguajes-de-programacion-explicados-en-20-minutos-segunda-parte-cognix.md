@@ -1,4 +1,5 @@
 # Resumen: Todos los lenguajes de programación explicados en 20 minutos (segunda parte)
+![Thumbnail](https://i.ytimg.com/vi/3WBlSKYMHcQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

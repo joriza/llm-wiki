@@ -1,4 +1,5 @@
 # WL-406 — Qwen en Claude Code: Programación LOCAL con IA y llama.cpp
+![Thumbnail](https://i.ytimg.com/vi/DRcknO84EZk/hqdefault.jpg)
 
 - **Fuente**: `raw/ia-local/2026-09-08-qwen-en-claude-code-programacion-local-con-ia-y-llama-cpp.md` (`DRcknO84EZk`, https://www.youtube.com/watch?v=DRcknO84EZk)
 - **Canal**: Nichonauta (4.ª+ fuente WL — entidad ya confirmada)

@@ -1,4 +1,5 @@
 # Resumen: ¿Qué está pasando con la justicia en Argentina?
+![Thumbnail](https://i.ytimg.com/vi/FzA3YgWDZOY/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/UNKNOWN-fecha-que-esta-pasando-con-la-justicia-en-argentina.md](../../raw/argentina/sociedad/UNKNOWN-fecha-que-esta-pasando-con-la-justicia-en-argentina.md) ([vídeo](https://www.youtube.com/watch?v=FzA3YgWDZOY))
 - **Canal**: no identificado (metadatos del raw: UNKNOWN; es un canal de entrevistas true-crime con comunidad propia («Enojados, colóricos, iracundos…» según el cierre) y el lema de contar «la historia del que hace bien las cosas» — completar identificación en re-pass)

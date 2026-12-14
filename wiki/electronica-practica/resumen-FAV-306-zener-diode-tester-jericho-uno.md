@@ -1,4 +1,5 @@
 # Zener Diode Tester. Cheap and reliable. up to 24V
+![Thumbnail](https://i.ytimg.com/vi/GwRyAGgpbPg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=GwRyAGgpbPg)
 - **Canal**: Jericho Uno

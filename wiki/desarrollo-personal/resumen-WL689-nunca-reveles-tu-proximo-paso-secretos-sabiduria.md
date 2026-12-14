@@ -1,4 +1,5 @@
 # WL-689 — Nunca Reveles Tu Próximo Paso — Haz Que Te Respeten | Discurso Motivacional de Jordan Peterson
+![Thumbnail](https://i.ytimg.com/vi/typz45j_fNY/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=typz45j_fNY) · Canal: Secretos de la Sabiduría · 2026-11-20 · 17:28 · Raw: `raw/desarrollo-personal/2026-11-20-nunca-reveles-tu-proximo-paso-haz-que-te-respeten-discurso-motivacional-de-jorda.md`
 

@@ -1,4 +1,5 @@
 # Resumen: Chimichurri para pizzas — el «mejor chimichurri pizzero de Argentina»
+![Thumbnail](https://i.ytimg.com/vi/YbK9XA5vYeY/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2024-02-26-chimichurri-para-pizzas-como-hacer-el-mejor-chimichurri-pizzero-de-argentina.md](../../raw/cocina/2024-02-26-chimichurri-para-pizzas-como-hacer-el-mejor-chimichurri-pizzero-de-argentina.md) ([vídeo](https://www.youtube.com/watch?v=YbK9XA5vYeY))
 - **Canal**: Gonzalo Dacovich - Maestro Pizzero

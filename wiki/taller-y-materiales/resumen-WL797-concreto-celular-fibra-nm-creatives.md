@@ -1,4 +1,5 @@
 # WL-797 — ¿El concreto celular es resistente? Lo fabricamos con fibra + Excel de costos de producción
+![Thumbnail](https://i.ytimg.com/vi/prlb2R4d4Ec/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/taller-y-materiales/2025-05-24-el-concreto-celular-es-resistente-lo-fabricamos-con-fibra-mas-excel-de-costos-de.md`
 - **Video**: https://www.youtube.com/watch?v=prlb2R4d4Ec

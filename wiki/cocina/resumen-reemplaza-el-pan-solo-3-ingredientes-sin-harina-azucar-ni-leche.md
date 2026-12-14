@@ -1,4 +1,5 @@
 # Resumen: «Reemplaza el pan» — panqueques de solo 3 ingredientes
+![Thumbnail](https://i.ytimg.com/vi/JVzRz1cJ-e8/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2025-05-05-reemplaza-el-pan-solo-3-ingredientes-sin-harina-azucar-ni-leche.md](../../raw/cocina/2025-05-05-reemplaza-el-pan-solo-3-ingredientes-sin-harina-azucar-ni-leche.md) ([vídeo](https://www.youtube.com/watch?v=JVzRz1cJ-e8))
 - **Canal**: Patricia Leite Nutrición Deliciosa (canal de nutrición de origen brasileño con contenido en español; ASR es automático)

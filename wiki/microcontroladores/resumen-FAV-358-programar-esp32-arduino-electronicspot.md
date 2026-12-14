@@ -1,4 +1,5 @@
 # FAV-358 — Programar ESP32 con Arduino | Instalar Configurar ESP32 en Arduino
+![Thumbnail](https://i.ytimg.com/vi/BQBFJ8qc3z4/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=BQBFJ8qc3z4) · canal ElectronicSpot · 2023-10-12 · 07:43 · FAV-358
 - **Transcripción**: `raw/microcontroladores/2023-10-12-programar-esp32-arduino-electronicspot.md`

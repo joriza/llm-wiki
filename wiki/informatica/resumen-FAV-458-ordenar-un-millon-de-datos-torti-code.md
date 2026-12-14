@@ -1,4 +1,5 @@
 # FAV-458 — Ordenar 1 millón de datos: 1 segundo o 10 minutos
+![Thumbnail](https://i.ytimg.com/vi/TTIA7LlI3rk/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=TTIA7LlI3rk) — Canal **Torti Code** («Torti»), publicado 2026-08-07, 17:05, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-ordenar-un-millon-de-datos-torti-code.md`

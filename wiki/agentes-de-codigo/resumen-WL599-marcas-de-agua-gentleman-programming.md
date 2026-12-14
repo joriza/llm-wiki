@@ -1,4 +1,5 @@
 # WL-599 — Marcas de agua en la IA?
+![Thumbnail](https://i.ytimg.com/vi/wCn6Y1OVzkc/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-11-marcas-de-agua-en-la-ia.md` ([Vídeo](https://www.youtube.com/watch?v=wCn6Y1OVzkc))
 - **Canal**: Gentleman Programming

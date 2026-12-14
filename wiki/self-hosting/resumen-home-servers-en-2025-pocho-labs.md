@@ -1,4 +1,5 @@
 # Home Servers en 2025: Todo lo que tenes que saber para comenzar!
+![Thumbnail](https://i.ytimg.com/vi/hwaho9SAMco/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=hwaho9SAMco)
 - **Resumen de**: `raw/self-hosting/2025-04-28-home-servers-en-2025-todo-lo-que-tenes-que-saber-para-comenzar.md`

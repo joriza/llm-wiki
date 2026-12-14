@@ -1,4 +1,5 @@
 # Cómo funciona un transistor y cómo usarlo correctamente
+![Thumbnail](https://i.ytimg.com/vi/qLxECOjrJVg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=qLxECOjrJVg)
 - **Canal**: Del 0 al 1

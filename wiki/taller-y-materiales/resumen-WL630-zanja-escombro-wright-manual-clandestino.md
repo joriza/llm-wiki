@@ -1,4 +1,5 @@
 # WL-630 — Este secreto de $2 detiene las grietas en tu casa PARA SIEMPRE. La industria lo ocultó desde 1902.
+![Thumbnail](https://i.ytimg.com/vi/edrXpCTg_hQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-08-06-este-secreto-de-2-detiene-las-grietas-en-tu-casa-para-siempre-la-industria-lo-oc.md` ([Vídeo](https://www.youtube.com/watch?v=edrXpCTg_hQ))
 - **Canal**: El Manual Clandestino (2.ª fuente del canal en el tramo, tras WL-629; mismo formato, mejor contenido)

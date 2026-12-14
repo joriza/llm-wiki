@@ -1,4 +1,5 @@
 # WL-695 — ¡Por fin! Una IMPRESORA 3D de METAL de Escritorio. | Así es SnowPod
+![Thumbnail](https://i.ytimg.com/vi/-Pa9HhONqxE/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=-Pa9HhONqxE) · Canal: Endika Mena · 2026-11-15 · 10:04 · Raw: `raw/informatica-teoria/2026-11-15-por-fin-una-impresora-3d-de-metal-de-escritorio-asi-es-snowpod.md`
 

@@ -1,4 +1,5 @@
 # WL-435 · Cómo Pensar como Analista: La habilidad #1 para el 2030
+![Thumbnail](https://i.ytimg.com/vi/k1cmk22ILrg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=k1cmk22ILrg) · raw: `2026-08-27-como-pensar-como-analista-la-habilidad-1-para-el-2030.md`
 - **Canal**: Caterina Abanoni (educación en análisis de datos; menciona su programa «Unicorn» — marco comercial declarado y excluido de la síntesis)

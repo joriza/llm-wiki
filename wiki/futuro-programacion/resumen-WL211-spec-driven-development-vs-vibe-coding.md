@@ -1,4 +1,5 @@
 # WL-211 · Spec-Driven Development vs vibe coding: cuál usar y cuándo
+![Thumbnail](https://i.ytimg.com/vi/k83I32V0IFg/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-17-spec-driven-development-vs-vibe-coding-cual-usar-y-cuando.md`
 - **Video**: [Spec-Driven Development vs vibe coding: cuál usar y cuándo](https://www.youtube.com/watch?v=k83I32V0IFg)

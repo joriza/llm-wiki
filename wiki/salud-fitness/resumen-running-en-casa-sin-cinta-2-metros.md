@@ -1,4 +1,5 @@
 # Resumen: RUNNING EN CASA SIN CINTA TROTADORA y en 2 METROS CUADRADOS 👉 (la solución está en tu armario!)
+![Thumbnail](https://i.ytimg.com/vi/nWAKf4kACMc/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2020-03-29-running-en-casa-sin-cinta-trotadora-y-en-2-metros-cuadrados-la-solucion-esta-en-.md](../../raw/salud-fitness/2020-03-29-running-en-casa-sin-cinta-trotadora-y-en-2-metros-cuadrados-la-solucion-esta-en-.md) ([vídeo](https://www.youtube.com/watch?v=nWAKf4kACMc))
 - **Canal**: Leonardo Mourglia (entrenador de running; el log de descarga lo registra como «Professor Leonardo Mourglia»)

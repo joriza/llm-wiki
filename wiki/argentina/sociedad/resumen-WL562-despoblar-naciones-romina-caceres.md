@@ -1,4 +1,5 @@
 # WL-562 — Así es cómo logran despoblar naciones. Romina Cáceres expone en el senado Argentino
+![Thumbnail](https://i.ytimg.com/vi/M4bXlm_bq94/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-08-13-asi-es-como-logran-despoblar-naciones-romina-caceres-expone-en-el-senado-argenti.md` ([Vídeo](https://www.youtube.com/watch?v=M4bXlm_bq94))
 - **Canal**: Psicoclinica Equilibrio (canal de la propia ponente)

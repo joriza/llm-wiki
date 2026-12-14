@@ -1,4 +1,5 @@
 # WL-631 — Esta mezcla de $4 pavimenta CUALQUIER patio PARA SIEMPRE
+![Thumbnail](https://i.ytimg.com/vi/Og8F6QlbV68/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-07-05-esta-mezcla-de-4-pavimenta-cualquier-patio-para-siempre-las-grandes-constructora.md` ([Vídeo](https://www.youtube.com/watch?v=Og8F6QlbV68))
 - **Canal**: El Manual Clandestino (3.ª fuente del canal en el tramo — formato content-farm con demos sin corte)

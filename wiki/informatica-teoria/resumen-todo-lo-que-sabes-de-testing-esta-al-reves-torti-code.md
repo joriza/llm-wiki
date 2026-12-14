@@ -1,4 +1,5 @@
 # Resumen: Todo lo que sabes de testing está al revés
+![Thumbnail](https://i.ytimg.com/vi/bivlfa5XUvk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

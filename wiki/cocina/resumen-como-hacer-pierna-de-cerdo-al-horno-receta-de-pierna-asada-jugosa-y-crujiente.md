@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer pierna de cerdo al horno (jugosa y crocante)
+![Thumbnail](https://i.ytimg.com/vi/9f83Y-42R-0/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2021-12-20-como-hacer-pierna-de-cerdo-al-horno-receta-de-pierna-asada-jugosa-y-crujiente.md](../../raw/cocina/2021-12-20-como-hacer-pierna-de-cerdo-al-horno-receta-de-pierna-asada-jugosa-y-crujiente.md) ([vídeo](https://www.youtube.com/watch?v=9f83Y-42R-0))
 - **Canal**: Receta Cubana

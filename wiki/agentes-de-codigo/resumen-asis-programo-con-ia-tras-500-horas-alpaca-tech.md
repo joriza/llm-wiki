@@ -1,4 +1,5 @@
 # Resumen: Así Programo con IA Tras +500 Horas (SOLO CÓPIAME)
+![Thumbnail](https://i.ytimg.com/vi/AEWKiU3WRxU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

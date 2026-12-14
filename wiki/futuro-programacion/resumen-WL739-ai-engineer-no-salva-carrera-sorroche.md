@@ -1,4 +1,5 @@
 # WL-739 — Ser AI Engineer NO va a salvar tu carrera (Tati Sorroche | PensarCoding Academy)
+![Thumbnail](https://i.ytimg.com/vi/F5-SU5Ot4OA/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-03-ser-ai-engineer-no-va-a-salvar-tu-carrera-como-programador.md`
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

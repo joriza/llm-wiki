@@ -1,4 +1,5 @@
 # WL-860 — ¿Es Un cuento chino una historia real? Análisis y resumen
+![Thumbnail](https://i.ytimg.com/vi/GFzgfXPQFZE/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-11-15-es-un-cuento-chino-una-historia-real-analisis-y-resumen.md`
 - **Video**: https://www.youtube.com/watch?v=GFzgfXPQFZE

@@ -1,4 +1,5 @@
 # WL-422 — I Discovered This Hidden Wiring Trick In An Old Forum!
+![Thumbnail](https://i.ytimg.com/vi/nMZ7KgRjVqM/hqdefault.jpg)
 
 - **Fuente**: `2024-05-04-i-discovered-this-hidden-wiring-trick-in-an-old-forum.md` (`nMZ7KgRjVqM`, https://www.youtube.com/watch?v=nMZ7KgRjVqM)
 - **Canal**: LRN2DIY («Aprende a Hacerlo Tú Mismo», Nils)

@@ -1,4 +1,5 @@
 # FAV-375 — Convertir una tira LED WS2812B en pantalla LED 16×16
+![Thumbnail](https://i.ytimg.com/vi/_cXA2WV_Ouo/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=_cXA2WV_Ouo) · canal El profe García · 2020-07-14 · 22:05 · FAV-375
 - **Transcripción**: `raw/leds-y-pantallas/2020-07-14-tira-led-pantalla-16x16-ws2812b-profe-garcia.md`

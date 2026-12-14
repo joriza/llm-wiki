@@ -1,4 +1,5 @@
 # Resumen WL-375: PROFESORES DE GEOGRAFÍA CUANDO TE QUIEREN DESAPROBAR — Maxi Fontán
+![Thumbnail](https://i.ytimg.com/vi/aYzPfeaaJqU/hqdefault.jpg)
 
 **Fuente original:** `raw/argentina/sociedad/2026-09-14-profesores-de-geografia-cuando-te-quieren-desaprobar.md` (YouTube: `aYzPfeaaJqU`, canal **Maxi Fontán**, publicado 2026-09-14, 0:59).
 

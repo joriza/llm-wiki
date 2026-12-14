@@ -1,4 +1,5 @@
 # Resumen — Cancún: torres de $50 millones se quedan sin playa — y México no va a salvarlas
+![Thumbnail](https://i.ytimg.com/vi/XtZJxqdDBjU/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-18-cancun-torres-de-50-millones-se-quedan-sin-playa-y-mexico-no-va-a-salvarlas.md` (video `XtZJxqdDBjU`, canal Cimientos de Lujo, 2026-10-18, 18:04, subtítulos automáticos)
 - **Dominio provisional**: wl (tramo-25) — consolidación diferida (L12)

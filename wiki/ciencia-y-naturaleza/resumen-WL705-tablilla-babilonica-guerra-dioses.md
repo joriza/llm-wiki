@@ -1,4 +1,5 @@
 # WL-705 — La tablilla babilónica que describe una guerra entre dioses antes del Sol y la Tierra
+![Thumbnail](https://i.ytimg.com/vi/uL2UDN3-6W4/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=uL2UDN3-6W4) · Canal: Registros Olvidados · 2026-11-17 · 47:47 · Raw: `raw/ciencia-y-naturaleza/2026-11-17-la-tablilla-babilonica-describe-una-guerra-entre-dioses-antes-del-sol-y-la-tierr.md`
 

@@ -1,4 +1,5 @@
 # WL-566 — Abandono a Loc-OS??
+![Thumbnail](https://i.ytimg.com/vi/soZgHdTKAXI/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-08-21-abandono-a-loc-os.md` ([Vídeo](https://www.youtube.com/watch?v=soZgHdTKAXI))
 - **Canal**: Locos por Linux (Nico, mantenedor de LocOS y F Linux)

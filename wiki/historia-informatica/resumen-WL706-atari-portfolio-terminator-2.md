@@ -1,4 +1,5 @@
 # WL-706 — La computadora de Terminator 2 era real (Atari Portfolio), y Atari la dejó morir
+![Thumbnail](https://i.ytimg.com/vi/AGmg-DwpEdA/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=AGmg-DwpEdA) · Canal: Corotero · 2026-11-19 · 19:26 · Raw: `raw/historia-informatica/2026-11-20-la-computadora-de-terminator-2-era-real-y-atari-la-dejo-morir.md`
 

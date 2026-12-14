@@ -1,4 +1,5 @@
 # WL-320 — LA SALAMANDRA MÁS BARATA DEL MERCADO — Review completa — ECO 7000 TROMEN
+![Thumbnail](https://i.ytimg.com/vi/bKZK65NdNWE/hqdefault.jpg)
 
 - **Fuente original**: `raw/casa-calefaccion/2025-08-18-la-salamandra-mas-barata-del-mercado-review-completa-eco-7000-tromen.md`
 - **Video**: [bKZK65NdNWE](https://www.youtube.com/watch?v=bKZK65NdNWE) (14:03, publicado 2025-08-18)

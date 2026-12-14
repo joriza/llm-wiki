@@ -1,4 +1,5 @@
 # Resumen: La ESTAFA moral de la MERITOCRACIA | Trabajo, esfuerzo y cansancio
+![Thumbnail](https://i.ytimg.com/vi/SFW9V-GZ7gs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica social).
 - **Canal**: [[cafe-kyoto]].

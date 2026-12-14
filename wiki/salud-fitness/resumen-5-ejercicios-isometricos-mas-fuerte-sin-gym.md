@@ -1,4 +1,5 @@
 # Resumen: Estos 5 Ejercicios Isométricos Te Harán Más Fuerte Sin Ir al Gym
+![Thumbnail](https://i.ytimg.com/vi/GfX9-JAFWRg/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-03-31-estos-5-ejercicios-isometricos-te-haran-mas-fuerte-sin-ir-al-gym.md](../../raw/salud-fitness/2026-03-31-estos-5-ejercicios-isometricos-te-haran-mas-fuerte-sin-ir-al-gym.md) ([vídeo](https://www.youtube.com/watch?v=GfX9-JAFWRg))
 - **Canal**: UNKNOWN en el raw (el log de descarga del runner lo atribuye a «REPETICION MAXIMA» — declarado UNKNOWN por metadatos incompletos [ASR/log — verificar])

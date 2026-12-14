@@ -1,4 +1,5 @@
 # Resumen: Los oficios que valdrán oro con la IA — qué estudiar ahora (Cava, Calero y Armesilla)
+![Thumbnail](https://i.ytimg.com/vi/XxJpNIRPamU/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-04-los-oficios-que-valdran-oro-con-la-ia-que-estudiar-ahora-cava-calero-y-armesilla.md` (WL-40, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=XxJpNIRPamU

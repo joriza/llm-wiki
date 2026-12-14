@@ -1,4 +1,5 @@
 # WL-462 — 🔥 CARLA GALEOTE YA NO SABE CÓMO JUSTIFICAR SU HIPOCRESÍA CON LAS MUJERES DE CEUTA
+![Thumbnail](https://i.ytimg.com/vi/HAKspWe323A/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-26-carla-galeote-ya-no-sabe-como-justificar-su-hipocresia-con-las-mujeres-de-ceuta.md` ([Vídeo](https://www.youtube.com/watch?v=HAKspWe323A))
 - **Canal**: La entropía de Valen

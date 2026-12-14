@@ -1,4 +1,5 @@
 # WL-553 — Ganar Dinero en YouTube: Solo el 0,7% de los que Suben Vídeos lo Logra
+![Thumbnail](https://i.ytimg.com/vi/gFLGmmAw7CE/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-25-ganar-dinero-en-youtube-solo-el-0-7-de-los-que-suben-videos-lo-logra-y-esto-es-l.md` ([Vídeo](https://www.youtube.com/watch?v=gFLGmmAw7CE))
 - **Canal**: Javier Amblar: Estrategia · IA · Negocio

@@ -1,4 +1,5 @@
 # Resumen: La MEJOR IA Gratis e Ilimitada Para Crear Imágenes SIN CENSURA
+![Thumbnail](https://i.ytimg.com/vi/O1IKmUk2Dzs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial/reseña de herramienta de IA generativa de imágenes local).
 - **Canal**: CreaTuIA (página de entidad pendiente de consolidación; misma fuente que [[resumen-4-mejores-ias-sin-censura-imagenes-gratis-creatuiia]]).

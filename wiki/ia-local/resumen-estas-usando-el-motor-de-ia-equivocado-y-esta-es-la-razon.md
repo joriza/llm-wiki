@@ -1,4 +1,5 @@
 # Resumen: Estás Usando el Motor de IA Equivocado… y Esta es la Razón
+![Thumbnail](https://i.ytimg.com/vi/DAlkCwhIIoY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

@@ -1,4 +1,5 @@
 # Resumen: Cómo la industria musical fabricó una generación sin criterio
+![Thumbnail](https://i.ytimg.com/vi/cg9ECtsHfSc/hqdefault.jpg)
 
 - **Fuente original**: [raw/2025-12-25-como-la-industria-musical-fabrico-una-generacion-sin-criterio.md](../../raw/general/2025-12-25-como-la-industria-musical-fabrico-una-generacion-sin-criterio.md) ([vídeo](https://www.youtube.com/watch?v=cg9ECtsHfSc))
 - **Canal**: Adrián Lusardi (según registro del runner; metadatos UNKNOWN en el raw)

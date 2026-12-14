@@ -1,4 +1,5 @@
 # Resumen — La Física Cuántica: la explicación completa (funciona, pero nadie sabe por qué)
+![Thumbnail](https://i.ytimg.com/vi/SCESF9Ie38Q/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-10-11-la-fisica-cuantica-la-explicacion-completa-funciona-pero-nadie-sabe-por-que.md` (video `SCESF9Ie38Q`, canal Ciencia Explicada, 2026-10-11, 41:50, subtítulos automáticos)
 - **Dominio provisional**: ciencia-y-naturaleza — consolidación diferida (L12)

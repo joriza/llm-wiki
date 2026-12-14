@@ -1,4 +1,5 @@
 # Pantallas OLED con Arduino: librerías y ejemplos (deMMake)
+![Thumbnail](https://i.ytimg.com/vi/XYBcr1KpN3Y/hqdefault.jpg)
 
 **Fuente**: [Pantallas Oled con Arduino Librerias y Ejemplos](https://www.youtube.com/watch?v=XYBcr1KpN3Y)
 **Canal**: deMMake · **Publicado**: 2019-05-30 · **Duración**: 12:23 · **Idioma**: es (subs automáticos)

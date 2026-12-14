@@ -1,4 +1,5 @@
 # WL-713 — Peligros para el cerebro de la adicción a las pantallas (Instituto Para Padres)
+![Thumbnail](https://i.ytimg.com/vi/qYJmkOWvZ5c/hqdefault.jpg)
 
 - **Fuente original**: `raw/educacion-ia/2023-05-12-peligros-para-el-cerebro-de-la-adiccion-a-las-pantallas-consecuencias-de-adiccio.md` ([Vídeo](https://www.youtube.com/watch?v=qYJmkOWvZ5c))
 - **Dominio definitivo**: `educacion-ia` (consolidación T25, tramo 105)

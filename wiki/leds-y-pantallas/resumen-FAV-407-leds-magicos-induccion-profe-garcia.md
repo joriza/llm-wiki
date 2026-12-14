@@ -1,4 +1,5 @@
 # LEDs mágicos por inducción electromagnética (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/-zV_KVFG-iY/hqdefault.jpg)
 
 **Fuente**: [✅LED Mágicos, el secreto revelado y construcción desde cero](https://www.youtube.com/watch?v=-zV_KVFG-iY)
 **Canal**: El profe García · **Publicado**: 2022-05-18 · **Duración**: 13:03 · **Idioma**: es (subs automáticos)

@@ -1,4 +1,5 @@
 # Resumen: Cuneo revela secretos que nunca contó de Milei (entrevista en Viviana Canosa)
+![Thumbnail](https://i.ytimg.com/vi/rtm31LMjJdo/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-30-cuneo-revela-secretos-que-nunca-conto-de-milei-cuneo-santiago-javier-karina-vivi.md` (WL-119, tramo 11)
 - **Canal**: Politica Argentina

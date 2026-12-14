@@ -1,4 +1,5 @@
 # Resumen: Los EXPERIMENTOS que demuestran que EGOÍSMO es una derrota matemática
+![Thumbnail](https://i.ytimg.com/vi/5dBGC8GSzPY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

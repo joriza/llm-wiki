@@ -1,4 +1,5 @@
 # Resumen: Cómo Eliminar la Humedad por Condensación (7 consejos)
+![Thumbnail](https://i.ytimg.com/vi/kaYO9oHtogs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

@@ -1,4 +1,5 @@
 # Resumen: DeepSeek acaba de SUPERAR a Claude — este flujo de código lo cambia TODO
+![Thumbnail](https://i.ytimg.com/vi/L6TrE8f3kpE/hqdefault.jpg)
 
 - **Fuente original**: [raw/agentes-de-codigo/2026-11-11-deepseek-acaba-de-superar-a-claude-este-flujo-de-codigo-lo-cambia-todo.md](../../raw/agentes-de-codigo/2026-11-11-deepseek-acaba-de-superar-a-claude-este-flujo-de-codigo-lo-cambia-todo.md) ([vídeo](https://www.youtube.com/watch?v=L6TrE8f3kpE))
 - **Canal**: Cognix

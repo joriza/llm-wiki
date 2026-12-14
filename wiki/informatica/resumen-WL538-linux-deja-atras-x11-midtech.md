@@ -1,4 +1,5 @@
 # WL-538 — Linux Está Dejando Atrás una Limitación Histórica… Finalmente
+![Thumbnail](https://i.ytimg.com/vi/qMRGbMlZmH8/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-08-25-linux-esta-dejando-atras-una-limitacion-historica-finalmente.md` ([Vídeo](https://www.youtube.com/watch?v=qMRGbMlZmH8))
 - **Canal**: Mid tech

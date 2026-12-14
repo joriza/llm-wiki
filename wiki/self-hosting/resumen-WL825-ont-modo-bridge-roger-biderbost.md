@@ -1,4 +1,5 @@
 # WL-825 — Configurar ONT en MODO PUENTE o BRIDGE | Fibra Óptica
+![Thumbnail](https://i.ytimg.com/vi/B-DzMD5xmDQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2023-04-08-configurar-ont-en-modo-puente-o-bridge-fibra-optica.md`
 - **Video**: https://www.youtube.com/watch?v=B-DzMD5xmDQ

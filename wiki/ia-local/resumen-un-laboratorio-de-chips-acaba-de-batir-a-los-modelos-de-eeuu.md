@@ -1,4 +1,5 @@
 # Resumen: Un Laboratorio De Chips Acaba De Batir A Los Modelos De EEUU
+![Thumbnail](https://i.ytimg.com/vi/huQRi8wmbXs/hqdefault.jpg)
 
 - **Fuente original**: [raw/ia-local/2026-11-12-un-laboratorio-de-chips-acaba-de-batir-a-los-modelos-de-eeuu.md](../../raw/ia-local/2026-11-12-un-laboratorio-de-chips-acaba-de-batir-a-los-modelos-de-eeuu.md) ([vídeo](https://www.youtube.com/watch?v=huQRi8wmbXs))
 - **Canal**: Jorge Marfil

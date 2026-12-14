@@ -1,4 +1,5 @@
 # WL-485 — Todo lo que Sabemos del Lago Baikal — Y Por Qué Se Está Abriendo
+![Thumbnail](https://i.ytimg.com/vi/O-x6b7KBv_M/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra\2026-11-16-todo-lo-que-sabemos-del-lago-baikal-y-por-que-se-esta-abriendo.md` ([Vídeo](https://www.youtube.com/watch?v=O-x6b7KBv_M))
 - **Canal**: Coordenada Crítica (1.ª fuente WL; subtítulos manuales)

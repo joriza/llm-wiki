@@ -1,4 +1,5 @@
 # ¿Flema Pegada que NO sale? No es Moco, es PEPSINA (Causa Oculta)
+![Thumbnail](https://i.ytimg.com/vi/xjJRmH1V_Rs/hqdefault.jpg)
 
 - **Fuente original**: `raw/salud-fitness/2026-02-04-flema-pegada-que-no-sale-no-es-moco-es-pepsina-causa-oculta.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=xjJRmH1V_Rs))
 - **Canal**: Dr. Alberto Sanagustín

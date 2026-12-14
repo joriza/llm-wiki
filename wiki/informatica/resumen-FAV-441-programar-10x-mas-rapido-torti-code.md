@@ -1,4 +1,5 @@
 # FAV-441 — Aprende a Programar 10X Más Rápido (Nadie Te Lo Dice)
+![Thumbnail](https://i.ytimg.com/vi/4uIdvfwiEhc/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=4uIdvfwiEhc) — Canal **Torti Code**, publicado 2026-04-03, 10:15, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-programar-10x-mas-rapido-torti-code.md`

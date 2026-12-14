@@ -1,4 +1,5 @@
 # WL-333 — Cuantización de Modelos de IA 🚀 ¿Realmente se Pierde CALIDAD?
+![Thumbnail](https://i.ytimg.com/vi/SyLPqEO0YUU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-09-23-cuantizacion-de-modelos-de-ia-realmente-se-pierde-calidad.md` ([vídeo](https://www.youtube.com/watch?v=SyLPqEO0YUU))
 - **Canal**: Nichonauta

@@ -1,4 +1,5 @@
 # Resumen: Me hice mi propio asistente de IA (open source) — por qué y cómo
+![Thumbnail](https://i.ytimg.com/vi/mXQEpPqhOqU/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-04-me-hice-mi-propio-asistente-de-ia-open-source-por-que-y-como.md` (WL-82, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=mXQEpPqhOqU

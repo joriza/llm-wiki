@@ -1,4 +1,5 @@
 # WL-554 — YPF ¿Por qué vendí? Análisis detallado de su balance record 🚀
+![Thumbnail](https://i.ytimg.com/vi/kHTjXyPv-Uk/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/economia/2026-08-25-ypf-por-que-vendi-analisis-detallado-de-su-balance-record.md` ([Vídeo](https://www.youtube.com/watch?v=kHTjXyPv-Uk))
 - **Canal**: El Hombre de la Bolsa

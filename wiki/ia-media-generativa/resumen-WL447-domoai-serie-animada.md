@@ -1,4 +1,5 @@
 # WL-447 — La IA que Hace Tu SERIE de Dibujos Animados (DomoAI)
+![Thumbnail](https://i.ytimg.com/vi/hhQaeBhTsgo/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-media-generativa/2026-08-31-la-ia-que-hace-tu-serie-de-dibujos-animados-domoai.md` ([Vídeo](https://www.youtube.com/watch?v=hhQaeBhTsgo))
 - **Canal**: Javier Amblar: Estrategia · IA · Negocio

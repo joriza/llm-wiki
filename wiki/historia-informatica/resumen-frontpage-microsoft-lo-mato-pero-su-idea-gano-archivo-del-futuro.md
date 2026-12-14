@@ -1,4 +1,5 @@
 # Resumen: FrontPage — Microsoft lo mató, pero su idea ganó
+![Thumbnail](https://i.ytimg.com/vi/FhtNxzKO310/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

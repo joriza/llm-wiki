@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué NO reescribo todo en Rust? (aunque la IA escriba el código por mí)
+![Thumbnail](https://i.ytimg.com/vi/7hkKvzsVuu8/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-13-por-que-no-reescribo-todo-en-rust-aunque-la-ia-escriba-el-codigo-por-mi.md` (WL-46, tramo 4 — descargada como cabeza de la lista curada)
 - **URL**: https://www.youtube.com/watch?v=7hkKvzsVuu8

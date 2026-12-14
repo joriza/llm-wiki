@@ -1,4 +1,5 @@
 # Resumen: Transistor Explicado (BJT)
+![Thumbnail](https://i.ytimg.com/vi/zh7PeHAZRLY/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-transistor-explicado.md` ([YouTube](https://www.youtube.com/watch?v=zh7PeHAZRLY), FAV-502, carpeta Electromecanica/Electronica)
 - **Canal**: Engineering Mindset (Mentalidad De Ingeniería)

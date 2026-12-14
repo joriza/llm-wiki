@@ -1,4 +1,5 @@
 # WL-464 — Frigate + Home Assistant: cámaras locales sin nubes y suscripciones
+![Thumbnail](https://i.ytimg.com/vi/n2IySV8mBKQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-06-25-frigate-home-assistant-camaras-locales-sin-nubes-y-suscripciones.md` ([Vídeo](https://www.youtube.com/watch?v=n2IySV8mBKQ))
 - **Canal**: Home Assistant y Domótica Fácil

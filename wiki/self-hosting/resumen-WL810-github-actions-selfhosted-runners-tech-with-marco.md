@@ -1,4 +1,5 @@
 # WL-810 — GitHub Actions Self-hosted Runners | easy devops tutorial ci/cd
+![Thumbnail](https://i.ytimg.com/vi/aLHyPZO0Fy0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2024-04-01-github-actions-selfhosted-runners-easy-devops-tutorial-ci-cd.md`
 - **Video**: https://www.youtube.com/watch?v=aLHyPZO0Fy0

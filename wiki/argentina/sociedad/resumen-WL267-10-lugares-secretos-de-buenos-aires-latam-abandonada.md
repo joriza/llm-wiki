@@ -1,4 +1,5 @@
 # WL-267 — «10 Lugares Secretos de Buenos Aires Que Casi Nadie Conoce» (LATAM ABANDONADA)
+![Thumbnail](https://i.ytimg.com/vi/U5EfsOY_v0A/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-05-10-lugares-secretos-de-buenos-aires-que-casi-nadie-conoce.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=U5EfsOY_v0A · Canal LATAM ABANDONADA · Publicado 2026-10-05 · 32:38 · Subtítulos automáticos es

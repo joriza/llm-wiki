@@ -1,4 +1,5 @@
 # WL-482 — La Ruptura de Pangea: cómo se partió el supercontinente
+![Thumbnail](https://i.ytimg.com/vi/381Z-cRDvtQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra\2026-11-06-la-ruptura-de-pangea-como-se-partio-el-supercontinente-documental-completo.md` ([Vídeo](https://www.youtube.com/watch?v=381Z-cRDvtQ))
 - **Canal**: Geocronia (1.ª fuente WL)

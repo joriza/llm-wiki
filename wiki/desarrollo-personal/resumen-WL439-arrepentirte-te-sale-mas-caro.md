@@ -1,4 +1,5 @@
 # WL-439 — Arrepentirte te sale más caro
+![Thumbnail](https://i.ytimg.com/vi/t3J_3U8mOtM/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-73/2026-05-29-arrepentirte-te-sale-mas-caro.md` ([Vídeo](https://www.youtube.com/watch?v=t3J_3U8mOtM))
 - **Canal**: Santiago Bilinkis (Futuro en Construcción)

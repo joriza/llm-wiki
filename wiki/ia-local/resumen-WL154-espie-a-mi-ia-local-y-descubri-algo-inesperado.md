@@ -1,4 +1,5 @@
 # WL-154 · Espié a mi IA local… y descubrí algo inesperado
+![Thumbnail](https://i.ytimg.com/vi/WdOLEwGuEN8/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-26-espie-a-mi-ia-local-y-descubri-algo-inesperado.md`
 - **Video**: [WdOLEwGuEN8](https://www.youtube.com/watch?v=WdOLEwGuEN8)

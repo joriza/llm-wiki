@@ -1,4 +1,5 @@
 # Resumen: Enterramos este caño en el patio y enfría toda la casa sin electricidad
+![Thumbnail](https://i.ytimg.com/vi/a35wX3F1R1g/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

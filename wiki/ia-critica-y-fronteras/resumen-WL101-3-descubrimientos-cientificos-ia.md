@@ -1,4 +1,5 @@
 # Resumen: Hito histórico — 3 nuevos descubrimientos científicos gracias a la IA
+![Thumbnail](https://i.ytimg.com/vi/rWQ2CP3r75Q/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-28-hito-historico-3-nuevos-descubrimientos-cientificos-gracias-a-la-ia.md` (WL-101, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=rWQ2CP3r75Q

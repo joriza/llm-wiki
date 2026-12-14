@@ -1,4 +1,5 @@
 # WL-559 — Conectores DC firmes o flojos (5525 en 5521)
+![Thumbnail](https://i.ytimg.com/vi/x2RaF_BHb_o/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-08-21-conectores-dc-firmes-o-flojos-5525-en-5521.md` ([Vídeo](https://www.youtube.com/watch?v=x2RaF_BHb_o))
 - **Canal**: acaele

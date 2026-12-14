@@ -1,4 +1,5 @@
 # WL-792 — NO compres un NVR: monta Frigate y dota de IA a tus cámaras
+![Thumbnail](https://i.ytimg.com/vi/2LC653Mecz8/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2026-08-06-no-compres-un-nvr-monta-frigate-y-dota-de-ia-a-tus-camaras.md`
 - **Video**: https://www.youtube.com/watch?v=2LC653Mecz8

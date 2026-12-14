@@ -1,4 +1,5 @@
 # Resumen: Cómo sellar ventanas para que no entre agua
+![Thumbnail](https://i.ytimg.com/vi/ZDi8GR7nAoo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

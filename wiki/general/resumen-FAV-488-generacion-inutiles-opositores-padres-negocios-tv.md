@@ -1,4 +1,5 @@
 # FAV-488 — ¿Hacia una generación de inútiles? (Negocios TV)
+![Thumbnail](https://i.ytimg.com/vi/nVzidt0Zz3w/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=nVzidt0Zz3w) — Canal **Negocios TV** (editorial de opinión, estilo coloquial), publicado 2026-07-14, 15:40, ES (subtítulos automáticos).
 - **Raw**: `raw/general/2026-11-15-generacion-inutiles-opositores-padres-negocios-tv.md`

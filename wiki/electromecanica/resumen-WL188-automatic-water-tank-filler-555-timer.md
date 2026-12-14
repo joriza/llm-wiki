@@ -1,4 +1,5 @@
 # WL-188 · Automatic Water Tank Filler Using 555 Timer
+![Thumbnail](https://i.ytimg.com/vi/T7Jy082bmz4/hqdefault.jpg)
 
 - **Fuente original**: `raw/electromecanica/2026-10-13-automatic-water-tank-filler-using-555-timer.md` (`T7Jy082bmz4`)
 - **Canal**: Wirecora · **Publicado**: 2026-10-13 · **Duración**: 0:06 (Short) · **Idioma**: inglés (subtítulos automáticos)

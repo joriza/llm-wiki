@@ -1,4 +1,5 @@
 # WL-875 — Cómo los mediocres hemos conquistado el mundo (Los engranajes de Occidente 2)
+![Thumbnail](https://i.ytimg.com/vi/FjCkTBtz5iQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2022-06-19-como-los-mediocres-hemos-conquistado-el-mundo-los-engranajes-de-occidente-2.md`
 - **Video**: https://www.youtube.com/watch?v=FjCkTBtz5iQ

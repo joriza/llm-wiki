@@ -1,4 +1,5 @@
 # ¿16 GB de VRAM alcanzan para un máster en Derecho con IA LOCAL?
+![Thumbnail](https://i.ytimg.com/vi/OFO-Uo-O6Mk/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-11-16-gb-de-vram-alcanzan-para-un-master-en-derecho-con-ia-local.md`
 - **Video**: [¿16 GB de VRAM alcanzan para un máster en Derecho con IA LOCAL?](https://www.youtube.com/watch?v=OFO-Uo-O6Mk)

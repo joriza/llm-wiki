@@ -1,4 +1,5 @@
 # WL-450 — El fin del Vibe Coding: Crea software robusto con este método
+![Thumbnail](https://i.ytimg.com/vi/5HaOxAAA5qI/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-75/2026-08-27-el-fin-del-vibe-coding-crea-software-robusto-con-este-metodo.md` ([Vídeo](https://www.youtube.com/watch?v=5HaOxAAA5qI))
 - **Canal**: MoureDev by Brais Moure

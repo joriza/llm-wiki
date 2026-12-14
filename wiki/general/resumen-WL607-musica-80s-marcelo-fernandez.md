@@ -1,4 +1,5 @@
 # WL-607 — ¿Por qué la MÚSICA de LOS 80s SUENA ASÍ?
+![Thumbnail](https://i.ytimg.com/vi/vJvKExiPllw/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=vJvKExiPllw))
 - **Canal**: Marcelo Fernández (1.ª fuente)

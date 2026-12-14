@@ -1,4 +1,5 @@
 # WL-342 · Qwen 3.6 35B A3B en Pi-Agent: más inteligente y rápido con MoE
+![Thumbnail](https://i.ytimg.com/vi/MFf8WPXHESw/hqdefault.jpg)
 
 - **Fuente**: [`raw/ia-local/2026-09-21-qwen-3-6-35b-a3b-en-pi-agent-mas-inteligente-y-rapido-con-moe.md`](../../raw/ia-uso-practico/2026-09-21-qwen-3-6-35b-a3b-en-pi-agent-mas-inteligente-y-rapido-con-moe.md) — vídeo de YouTube `MFf8WPXHESw`
 - **Canal**: Nichonauta

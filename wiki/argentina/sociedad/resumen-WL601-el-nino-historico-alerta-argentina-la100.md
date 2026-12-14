@@ -1,4 +1,5 @@
 # WL-601 — ⛈️ URGENTE! | EL NIÑO HISTÓRICO | ALERTA EN ARGENTINA ⛈️
+![Thumbnail](https://i.ytimg.com/vi/scuLj28t83k/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=scuLj28t83k))
 - **Canal**: La 100 (1.ª fuente)

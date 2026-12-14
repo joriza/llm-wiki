@@ -1,4 +1,5 @@
 # Resumen WL-366: ¿Estamos creando nuestra propia extinción? La confesión de un experto — Fazt
+![Thumbnail](https://i.ytimg.com/vi/vQmkfYz2Nq8/hqdefault.jpg)
 
 **Fuente original:** `raw/ia-critica-y-fronteras/2026-09-16-estamos-creando-nuestra-propia-extincion-la-confesion-de-un-experto-ia-futuro-cu.md` (YouTube: `vQmkfYz2Nq8`, canal **Fazt**, publicado 2026-09-16, 2:25).
 

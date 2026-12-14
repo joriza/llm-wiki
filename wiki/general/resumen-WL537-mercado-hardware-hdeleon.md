@@ -1,4 +1,5 @@
 # WL-537 — 🔥 Los programadores están ignorando este mercado
+![Thumbnail](https://i.ytimg.com/vi/WFmALD7Uhg4/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-20-los-programadores-estan-ignorando-este-mercado.md` ([Vídeo](https://www.youtube.com/watch?v=WFmALD7Uhg4))
 - **Canal**: hdeleon.net (Héctor de León)

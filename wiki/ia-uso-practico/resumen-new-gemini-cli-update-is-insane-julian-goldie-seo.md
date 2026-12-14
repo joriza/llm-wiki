@@ -1,4 +1,5 @@
 # Resumen: NEW Gemini CLI Update is INSANE!
+![Thumbnail](https://i.ytimg.com/vi/x14zcZHjz5M/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (novedad/herramienta: extensiones de Gemini CLI).
 - **Canal**: Julian Goldie SEO (página de entidad pendiente de consolidación; el video lo presenta el «avatar digital» del CEO de Goldie Agency).

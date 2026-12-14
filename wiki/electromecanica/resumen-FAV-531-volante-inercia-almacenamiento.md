@@ -1,4 +1,5 @@
 # Resumen: El volante de inercia para almacenar energía solar (Legado de Construcción N)
+![Thumbnail](https://i.ytimg.com/vi/VwUYgcmTNc0/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-volante-inercia-almacenamiento.md` ([YouTube](https://www.youtube.com/watch?v=VwUYgcmTNc0), FAV-531, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Legado de Construcción N

@@ -1,4 +1,5 @@
 # Resumen: El Kit De Emergencia De IA Que Todos Deberían Montar
+![Thumbnail](https://i.ytimg.com/vi/mkATVkOvJbQ/hqdefault.jpg)
 
 - **Fuente original**: [raw/ia-local/2026-11-11-el-kit-de-emergencia-de-ia-que-todos-deberian-montar.md](../../raw/ia-local/2026-11-11-el-kit-de-emergencia-de-ia-que-todos-deberian-montar.md) ([vídeo](https://www.youtube.com/watch?v=mkATVkOvJbQ))
 - **Canal**: Jorge Marfil

@@ -1,4 +1,5 @@
 # FAV-353 — Esto cambia TODO lo que sabías sobre conectar ESP32: ESP-NOW (IoT Lab)
+![Thumbnail](https://i.ytimg.com/vi/Mwsj5db-5_I/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2026-01-11-esp-now-conectar-esp32-iotlab.md` — https://www.youtube.com/watch?v=Mwsj5db-5_I — canal IoT Lab, 2026-01-11, 12:43, español (subs automáticos).
 - **Dominio**: `electronica-practica/`.

@@ -1,4 +1,5 @@
 # Resumen: PISA — Argentina en crisis educativa; peores resultados en 20 años y el rol de la IA
+![Thumbnail](https://i.ytimg.com/vi/rY0bok0boYM/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-09-08-pisa-argentina-en-crisis-educativa.md](../../raw/argentina/sociedad/2026-09-08-pisa-argentina-en-crisis-educativa.md) ([vídeo](https://www.youtube.com/watch?v=rY0bok0boYM))
 - **Canal**: LA NACION (emisión en vivo / panel; conductor nombrado como «Claudio» en el audio)

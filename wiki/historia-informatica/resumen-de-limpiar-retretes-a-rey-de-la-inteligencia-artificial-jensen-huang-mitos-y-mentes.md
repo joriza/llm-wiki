@@ -1,4 +1,5 @@
 # Resumen: De limpiar retretes a rey de la inteligencia artificial — Jensen Huang
+![Thumbnail](https://i.ytimg.com/vi/xHd4RftVrBY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

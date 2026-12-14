@@ -1,4 +1,5 @@
 # WL-898 — The DICTATORSHIP everyone wants to LIVE IN (Un mundo feliz de Huxley)
+![Thumbnail](https://i.ytimg.com/vi/76OKoCghKSM/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/critica-tecnologica/2026-12-06-la-dictadura-en-la-que-todos-quieren-vivir.md`
 - **Video**: https://www.youtube.com/watch?v=76OKoCghKSM

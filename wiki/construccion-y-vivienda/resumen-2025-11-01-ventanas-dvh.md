@@ -1,4 +1,5 @@
 # Resumen: Ventanas con Doble Vidrio (DVH): ¿Aíslan de Verdad o es puro Marketing?
+![Thumbnail](https://i.ytimg.com/vi/MCG8hgdz0Z4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

@@ -1,4 +1,5 @@
 # FAV-467 — Cómo PROGRAMAR Arduino UNO desde CERO, Capítulo #02 (Johann Perez E)
+![Thumbnail](https://i.ytimg.com/vi/EEKMPT_YcTI/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=EEKMPT_YcTI) — Canal **Johann Perez E**, publicado 2021-02-05, 13:16, ES (subtítulos manuales).
 - **Raw**: `raw/microcontroladores/2026-11-15-programar-arduino-uno-desde-cero-cap2-johann-perez.md`

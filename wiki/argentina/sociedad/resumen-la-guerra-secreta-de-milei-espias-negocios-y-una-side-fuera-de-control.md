@@ -1,4 +1,5 @@
 # Resumen: LA GUERRA SECRETA DE MILEI: espías, negocios y una SIDE fuera de control
+![Thumbnail](https://i.ytimg.com/vi/xT56-VI94zo/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-11-07-la-guerra-secreta-de-milei-espias-negocios-y-una-side-fuera-de-control.md](../../raw/argentina/sociedad/2026-11-07-la-guerra-secreta-de-milei-espias-negocios-y-una-side-fuera-de-control.md) ([vídeo](https://www.youtube.com/watch?v=xT56-VI94zo))
 - **Canal**: El Presto

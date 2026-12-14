@@ -1,4 +1,5 @@
 # WL-719 — Estoy harto de programar con IA (Helmcode)
+![Thumbnail](https://i.ytimg.com/vi/l0wvwafjN2k/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-21-estoy-harto-de-programar-con-ia.md` ([Vídeo](https://www.youtube.com/watch?v=l0wvwafjN2k))
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

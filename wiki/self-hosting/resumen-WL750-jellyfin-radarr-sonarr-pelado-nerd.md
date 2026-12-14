@@ -1,4 +1,5 @@
 # WL-750 — Jellyfin + Radarr + Sonarr 100 % AUTOMATIZADO [PARTE 1] (Pelado Nerd)
+![Thumbnail](https://i.ytimg.com/vi/kSx2W34abKs/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-07-29-jellyfin-radarr-sonarr-100-automatizado-parte-1.md` ([YouTube](https://www.youtube.com/watch?v=kSx2W34abKs))
 - **Canal**: Pelado Nerd (6.ª fuente — [[pelado-nerd]])

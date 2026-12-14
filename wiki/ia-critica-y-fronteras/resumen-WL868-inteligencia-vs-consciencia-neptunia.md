@@ -1,4 +1,5 @@
 # WL-868 — Inteligencia vs Consciencia
+![Thumbnail](https://i.ytimg.com/vi/IO9wige2xgo/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-29-inteligencia-vs-consciencia.md`
 - **Video**: https://www.youtube.com/watch?v=IO9wige2xgo

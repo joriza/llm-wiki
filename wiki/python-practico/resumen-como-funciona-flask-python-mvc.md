@@ -1,4 +1,5 @@
 # Resumen: Cómo funciona Flask (Python) MVC
+![Thumbnail](https://i.ytimg.com/vi/2bXBe-UMTsU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

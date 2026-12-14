@@ -1,4 +1,5 @@
 # Resumen: Este nuevo lenguaje acaba de superar a C++ (Gus)
+![Thumbnail](https://i.ytimg.com/vi/AB7DSx6JT1Q/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-12-este-nuevo-lenguaje-acaba-de-superar-a-c.md` (WL-55, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=AB7DSx6JT1Q

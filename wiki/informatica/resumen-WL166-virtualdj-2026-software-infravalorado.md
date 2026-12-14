@@ -1,4 +1,5 @@
 # WL-166 · VirtualDJ 2026: El software que NADIE respetaba ahora sorprende a todos
+![Thumbnail](https://i.ytimg.com/vi/wTZkkpN70g0/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-24-virtualdj-2026-el-software-que-nadie-respetaba-ahora-sorprende-a-todos.md`
 - **Video**: [wTZkkpN70g0](https://www.youtube.com/watch?v=wTZkkpN70g0) · Canal: Portal DJ · Publicado: 2026-10-23 · Duración: 16:21

@@ -1,4 +1,5 @@
 # WL-453 — El Nuevo "YouTube" Chino llega a LATAM y También MONETIZA ✅
+![Thumbnail](https://i.ytimg.com/vi/9u6q7-5Rcmk/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-75/2026-08-27-el-nuevo-youtube-chino-llega-a-latam-y-tambien-monetiza.md` ([Vídeo](https://www.youtube.com/watch?v=9u6q7-5Rcmk))
 - **Canal**: Joseph Gooding

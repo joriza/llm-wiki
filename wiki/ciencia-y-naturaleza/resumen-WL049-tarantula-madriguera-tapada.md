@@ -1,4 +1,5 @@
 # Resumen: ¿Qué le pasa a una tarántula si tapas su madriguera?
+![Thumbnail](https://i.ytimg.com/vi/VSviZZVogGM/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-11-08-que-le-pasa-a-una-tarantula-si-tapas-su-madriguera.md` (WL-49, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=VSviZZVogGM

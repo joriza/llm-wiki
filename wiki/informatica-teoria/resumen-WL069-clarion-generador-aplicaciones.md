@@ -1,4 +1,5 @@
 # Resumen: Clarion — el programa que creaba programas
+![Thumbnail](https://i.ytimg.com/vi/YUVTJVHDtVw/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-29-clarion-el-programa-que-creaba-programas.md` (WL-69, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=YUVTJVHDtVw

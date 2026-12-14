@@ -1,4 +1,5 @@
 # WL-437 · Cae el ahorro y los chamanes de la MMT culpan al superávit de Milei: te engañan
+![Thumbnail](https://i.ytimg.com/vi/51vJRRja5sw/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=51vJRRja5sw) · raw: `2026-08-30-cae-el-ahorro-y-los-chamanes-de-la-mmt-culpan-al-superavit-de-milei-te-enganan.md`
 - **Canal**: Juan Ramón Rallo (economista, escuela austríaca)

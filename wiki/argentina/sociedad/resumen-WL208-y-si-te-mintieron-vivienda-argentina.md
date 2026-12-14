@@ -1,4 +1,5 @@
 # WL-208 · ¿Y SI TE MINTIERON? (vivienda y créditos hipotecarios en Argentina)
+![Thumbnail](https://i.ytimg.com/vi/sb4cZOGxb7w/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-16-y-si-te-mintieron.md`
 - **Video**: [¿Y SI TE MINTIERON?](https://www.youtube.com/watch?v=sb4cZOGxb7w)

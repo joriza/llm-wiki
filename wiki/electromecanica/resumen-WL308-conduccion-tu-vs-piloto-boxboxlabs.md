@@ -1,4 +1,5 @@
 # WL-308 — Tú vs un piloto: qué hace cada uno cuando el coche no obedece
+![Thumbnail](https://i.ytimg.com/vi/PD4McdUXXVo/hqdefault.jpg)
 
 - **Fuente original**: `raw/electromecanica/2026-11-12-tu-vs-un-piloto-que-hace-cada-uno-cuando-el-coche-no-obedece.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=PD4McdUXXVo

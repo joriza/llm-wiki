@@ -1,4 +1,5 @@
 # WL-225 · Cómo nos ROBARON el tiempo libre
+![Thumbnail](https://i.ytimg.com/vi/Pb0RzrlfkMI/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-12-como-nos-robaron-el-tiempo-libre.md`
 - **Video**: [Cómo nos ROBARON el tiempo libre](https://www.youtube.com/watch?v=Pb0RzrlfkMI)

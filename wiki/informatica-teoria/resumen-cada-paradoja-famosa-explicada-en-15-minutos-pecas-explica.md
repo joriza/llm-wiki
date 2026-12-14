@@ -1,4 +1,5 @@
 # Resumen: Cada paradoja famosa explicada en 15 minutos
+![Thumbnail](https://i.ytimg.com/vi/PanXWSE7EYg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

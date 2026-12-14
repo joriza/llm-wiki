@@ -1,4 +1,5 @@
 # Resumen: Lo que la IA está haciendo con el EMPLEO es PEOR de lo que pensábamos (VisualPolitik)
+![Thumbnail](https://i.ytimg.com/vi/YIl6icGGVEM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/` (transversal: empleo/economía, no específico de programación).

@@ -1,4 +1,5 @@
 # WL-799 — ¿Por qué nadie te contó esto? Funciones CUBO en Excel
+![Thumbnail](https://i.ytimg.com/vi/eT7JrNfE5vw/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2025-12-29-por-que-nadie-te-conto-esto-funciones-cubo-en-excel.md`
 - **Video**: https://www.youtube.com/watch?v=eT7JrNfE5vw

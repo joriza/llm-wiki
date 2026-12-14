@@ -1,4 +1,5 @@
 # WL-583 — Lo que NADIE te explica sobre la Capacidad Real de una Batería
+![Thumbnail](https://i.ytimg.com/vi/wBS-u4I12us/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-03-11-lo-que-nadie-te-explica-sobre-la-capacidad-real-de-una-bateria.md` ([Vídeo](https://www.youtube.com/watch?v=wBS-u4I12us))
 - **Canal**: Voltímetro

@@ -1,4 +1,5 @@
 # Resumen: Llama.cpp — cómo instalar IA local y modelos GGUF en tu PC
+![Thumbnail](https://i.ytimg.com/vi/fkxXgdZdxv8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

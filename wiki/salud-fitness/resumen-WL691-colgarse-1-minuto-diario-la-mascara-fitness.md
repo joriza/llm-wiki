@@ -1,4 +1,5 @@
 # WL-691 — Cuélgate 1 minuto al día: esto le pasa a tu cuerpo en 30 días
+![Thumbnail](https://i.ytimg.com/vi/9mfGBxgFBxI/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=9mfGBxgFBxI) · Canal: La Máscara Fitness (1.ª fuente del canal) · 2026-11-10 · 07:18 · Raw: `raw/salud-fitness/2026-11-10-cuelgate-1-minuto-al-dia-esto-le-pasa-a-tu-cuerpo-en-30-dias.md`
 

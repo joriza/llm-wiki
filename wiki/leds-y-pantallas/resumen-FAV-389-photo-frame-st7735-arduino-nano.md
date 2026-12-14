@@ -1,4 +1,5 @@
 # Photo frame digital con Arduino Nano y TFT ST7735 1,8"
+![Thumbnail](https://i.ytimg.com/vi/X8syt55ITUo/hqdefault.jpg)
 
 **Fuente**: [1.8" DIY Photo Frame using an Arduino Nano and a 1.8" ST7735 Color TFT display](https://www.youtube.com/watch?v=X8syt55ITUo)
 **Canal**: educ8s.tv (Nick) · **Publicado**: 2016-05-28 · **Duración**: 05:36 (inglés, subs manuales)

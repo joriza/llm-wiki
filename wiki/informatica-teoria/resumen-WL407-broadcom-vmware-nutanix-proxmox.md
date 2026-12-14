@@ -1,4 +1,5 @@
 # WL-407 — ¡Sucedió! Broadcom confisca VMware: ¿Nutanix, Proxmox, Hyper-V o XCP-ng?
+![Thumbnail](https://i.ytimg.com/vi/pU_-j8XMqa0/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica-teoria/2026-09-10-sucedio-broadcom-confisca-vmware-nutanix-proxmox-hyper-v-o-xcp-ng.md` (`pU_-j8XMqa0`, https://www.youtube.com/watch?v=pU_-j8XMqa0)
 - **Canal**: Profe Carlos Leal (1.ª fuente WL)

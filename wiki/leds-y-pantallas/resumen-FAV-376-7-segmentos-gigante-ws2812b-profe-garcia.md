@@ -1,4 +1,5 @@
 # FAV-376 — Display de 7 segmentos gigante con WS2812B
+![Thumbnail](https://i.ytimg.com/vi/I3Q0RrcN8iY/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=I3Q0RrcN8iY) · canal El profe García · 2026-01-11 · 12:54 · FAV-376
 - **Transcripción**: `raw/leds-y-pantallas/2026-01-11-7-segmentos-gigante-ws2812b-profe-garcia.md`

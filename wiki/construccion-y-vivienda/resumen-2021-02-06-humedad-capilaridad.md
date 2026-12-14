@@ -1,4 +1,5 @@
 # Resumen: Humedad por capilaridad — 3 soluciones que funcionan
+![Thumbnail](https://i.ytimg.com/vi/UPTYQ19xUJU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

@@ -1,4 +1,5 @@
 # WL-137 — Todo lo nuevo de Gentle Shell 4
+![Thumbnail](https://i.ytimg.com/vi/NiqsTBKIQo0/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-28-todo-lo-nuevo-de-gentle-shell-4.md` (`NiqsTBKIQo0`, [Gentleman Programming Vods](https://www.youtube.com/watch?v=NiqsTBKIQo0), 2026-10-28, 06:24).
 - **Canal**: Gentleman Programming Vods

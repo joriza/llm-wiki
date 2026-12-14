@@ -1,4 +1,5 @@
 # WL-901 — Hice una fábrica de Distros Linux
+![Thumbnail](https://i.ytimg.com/vi/Kn1XSxOMVd0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-12-05-hice-una-fabrica-de-distros-linux.md`
 - **Video**: https://www.youtube.com/watch?v=Kn1XSxOMVd0

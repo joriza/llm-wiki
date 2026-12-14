@@ -1,4 +1,5 @@
 # WL-693 — Por Qué Ahora Te Piden Propina En Todas Partes
+![Thumbnail](https://i.ytimg.com/vi/rbbSEj415x8/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=rbbSEj415x8) · Canal: Economía Sin Anestesia (4.ª fuente del canal, tras WL-673/674/688) · 2026-11-14 · 26:55 · Raw: `raw/general/2026-11-14-por-que-ahora-te-piden-propina-en-todas-partes.md`
 

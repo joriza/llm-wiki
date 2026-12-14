@@ -1,4 +1,5 @@
 # Resumen: The Dark Knowledge of AI
+![Thumbnail](https://i.ytimg.com/vi/A9psCzGqvfs/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-10-06-the-dark-knowledge-of-ai.md` (WL-70, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=A9psCzGqvfs

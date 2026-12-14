@@ -1,4 +1,5 @@
 # WL-717 — Lo que 20 sentadillas al día le hacen a tu cuerpo (Mr. Creatina)
+![Thumbnail](https://i.ytimg.com/vi/iacM5xeSvMc/hqdefault.jpg)
 
 - **Fuente original**: `raw/salud-fitness/2026-11-08-lo-que-20-sentadillas-al-dia-le-hacen-a-tu-cuerpo-gimnasio-y-en-casa.md` ([Vídeo](https://www.youtube.com/watch?v=iacM5xeSvMc))
 - **Dominio definitivo**: `salud-fitness` (consolidación T25, tramo 105)

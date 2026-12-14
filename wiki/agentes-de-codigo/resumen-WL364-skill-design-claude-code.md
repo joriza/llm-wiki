@@ -1,4 +1,5 @@
 # Resumen WL-364: El Skill /design de Claude Code que casi nadie conoce — Fazt
+![Thumbnail](https://i.ytimg.com/vi/j-UOQyrszDE/hqdefault.jpg)
 
 **Fuente original:** `raw/agentes-de-codigo/2026-09-14-el-skill-design-de-claude-que-casi-nadie-conoce.md` (YouTube: `j-UOQyrszDE`, canal **Fazt**, publicado 2026-09-14, 1:38).
 

@@ -1,4 +1,5 @@
 # WL-285 — «Guardar JSON en SQL Server sin Romper el Rendimiento ⚡» (Maxi Accotto)
+![Thumbnail](https://i.ytimg.com/vi/66MMxku2D9Y/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-23-guardar-json-en-sql-server-sin-romper-el-rendimiento.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=66MMxku2D9Y · Canal Maxi Accotto | SQL Server · Fabric · Power BI · Publicado 2026-09-23 · 15:35 · Subtítulos manuales es

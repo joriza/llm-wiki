@@ -1,4 +1,5 @@
 # WL-652 — Neurociencia del Aprendizaje: ¿aprender o estudiar? ¿Motivar o manipular? (Liberalístico)
+![Thumbnail](https://i.ytimg.com/vi/dE_5xLRWi3Q/hqdefault.jpg)
 
 - **Fuente**: `raw/general/2025-08-29-neurociencia-del-aprendizaje-aprender-o-estudiar-motivar-o-manipular-educar-o-es.md`
 - **Video**: https://www.youtube.com/watch?v=dE_5xLRWi3Q · Canal: Liberalístico (Cristina Soto) · 2025-08-29 · 38:59 · subtítulos manuales es-ES

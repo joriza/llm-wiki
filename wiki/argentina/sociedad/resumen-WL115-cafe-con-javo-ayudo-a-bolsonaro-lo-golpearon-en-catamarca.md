@@ -1,4 +1,5 @@
 # Resumen: CAFÉ CON JAVO: ¿Ayudó a Bolsonaro? ¿Lo golpearon en CATAMARCA?
+![Thumbnail](https://i.ytimg.com/vi/6MLzI2Pgl0s/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-31-cafe-con-javo-ayudo-a-bolsonaro-lo-golpearon-en-catamarca.md` (WL-115, tramo 10)
 - **Canal**: PDB (País de Boludos)

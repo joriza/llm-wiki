@@ -1,4 +1,5 @@
 # Resumen: Moisés nunca existió — la mayor mentira de la historia
+![Thumbnail](https://i.ytimg.com/vi/S6LrC_Ntj54/hqdefault.jpg)
 
 - **Fuente original**: [raw/2026-01-29-moises-nunca-existio-iluminando-la-mente.md](../../raw/general/2026-01-29-moises-nunca-existio-iluminando-la-mente.md) ([vídeo](https://www.youtube.com/watch?v=S6LrC_Ntj54))
 - **Canal**: Iluminando la Mente

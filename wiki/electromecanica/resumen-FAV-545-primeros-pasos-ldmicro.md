@@ -1,4 +1,5 @@
 # Resumen: Primeros pasos en LDmicro (Gaston Sebastian Gallego)
+![Thumbnail](https://i.ytimg.com/vi/hj08CY_HIII/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-primeros-pasos-ldmicro.md` ([YouTube](https://www.youtube.com/watch?v=hj08CY_HIII), FAV-545, carpeta Electromecanica)
 - **Canal**: Gaston Sebastian Gallego

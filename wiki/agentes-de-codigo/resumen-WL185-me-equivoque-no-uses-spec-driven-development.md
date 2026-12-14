@@ -1,4 +1,5 @@
 # WL-185 · Me equivoqué, NO uses Spec Driven Development
+![Thumbnail](https://i.ytimg.com/vi/5JjuF1zpNbI/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-23-me-equivoque-no-uses-spec-driven-development.md`
 - **Video**: [Me equivoqué, NO uses Spec Driven Development](https://www.youtube.com/watch?v=5JjuF1zpNbI) · Canal: HolaMundo · Publicado: 2026-10-23 · Duración: 37:38

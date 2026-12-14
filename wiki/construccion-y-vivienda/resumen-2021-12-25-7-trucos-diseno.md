@@ -1,4 +1,5 @@
 # Resumen: 7 trucos de diseño de casas — ideas útiles para tu proyecto
+![Thumbnail](https://i.ytimg.com/vi/bTZxaebnqrI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

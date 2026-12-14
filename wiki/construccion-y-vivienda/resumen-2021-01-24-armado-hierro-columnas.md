@@ -1,4 +1,5 @@
 # Resumen: Cómo armar hierro en columnas para casa de 2 a 3 pisos
+![Thumbnail](https://i.ytimg.com/vi/mp466AUXJX4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

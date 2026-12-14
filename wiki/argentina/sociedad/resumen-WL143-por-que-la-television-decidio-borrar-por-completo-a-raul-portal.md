@@ -1,4 +1,5 @@
 # Resumen: Por qué la televisión decidió borrar por completo a Raúl Portal
+![Thumbnail](https://i.ytimg.com/vi/P7I-FSOmuSA/hqdefault.jpg)
 
 | | |
 |---|---|

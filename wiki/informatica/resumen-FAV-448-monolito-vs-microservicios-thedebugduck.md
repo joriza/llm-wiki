@@ -1,4 +1,5 @@
 # FAV-448 — La MENTIRA de los Microservicios desde el Día 1 (TheDebugDuck)
+![Thumbnail](https://i.ytimg.com/vi/JgrsAyefLFU/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=JgrsAyefLFU) — Canal **TheDebugDuck**, publicado 2026-08-09, 13:35, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-monolito-vs-microservicios-thedebugduck.md`

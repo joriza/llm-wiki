@@ -1,4 +1,5 @@
 # Resumen: Python 3 - Receta 1: Crear Variables Independientes para Cada Elemento de una Secuencia
+![Thumbnail](https://i.ytimg.com/vi/LDuT9l7nTBs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

@@ -1,4 +1,5 @@
 # WL-715 — ¡Cuidado con el uso de pantallas en niños! (Jairo Gómez - Tu Pediatra)
+![Thumbnail](https://i.ytimg.com/vi/ZTDKIRcTDHs/hqdefault.jpg)
 
 - **Fuente original**: `raw/educacion-ia/2024-11-12-cuidado-con-el-uso-de-pantallas-en-ninos-jairo-gomez-tu-pediatra.md` ([Vídeo](https://www.youtube.com/watch?v=ZTDKIRcTDHs))
 - **Dominio definitivo**: `educacion-ia` (consolidación T25, tramo 105)

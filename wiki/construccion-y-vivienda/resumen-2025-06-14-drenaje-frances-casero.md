@@ -1,4 +1,5 @@
 # Resumen: Crea tu propio drenaje francés sin gastar mucho
+![Thumbnail](https://i.ytimg.com/vi/tAWvy_ag_pI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

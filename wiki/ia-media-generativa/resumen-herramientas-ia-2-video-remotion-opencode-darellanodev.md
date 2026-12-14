@@ -1,4 +1,5 @@
 # Resumen: Herramientas IA #2: Crear vídeo con Remotion y OpenCode
+![Thumbnail](https://i.ytimg.com/vi/7KMcc12K0fA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial técnico corto de vídeo programático con IA).
 - **Canal**: [[darellanodev]].

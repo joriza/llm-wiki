@@ -1,4 +1,5 @@
 # Resumen: Inversores solares — tipos y cómo elegir (AutoSolar)
+![Thumbnail](https://i.ytimg.com/vi/laDPoN9HZlo/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-inversores-solares-tipos.md` ([YouTube](https://www.youtube.com/watch?v=laDPoN9HZlo), FAV-524, carpeta Electromecanica/Energias Renovables)
 - **Canal**: AutoSolar Energy Solutions (distribuidor — contenido de asesoramiento comercial)

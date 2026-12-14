@@ -1,4 +1,5 @@
 # WL-498 — El levantamiento de Kanal K por un chiste con el Papa
+![Thumbnail](https://i.ytimg.com/vi/PVzOf0UegCM/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-11-el-levantamiento-de-kanal-k-por-un-chiste-con-el-papa.md` ([Vídeo](https://www.youtube.com/watch?v=PVzOf0UegCM))
 - **Canal**: Chelo Margal «No se olviden de Nuestros Artistas» (1.ª fuente WL)

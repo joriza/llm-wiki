@@ -1,4 +1,5 @@
 # Resumen: Cómo identificar un transistor NPN-PNP (Humberto Higinio)
+![Thumbnail](https://i.ytimg.com/vi/OakNLWQRBQQ/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-identificar-transistor-npn-pnp.md` ([YouTube](https://www.youtube.com/watch?v=OakNLWQRBQQ), FAV-543, carpeta Electromecanica)
 - **Canal**: Humberto Higinio

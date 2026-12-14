@@ -1,4 +1,5 @@
 # WL-224 · Las Mansiones de $5M de Nordelta se Deslizan por la Costa — Y Argentina No Podrá Detenerlo
+![Thumbnail](https://i.ytimg.com/vi/cXy6YclEEb8/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-14-las-mansiones-de-5m-de-nordelta-se-deslizan-por-la-costa-y-argentina-no-podra-de.md`
 - **Video**: [Las Mansiones de $5M de Nordelta se Deslizan por la Costa 🌊 Y Argentina No Podrá Detenerlo](https://www.youtube.com/watch?v=cXy6YclEEb8)

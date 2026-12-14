@@ -1,4 +1,5 @@
 # WL-448 — Atomic AI Tutorial Completo 🚀 Potencia tus Modelos de IA con Subtareas
+![Thumbnail](https://i.ytimg.com/vi/iCokaxKK8_I/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-30-atomic-ai-tutorial-completo-potencia-tus-modelos-de-ia-con-subtareas.md` ([Vídeo](https://www.youtube.com/watch?v=iCokaxKK8_I))
 - **Canal**: Nichonauta

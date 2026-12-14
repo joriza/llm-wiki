@@ -1,4 +1,5 @@
 # WL-674 — Por qué la Gen Z ya no es leal a ninguna empresa
+![Thumbnail](https://i.ytimg.com/vi/tmfawPye_JI/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=tmfawPye_JI) · Canal: Economía Sin Anestesia (2.ª fuente del canal, par de WL-673) · 2026-10-31 · 26:30 · Raw: `raw/general/2026-10-31-por-que-la-gen-z-ya-no-es-leal-a-ninguna-empresa.md`
 

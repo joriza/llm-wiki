@@ -1,4 +1,5 @@
 # Resumen: Deja de ver "vuelve en 5 horas" — 11 trucos para ahorrar tokens
+![Thumbnail](https://i.ytimg.com/vi/yWx7TrhZTxg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=yWx7TrhZTxg) (fuente 49/57 del lote IA-Recursos)
 - **Canal**: [[joaquin-ruiz]] — IA para Desarrolladores

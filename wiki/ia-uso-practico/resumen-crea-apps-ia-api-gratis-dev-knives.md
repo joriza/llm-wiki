@@ -1,4 +1,5 @@
 # Resumen: Crea apps con IA usando esta API GRATIS
+![Thumbnail](https://i.ytimg.com/vi/9o1TT3ie_9M/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial técnico de infraestructura/API).
 - **Canal**: Dev Knives (página de entidad pendiente de consolidación).

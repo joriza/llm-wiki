@@ -1,4 +1,5 @@
 # Resumen: Fuente Capacitiva sin Transformador — cálculos y pruebas
+![Thumbnail](https://i.ytimg.com/vi/jI3v-zjCesw/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-fuente-capacitiva-sin-transformador.md` ([YouTube](https://www.youtube.com/watch?v=jI3v-zjCesw), FAV-504, carpeta Electromecanica/Proyectos)
 - **Canal**: Electgpl

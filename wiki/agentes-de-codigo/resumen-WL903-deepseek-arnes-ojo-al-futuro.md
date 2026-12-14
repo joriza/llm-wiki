@@ -1,4 +1,5 @@
 # WL-903 — La IA China DeepSeek fuera de control
+![Thumbnail](https://i.ytimg.com/vi/PALCJXC1JRk/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-04-la-ia-china-deepseek-fuera-de-control-cobra-vida-y-hace-algo-mucho-peor.md`
 - **Video**: https://www.youtube.com/watch?v=PALCJXC1JRk

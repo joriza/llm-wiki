@@ -1,4 +1,5 @@
 # WL-692 — ¡MILEI MUY EMOCIONADO TRAS EL MEJOR DISCURSO DE ZUCHOVICKI!
+![Thumbnail](https://i.ytimg.com/vi/bELoUwAV5pk/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=bELoUwAV5pk) · Canal: Fijap Liberal (1.ª fuente del canal) · 2026-10-29 · 63:29 · Raw: `raw/argentina/economia/2026-10-29-milei-muy-emocionado-tras-el-mejor-discurso-de-zuchovicki.md`
 

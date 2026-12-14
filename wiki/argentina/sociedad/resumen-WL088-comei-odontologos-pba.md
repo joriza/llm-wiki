@@ -1,4 +1,5 @@
 # Resumen: El negocio MILLONARIO detrás del COMEI — obliga a los odontólogos a pagar millones
+![Thumbnail](https://i.ytimg.com/vi/ssCLo8CYPsg/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-03-una-locura-el-negocio-millonario-detras-del-comei-obliga-a-los-odontologos-a-pag.md` (WL-88, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=ssCLo8CYPsg

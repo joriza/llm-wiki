@@ -1,4 +1,5 @@
 # WL-215 · Los peligros de tomar UN POCO de ALCOHOL
+![Thumbnail](https://i.ytimg.com/vi/u6921bn9vf0/hqdefault.jpg)
 
 - **Fuente original**: `raw/salud-fitness/2026-10-17-los-peligros-de-tomar-un-poco-de-alcohol.md`
 - **Video**: [Los peligros de tomar UN POCO de ALCOHOL](https://www.youtube.com/watch?v=u6921bn9vf0)

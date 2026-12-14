@@ -1,4 +1,5 @@
 # WL-870 — Los modelos de IA que no escriben: así funcionan los modelos de decisión
+![Thumbnail](https://i.ytimg.com/vi/Be1gj7aDU5w/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-18-los-modelos-de-ia-que-no-escriben-asi-funcionan-los-modelos-de-decision.md`
 - **Video**: https://www.youtube.com/watch?v=Be1gj7aDU5w

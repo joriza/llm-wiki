@@ -1,4 +1,5 @@
 # WL-854 — Tu Cuento Infantil Animado en 3 MINUTOS sin Grabar (Blotato)
+![Thumbnail](https://i.ytimg.com/vi/M9fsioOI5O4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ia-uso-practico/2025-03-25-tu-cuento-infantil-animado-en-3-minutos-sin-grabar-blotato.md`
 - **Video**: https://www.youtube.com/watch?v=M9fsioOI5O4

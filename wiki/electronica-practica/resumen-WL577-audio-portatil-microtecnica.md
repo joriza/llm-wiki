@@ -1,4 +1,5 @@
 # WL-577 — Diseña tu propio sistema de audio Portatil
+![Thumbnail](https://i.ytimg.com/vi/X6gGmzr4W3M/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-04-14-disena-tu-propio-sistema-de-audio-portatil.md` ([Vídeo](https://www.youtube.com/watch?v=X6gGmzr4W3M))
 - **Canal**: MICROTECNICA

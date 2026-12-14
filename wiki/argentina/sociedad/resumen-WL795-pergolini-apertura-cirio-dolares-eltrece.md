@@ -1,4 +1,5 @@
 # WL-795 — PICANTÍSIMA apertura de Mario Pergolini por el video filtrado de Jesica Cirio y los dólares
+![Thumbnail](https://i.ytimg.com/vi/JLfEb9e-RYw/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/argentina/sociedad/2026-06-23-picantisima-apertura-de-mario-pergolini-por-el-video-filtrado-de-jesica-cirio-y-.md`
 - **Video**: https://www.youtube.com/watch?v=JLfEb9e-RYw

@@ -1,4 +1,5 @@
 # WL-460 — "La paradoja de leyes optativas" | Ex-Director del BCRA Enrique Szewach analiza la reforma de Milei
+![Thumbnail](https://i.ytimg.com/vi/MaXuH3HMZ5w/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-27-la-paradoja-de-leyes-optativas-ex-director-del-bcra-enrique-szewach-analiza-la-r.md` ([Vídeo](https://www.youtube.com/watch?v=MaXuH3HMZ5w))
 - **Canal**: La Voz

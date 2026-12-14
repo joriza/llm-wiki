@@ -1,4 +1,5 @@
 # WL-125 — Los taxistas se arrepienten de votar a Milei: «no hay un mango»
+![Thumbnail](https://i.ytimg.com/vi/J_QnzOqL6xY/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-27-los-taxistas-se-arrepienten-de-votar-a-milei-no-hay-un-mango.md` (`J_QnzOqL6xY`, [Arruinados x Milei](https://www.youtube.com/watch?v=J_QnzOqL6xY), 2026-10-27, 09:37).
 - **Canal**: Arruinados x Milei

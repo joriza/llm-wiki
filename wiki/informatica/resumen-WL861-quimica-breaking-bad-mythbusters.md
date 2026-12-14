@@ -1,4 +1,5 @@
 # WL-861 — ¿La química de Breaking Bad es real o una mentira de Hollywood?
+![Thumbnail](https://i.ytimg.com/vi/pm0JZFhpLcw/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-10-13-la-quimica-de-breaking-bad-es-real-o-una-mentira-de-hollywood-mythbusters-cazado.md`
 - **Video**: https://www.youtube.com/watch?v=pm0JZFhpLcw

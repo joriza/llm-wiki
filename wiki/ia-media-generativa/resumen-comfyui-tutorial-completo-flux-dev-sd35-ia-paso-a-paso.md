@@ -1,4 +1,5 @@
 # Resumen: ComfyUI Tutorial Completo — Flux Dev, Stable Diffusion 3.5 y más
+![Thumbnail](https://i.ytimg.com/vi/HXo47zMFQyk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial técnico: GPU en la nube + ComfyUI para generación de imágenes).
 - **Canal**: IA Paso a Paso (página de entidad pendiente de consolidación).

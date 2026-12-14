@@ -1,4 +1,5 @@
 # Resumen: Google GENIE 3 — SIMULADOR de MUNDOS y CRISIS en los VIDEOJUEGOS
+![Thumbnail](https://i.ytimg.com/vi/bYVkgvs9GbM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (análisis técnico: world models, Genie 3 e industria del videojuego).
 - **Canal**: [[dot-csv-lab]] (misma fuente que [[resumen-que-es-clawdbot-futuro-asistentes-virtuales-dot-csv-lab]]).

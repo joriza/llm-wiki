@@ -1,4 +1,5 @@
 # Resumen: IMÁGENES PROHIBIDAS Creadas con IA — La Guía GRATIS Que Nadie Te Dijo
+![Thumbnail](https://i.ytimg.com/vi/bN94_jK12bo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial/reseña de acceso gratuito a FLUX para generación de imágenes).
 - **Canal**: Creador Inteligente (página de entidad pendiente de consolidación).

@@ -1,4 +1,5 @@
 # WL-869 — Cómo funciona un LLM por dentro: de tu pregunta a su respuesta
+![Thumbnail](https://i.ytimg.com/vi/4J05_MfqiH0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-20-como-funciona-un-llm-por-dentro-de-tu-pregunta-a-su-respuesta.md`
 - **Video**: https://www.youtube.com/watch?v=4J05_MfqiH0

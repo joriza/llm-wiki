@@ -1,4 +1,5 @@
 # WL-291 — «Un NEGOCIO ESPECIAL: El LÍDER de los CHIPS ANALÓGICOS» (Value School)
+![Thumbnail](https://i.ytimg.com/vi/INUCSj7HM_M/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-09-20-un-negocio-especial-el-lider-de-los-chips-analogicos.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=INUCSj7HM_M · Canal Value School · Publicado 2026-09-20 · 17:00 · Subtítulos automáticos es

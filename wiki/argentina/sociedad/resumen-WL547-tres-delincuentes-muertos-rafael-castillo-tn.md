@@ -1,4 +1,5 @@
 # WL-547 — TRES DELINCUENTES MUERTOS EN UN INTENTO DE ROBO EN RAFAEL CASTILLO
+![Thumbnail](https://i.ytimg.com/vi/1KIYRZVQb1M/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-08-22-tres-delincuentes-muertos-en-un-intento-de-robo-en-rafael-castillo.md` ([Vídeo](https://www.youtube.com/watch?v=1KIYRZVQb1M))
 - **Canal**: Todo Noticias (TN)

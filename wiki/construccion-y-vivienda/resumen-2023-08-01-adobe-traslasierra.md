@@ -1,4 +1,5 @@
 # Resumen: Una casa de adobe de Traslasierra — vivienda en bioconstrucción (exteriores)
+![Thumbnail](https://i.ytimg.com/vi/VR4zd5e6gGA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

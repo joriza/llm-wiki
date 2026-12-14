@@ -1,4 +1,5 @@
 # WL-584 — 🚨BERCOVICH ENCIENDE TODAS LAS ALARMAS: CAPUTO Y MILEI TOMARON LA PEOR DECISIÓN
+![Thumbnail](https://i.ytimg.com/vi/kQneru2jpOs/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/economia/2026-08-15-bercovich-enciende-todas-las-alarmas-caputo-y-milei-tomaron-la-peor-decision.md` ([Vídeo](https://www.youtube.com/watch?v=kQneru2jpOs))
 - **Canal**: Politica Digital

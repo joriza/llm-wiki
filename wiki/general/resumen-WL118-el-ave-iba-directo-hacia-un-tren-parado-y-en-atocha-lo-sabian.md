@@ -1,4 +1,5 @@
 # Resumen: El AVE iba directo hacia un tren parado. Y en Atocha lo sabían
+![Thumbnail](https://i.ytimg.com/vi/qshiBxuVbg0/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-28-el-ave-iba-directo-hacia-un-tren-parado-y-en-atocha-lo-sabian.md` (WL-118, tramo 11)
 - **Canal**: NOTYX

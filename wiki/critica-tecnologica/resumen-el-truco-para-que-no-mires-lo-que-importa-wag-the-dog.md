@@ -1,4 +1,5 @@
 # Resumen: El truco para que no mires lo que importa — Wag the Dog
+![Thumbnail](https://i.ytimg.com/vi/Ov2CdtueK5U/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-01-12-el-truco-para-que-no-mires-lo-que-importa-wag-the-dog.md](../../raw/general/2026-01-12-el-truco-para-que-no-mires-lo-que-importa-wag-the-dog.md) ([vídeo](https://www.youtube.com/watch?v=Ov2CdtueK5U))
 - **Canal**: Puchito Cine

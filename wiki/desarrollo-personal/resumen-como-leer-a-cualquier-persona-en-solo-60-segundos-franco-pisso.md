@@ -1,4 +1,5 @@
 # Resumen: Cómo leer a cualquier persona en solo 60 segundos
+![Thumbnail](https://i.ytimg.com/vi/W94H_4fYjrg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

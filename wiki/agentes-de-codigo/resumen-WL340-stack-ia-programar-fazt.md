@@ -1,4 +1,5 @@
 # WL-340 · Mi stack real de IA para programar: agentes, imágenes, cloud y más
+![Thumbnail](https://i.ytimg.com/vi/tR632IiOxaY/hqdefault.jpg)
 
 - **Fuente**: [`raw/agentes-de-codigo/2026-09-23-mi-stack-real-de-ia-para-programar-agentes-imagenes-cloud-y-mas.md`](../../raw/agentes-de-codigo/2026-09-23-mi-stack-real-de-ia-para-programar-agentes-imagenes-cloud-y-mas.md) — vídeo de YouTube `tR632IiOxaY`
 - **Canal**: Fazt

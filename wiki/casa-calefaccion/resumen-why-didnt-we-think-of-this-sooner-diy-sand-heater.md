@@ -1,4 +1,5 @@
 # Resumen: Why Didn't We Think Of This Sooner? DIY SAND HEATER
+![Thumbnail](https://i.ytimg.com/vi/DZ1CkDlN6Xw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

@@ -1,4 +1,5 @@
 # WL-135 — El MIT dejó una IA sola en una isla. Esto es lo que hizo
+![Thumbnail](https://i.ytimg.com/vi/RPsQMBIjF58/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-10-28-el-mit-dejo-una-ia-sola-en-una-isla-esto-es-lo-que-hizo.md` (`RPsQMBIjF58`, [SinergIA](https://www.youtube.com/watch?v=RPsQMBIjF58), 2026-10-28, 14:14).
 - **Canal**: SinergIA

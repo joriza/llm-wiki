@@ -1,4 +1,5 @@
 # Resumen: Comediante dijo la VERDAD sobre las mujeres en el GYM… y lo quieren FUNAR
+![Thumbnail](https://i.ytimg.com/vi/fl5Of1-CCm0/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-18-comediante-dijo-la-verdad-sobre-las-mujeres-en-el-gym-y-lo-quieren-funar.md` (WL-34, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=fl5Of1-CCm0

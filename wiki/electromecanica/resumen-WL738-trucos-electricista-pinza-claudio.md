@@ -1,4 +1,5 @@
 # WL-738 — Los 30 mejores trucos de electricista (La Pinza de Claudio)
+![Thumbnail](https://i.ytimg.com/vi/v024agBBF1c/hqdefault.jpg)
 
 - **Fuente original**: `raw/electromecanica/2026-11-09-los-30-mejores-trucos-de-electricista-que-funcionan-de-verdad-30-anos-con-la-pin.md`
 - **Dominio definitivo**: `electromecanica` (consolidación T25, tramo 105)

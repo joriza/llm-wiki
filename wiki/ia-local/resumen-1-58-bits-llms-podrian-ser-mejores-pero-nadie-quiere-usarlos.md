@@ -1,4 +1,5 @@
 # Resumen: 1.58 BITS: los LLMs que podrían ser MEJORES… pero nadie quiere usarlos
+![Thumbnail](https://i.ytimg.com/vi/SJkTWcy1P24/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

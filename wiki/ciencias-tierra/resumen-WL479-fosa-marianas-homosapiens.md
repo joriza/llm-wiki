@@ -1,4 +1,5 @@
 # WL-479 — ¿Por qué la Fosa de las Marianas Sigue Aterrorizando a los Científicos?
+![Thumbnail](https://i.ytimg.com/vi/Aarn1kRt0ig/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra\2026-09-16-por-que-la-fosa-de-las-marianas-sigue-aterrorizando-a-los-cientificos.md` ([Vídeo](https://www.youtube.com/watch?v=Aarn1kRt0ig))
 - **Canal**: Homosapiens (2.ª fuente WL, misma ingesta que WL-477)

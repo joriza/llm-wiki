@@ -1,4 +1,5 @@
 # WL-476 — Vídeo Viral en YouTube: Por Qué Puede Hundir Tu Canal y lo que Nadie Cuenta a los Creadores
+![Thumbnail](https://i.ytimg.com/vi/kX6t3GnSmUk/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-78/2026-08-27-video-viral-en-youtube-por-que-puede-hundir-tu-canal-y-lo-que-nadie-cuenta-a-los.md` ([Vídeo](https://www.youtube.com/watch?v=kX6t3GnSmUk))
 - **Canal**: Javier Amblar: Estrategia · IA · Negocio

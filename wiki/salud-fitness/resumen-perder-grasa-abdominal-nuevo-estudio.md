@@ -1,4 +1,5 @@
 # Resumen: Perder grasa abdominal – ¡un nuevo estudio lo cambia todo!
+![Thumbnail](https://i.ytimg.com/vi/IhHvT44Rgmo/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-04-02-perder-grasa-abdominal-un-nuevo-estudio-lo-cambia-todo.md](../../raw/salud-fitness/2026-04-02-perder-grasa-abdominal-un-nuevo-estudio-lo-cambia-todo.md) ([vídeo](https://www.youtube.com/watch?v=IhHvT44Rgmo))
 - **Canal**: Vivir con ciencia

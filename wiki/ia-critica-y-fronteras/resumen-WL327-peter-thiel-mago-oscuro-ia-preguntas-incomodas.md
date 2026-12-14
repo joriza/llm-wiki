@@ -1,4 +1,5 @@
 # Peter Thiel | El mago oscuro detrás de la IA (ft. @EscupamosLaHistoria)
+![Thumbnail](https://i.ytimg.com/vi/3PhA7RW_ZVo/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-09-17-peter-thiel-el-mago-oscuro-detras-de-la-ia-ft-escupamoslahistoria.md` (`3PhA7RW_ZVo`, WL-327, índice 20 del cache fresco de 04:52)
 - **Canal**: Preguntas Incómodas (con Minche de Escupamos la Historia y Sabrina)

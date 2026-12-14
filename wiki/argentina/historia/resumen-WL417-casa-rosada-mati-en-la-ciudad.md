@@ -1,4 +1,5 @@
 # WL-417 — ¿Dónde está el pedazo que le falta a la Casa Rosada?
+![Thumbnail](https://i.ytimg.com/vi/SmwLVJQ_XZs/hqdefault.jpg)
 
 - **Fuente**: `raw/argentina/historia/2026-09-05-donde-esta-el-pedazo-que-le-falta-a-la-casa-rosada.md` (`SmwLVJQ_XZs`, https://www.youtube.com/watch?v=SmwLVJQ_XZs)
 - **Canal**: Mati en la Ciudad (1.ª fuente WL)

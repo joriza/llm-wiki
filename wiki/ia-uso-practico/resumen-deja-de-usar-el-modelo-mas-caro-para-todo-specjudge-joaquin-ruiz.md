@@ -1,4 +1,5 @@
 # Resumen: Deja de usar el modelo más CARO para todo | SpecJudge
+![Thumbnail](https://i.ytimg.com/vi/T53zvm08zUg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (presentación de herramienta open source).
 - **Canal**: [[joaquin-ruiz]] — IA para Desarrolladores.

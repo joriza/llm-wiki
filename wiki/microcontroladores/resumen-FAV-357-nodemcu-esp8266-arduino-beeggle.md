@@ -1,4 +1,5 @@
 # FAV-357 — Como programar placa Nodemcu con Esp8266
+![Thumbnail](https://i.ytimg.com/vi/vJ3Q-m46cgU/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=vJ3Q-m46cgU) · canal Beeggle Technology - Electronics · 2021-11-20 · 06:24 · FAV-357
 - **Transcripción**: `raw/microcontroladores/2021-11-20-programar-nodemcu-esp8266-beeggle.md`

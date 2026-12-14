@@ -1,4 +1,5 @@
 # Resumen: Construyo la BATERÍA DE ARENA de Finlandia (Calefacción y Energía GRATIS)
+![Thumbnail](https://i.ytimg.com/vi/LdlgXOnixQ8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

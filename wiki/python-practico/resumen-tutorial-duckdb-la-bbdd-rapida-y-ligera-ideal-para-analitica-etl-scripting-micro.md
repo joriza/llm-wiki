@@ -1,4 +1,5 @@
 # Resumen: Tutorial DuckDB — la BBDD rápida y ligera para analítica, ETL, scripting y microservicios
+![Thumbnail](https://i.ytimg.com/vi/o5d1Q8_sv7s/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

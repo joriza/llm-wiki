@@ -1,4 +1,5 @@
 # WL-404 — Why We All Gave Up on Smart Homes
+![Thumbnail](https://i.ytimg.com/vi/dVM3fzPavMg/hqdefault.jpg)
 
 - **Fuente**: `raw/electronica-practica/2026-05-18-why-we-all-gave-up-on-smart-homes.md` (`dVM3fzPavMg`, https://www.youtube.com/watch?v=dVM3fzPavMg)
 - **Canal**: Slidebean (Cayo Aimerich; 1.ª fuente WL)

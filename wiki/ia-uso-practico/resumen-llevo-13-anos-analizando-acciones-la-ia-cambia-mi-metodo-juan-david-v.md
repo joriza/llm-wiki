@@ -1,4 +1,5 @@
 # Resumen: Llevo 13 años analizando acciones. La IA acaba de cambiar mi método.
+![Thumbnail](https://i.ytimg.com/vi/cE6AF_kNCRA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=cE6AF_kNCRA) (fuente 46/57 del lote IA-Recursos)
 - **Canal**: Juan David V — Aprende a invertir

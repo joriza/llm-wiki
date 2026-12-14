@@ -1,4 +1,5 @@
 # Resumen: Hito del MIT: una IA ha mejorado a otra sin entrenarla
+![Thumbnail](https://i.ytimg.com/vi/ea4cyoDURvc/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-03-hito-del-mit-una-ia-ha-mejorado-a-otra-sin-entrenarla.md` (WL-89, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=ea4cyoDURvc

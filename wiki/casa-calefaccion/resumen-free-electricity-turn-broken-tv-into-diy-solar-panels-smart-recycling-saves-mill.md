@@ -1,4 +1,5 @@
 # Resumen: Free Electricity ! Turn Broken TV Into DIY Solar Panels | Smart Recycling Saves Millions of Dollars
+![Thumbnail](https://i.ytimg.com/vi/tksaBVuHcBc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

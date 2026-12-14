@@ -1,4 +1,5 @@
 # Mejora tu flujo de trabajo en la terminal con estas 10 CLI
+![Thumbnail](https://i.ytimg.com/vi/8VKy05wcZW4/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-24-mejora-tu-flujo-de-trabajo-en-la-terminal-con-estas-10-cli.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=8VKy05wcZW4))
 - **Canal**: CodeSimple

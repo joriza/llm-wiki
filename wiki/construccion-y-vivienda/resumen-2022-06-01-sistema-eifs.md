@@ -1,4 +1,5 @@
 # Resumen: Sistema EIFS — ¿Adiós al calor? (Los Bestauradores)
+![Thumbnail](https://i.ytimg.com/vi/SKo_51oqYWA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

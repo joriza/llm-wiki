@@ -1,4 +1,5 @@
 # WL-833 — El futuro de Artcraft
+![Thumbnail](https://i.ytimg.com/vi/X8cpezsVkRQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ia-uso-practico/2026-11-25-el-futuro-de-artcraft.md`
 - **Video**: https://www.youtube.com/watch?v=X8cpezsVkRQ

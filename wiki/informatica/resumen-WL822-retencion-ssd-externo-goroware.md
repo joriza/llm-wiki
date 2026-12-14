@@ -1,4 +1,5 @@
 # WL-822 — Ni se te ocurra guardar datos en un SSD externo antes de ver este vídeo. ¿se pierden los datos?
+![Thumbnail](https://i.ytimg.com/vi/ohEI-cyFRSs/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-02-06-ni-se-te-ocurra-guardar-datos-en-un-ssd-externo-antes-de-ver-este-video-se-pierd.md`
 - **Video**: https://www.youtube.com/watch?v=ohEI-cyFRSs

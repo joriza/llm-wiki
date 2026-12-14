@@ -1,4 +1,5 @@
 # Resumen: Los pibes están cada vez más tarados — los vergonzosos resultados de las pruebas PISA
+![Thumbnail](https://i.ytimg.com/vi/p0Ur54g9NnE/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-09-11-los-pibes-estan-cada-vez-mas-tarados-vergonzosos-resultados-de-las-pruebas-pisa.md](../../raw/argentina/sociedad/2026-09-11-los-pibes-estan-cada-vez-mas-tarados-vergonzosos-resultados-de-las-pruebas-pisa.md) ([vídeo](https://www.youtube.com/watch?v=p0Ur54g9NnE))
 - **Canal**: Abigail Luna

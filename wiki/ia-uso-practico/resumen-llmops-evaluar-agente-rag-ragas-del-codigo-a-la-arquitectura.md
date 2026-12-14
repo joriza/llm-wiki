@@ -1,4 +1,5 @@
 # Resumen: LLMOps — Cómo Evaluar tu Agente RAG con RAGAs
+![Thumbnail](https://i.ytimg.com/vi/oELZcpNCU9c/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial técnico: evaluación de agentes RAG con RAGAs).
 - **Canal**: Del Código a la Arquitectura (página de entidad pendiente de consolidación).

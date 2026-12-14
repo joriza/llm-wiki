@@ -1,4 +1,5 @@
 # Resumen: JUBILACIÓN ESTATAL, la mayor estafa de la historia
+![Thumbnail](https://i.ytimg.com/vi/4oxH6jWQHOk/hqdefault.jpg)
 
 - **Fuente original**: [raw/2017-12-06-jubilacion-estatal-la-mayor-estafa-de-la-historia.md](../../raw/argentina/economia/2017-12-06-jubilacion-estatal-la-mayor-estafa-de-la-historia.md) ([vídeo](https://www.youtube.com/watch?v=4oxH6jWQHOk))
 - **Canal**: Fundación Libertad y Progreso

@@ -1,4 +1,5 @@
 # WL-214 · Cómo usar REA para CLONAR Apps con IA (explicado fácil)
+![Thumbnail](https://i.ytimg.com/vi/1yUWkR32QXQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-15-como-usar-rea-para-clonar-apps-con-ia-explicado-facil.md`
 - **Video**: [Cómo usar REA para CLONAR Apps con IA (explicado fácil)](https://www.youtube.com/watch?v=1yUWkR32QXQ)

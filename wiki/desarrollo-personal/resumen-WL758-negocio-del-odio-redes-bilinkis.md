@@ -1,4 +1,5 @@
 # WL-758 — El millonario negocio de producir odio en las redes (Santiago Bilinkis)
+![Thumbnail](https://i.ytimg.com/vi/IRN1524MV00/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-08-07-el-millonario-negocio-de-producir-odio-en-las-redes.md` ([YouTube](https://www.youtube.com/watch?v=IRN1524MV00))
 - **Canal**: Santiago Bilinkis (episodio de «Futuro en Construcción»; patrocinios BBVA/EY/Personal excluidos de la síntesis)

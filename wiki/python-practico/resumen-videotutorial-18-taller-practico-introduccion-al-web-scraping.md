@@ -1,4 +1,5 @@
 # Resumen: Videotutorial 18 — Taller Práctico Programación con Python. Introducción al Web Scraping
+![Thumbnail](https://i.ytimg.com/vi/77XkXOInk1k/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

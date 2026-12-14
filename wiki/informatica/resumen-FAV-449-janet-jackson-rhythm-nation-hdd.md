@@ -1,4 +1,5 @@
 # FAV-449 — Janet Jackson te rompía el Windows XP (La Chica de Sistemas)
+![Thumbnail](https://i.ytimg.com/vi/hdhQg63Meoo/hqdefault.jpg)
 
 - **Fuente**: [Video en YouTube](https://www.youtube.com/shorts/hdhQg63Meoo) — Canal **La Chica de Sistemas**, publicado 2026-08-21, 01:28, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-janet-jackson-rhythm-nation-hdd-la-chica-de-sistemas.md`

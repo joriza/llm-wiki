@@ -1,4 +1,5 @@
 # WL-382 — 10 cosas que creés saber de CIENCIA y son MENTIRA
+![Thumbnail](https://i.ytimg.com/vi/MEFTRfVATTk/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-05-03-10-cosas-que-crees-saber-de-ciencia-y-son-mentira.md`
 - **Canal**: Pablo Molinari

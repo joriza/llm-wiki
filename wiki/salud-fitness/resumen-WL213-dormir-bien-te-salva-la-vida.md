@@ -1,4 +1,5 @@
 # WL-213 · Dormir bien te salva la vida
+![Thumbnail](https://i.ytimg.com/vi/GEqNOpLOn6I/hqdefault.jpg)
 
 - **Fuente original**: `raw/salud-fitness/2026-10-16-dormir-bien-te-salva-la-vida.md`
 - **Video**: [Dormir bien te salva la vida](https://www.youtube.com/watch?v=GEqNOpLOn6I)

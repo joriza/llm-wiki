@@ -1,4 +1,5 @@
 # WL-886 — Vivimos en la mejor época para ser idiota
+![Thumbnail](https://i.ytimg.com/vi/av7eBcsjAD4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/critica-tecnologica/2026-12-10-vivimos-en-la-mejor-epoca-para-ser-idiota.md`
 - **Video**: https://www.youtube.com/watch?v=av7eBcsjAD4

@@ -1,4 +1,5 @@
 # Resumen: Tenías RAM, pero no podías usarla — el absurdo de la memoria en MS-DOS
+![Thumbnail](https://i.ytimg.com/vi/Tq2BqalHhTo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

@@ -1,4 +1,5 @@
 # Stack Overflow 2026: el 33 % de los devs es infeliz y cada vez más trabajan solos
+![Thumbnail](https://i.ytimg.com/vi/aYdGJcMGIsw/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-11-stack-overflow-2026-el-33-de-los-devs-es-infeliz-y-cada-vez-mas-trabajan-solos.md`
 - **Video**: [Stack Overflow 2026: el 33 % de los devs es infeliz y cada vez más trabajan solos](https://www.youtube.com/watch?v=aYdGJcMGIsw)

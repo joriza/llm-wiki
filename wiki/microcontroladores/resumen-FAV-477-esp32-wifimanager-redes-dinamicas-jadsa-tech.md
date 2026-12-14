@@ -1,4 +1,5 @@
 # FAV-477 — WiFiManager: gestión dinámica de redes WiFi en ESP32 (Jadsa Tech)
+![Thumbnail](https://i.ytimg.com/vi/RSKU4f5l9SA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=RSKU4f5l9SA) — Canal **Jadsa Tech**, publicado 2023-03-20, 09:59, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-esp32-wifimanager-redes-dinamicas.md`

@@ -1,4 +1,5 @@
 # WL-598 — Windows por fin nos liberó a todos: Optimización de RAM y CPUs
+![Thumbnail](https://i.ytimg.com/vi/_ZP9q5ncH5Y/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-08-16-windows-por-fin-nos-libero-a-todos-optimizacion-de-ram-y-cpus-instalala-ahora.md` ([Vídeo](https://www.youtube.com/watch?v=_ZP9q5ncH5Y))
 - **Canal**: Proto

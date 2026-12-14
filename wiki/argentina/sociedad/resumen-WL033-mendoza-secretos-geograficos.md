@@ -1,4 +1,5 @@
 # Resumen: Mendoza esconde algo que la mayoría de los argentinos no sabe que existe
+![Thumbnail](https://i.ytimg.com/vi/MDlzOz5mXoA/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-01-mendoza-esconde-algo-que-la-mayoria-de-los-argentinos-no-sabe-que-existe.md` (WL-33, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=MDlzOz5mXoA

@@ -1,4 +1,5 @@
 # Resumen: Niquelado casero — electrolito con pocos elementos (INVENT AR)
+![Thumbnail](https://i.ytimg.com/vi/4dzl2E5fJD4/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-niquelado-casero-electrolito.md` ([YouTube](https://www.youtube.com/watch?v=4dzl2E5fJD4), FAV-539, carpeta Electromecanica/Otros)
 - **Canal**: INVENT AR

@@ -1,4 +1,5 @@
 # Resumen WL-367: Samuel Adrián arrestado en Colombia (POR MOSTRAR LA VERDAD) — Emmanuel Danann
+![Thumbnail](https://i.ytimg.com/vi/ZjwM4jfTsgc/hqdefault.jpg)
 
 **Fuente original:** `raw/general/2026-09-15-samuel-adrian-arrestado-en-colombia-por-mostrar-la-verdad-emmanuel-danann.md` (YouTube: `ZjwM4jfTsgc`, canal **Danann**, publicado 2026-09-15, 12:57).
 

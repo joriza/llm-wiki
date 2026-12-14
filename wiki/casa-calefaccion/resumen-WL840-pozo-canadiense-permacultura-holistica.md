@@ -1,4 +1,5 @@
 # WL-840 — ⚒️ Así CONSTRUÍ MI POZO CANADIENSE o PROVENZAL PASO a PASO — ENFRÍA tu CASA GRATIS
+![Thumbnail](https://i.ytimg.com/vi/F_ccxidyiBU/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2024-11-09-asi-construi-mi-pozo-canadiense-o-provenzal-paso-a-paso-enfria-tu-casa-gratis.md`
 - **Video**: https://www.youtube.com/watch?v=F_ccxidyiBU

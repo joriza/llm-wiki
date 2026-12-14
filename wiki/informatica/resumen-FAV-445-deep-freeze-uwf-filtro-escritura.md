@@ -1,4 +1,5 @@
 # FAV-445 — UWF: filtro de escritura unificado de Windows (Deep Freeze gratis)
+![Thumbnail](https://i.ytimg.com/vi/lH82Nx3dHM4/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=lH82Nx3dHM4) — Canal **Fernando Branca**, publicado 2025-11-09, 14:36, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-deep-freeze-uwf-filtro-escritura.md`

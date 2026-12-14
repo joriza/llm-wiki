@@ -1,4 +1,5 @@
 # Resumen: La IA ya maneja todos tus programas — Agent Desktop
+![Thumbnail](https://i.ytimg.com/vi/KkKjpyjn1vI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-critica-y-fronteras/`.

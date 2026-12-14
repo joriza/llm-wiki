@@ -1,4 +1,5 @@
 # Resumen: ¿Qué es la electrólisis? (Es Ciencia)
+![Thumbnail](https://i.ytimg.com/vi/LabUSWql5mc/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-que-es-la-electrolisis.md` ([YouTube](https://www.youtube.com/watch?v=LabUSWql5mc), FAV-538, carpeta Electromecanica/Otros)
 - **Canal**: Es Ciencia

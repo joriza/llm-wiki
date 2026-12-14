@@ -1,4 +1,5 @@
 # Resumen — Nos quieren hacer creer que esto es progreso (ensayo sobre trabajo y cine)
+![Thumbnail](https://i.ytimg.com/vi/Bi5zxQihVhQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-02-16-nos-quieren-hacer-creer-que-esto-es-progreso.md` (video `Bi5zxQihVhQ`, canal Puchito Cine, 2026-02-16, 35:22, subtítulos automáticos)
 - **Dominio provisional**: wl (tramo-26) — consolidación diferida (L12)

@@ -1,4 +1,5 @@
 # WL-680 — Así es la VIDA REAL en ARGENTINA: el país que habla español con entonación italiana
+![Thumbnail](https://i.ytimg.com/vi/A3MRS8OnYwM/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=A3MRS8OnYwM) · Canal: Así Viven (1.ª fuente, formatos «acento por acento» del continente) · 2026-09-21 · 31:59 · Raw: `raw/argentina/sociedad/2026-09-21-asi-es-la-vida-real-en-argentina-el-pais-que-habla-espanol-con-entonacion-italia.md` (ASR)
 

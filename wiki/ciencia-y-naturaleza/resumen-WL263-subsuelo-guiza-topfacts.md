@@ -1,4 +1,5 @@
 # WL-263 — ¡NOS MINTIERON! Nuevo Descubrimiento Impactante en Egipto Que Cambiará la Historia para Siempre
+![Thumbnail](https://i.ytimg.com/vi/DYLNggoAbFU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-10-02-nos-mintieron-nuevo-descubrimiento-impactante-en-egipto-que-cambiara-la-historia.md`
 - **Video**: [¡NOS MINTIERON! Nuevo Descubrimiento Impactante en Egipto Que Cambiará la Historia para Siempre](https://www.youtube.com/watch?v=DYLNggoAbFU)

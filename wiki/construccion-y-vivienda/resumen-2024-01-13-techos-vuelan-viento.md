@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué se vuelan los techos de chapa y cómo evitarlo?
+![Thumbnail](https://i.ytimg.com/vi/5Sb7yox3ovs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

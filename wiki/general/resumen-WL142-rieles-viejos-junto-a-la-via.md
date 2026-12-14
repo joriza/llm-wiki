@@ -1,4 +1,5 @@
 # WL-142 — ¿Por qué los ferrocarriles dejan rieles viejos tirados junto a la vía? NO fue por lo que crees
+![Thumbnail](https://i.ytimg.com/vi/xjyKyQUHl7E/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-27-por-que-los-ferrocarriles-dejan-rieles-viejos-tirados-junto-a-la-via-no-fue-por-.md` (`xjyKyQUHl7E`, [Entendiendo Lo Simple](https://www.youtube.com/watch?v=xjyKyQUHl7E), 2026-10-26, 08:06).
 - **Canal**: Entendiendo Lo Simple

@@ -1,4 +1,5 @@
 # Resumen: ¡Esto acaba de reventar la IA! Hacen TODO gratis y sin límites
+![Thumbnail](https://i.ytimg.com/vi/HreBx99BDsc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

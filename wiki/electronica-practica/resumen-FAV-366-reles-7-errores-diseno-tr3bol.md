@@ -1,4 +1,5 @@
 # FAV-366 — [RELAY] 7 FORMAS de ARRUINAR tus DISEÑOS
+![Thumbnail](https://i.ytimg.com/vi/IlfEYTcdfHE/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=IlfEYTcdfHE) · canal TR3BOL Argentina · 2025-01-14 · 10:58 · FAV-366
 - **Transcripción**: `raw/electronica-practica/2025-01-14-reles-7-errores-diseno-tr3bol.md`

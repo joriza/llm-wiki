@@ -1,4 +1,5 @@
 # Conectar 100 LEDs a una salida (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/CtJqhg5Y6DA/hqdefault.jpg)
 
 **Fuente**: [Como Conectar 100 LEDs a una Salida (Circuito)](https://www.youtube.com/watch?v=CtJqhg5Y6DA)
 **Canal**: El profe García · **Publicado**: 2013-11-20 · **Duración**: 05:32 · **Idioma**: es-419 (subs manuales)

@@ -1,4 +1,5 @@
 # WL-227 · Mejores Herramientas de IA para profesores
+![Thumbnail](https://i.ytimg.com/vi/K2Yie8Z5fLc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2024-08-18-mejores-herramientas-de-ia-para-profesores-inteligencia-artificial-para-docentes.md`
 - **Video**: [Mejores Herramientas de IA para profesores [Inteligencia artificial para Docentes]](https://www.youtube.com/watch?v=K2Yie8Z5fLc)

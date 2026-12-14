@@ -1,4 +1,5 @@
 # Resumen: Fuente de PC convertida en cargador de baterías 12 V
+![Thumbnail](https://i.ytimg.com/vi/hHH62ej2Bvc/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-cargador-baterias-fuente-pc.md` ([YouTube](https://www.youtube.com/watch?v=hHH62ej2Bvc), FAV-505, carpeta Electromecanica/Proyectos)
 - **Canal**: Tecnologia y Soluciones

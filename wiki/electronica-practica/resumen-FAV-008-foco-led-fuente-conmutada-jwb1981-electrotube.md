@@ -1,4 +1,5 @@
 # Como Funciona una Bombilla o foco led Fuente Conmutada con JWB1981 smps #tl431
+![Thumbnail](https://i.ytimg.com/vi/2IFIRgJz64Q/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=2IFIRgJz64Q)
 - **Canal**: Electrotube tv

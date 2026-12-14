@@ -1,4 +1,5 @@
 # WL-238 — Olvida las Tierras Raras: Éste es el procesador del futuro, y China lo está acaparando
+![Thumbnail](https://i.ytimg.com/vi/dwhxNA0KyCc/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-10-13-olvida-las-tierras-raras-este-es-el-procesador-del-futuro-y-china-lo-esta-acapar.md`
 - **Video**: [Olvida las Tierras Raras: Éste es el procesador del futuro, y China lo está acaparando](https://www.youtube.com/watch?v=dwhxNA0KyCc)

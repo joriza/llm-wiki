@@ -1,4 +1,5 @@
 # FAV-349 — Pi Pico: batalla contra Arduino Nano (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/bAAv7i5TISc/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2021-02-11-pico-vs-arduino-nano.md` — https://www.youtube.com/watch?v=bAAv7i5TISc — canal El profe García, 2021-02-11, 17:20, español (subs automáticos).
 - **Dominio**: `electronica-practica/`.

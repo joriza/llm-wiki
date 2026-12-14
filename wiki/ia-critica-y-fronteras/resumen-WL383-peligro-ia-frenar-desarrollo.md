@@ -1,4 +1,5 @@
 # WL-383 — EL PELIGRO DE LA IA: ¿Por qué quieren frenar su desarrollo?
+![Thumbnail](https://i.ytimg.com/vi/QGdEfeektgw/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-09-14-el-peligro-de-la-ia-por-que-quieren-frenar-su-desarrollo.md`
 - **Canal**: Date un Vlog (Javier Santaolalla)

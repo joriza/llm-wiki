@@ -1,4 +1,5 @@
 # Resumen: ¡Esto acaba de Reventar la IA! Hacen TODO GRATIS y SIN LÍMITES
+![Thumbnail](https://i.ytimg.com/vi/HreBx99BDsc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña-recopilatorio de herramientas de IA de código abierto).
 - **Canal**: Alejavi Rivera ([[alejavi-rivera]]).

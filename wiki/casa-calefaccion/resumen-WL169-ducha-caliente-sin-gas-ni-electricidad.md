@@ -1,4 +1,5 @@
 # WL-169 · Cómo Hacer una Ducha Caliente Sin usar Gas ni Electricidad
+![Thumbnail](https://i.ytimg.com/vi/Jq2ghiA6ncI/hqdefault.jpg)
 
 - **Fuente original**: `raw/casa-calefaccion/2026-09-07-como-hacer-una-ducha-caliente-sin-usar-gas-ni-electricidad.md`
 - **Video**: [Jq2ghiA6ncI](https://www.youtube.com/watch?v=Jq2ghiA6ncI) · Canal: El Profeturo · Publicado: 2026-09-06 · Duración: 37:20 (live)

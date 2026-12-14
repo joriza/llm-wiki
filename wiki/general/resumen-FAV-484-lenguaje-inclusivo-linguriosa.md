@@ -1,4 +1,5 @@
 # FAV-484 — Lenguaje inclusivo: ¿tiene sentido lingüístico? (Linguriosa)
+![Thumbnail](https://i.ytimg.com/vi/gJ9hDjZW3WM/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=gJ9hDjZW3WM) — Canal **Linguriosa** (divulgación lingüística), publicado 2022-05-22, 09:33, ES (subtítulos manuales).
 - **Raw**: `raw/general/2026-11-15-lenguaje-inclusivo-sentido-linguistico-linguriosa.md`

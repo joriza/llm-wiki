@@ -1,4 +1,5 @@
 # Resumen: NUEVA Herramienta de Imagen IA SIN CENSURA 100% Gratis
+![Thumbnail](https://i.ytimg.com/vi/Fshy6Ele2UQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial/reseña de herramienta de IA generativa de imágenes local).
 - **Canal**: MUSYN (página de entidad pendiente de consolidación).

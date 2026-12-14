@@ -1,4 +1,5 @@
 # Resumen: Jensen Huang y Alice Huang — apostó a que lo traía. Y lo trajo (documental)
+![Thumbnail](https://i.ytimg.com/vi/C6NEGDVJNtI/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-11-jensen-huang-y-alice-huang-aposto-a-que-lo-traia-y-lo-trajo-documental.md` (WL-32, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=C6NEGDVJNtI

@@ -1,4 +1,5 @@
 # Resumen: Calefacción gratis: cómo hacer una estufa rocket (paso a paso)
+![Thumbnail](https://i.ytimg.com/vi/l5Jhd8Zfw0k/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

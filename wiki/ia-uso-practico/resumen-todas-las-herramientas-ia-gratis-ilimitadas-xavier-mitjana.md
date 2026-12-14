@@ -1,4 +1,5 @@
 # Resumen: Todas las HERRAMIENTAS IA que necesitas 100% GRATIS e ILIMITADAS
+![Thumbnail](https://i.ytimg.com/vi/UlvCl6rQK8U/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial/guía de IA local: texto, imagen, vídeo y código).
 - **Canal**: Xavier Mitjana ([[xavier-mitjana]]).

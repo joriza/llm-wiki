@@ -1,4 +1,5 @@
 # WL-184 · ¿El Peronismo en su Crisis Terminal? | De Trabajadores a Femboys
+![Thumbnail](https://i.ytimg.com/vi/KOFb3PqAjc4/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-22-el-peronismo-en-su-crisis-terminal-de-trabajadores-a-femboys.md`
 - **Video**: [¿El Peronismo en su Crisis Terminal? | De Trabajadores a Femboys](https://www.youtube.com/watch?v=KOFb3PqAjc4) · Canal: Los Herederos de Alberdi · Publicado: 2026-10-22 · Duración: 28:12

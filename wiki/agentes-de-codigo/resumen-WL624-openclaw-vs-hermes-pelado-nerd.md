@@ -1,4 +1,5 @@
 # WL-624 — Openclaw vs Hermes: ¿cuál es MEJOR?
+![Thumbnail](https://i.ytimg.com/vi/jmqq0ocRvNo/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=jmqq0ocRvNo))
 - **Canal**: Pelado Nerd (Pablo — 1.ª fuente; migración real tras 7 meses de uso de OpenClaw; veredicto: «ganó Hermes»)

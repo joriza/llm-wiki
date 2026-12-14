@@ -1,4 +1,5 @@
 # WL-497 — Por qué los hombres lógicos no ligan (aunque les caigan bien)
+![Thumbnail](https://i.ytimg.com/vi/YzREe2UfU0k/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-09-por-que-los-hombres-logicos-no-ligan-aunque-le-caigan-bien.md` ([Vídeo](https://www.youtube.com/watch?v=YzREe2UfU0k))
 - **Canal**: Shelma, psicología y dating (1.ª fuente WL)

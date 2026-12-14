@@ -1,4 +1,5 @@
 # WL-346 — Qué es Jev AI y por qué todo el mundo habla de ello
+![Thumbnail](https://i.ytimg.com/vi/D73kVkGCPiY/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-21-que-es-jev-ai-y-por-que-todo-el-mundo-habla-de-ello.md` ([vídeo](https://www.youtube.com/watch?v=D73kVkGCPiY))
 - **Canal**: return(GiS);

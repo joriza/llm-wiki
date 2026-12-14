@@ -1,4 +1,5 @@
 # Resumen: Ayudando a mejorar la fachada, diseñando algo moderno
+![Thumbnail](https://i.ytimg.com/vi/WLYC1NI4GMc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

@@ -1,4 +1,5 @@
 # Resumen: Cómo hicimos las paredes de tierra y paja — técnica de quincha encofrada
+![Thumbnail](https://i.ytimg.com/vi/5-8BoV2OEoU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

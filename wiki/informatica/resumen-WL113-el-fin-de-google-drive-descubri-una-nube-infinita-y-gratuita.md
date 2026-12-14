@@ -1,4 +1,5 @@
 # Resumen: ¿El fin de Google Drive? Descubrí una nube infinita y gratuita!
+![Thumbnail](https://i.ytimg.com/vi/yMFouvbvd4w/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-29-el-fin-de-google-drive-descubri-una-nube-infinita-y-gratuita.md` (WL-113, tramo 10)
 - **Canal**: Compucenter33

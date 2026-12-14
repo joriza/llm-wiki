@@ -1,4 +1,5 @@
 # FAV-348 — Raspberry Pi PICO en Español: Curso de MicroPython [N° 001] (Sergio A. Castaño Giraldo)
+![Thumbnail](https://i.ytimg.com/vi/2cqeFDw0VLc/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2021-03-01-curso-micropython-pico-introduccion.md` — https://www.youtube.com/watch?v=2cqeFDw0VLc — canal Sergio A. Castaño Giraldo (Control Automático Educación), 2021-03-01, 06:04, español (subs automáticos).
 - **Dominio**: `electronica-practica/`.

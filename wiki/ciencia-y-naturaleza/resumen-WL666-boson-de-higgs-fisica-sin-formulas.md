@@ -1,4 +1,5 @@
 # WL-666 — ¡Nadie te explicó el bosón de Higgs ASÍ! (Física Sin Fórmulas)
+![Thumbnail](https://i.ytimg.com/vi/DjKGH3rHHeA/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=DjKGH3rHHeA) · Canal: Física Sin Fórmulas · 2026-11-17 · 24:48 · Raw: `raw/ciencia-y-naturaleza/2026-11-17-nadie-te-explico-el-boson-de-higgs-asi.md`
 

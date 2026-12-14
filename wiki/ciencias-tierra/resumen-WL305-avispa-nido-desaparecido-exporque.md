@@ -1,4 +1,5 @@
 # WL-305 — ¿Qué sucede cuando una avispa regresa a casa pero su nido ha desaparecido?
+![Thumbnail](https://i.ytimg.com/vi/pK5aUp6ZCSY/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra/2026-10-22-que-sucede-cuando-una-avispa-regresa-a-casa-pero-su-nido-ha-desaparecido.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=pK5aUp6ZCSY

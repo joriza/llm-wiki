@@ -1,4 +1,5 @@
 # Cómo diseñar una placa PCB en PC con EasyEDA (TodoElectronica21)
+![Thumbnail](https://i.ytimg.com/vi/LpYEEx2quZI/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=LpYEEx2quZI)
 - **Canal**: TodoElectronica21

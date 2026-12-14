@@ -1,4 +1,5 @@
 # WL-420 — Por qué el PAN de hoy es una PORQUERÍA
+![Thumbnail](https://i.ytimg.com/vi/xuSKrgDWOEE/hqdefault.jpg)
 
 - **Fuente**: `2026-09-06-por-que-el-pan-de-hoy-es-una-porqueria.md` (`xuSKrgDWOEE`, https://www.youtube.com/watch?v=xuSKrgDWOEE)
 - **Canal**: Marcos Di Cesare (panadero profesional, panadería Carbó)

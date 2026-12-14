@@ -1,4 +1,5 @@
 # FAV-410 — Inteligencia Artificial en ESP32: conectando Google Gemini paso a paso (Torelec)
+![Thumbnail](https://i.ytimg.com/vi/IVtlDjU4wbs/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=IVtlDjU4wbs) · `raw/microcontroladores/2026-11-15-ia-esp32-google-gemini.md`
 - **Canal**: Torelec (ES, ASR)

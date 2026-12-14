@@ -1,4 +1,5 @@
 # WL-212 · ¿Cómo Descubrieron Los Humanos el Aluminio?
+![Thumbnail](https://i.ytimg.com/vi/Mn0BNi9mqDI/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-10-07-como-descubrieron-los-humanos-el-aluminio.md`
 - **Video**: [¿Cómo Descubrieron Los Humanos el Aluminio?](https://www.youtube.com/watch?v=Mn0BNi9mqDI)

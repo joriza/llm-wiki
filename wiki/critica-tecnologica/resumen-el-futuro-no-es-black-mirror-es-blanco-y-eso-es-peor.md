@@ -1,4 +1,5 @@
 # Resumen: El FUTURO no es Black Mirror… es BLANCO (y eso es peor)
+![Thumbnail](https://i.ytimg.com/vi/3wu3erQkqSk/hqdefault.jpg)
 
 - **Fuente original**: [raw/2025-12-15-el-futuro-no-es-black-mirror-es-blanco-y-eso-es-peor.md](../../raw/general/2025-12-15-el-futuro-no-es-black-mirror-es-blanco-y-eso-es-peor.md) ([vídeo](https://www.youtube.com/watch?v=3wu3erQkqSk))
 - **Canal**: Puchito Cine (según registro del runner; metadatos UNKNOWN en el raw)

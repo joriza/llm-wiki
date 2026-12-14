@@ -1,4 +1,5 @@
 # WL-733 — JavaScript se creó en 10 DÍAS: La Loca Historia que NO te contaron (JLuis Codea)
+![Thumbnail](https://i.ytimg.com/vi/ZWxPxMAHx0A/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/2026-01-16-javascript-se-creo-en-10-dias-la-loca-historia-que-no-te-contaron-animacion.md`
 - **Dominio definitivo**: `historia-informatica` (consolidación T25, tramo 105)

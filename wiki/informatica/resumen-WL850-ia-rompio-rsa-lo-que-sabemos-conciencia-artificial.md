@@ -1,4 +1,5 @@
 # WL-850 — ¿La IA rompió RSA? Lo que sabemos y lo que no
+![Thumbnail](https://i.ytimg.com/vi/7q5Q2SVGZs0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-11-30-la-ia-rompio-rsa-lo-que-sabemos-y-lo-que-no.md`
 - **Video**: https://www.youtube.com/watch?v=7q5Q2SVGZs0

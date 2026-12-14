@@ -1,4 +1,5 @@
 # WL-809 — ¿Vale la pena ser Backend Developer hoy?
+![Thumbnail](https://i.ytimg.com/vi/KDibFTi_rHM/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/futuro-programacion/2026-02-01-vale-la-pena-ser-backend-developer-hoy.md`
 - **Video**: https://www.youtube.com/watch?v=KDibFTi_rHM

@@ -1,4 +1,5 @@
 # WL-702 — 7 Pequeños Gastos que te Cuestan Una FORTUNA al Año
+![Thumbnail](https://i.ytimg.com/vi/R8OBcPn0954/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=R8OBcPn0954) · Canal: Caro Por Dentro · 2026-11-13 · 12:43 · Raw: `raw/general/2026-11-13-7-pequenos-gastos-que-te-cuestan-una-fortuna-al-ano.md`
 

@@ -1,4 +1,5 @@
 # Resumen: Cómo elegir un terreno para construir una casa — 7 consejos
+![Thumbnail](https://i.ytimg.com/vi/NMX2avuMDGU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

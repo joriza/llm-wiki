@@ -1,4 +1,5 @@
 # Resumen: El experimento social más perturbador de la historia — la balsa Acali
+![Thumbnail](https://i.ytimg.com/vi/SPoMYiwjpzA/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-10-29-el-experimento-social-mas-perturbador-de-la-historia.md](../../raw/general/2026-10-29-el-experimento-social-mas-perturbador-de-la-historia.md) ([vídeo](https://www.youtube.com/watch?v=SPoMYiwjpzA))
 - **Canal**: NO Es Posible (divulgación de «curiosos sin remedio»; España)

@@ -1,4 +1,5 @@
 # WL-768 — Cómo hacer que DISFRUTEN de hablar contigo (Arturo Morón)
+![Thumbnail](https://i.ytimg.com/vi/9Jneu7b-kio/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-05-como-hacer-que-disfruten-de-hablar-contigo.md` ([YouTube](https://www.youtube.com/watch?v=9Jneu7b-kio))
 - **Canal**: Arturo Morón (1.ª fuente en la wiki — coaching de interacción social/seducción con interacciones reales filmadas en calle)

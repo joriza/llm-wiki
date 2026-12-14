@@ -1,4 +1,5 @@
 # WL-837 — ✝️ ¿Y si la BIBLIA está MAL traducida?
+![Thumbnail](https://i.ytimg.com/vi/L2e8VEaBxEo/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ciencia-y-naturaleza/2022-10-16-y-si-la-biblia-esta-mal-traducida.md`
 - **Video**: https://www.youtube.com/watch?v=L2e8VEaBxEo

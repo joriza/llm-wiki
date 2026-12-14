@@ -1,4 +1,5 @@
 # Resumen: Every Data Structure Simply Explained in 25 Minutes!
+![Thumbnail](https://i.ytimg.com/vi/vVL6NFzr0Rg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

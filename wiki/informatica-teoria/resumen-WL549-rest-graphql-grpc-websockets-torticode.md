@@ -1,4 +1,5 @@
 # WL-549 — REST vs GraphQL vs gRPC vs WebSockets explicado fácil
+![Thumbnail](https://i.ytimg.com/vi/-vHf2vzMsqE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-08-25-rest-vs-graphql-vs-grpc-vs-websockets-explicado-facil.md` ([Vídeo](https://www.youtube.com/watch?v=-vHf2vzMsqE))
 - **Canal**: Torti Code

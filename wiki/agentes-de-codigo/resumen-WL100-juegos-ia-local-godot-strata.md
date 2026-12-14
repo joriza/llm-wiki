@@ -1,4 +1,5 @@
 # Resumen: Desarrollando juegos con IA local — Godot, OpenCode y tokens ilimitados (Strata)
+![Thumbnail](https://i.ytimg.com/vi/WkaDb-1MOCY/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-03-desarrollando-juegos-con-ia-local-crea-videojuegos-con-godot-y-tokens-ilimitados.md` (WL-100, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=WkaDb-1MOCY

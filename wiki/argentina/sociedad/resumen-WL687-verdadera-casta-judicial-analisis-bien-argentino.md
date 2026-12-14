@@ -1,4 +1,5 @@
 # WL-687 — La verdadera CASTA que nadie se anima a tocar
+![Thumbnail](https://i.ytimg.com/vi/-L4DSyiyxbg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=-L4DSyiyxbg) · Canal: Análisis Bien Argentino (3.ª fuente) · 2026-04-26 · 16:17 · Raw: `raw/argentina/sociedad/2026-04-26-la-verdadera-casta-que-nadie-se-anima-a-tocar.md` (ASR)
 

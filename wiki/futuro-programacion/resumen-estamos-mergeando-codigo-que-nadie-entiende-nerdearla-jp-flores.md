@@ -1,4 +1,5 @@
 # Resumen: Estamos mergeando código que nadie entiende (Juan Pablo Flores)
+![Thumbnail](https://i.ytimg.com/vi/aH8zW8jGak0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

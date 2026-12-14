@@ -1,4 +1,5 @@
 # Resumen: ¿Qué escondían las pandillas en el estadio? Bukele revela un hallazgo macabro en Haití
+![Thumbnail](https://i.ytimg.com/vi/QW6o4ofqKwE/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-13-que-escondian-las-pandillas-en-el-estadio-bukele-revela-un-hallazgo-macabro-en-h.md` (WL-41, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=QW6o4ofqKwE

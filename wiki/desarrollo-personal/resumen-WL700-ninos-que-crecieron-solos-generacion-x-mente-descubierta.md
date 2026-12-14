@@ -1,4 +1,5 @@
 # WL-700 — Los Niños que Crecieron Solos — La Psicología de la Generación de Acero (1965-1980)
+![Thumbnail](https://i.ytimg.com/vi/bLeD_Ory_2E/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=bLeD_Ory_2E) · Canal: Mente Descubierta · 2026-11-18 · 19:01 · Raw: `raw/desarrollo-personal/2026-11-18-los-ninos-que-crecieron-solos-la-psicologia-de-la-generacion-de-acero-1965-1980.md`
 

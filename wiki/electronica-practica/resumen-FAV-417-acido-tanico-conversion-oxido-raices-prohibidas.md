@@ -1,4 +1,5 @@
 # FAV-417 — Líquido de $3 elimina el óxido: el ácido tánico — Raíces Prohibidas
+![Thumbnail](https://i.ytimg.com/vi/ywWdMOfVRSw/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-11-15-acido-tanico-conversion-oxido.md (YouTube ywWdMOfVRSw, canal Raíces Prohibidas, 2026-03-22, ES con subs automáticos, 22:09).
 - **Dominio**: `electronica-practica/`.

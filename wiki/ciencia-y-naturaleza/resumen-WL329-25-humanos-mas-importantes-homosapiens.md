@@ -1,4 +1,5 @@
 # ¿Quiénes Son los 25 Humanos Más Importantes de la Historia?
+![Thumbnail](https://i.ytimg.com/vi/mh48xOkLhgU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-09-05-quienes-son-los-25-humanos-mas-importantes-de-la-historia.md` (`mh48xOkLhgU`, WL-329, índice 22 del cache fresco de 04:52)
 - **Canal**: Homosapiens

@@ -1,4 +1,5 @@
 # Resumen: 28. ¿Qué es Pandas? — Introducción a Pandas en Python
+![Thumbnail](https://i.ytimg.com/vi/Mm1L4Bde6_w/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

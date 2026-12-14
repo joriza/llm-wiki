@@ -1,4 +1,5 @@
 # Pantalla OLED SSD1306 (128×64) con Arduino
+![Thumbnail](https://i.ytimg.com/vi/cWgWvNhWg-A/hqdefault.jpg)
 
 **Fuente**: [Cómo usar la pantalla OLED SSD1306 con ARDUINO (128x64)](https://www.youtube.com/watch?v=cWgWvNhWg-A)
 **Canal**: La Buhardilla del Loco · **Publicado**: 2021-05-09 · **Duración**: 13:41

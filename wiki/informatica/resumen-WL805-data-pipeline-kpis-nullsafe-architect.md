@@ -1,4 +1,5 @@
 # WL-805 — Creación de una Data Pipeline con KPIs paso a paso (Fluent Bit, Kafka, Python y Postgres)
+![Thumbnail](https://i.ytimg.com/vi/3efyJxUG2Y0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2023-06-01-creacion-de-una-data-pipeline-con-kpis-paso-a-paso-con-fluentbit-kafka-python-y-.md`
 - **Video**: https://www.youtube.com/watch?v=3efyJxUG2Y0

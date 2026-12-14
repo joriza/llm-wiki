@@ -1,4 +1,5 @@
 # WL-343 · Despliega tu propio Bitly — gratis y open source
+![Thumbnail](https://i.ytimg.com/vi/rGwNTdniad0/hqdefault.jpg)
 
 - **Fuente**: [`raw/self-hosting/2026-09-22-despliega-tu-propio-bitly-gratis-y-open-source.md`](../../raw/general/2026-09-22-despliega-tu-propio-bitly-gratis-y-open-source.md) — vídeo de YouTube `rGwNTdniad0`
 - **Canal**: Pelado Nerd

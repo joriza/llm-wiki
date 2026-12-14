@@ -1,4 +1,5 @@
 # WL-622 — EL TRAGICO RELATO DE LOS 4 SOLDADOS DE BUKELE QUE CRUZARON LA ZONA ROJA EN HAITI
+![Thumbnail](https://i.ytimg.com/vi/XO9LwslaMGM/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=XO9LwslaMGM))
 - **Canal**: Altanto TV (entrevista a Santiago Méndez Félix, comunicador dominicano de ascendencia haitiana, conductor de Mibatey TV, presentado como especialista en el tema haitiano)

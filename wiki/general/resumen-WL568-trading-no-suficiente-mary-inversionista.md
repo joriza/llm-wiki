@@ -1,4 +1,5 @@
 # WL-568 — El día que entendí que el TRADING no era suficiente
+![Thumbnail](https://i.ytimg.com/vi/eRz8cF7e-FQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-06-10-el-dia-que-entendi-que-el-trading-no-era-suficiente.md` ([Vídeo](https://www.youtube.com/watch?v=eRz8cF7e-FQ))
 - **Canal**: Soy Mary Inversionista

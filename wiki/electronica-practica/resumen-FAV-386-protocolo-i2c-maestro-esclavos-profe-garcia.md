@@ -1,4 +1,5 @@
 # Protocolo I2C: maestro y esclavos con solo dos cables
+![Thumbnail](https://i.ytimg.com/vi/9gfZnNPBlVg/hqdefault.jpg)
 
 **Fuente**: [Conectar varios Arduinos con solo dos cables, Maestro y Esclavos, protocolo I2C](https://www.youtube.com/watch?v=9gfZnNPBlVg)
 **Canal**: El profe García · **Publicado**: 2020-03-12 · **Duración**: 15:24

@@ -1,4 +1,5 @@
 # FAV-457 — 35 años de Linux: 35 curiosidades
+![Thumbnail](https://i.ytimg.com/vi/0l0yP227KRc/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=0l0yP227KRc) — Canal **La Chica de Sistemas** (Alexia), publicado 2026-09-04, 22:35, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-35-anos-linux-la-chica-de-sistemas.md`

@@ -1,4 +1,5 @@
 # WL-578 — Como Instalar Android JUNTO a Windows en tu PC SIN Emulador
+![Thumbnail](https://i.ytimg.com/vi/MlHA4vkYR9I/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-08-07-como-instalar-android-junto-a-windows-en-tu-pc-sin-emulador-2-sistemas-en-la-mis.md` ([Vídeo](https://www.youtube.com/watch?v=MlHA4vkYR9I))
 - **Canal**: Abraham Francisco Baez

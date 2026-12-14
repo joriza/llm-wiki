@@ -1,4 +1,5 @@
 # Resumen: Rellenos para tus cimientos — todas las mezclas (Curso de Bioconstrucción, capítulo 4)
+![Thumbnail](https://i.ytimg.com/vi/vi65mulUgI8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

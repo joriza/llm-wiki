@@ -1,4 +1,5 @@
 # Resumen: Python Intermedio/Avanzado — Python Data Model, Dunder Methods
+![Thumbnail](https://i.ytimg.com/vi/Ui5P5OzSwqw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

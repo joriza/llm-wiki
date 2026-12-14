@@ -1,4 +1,5 @@
 # Resumen: Geniales micro departamentos que debes ver
+![Thumbnail](https://i.ytimg.com/vi/yhAxYW6i6XY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

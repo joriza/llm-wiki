@@ -1,4 +1,5 @@
 # Tutorial básico de KiCad (ElectroTutoriales)
+![Thumbnail](https://i.ytimg.com/vi/b_yza-hhNdY/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=b_yza-hhNdY)
 - **Canal**: ElectroTutoriales

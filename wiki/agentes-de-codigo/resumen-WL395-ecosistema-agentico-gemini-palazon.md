@@ -1,4 +1,5 @@
 # WL-395 — Google Gemini ya NO es solo un Chatbot: 4 Herramientas
+![Thumbnail](https://i.ytimg.com/vi/ds6DUWA9DDM/hqdefault.jpg)
 
 - **Fuente**: `raw/agentes-de-codigo/2026-09-05-google-gemini-ya-no-es-solo-un-chatbot-4-herramientas-que-lo-cambian-todo.md` (`ds6DUWA9DDM`, https://www.youtube.com/watch?v=ds6DUWA9DDM)
 - **Canal**: Patricia Palazón | IA (1.ª fuente WL)

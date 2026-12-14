@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué los Vibe Coders destrozan todas las apps que tocan? (aunque usen agentes de IA)
+![Thumbnail](https://i.ytimg.com/vi/pO6x9GI07WA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

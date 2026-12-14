@@ -1,4 +1,5 @@
 # WL-440 — Probando GLM-5.3 Flash: Calidad y Rendimiento al Menor Costo
+![Thumbnail](https://i.ytimg.com/vi/cmJlSpna5a4/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-27-probando-glm-5-3-flash-calidad-y-rendimiento-al-menor-costo.md` ([Vídeo](https://www.youtube.com/watch?v=cmJlSpna5a4))
 - **Canal**: Carlos Alarcón - AI

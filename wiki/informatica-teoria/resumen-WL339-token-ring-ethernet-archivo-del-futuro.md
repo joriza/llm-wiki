@@ -1,4 +1,5 @@
 # WL-339 · Token Ring: por qué Ethernet le ganó a la red de IBM
+![Thumbnail](https://i.ytimg.com/vi/FhckjDk-WNU/hqdefault.jpg)
 
 - **Fuente**: [`raw/informatica-teoria/2026-09-24-token-ring-por-que-ethernet-le-gano-a-la-red-de-ibm.md`](../../raw/general/2026-09-24-token-ring-por-que-ethernet-le-gano-a-la-red-de-ibm.md) — vídeo de YouTube `FhckjDk-WNU`
 - **Canal**: ARCHIVO DEL FUTURO

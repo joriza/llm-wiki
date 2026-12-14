@@ -1,4 +1,5 @@
 # Resumen: La Increíble Ingeniería Detrás de la Fibra Óptica
+![Thumbnail](https://i.ytimg.com/vi/TWGxp6Okogw/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-10-31-la-increible-ingenieria-detras-de-la-fibra-optica.md` (WL-116, tramo 10)
 - **Canal**: Veritasium en español

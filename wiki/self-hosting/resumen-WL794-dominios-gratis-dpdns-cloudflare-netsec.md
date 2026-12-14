@@ -1,4 +1,5 @@
 # WL-794 — Get Free Forever Domains (dpdns.org) & Hosting in Cloudflare
+![Thumbnail](https://i.ytimg.com/vi/7kfsTsTKYBs/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2025-05-11-get-free-forever-domains-dpdns-org-hosting-in-cloudflare.md`
 - **Video**: https://www.youtube.com/watch?v=7kfsTsTKYBs

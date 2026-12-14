@@ -1,4 +1,5 @@
 # WL-678 — Experto N°1 en Comunicación: Qué le Está Pasando a la Nueva Generación
+![Thumbnail](https://i.ytimg.com/vi/huZAzk7Rwdg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=huZAzk7Rwdg) · Canal: Darle Forma (1.ª fuente, podcast argentino de entrevistas) · 2026-10-17 · 134:01 · Raw: `raw/general/2026-10-17-experto-n1-en-comunicacion-que-le-esta-pasando-a-la-nueva-generacion.md` (ASR)
 

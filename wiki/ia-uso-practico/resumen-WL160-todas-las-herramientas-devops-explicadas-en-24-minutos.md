@@ -1,4 +1,5 @@
 # TODAS las HERRAMIENTAS DevOps explicadas en 24 minutos
+![Thumbnail](https://i.ytimg.com/vi/vQ4OOw63svs/hqdefault.jpg)
 
 - **Fuente**: `raw/ia-uso-practico/2026-09-21-todas-las-herramientas-devops-explicadas-en-24-minutos-debes-conocerlas.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=vQ4OOw63svs))
 - **Canal**: TecnoCroquis

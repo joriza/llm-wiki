@@ -1,4 +1,5 @@
 # Resumen: 17 de noviembre — qué SÍ va a pasar y qué NO (apagón mundial, alertas y mochila de emergencia)
+![Thumbnail](https://i.ytimg.com/vi/NRdbhHwNE3g/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-13-17-de-noviembre-que-si-va-a-pasar-y-que-no-apagon-mundial-alertas-y-mochila-de-e.md` (WL-62, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=NRdbhHwNE3g

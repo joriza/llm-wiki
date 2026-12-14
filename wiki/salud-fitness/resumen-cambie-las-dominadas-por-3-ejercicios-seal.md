@@ -1,4 +1,5 @@
 # Resumen: Cambié las dominadas por 3 ejercicios SEAL
+![Thumbnail](https://i.ytimg.com/vi/Uy_CoRUwgqo/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-11-11-cambie-las-dominadas-por-3-ejercicios-seal.md](../../raw/general/2026-11-11-cambie-las-dominadas-por-3-ejercicios-seal.md) ([vídeo](https://www.youtube.com/watch?v=Uy_CoRUwgqo))
 - **Canal**: Tipo Gris

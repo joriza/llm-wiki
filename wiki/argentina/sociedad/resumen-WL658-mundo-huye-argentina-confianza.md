@@ -1,4 +1,5 @@
 # WL-658 — Por qué el mundo HUYE de Argentina, explicado
+![Thumbnail](https://i.ytimg.com/vi/EvXEHUyoc7w/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=EvXEHUyoc7w) · Canal: Análisis Bien Argentino (Rosendo Grobocopatel) · 2026-03-01 · 19:34 · Raw: `raw/argentina/sociedad/2026-03-01-por-que-el-mundo-huye-de-argentina-explicado.md`
 

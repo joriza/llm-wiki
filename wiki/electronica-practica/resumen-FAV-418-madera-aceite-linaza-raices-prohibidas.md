@@ -1,4 +1,5 @@
 # FAV-418 — Restaurar madera con aceite de linaza, vinagre y trementina — Raíces Prohibidas
+![Thumbnail](https://i.ytimg.com/vi/a047yopYSxw/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-11-15-acabado-madera-aceite-linaza.md (YouTube a047yopYSxw, canal Raíces Prohibidas, 2026-03-20, ES con subs automáticos, 22:18).
 - **Dominio**: `electronica-practica/`.

@@ -1,4 +1,5 @@
 # Resumen: Un Chico de 22 Años GANA 10 Veces Más que un Cirujano
+![Thumbnail](https://i.ytimg.com/vi/vYJlokMbvLk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/` (afín a IA: cruce con `ia-uso-practico/` y `agentes-de-codigo/`).

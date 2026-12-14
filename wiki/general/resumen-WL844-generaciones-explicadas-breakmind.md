@@ -1,4 +1,5 @@
 # WL-844 — Boomers, Gen X, millennials y Gen Z: cada generación explicada
+![Thumbnail](https://i.ytimg.com/vi/-sBcbJKLpqE/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-12-03-boomers-gen-x-millennials-y-gen-z-cada-generacion-explicada.md`
 - **Video**: https://www.youtube.com/watch?v=-sBcbJKLpqE

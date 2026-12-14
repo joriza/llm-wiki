@@ -1,4 +1,5 @@
 # WL-829 — Tutorial Classroom para docentes — Parte 1
+![Thumbnail](https://i.ytimg.com/vi/bDmfFOLvrG8/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2020-04-07-tutorial-classroom-para-docentes-parte-1.md`
 - **Video**: https://www.youtube.com/watch?v=bDmfFOLvrG8

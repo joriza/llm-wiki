@@ -1,4 +1,5 @@
 # Resumen: Predijo el futuro, pero no la bala — la historia de Julio Verne
+![Thumbnail](https://i.ytimg.com/vi/tbcvf02TWi4/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-03-predijo-el-futuro-pero-no-la-bala-la-historia-de-julio-verne.md` (WL-37, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=tbcvf02TWi4

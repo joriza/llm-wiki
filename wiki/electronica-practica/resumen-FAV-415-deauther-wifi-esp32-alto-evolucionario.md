@@ -1,4 +1,5 @@
 # FAV-415 — Atacando redes Wi-Fi con NodeMCU ESP32 Deauther (PMKID, WPA2 handshake) — Alto Evolucionario
+![Thumbnail](https://i.ytimg.com/vi/hJBYvOV51QQ/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-11-15-deauther-wifi-esp32-nodemcu.md (YouTube hJBYvOV51QQ, canal Alto Evolucionario, 2024-02-29, ES con subs automáticos, 21:05).
 - **Dominio**: `electronica-practica/`.

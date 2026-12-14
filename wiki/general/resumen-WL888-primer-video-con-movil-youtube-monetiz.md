@@ -1,4 +1,5 @@
 # WL-888 — Graba tu primer vídeo con el móvil: prueba de 1 minuto
+![Thumbnail](https://i.ytimg.com/vi/KmgMvbqxKe4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-12-05-graba-tu-primer-video-con-el-movil-prueba-de-1-minuto.md`
 - **Video**: https://www.youtube.com/watch?v=KmgMvbqxKe4

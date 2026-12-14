@@ -1,4 +1,5 @@
 # Resumen: Cómo se hace un piso pulido de color, paso a paso
+![Thumbnail](https://i.ytimg.com/vi/FRQYLX15jk8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

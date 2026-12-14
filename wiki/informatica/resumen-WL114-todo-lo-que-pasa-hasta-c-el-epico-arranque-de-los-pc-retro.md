@@ -1,4 +1,5 @@
 # Resumen: TODO lo que pasa HASTA C:\ || El ÉPICO arranque de los PC retro
+![Thumbnail](https://i.ytimg.com/vi/a1csv05WWdM/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-31-todo-lo-que-pasa-hasta-c-el-epico-arranque-de-los-pc-retro.md` (WL-114, tramo 10)
 - **Canal**: PC Clásico

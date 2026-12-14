@@ -1,4 +1,5 @@
 # Resumen: Te ocultaron todo sobre San Martín
+![Thumbnail](https://i.ytimg.com/vi/H_CcRq4rDn8/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/historia/2026-01-31-te-ocultaron-todo-sobre-san-martin.md](../../raw/argentina/historia/2026-01-31-te-ocultaron-todo-sobre-san-martin.md) ([vídeo](https://www.youtube.com/watch?v=H_CcRq4rDn8))
 - **Canal**: Tiemblen Tiranos

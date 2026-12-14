@@ -1,4 +1,5 @@
 # WL-181 · SE ACABÓ EL SOFTWARE
+![Thumbnail](https://i.ytimg.com/vi/NNWfRubvM5o/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-23-se-acabo-el-software.md`
 - **Video**: [SE ACABÓ EL SOFTWARE](https://www.youtube.com/watch?v=NNWfRubvM5o) · Canal: DotTech-ES (Carlos Caballero) · Publicado: 2026-10-23 · Duración: 30:19

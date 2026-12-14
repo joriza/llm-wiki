@@ -1,4 +1,5 @@
 # FAV-454 — Lotus 1-2-3: el software que cambió el mundo (ShellDredd Informática)
+![Thumbnail](https://i.ytimg.com/vi/vVC6XNASuvM/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=vVC6XNASuvM) — Canal **ShellDredd Informática**, publicado 2023-07-04, 07:26, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-lotus-123-shelddredd.md`

@@ -1,4 +1,5 @@
 # WL-416 — ¡La IA RESUELVE un PROBLEMA DEL MILENIO! — OpenAI y Navier-Stokes
+![Thumbnail](https://i.ytimg.com/vi/VKp60PuOzvI/hqdefault.jpg)
 
 - **Fuente**: `raw/frontera-industria-ia/2026-09-09-la-ia-resuelve-un-problema-del-milenio-openai-y-navier-stokes.md` (`VKp60PuOzvI`, https://www.youtube.com/watch?v=VKp60PuOzvI)
 - **Canal**: Dot CSV Lab (Carlos Santana; 1.ª fuente WL — misma noticia completa que WL-414, que es el clip de 1:50 de este video)

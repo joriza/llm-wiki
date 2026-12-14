@@ -1,4 +1,5 @@
 # Resumen: Si no entendés esto, no vas a recibirte NUNCA
+![Thumbnail](https://i.ytimg.com/vi/otMZ3SKi9wo/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-29-si-no-entendes-esto-no-vas-a-recibirte-nunca.md` (WL-104, tramo 8)
 - **URL**: https://www.youtube.com/watch?v=otMZ3SKi9wo

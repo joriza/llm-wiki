@@ -1,4 +1,5 @@
 # WL-122 — ¿Podría Google vencer a Nvidia en chips de IA? TPU vs GPU explicado
+![Thumbnail](https://i.ytimg.com/vi/rpjIeRUCwpE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-31-podria-google-vencer-a-nvidia-en-chips-de-ia-tpu-vs-gpu-explicado.md` (`rpjIeRUCwpE`, [Marfil Lab](https://www.youtube.com/watch?v=rpjIeRUCwpE), 2026-10-31, 30:46).
 - **Canal**: Marfil Lab

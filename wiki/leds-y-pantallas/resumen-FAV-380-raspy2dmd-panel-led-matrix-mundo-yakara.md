@@ -1,4 +1,5 @@
 # FAV-380 — Raspy2DMD: GIFs, videos y más en panel LED matrix con Raspberry Pi Zero 2 W
+![Thumbnail](https://i.ytimg.com/vi/eaNmocPyS_k/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=eaNmocPyS_k) · canal Mundo Yakara · 2024-02-02 · 40:04 · FAV-380
 - **Transcripción**: `raw/leds-y-pantallas/2024-02-02-raspy2dmd-gifs-videos-panel-led-matrix-mundo-yakara.md`

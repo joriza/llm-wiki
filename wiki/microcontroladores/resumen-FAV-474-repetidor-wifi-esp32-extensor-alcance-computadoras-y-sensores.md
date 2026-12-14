@@ -1,4 +1,5 @@
 # FAV-474 — Repetidor WiFi ESP32: extensor de alcance (Computadoras y Sensores)
+![Thumbnail](https://i.ytimg.com/vi/naJQhnYYlak/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=naJQhnYYlak) — Canal **Computadoras y Sensores** (Carlos), publicado 2023-01-14, 10:18, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-repetidor-wifi-esp32-extensor-alcance-computadoras-y-sensores.md`

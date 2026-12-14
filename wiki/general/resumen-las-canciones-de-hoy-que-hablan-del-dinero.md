@@ -1,4 +1,5 @@
 # Resumen: Las canciones de hoy que hablan del dinero
+![Thumbnail](https://i.ytimg.com/vi/TboOG4krLBg/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/UNKNOWN-fecha-las-canciones-de-hoy-que-hablan-del-dinero.md](../../raw/general/UNKNOWN-fecha-las-canciones-de-hoy-que-hablan-del-dinero.md) ([vídeo](https://www.youtube.com/watch?v=TboOG4krLBg))
 - **Canal**: no identificado en los metadatos del raw (UNKNOWN), pero el contenido se autopresenta sin ambigüedad: «Soy Santiago Bilinkis. Y esto es Futuro en Construcción», su podcast (patrocinios del episodio: BBVA, EY y Personal — excluidos de la síntesis); completar fecha en re-pass

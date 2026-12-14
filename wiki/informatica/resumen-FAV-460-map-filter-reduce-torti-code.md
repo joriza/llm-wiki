@@ -1,4 +1,5 @@
 # FAV-460 — map, filter y reduce: el fin de los bucles for
+![Thumbnail](https://i.ytimg.com/vi/Jj0OWJe5Ixw/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Jj0OWJe5Ixw) — Canal **Torti Code** («Torti»), publicado 2026-07-30, 14:07, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-map-filter-reduce-torti-code.md`

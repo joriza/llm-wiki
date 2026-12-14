@@ -1,4 +1,5 @@
 # Resumen: La IA le borró TODO el disco duro
+![Thumbnail](https://i.ytimg.com/vi/2CMbqUSPzjs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (comentario de incidente: seguridad de agentes de IA).
 - **Canal**: Hdeleon Clips (página de entidad pendiente de consolidación).

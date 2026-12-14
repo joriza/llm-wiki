@@ -1,4 +1,5 @@
 # Resumen: ¿Qué es un partesol o parasol?
+![Thumbnail](https://i.ytimg.com/vi/SSD-58D1mM8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

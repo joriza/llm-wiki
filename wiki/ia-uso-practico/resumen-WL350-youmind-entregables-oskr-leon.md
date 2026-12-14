@@ -1,4 +1,5 @@
 # WL-350 — Probé la IA que hace lo que NotebookLM no hace (3 entregables)
+![Thumbnail](https://i.ytimg.com/vi/nS2ScVtcgxk/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-19-probe-la-ia-que-hace-lo-que-notebooklm-no-hace-3-entregables.md` ([vídeo](https://www.youtube.com/watch?v=nS2ScVtcgxk))
 - **Canal**: Oskr León | Negocios Digitales

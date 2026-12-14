@@ -1,4 +1,5 @@
 # WL-303 — Cómo se COMPORTAN las mujeres ante el hombre que de verdad quieren
+![Thumbnail](https://i.ytimg.com/vi/sFkgND4ngnw/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-20-como-se-comportan-las-mujeres-ante-el-hombre-que-de-verdad-quieren.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=sFkgND4ngnw

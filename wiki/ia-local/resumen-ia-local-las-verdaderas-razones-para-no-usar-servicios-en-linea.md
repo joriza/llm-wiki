@@ -1,4 +1,5 @@
 # Resumen: IA Local — las verdaderas razones para no usar servicios en línea
+![Thumbnail](https://i.ytimg.com/vi/96etD_ZHrmk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

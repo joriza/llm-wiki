@@ -1,4 +1,5 @@
 # Resumen: Por qué Anthropic se está metiendo en el hardware — MHS explicado
+![Thumbnail](https://i.ytimg.com/vi/3hxdHem70gw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-01-por-que-anthropic-se-esta-metiendo-en-el-hardware-mhs-explicado.md` (WL-95, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=3hxdHem70gw

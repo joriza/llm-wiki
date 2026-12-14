@@ -1,4 +1,5 @@
 # WL-623 — Luis LABRAÑA contra 10 por los 30.000 DESAPARECIDOS | 10VS1
+![Thumbnail](https://i.ytimg.com/vi/4_OuLPIvkTk/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=4_OuLPIvkTk))
 - **Canal**: BorderPeriodismo (formato «10 vs. 1»: un protagonista + 10 inquisidores con «bala de oro»; horario y cronómetro)

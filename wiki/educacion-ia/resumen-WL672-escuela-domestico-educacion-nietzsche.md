@@ -1,4 +1,5 @@
 # WL-672 — La Escuela Te Domesticó y Lo Llamó Educación | Nietzsche
+![Thumbnail](https://i.ytimg.com/vi/pJhCOjtrLCs/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=pJhCOjtrLCs) · Canal: Más Allá de la Duda (1.ª fuente del canal) · 2026-11-20 · 45:34 · Raw: `raw/general/2026-11-20-la-escuela-te-domestico-y-lo-llamo-educacion-nietzsche.md`
 

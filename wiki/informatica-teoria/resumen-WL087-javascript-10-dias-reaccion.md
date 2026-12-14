@@ -1,4 +1,5 @@
 # Resumen: Cómo un lenguaje creado en 10 días ATRAPÓ a toda la humanidad | Reacción
+![Thumbnail](https://i.ytimg.com/vi/Ckac17_43gM/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-02-como-un-lenguaje-creado-en-10-dias-atrapo-a-toda-la-humanidad-reaccion.md` (WL-87, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=Ckac17_43gM

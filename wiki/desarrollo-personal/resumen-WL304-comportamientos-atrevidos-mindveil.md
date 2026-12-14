@@ -1,4 +1,5 @@
 # WL-304 — 5 comportamientos «atrevidos» que excitan inconscientemente a las mujeres
+![Thumbnail](https://i.ytimg.com/vi/9c1PE6hK-kI/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-11-09-5-comportamientos-atrevidos-que-excitan-inconscientemente-a-las-mujeres.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=9c1PE6hK-kI

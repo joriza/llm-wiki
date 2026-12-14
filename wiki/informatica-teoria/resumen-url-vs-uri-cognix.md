@@ -1,4 +1,5 @@
 # Resumen: URL vs URI — la diferencia que confunde a casi todos los programadores
+![Thumbnail](https://i.ytimg.com/vi/nmWRGw7qSd4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

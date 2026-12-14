@@ -1,4 +1,5 @@
 # Cubo LED: conexión al PIC (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/Ia3viImc_KM/hqdefault.jpg)
 
 **Fuente**: [✅ Cubo LED, Como armarlo paso a paso (LED Cube)](https://www.youtube.com/watch?v=Ia3viImc_KM)
 **Canal**: El profe García · **Publicado**: 2014-03-26 · **Duración**: 07:24 · **Idioma**: es (subs automáticos)

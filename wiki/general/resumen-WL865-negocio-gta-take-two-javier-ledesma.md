@@ -1,4 +1,5 @@
 # WL-865 — Este es el verdadero negocio del GTA (#Bizelaneas 314)
+![Thumbnail](https://i.ytimg.com/vi/8FJ9y99PiUY/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-11-23-este-es-el-verdadero-negocio-del-gta-bizelaneas-314.md`
 - **Video**: https://www.youtube.com/watch?v=8FJ9y99PiUY

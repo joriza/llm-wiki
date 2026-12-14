@@ -1,4 +1,5 @@
 # Resumen: El código del Apolo 11 es open source (y es para morirse de risa)
+![Thumbnail](https://i.ytimg.com/vi/FK7EyEWMQUs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

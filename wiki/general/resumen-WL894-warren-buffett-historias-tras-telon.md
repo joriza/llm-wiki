@@ -1,4 +1,5 @@
 # WL-894 — El CRUEL Destino de los 150 Mil Millones de Warren Buffett
+![Thumbnail](https://i.ytimg.com/vi/tKIbuYrBGkI/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-12-02-el-cruel-destino-de-los-150-mil-millones-de-warren-buffett-la-verdad-que-dejo-si.md`
 - **Video**: https://www.youtube.com/watch?v=tKIbuYrBGkI

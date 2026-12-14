@@ -1,4 +1,5 @@
 # WL-360 — Simulacro de entrevista técnica para desarrollador junior #5 (TodoCode)
+![Thumbnail](https://i.ytimg.com/vi/mSApoq5Htxo/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-16-simulacro-de-entrevista-tecnica-para-desarrollador-junior-5.md` ([vídeo](https://www.youtube.com/watch?v=mSApoq5Htxo))
 - **Canal**: TodoCode

@@ -1,4 +1,5 @@
 # Así se programa con agentes de IA en 2026
+![Thumbnail](https://i.ytimg.com/vi/wrhTDWv66kQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-06-asi-se-programa-con-agentes-de-ia-en-2026.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=wrhTDWv66kQ))
 - **Canal**: Eric Risco | Inteligencia Artificial

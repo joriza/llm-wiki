@@ -1,4 +1,5 @@
 # WL-168 · Fenómeno pañal: Milei se desgració (Peroncho Delivery)
+![Thumbnail](https://i.ytimg.com/vi/go8Yx612mhs/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-22-fenomeno-panal-milei-se-desgracio.md`
 - **Video**: [go8Yx612mhs](https://www.youtube.com/watch?v=go8Yx612mhs) · Canal: Emanuel Rodríguez (Peroncho Delivery) · Publicado: 2026-10-22 · Duración: 13:05

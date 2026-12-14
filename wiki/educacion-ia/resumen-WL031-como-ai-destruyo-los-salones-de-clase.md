@@ -1,4 +1,5 @@
 # Resumen: Cómo AI destruyó los salones de clase
+![Thumbnail](https://i.ytimg.com/vi/5F1pcSljraU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-07-11-como-ai-destruyo-los-salones-de-clase.md` (WL-31, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=5F1pcSljraU

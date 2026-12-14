@@ -1,4 +1,5 @@
 # Resumen: FREE 32GB VRAM Server for Running AI Models Locally
+![Thumbnail](https://i.ytimg.com/vi/Qb-C1MWYkV4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

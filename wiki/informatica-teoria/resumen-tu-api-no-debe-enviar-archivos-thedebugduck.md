@@ -1,4 +1,5 @@
 # Resumen: Tu API NO debe enviar archivos — el error que satura tu servidor
+![Thumbnail](https://i.ytimg.com/vi/i-22HBTvnoA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

@@ -1,4 +1,5 @@
 # WL-477 — ¿Por qué la Antártida Sigue Aterrorizando a los Científicos?
+![Thumbnail](https://i.ytimg.com/vi/9x3TDT3Gyc4/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra\2026-11-01-por-que-la-antartida-sigue-aterrorizando-a-los-cientificos.md` ([Vídeo](https://www.youtube.com/watch?v=9x3TDT3Gyc4))
 - **Canal**: Homosapiens (1.ª fuente WL)

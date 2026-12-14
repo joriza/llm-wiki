@@ -1,4 +1,5 @@
 # WL-575 — Por qué tu código "Limpio" está ARRUINANDO el proyecto
+![Thumbnail](https://i.ytimg.com/vi/NTA6Nt2TSNw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-16-por-que-tu-codigo-limpio-esta-arruinando-el-proyecto.md` ([Vídeo](https://www.youtube.com/watch?v=NTA6Nt2TSNw))
 - **Canal**: TheDebugDuck

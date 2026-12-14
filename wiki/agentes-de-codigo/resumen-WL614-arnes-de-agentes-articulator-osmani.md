@@ -1,4 +1,5 @@
 # WL-614 — No es el modelo, es el arnés: la ingeniería del arnés de agentes, explicada
+![Thumbnail](https://i.ytimg.com/vi/1teeq-GaiZE/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=1teeq-GaiZE))
 - **Canal**: Articulator ES (españolización del artículo de Addy Osmani sobre harness engineering; transcripción manual; hilos de Viv Trivedi, Dex Horthy/HumanLayer, Simon Willison, Anthropic, Birgitta Böckeler) — 2.ª mano didáctica

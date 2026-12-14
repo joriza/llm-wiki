@@ -1,4 +1,5 @@
 # WL-396 — El fracaso de la educación y las pruebas PISA
+![Thumbnail](https://i.ytimg.com/vi/fNLBeGyTNf8/hqdefault.jpg)
 
 - **Fuente**: `raw/argentina/sociedad/2026-09-12-el-fracaso-de-la-educacion-y-las-pruebas-pisa.md` (`fNLBeGyTNf8`, https://www.youtube.com/watch?v=fNLBeGyTNf8)
 - **Canal**: Platzi (Freddy Vega; 1.ª fuente WL) — investigación propia referenciada en `hanadami.com/pisa`

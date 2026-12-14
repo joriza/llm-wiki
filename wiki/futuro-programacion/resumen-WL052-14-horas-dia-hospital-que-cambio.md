@@ -1,4 +1,5 @@
 # Resumen: Trabajaba 14 horas por día y terminé en el hospital. Qué cambió
+![Thumbnail](https://i.ytimg.com/vi/7YPU9Fdrn5E/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-12-trabajaba-14-horas-por-dia-y-termine-en-el-hospital-que-cambio.md` (WL-52, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=7YPU9Fdrn5E

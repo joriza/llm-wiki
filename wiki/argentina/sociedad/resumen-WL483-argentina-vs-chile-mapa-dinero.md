@@ -1,4 +1,5 @@
 # WL-483 — Argentina era casi 3 veces más rica que Chile. Hoy Chile la superó. ¿Qué pasó?
+![Thumbnail](https://i.ytimg.com/vi/mj12Z_w9Nlc/hqdefault.jpg)
 
 - **Fuente original**: `raw/sociedad-argentina\2026-11-16-argentina-era-casi-3-veces-mas-rica-que-chile-hoy-chile-la-supero-que-paso.md` ([Vídeo](https://www.youtube.com/watch?v=mj12Z_w9Nlc))
 - **Canal**: El Mapa del Dinero (1.ª fuente WL)

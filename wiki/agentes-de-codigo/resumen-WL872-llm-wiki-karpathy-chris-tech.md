@@ -1,4 +1,5 @@
 # WL-872 — La LLM Wiki de Karpathy, explicada por dentro
+![Thumbnail](https://i.ytimg.com/vi/eirfonOgFU4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-15-la-llm-wiki-de-karpathy-explicada-por-dentro.md`
 - **Video**: https://www.youtube.com/watch?v=eirfonOgFU4

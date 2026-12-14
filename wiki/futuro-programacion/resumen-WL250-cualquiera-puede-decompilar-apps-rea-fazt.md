@@ -1,4 +1,5 @@
 # WL-250 — Cualquiera puede decompilar apps ahora: REA + agentes de código
+![Thumbnail](https://i.ytimg.com/vi/QMQTrLUlxBo/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-11-cualquiera-puede-decompilar-apps-ahora-rea-agentes-de-codigo.md`
 - **Video**: [Cualquiera puede decompilar apps ahora: REA + agentes de código](https://www.youtube.com/watch?v=QMQTrLUlxBo)

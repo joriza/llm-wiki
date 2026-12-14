@@ -1,4 +1,5 @@
 # WL-727 — Fui a un seminario de Tony Robbins. 9 años después leí lo que escribí (Caminando En Cristo TV)
+![Thumbnail](https://i.ytimg.com/vi/a8GnYU0jBDc/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-09-15-fui-a-un-seminario-de-tony-robbins-9-anos-despues-lei-lo-que-escribi.md`
 - **Dominio definitivo**: `desarrollo-personal` (consolidación T25, tramo 105)

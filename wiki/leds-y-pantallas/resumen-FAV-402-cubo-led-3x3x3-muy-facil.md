@@ -1,4 +1,5 @@
 # Cubo LED 3×3×3 muy fácil de hacer (Muy Fácil De Hacer)
+![Thumbnail](https://i.ytimg.com/vi/rw2tA0LZgwY/hqdefault.jpg)
 
 **Fuente**: [Cómo Hacer Cubo De LED 3x3x3 (muy fácil de hacer)](https://www.youtube.com/watch?v=rw2tA0LZgwY)
 **Canal**: Muy Fácil De Hacer · **Publicado**: 2015-09-12 · **Duración**: 12:55 · **Idioma**: es (subs automáticos)

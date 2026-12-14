@@ -1,4 +1,5 @@
 # WL-873 — JEV: usando System One en Kubernetes
+![Thumbnail](https://i.ytimg.com/vi/_vjc1EsygVs/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-10-jev-usando-system-one-en-kubernetes.md`
 - **Video**: https://www.youtube.com/watch?v=_vjc1EsygVs

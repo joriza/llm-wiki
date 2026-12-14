@@ -1,4 +1,5 @@
 # WL-748 — 5 Librerías de Python que deberían ser ILEGALES (CD)
+![Thumbnail](https://i.ytimg.com/vi/cM4HJXWDNeU/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-11-01-5-librerias-de-python-que-deberian-ser-ilegales.md` ([YouTube](https://www.youtube.com/watch?v=cM4HJXWDNeU))
 - **Canal**: CD (1.ª fuente en la wiki)

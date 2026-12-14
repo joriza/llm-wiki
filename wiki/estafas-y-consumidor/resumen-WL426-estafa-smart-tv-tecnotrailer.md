@@ -1,4 +1,5 @@
 # WL-426 — La ESTAFA de los Smart TV que NADIE te cuenta
+![Thumbnail](https://i.ytimg.com/vi/O1jtbL0FpXM/hqdefault.jpg)
 
 - **Fuente original**: `raw/estafas-y-consumidor/2026-09-02-la-estafa-de-los-smart-tv-que-nadie-te-cuenta.md`
 - **Video**: [La ESTAFA de los Smart TV que NADIE te cuenta](https://www.youtube.com/watch?v=O1jtbL0FpXM)

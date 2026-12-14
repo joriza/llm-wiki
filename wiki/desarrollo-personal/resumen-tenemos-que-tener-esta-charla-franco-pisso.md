@@ -1,4 +1,5 @@
 # Resumen: Tenemos que tener esta charla... (el sentido de la vida)
+![Thumbnail](https://i.ytimg.com/vi/Xb9SB7X9uMk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

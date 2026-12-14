@@ -1,4 +1,5 @@
 # WL-302 — Cómo lograr que una mujer DISFRUTE cada conversación contigo
+![Thumbnail](https://i.ytimg.com/vi/VC0bAanxHQE/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-11-05-como-lograr-que-una-mujer-disfrute-cada-conversacion-contigo.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=VC0bAanxHQE

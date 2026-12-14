@@ -1,4 +1,5 @@
 # WL-344 · A mi amigo le pagaron $2.500 por arreglar en 20 minutos lo que otro hizo en 3 meses
+![Thumbnail](https://i.ytimg.com/vi/x9Du54J0EaE/hqdefault.jpg)
 
 - **Fuente**: [`raw/informatica/2026-09-22-a-mi-amigo-le-pagaron-2-500-por-arreglar-en-20-minutos-lo-que-otro-hizo-en-3-mes.md`](../../raw/general/2026-09-22-a-mi-amigo-le-pagaron-2-500-por-arreglar-en-20-minutos-lo-que-otro-hizo-en-3-mes.md) — vídeo de YouTube `x9Du54J0EaE`
 - **Canal**: Código Espinoza — Automatiza tu Vida

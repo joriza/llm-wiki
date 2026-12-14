@@ -1,4 +1,5 @@
 # Resumen: Kilo Code + GLM 4.6 — Modelo ULTRA ECONÓMICO que FUNCIONA
+![Thumbnail](https://i.ytimg.com/vi/V6EPzmp36iw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial de programación con IA: extensión + modelo económico).
 - **Canal**: CursosDesarrolloWeb (página de entidad pendiente de consolidación).

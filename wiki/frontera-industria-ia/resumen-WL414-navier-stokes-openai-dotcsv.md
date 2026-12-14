@@ -1,4 +1,5 @@
 # WL-414 — La IA ha resuelto su primer Problema del Milenio (Navier-Stokes)
+![Thumbnail](https://i.ytimg.com/vi/bC7kCpDe0j8/hqdefault.jpg)
 
 - **Fuente**: `raw/frontera-industria-ia/2026-09-10-la-ia-ha-resuelto-su-primer-problema-del-milenio-dotcsv-ia-openai.md` (`bC7kCpDe0j8`, https://www.youtube.com/watch?v=bC7kCpDe0j8)
 - **Canal**: Dot CSV Lab (Carlos Santana; 1.ª fuente WL)

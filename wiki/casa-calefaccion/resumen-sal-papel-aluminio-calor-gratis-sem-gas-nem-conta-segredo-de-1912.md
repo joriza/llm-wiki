@@ -1,4 +1,5 @@
 # Resumen: Sal + papel aluminio: calor gratis sin gas ni cuentas — el «secreto» de 1912
+![Thumbnail](https://i.ytimg.com/vi/oh6C02lb_2M/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

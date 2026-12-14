@@ -1,4 +1,5 @@
 # WL-690 — La Psicología del Hombre-Niño: Por Qué Algunos Hombres Nunca Maduran
+![Thumbnail](https://i.ytimg.com/vi/RRt-dbwV60E/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=RRt-dbwV60E) · Canal: Intimind (1.ª fuente del canal) · 2026-10-28 · 14:15 · Raw: `raw/desarrollo-personal/2026-10-29-la-psicologia-del-hombre-nino-por-que-algunos-hombres-nunca-maduran.md`
 

@@ -1,4 +1,5 @@
 # Resumen: Por qué un perro no nos alcanza en 40km
+![Thumbnail](https://i.ytimg.com/vi/DLGuK2hFC-Y/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-08-10-por-que-un-perro-no-nos-alcanza-en-40km.md](../../raw/salud-fitness/2026-08-10-por-que-un-perro-no-nos-alcanza-en-40km.md) ([vídeo](https://www.youtube.com/watch?v=DLGuK2hFC-Y))
 - **Canal**: La Traumatóloga Geek

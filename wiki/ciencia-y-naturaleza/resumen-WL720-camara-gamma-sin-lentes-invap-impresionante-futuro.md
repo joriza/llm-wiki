@@ -1,4 +1,5 @@
 # WL-720 — Diseñaron una cámara sin lentes para ver lo invisible (Impresionante Futuro)
+![Thumbnail](https://i.ytimg.com/vi/aGua7GK-0BI/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-11-20-disenaron-una-camara-sin-lentes-para-ver-lo-invisible.md` ([Vídeo](https://www.youtube.com/watch?v=aGua7GK-0BI))
 - **Dominio definitivo**: `general` (consolidación T25, tramo 105)

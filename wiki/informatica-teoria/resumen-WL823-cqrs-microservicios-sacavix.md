@@ -1,4 +1,5 @@
 # WL-823 — El patrón CQRS en la arquitectura microservicios
+![Thumbnail](https://i.ytimg.com/vi/Tx-x_xackwg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica-teoria/2022-09-23-el-patron-cqrs-en-la-arquitectura-microservicios-cqrs-microservicios.md`
 - **Video**: https://www.youtube.com/watch?v=Tx-x_xackwg

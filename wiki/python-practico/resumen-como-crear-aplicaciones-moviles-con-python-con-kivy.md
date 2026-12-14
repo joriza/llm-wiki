@@ -1,4 +1,5 @@
 # Resumen: Cómo crear aplicaciones móviles con Python de forma rápida y sencilla con Kivy
+![Thumbnail](https://i.ytimg.com/vi/vjTdtBW3CtE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

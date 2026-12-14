@@ -1,4 +1,5 @@
 # WL-606 — Cuando todo colapse, vas a necesitar estos libros
+![Thumbnail](https://i.ytimg.com/vi/7QshmaX1-5U/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=7QshmaX1-5U))
 - **Canal**: Estamos Tacticos (preparacionismo argentino, 1.ª fuente)

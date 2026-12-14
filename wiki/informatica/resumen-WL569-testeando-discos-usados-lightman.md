@@ -1,4 +1,5 @@
 # WL-569 — testeando discos usados
+![Thumbnail](https://i.ytimg.com/vi/RYWSJLjG3aA/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2022-02-18-testeando-discos-usados.md` ([Vídeo](https://www.youtube.com/watch?v=RYWSJLjG3aA))
 - **Canal**: David Lightman

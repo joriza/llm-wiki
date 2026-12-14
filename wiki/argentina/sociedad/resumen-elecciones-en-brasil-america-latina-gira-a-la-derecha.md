@@ -1,4 +1,5 @@
 # Resumen: Elecciones en Brasil — ¿América Latina gira a la derecha?
+![Thumbnail](https://i.ytimg.com/vi/ZOBvCf8y7xg/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-10-10-elecciones-en-brasil-america-latina-gira-a-la-derecha.md](../../raw/argentina/sociedad/2026-10-10-elecciones-en-brasil-america-latina-gira-a-la-derecha.md) ([vídeo](https://www.youtube.com/watch?v=ZOBvCf8y7xg))
 - **Canal**: Roxana Kreimer

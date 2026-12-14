@@ -1,4 +1,5 @@
 # Convertir un cargador de móvil de 5 V en una fuente de alimentación de 12 V
+![Thumbnail](https://i.ytimg.com/vi/vwdp2pbWA0o/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=vwdp2pbWA0o)
 - **Canal**: Amiyoled

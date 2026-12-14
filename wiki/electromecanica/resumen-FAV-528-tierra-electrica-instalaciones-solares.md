@@ -1,4 +1,5 @@
 # Resumen: Importancia de la tierra eléctrica en instalaciones solares (CIAE)
+![Thumbnail](https://i.ytimg.com/vi/TKj60D7CPT8/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-tierra-electrica-instalaciones-solares.md` ([YouTube](https://www.youtube.com/watch?v=TKj60D7CPT8), FAV-528, carpeta Electromecanica/Energias Renovables)
 - **Canal**: CIAE

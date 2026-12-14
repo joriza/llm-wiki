@@ -1,4 +1,5 @@
 # Bolivia regaló un desierto ocupado por Chile… y hoy es de Argentina (Planeta Wow, 2026-11-01)
+![Thumbnail](https://i.ytimg.com/vi/LQwKYjsSKQ4/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2026-11-01-bolivia-regalo-un-desierto-ocupado-por-chile-y-hoy-es-de-argentina-planeta-wow.md`](../../raw/argentina/historia/2026-11-01-bolivia-regalo-un-desierto-ocupado-por-chile-y-hoy-es-de-argentina-planeta-wow.md) · **Video**: [youtube.com/watch?v=LQwKYjsSKQ4](https://www.youtube.com/watch?v=LQwKYjsSKQ4) · **Entidad**: [[planeta-wow]] · **Duración**: 02:38
 

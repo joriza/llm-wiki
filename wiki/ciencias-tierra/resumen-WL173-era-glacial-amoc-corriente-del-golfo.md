@@ -1,4 +1,5 @@
 # ¿Llegará una ERA GLACIAL tras el MONSTRUOSO EL NIÑO? ¡La corriente del Golfo se ha DESPLAZADO!
+![Thumbnail](https://i.ytimg.com/vi/GJF8sZC2hsc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra/2026-10-24-llegara-una-era-glacial-tras-el-monstruoso-el-nino-la-corriente-del-golfo-se-ha-.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=GJF8sZC2hsc))
 - **Canal**: AstroTim Español

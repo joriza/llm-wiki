@@ -1,4 +1,5 @@
 # WL-650 — ¿Qué revelan las pruebas PISA de nuestra forma de enseñar? (Perfil)
+![Thumbnail](https://i.ytimg.com/vi/tqH_P8ktZLg/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-100/2026-09-17-que-revelan-las-pruebas-pisa-de-nuestra-forma-de-ensenar.md` ([Vídeo](https://www.youtube.com/watch?v=tqH_P8ktZLg))
 - **Canal**: Perfil (columna de Matías Rodríguez Crimoldi con Jorge Fontevecchia)

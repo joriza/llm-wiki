@@ -1,4 +1,5 @@
 # Resumen: Pollo asado jugoso con el método de la salmuera
+![Thumbnail](https://i.ytimg.com/vi/ybg-OBjO10o/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-pollo-asado-jugoso-con-el-metodo-de-la-salmuera.md](../../raw/cocina/UNKNOWN-fecha-pollo-asado-jugoso-con-el-metodo-de-la-salmuera.md) ([vídeo](https://www.youtube.com/watch?v=ybg-OBjO10o))
 - **Canal**: UNKNOWN (canal gastronómico doméstico en español, registro coloquial peninsular — «nevera», «vino rancio», «platito encima»)

@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer WEB SCRAPING con Python
+![Thumbnail](https://i.ytimg.com/vi/rhnMvvmfBFI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

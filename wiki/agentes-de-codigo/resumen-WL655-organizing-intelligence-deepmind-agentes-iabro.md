@@ -1,4 +1,5 @@
 # WL-655 — Google DeepMind avisa: el día que se organicen los agentes (iabro)
+![Thumbnail](https://i.ytimg.com/vi/LklC0Ffwz7Q/hqdefault.jpg)
 
 - **Fuente**: `raw/agentes-de-codigo/2026-11-18-google-deepmind-avisa-el-dia-que-se-organicen-los-agentes.md`
 - **Video**: https://www.youtube.com/watch?v=LklC0Ffwz7Q · Canal: iabro · 2026-11-18 · 16:45 · subtítulos automáticos (ASR)

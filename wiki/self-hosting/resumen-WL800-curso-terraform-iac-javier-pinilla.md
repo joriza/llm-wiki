@@ -1,4 +1,5 @@
 # WL-800 — Curso Completo de Terraform | De Principiante a Profesional (IaC)
+![Thumbnail](https://i.ytimg.com/vi/Z94DYoF5ufg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2023-06-13-curso-completo-de-terraform-de-principiante-a-profesional-aprende-infraestructur.md`
 - **Video**: https://www.youtube.com/watch?v=Z94DYoF5ufg

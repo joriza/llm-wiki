@@ -1,4 +1,5 @@
 # WL-740 — ¡PROGRAMAR YA NO TIENE SENTIDO! La IA lo hace TODO (Programador X)
+![Thumbnail](https://i.ytimg.com/vi/klWiHxXC1rk/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-20-programar-ya-no-tiene-sentido-la-ia-lo-hace-todo.md`
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

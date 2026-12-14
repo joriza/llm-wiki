@@ -1,4 +1,5 @@
 # Como Funciona una Bombilla o foco LED y su Fuente Conmutada | #tl431 smps
+![Thumbnail](https://i.ytimg.com/vi/z85eNiv1EqE/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=z85eNiv1EqE)
 - **Canal**: Electrotube tv

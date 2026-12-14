@@ -1,4 +1,5 @@
 # WL-315 — El poder de la IA: la ingeniería inversa crea un gestor de descargas imbatible
+![Thumbnail](https://i.ytimg.com/vi/lZEBCDJAnKo/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-11-14-el-poder-de-la-ia-la-ingenieria-inversa-crea-un-gestor-de-descargas-imbatible.md`
 - **Video**: [lZEBCDJAnKo](https://www.youtube.com/watch?v=lZEBCDJAnKo) (31:28, publicado 2026-11-14)

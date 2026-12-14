@@ -1,4 +1,5 @@
 # Resumen: Arranque estrella-triángulo con PLC LOGO! en Cade Simu
+![Thumbnail](https://i.ytimg.com/vi/cYQZbnc1BNQ/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-arranque-estrella-triangulo-cade-simu.md` ([YouTube](https://www.youtube.com/watch?v=cYQZbnc1BNQ), FAV-496, carpeta Electromecanica/PLC)
 - **Canal**: Aprendiendo Electricidad Industrial

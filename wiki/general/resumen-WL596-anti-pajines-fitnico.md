@@ -1,4 +1,5 @@
 # WL-596 — La Nueva Ley "Anti-Pajines" EXPUSO la Hipocresía Femenina
+![Thumbnail](https://i.ytimg.com/vi/UWd1iX_vVR8/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-04-la-nueva-ley-anti-pajines-expuso-la-hipocresia-femenina.md` ([Vídeo](https://www.youtube.com/watch?v=UWd1iX_vVR8))
 - **Canal**: Fitnico (canal «masculinista» mexicano, con canal secundario y libros a la venta)

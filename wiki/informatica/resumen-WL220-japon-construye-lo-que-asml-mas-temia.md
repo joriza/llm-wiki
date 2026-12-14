@@ -1,4 +1,5 @@
 # WL-220 · Japón Acaba de Construir lo Que ASML Más Temía
+![Thumbnail](https://i.ytimg.com/vi/VOFdOZOb1bc/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-11-japon-acaba-de-construir-lo-que-asml-mas-temia.md`
 - **Video**: [Japón Acaba de Construir lo Que ASML Más Temía](https://www.youtube.com/watch?v=VOFdOZOb1bc)

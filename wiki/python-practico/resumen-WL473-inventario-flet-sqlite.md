@@ -1,4 +1,5 @@
 # WL-473 — Construí un control de inventario en Flet + SQLite y lo entregué en 4 días
+![Thumbnail](https://i.ytimg.com/vi/jw1IOxgbd3s/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-78/2026-08-25-construi-un-control-de-inventario-en-flet-sqlite-y-lo-entregue-en-4-dias.md` ([Vídeo](https://www.youtube.com/watch?v=jw1IOxgbd3s))
 - **Canal**: Código Espinoza - Automatiza tu Vida

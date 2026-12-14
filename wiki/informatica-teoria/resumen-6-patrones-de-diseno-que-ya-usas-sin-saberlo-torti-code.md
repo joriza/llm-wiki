@@ -1,4 +1,5 @@
 # Resumen: 6 Patrones de Diseño que YA USAS sin saberlo
+![Thumbnail](https://i.ytimg.com/vi/YVZw-58IeaA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

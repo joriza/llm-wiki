@@ -1,4 +1,5 @@
 # WL-762 — Por qué TRUMP ha devuelto el trono de NVIDIA a Jensen Huang (Gustavo Entrala)
+![Thumbnail](https://i.ytimg.com/vi/jDEtAwgyyzo/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-23-por-que-trump-ha-devuelto-el-trono-de-nvidia-a-jensen-huang.md` ([YouTube](https://www.youtube.com/watch?v=jDEtAwgyyzo))
 - **Canal**: Gustavo Entrala (1.ª fuente en la wiki; autor de *El Juego de Tronos de la Inteligencia Artificial*)

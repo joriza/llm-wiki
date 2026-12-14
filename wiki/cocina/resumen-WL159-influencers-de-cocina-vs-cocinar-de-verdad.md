@@ -1,4 +1,5 @@
 # INFLUENCERS de cocina vs COCINAR de verdad...
+![Thumbnail](https://i.ytimg.com/vi/sp1f6LMU_s4/hqdefault.jpg)
 
 - **Fuente**: `raw/cocina/2026-01-13-influencers-de-cocina-vs-cocinar-de-verdad.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=sp1f6LMU_s4))
 - **Canal**: Themateoteo

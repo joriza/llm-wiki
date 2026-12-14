@@ -1,4 +1,5 @@
 # FAV-420 — FreeLLM API: proxy unificado de IA gratuita — Alejavi Rivera
+![Thumbnail](https://i.ytimg.com/vi/7Oez8kmknOA/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-11-15-freellmapi-proxy-ia-gratis.md (YouTube 7Oez8kmknOA, canal Alejavi Rivera, 2026-09-17, ES-ES con subs manuales, 30:51).
 - **Dominio**: `electronica-practica/` (asignación por defecto). **Fuente claramente de INFORMÁTICA/IA — candidata a dominio informatica** (junto a FAV-413 y FAV-419).

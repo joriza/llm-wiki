@@ -1,4 +1,5 @@
 # Resumen: ¡El Papa León XIV los dejó en evidencia! El escándalo VIP que avergüenza a la Argentina
+![Thumbnail](https://i.ytimg.com/vi/T2s3eeDULsY/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-12-el-papa-leon-xiv-los-dejo-en-evidencia-el-escandalo-vip-que-averguenza-a-la-arge.md` (WL-57, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=T2s3eeDULsY

@@ -1,4 +1,5 @@
 # Resumen: Tienes que dejar de usar Microsoft Teams ahora mismo
+![Thumbnail](https://i.ytimg.com/vi/qW7m3MUd3A8/hqdefault.jpg)
 
 - **Fuente original**: [raw/critica-tecnologica/UNKNOWN-fecha-tienes-que-dejar-de-usar-microsoft-teams-ahora-mismo.md](../../raw/critica-tecnologica/UNKNOWN-fecha-tienes-que-dejar-de-usar-microsoft-teams-ahora-mismo.md) ([vídeo](https://www.youtube.com/watch?v=qW7m3MUd3A8))
 - **Canal**: no identificado (metadatos del raw: UNKNOWN — título y canal provienen del listado de la playlist; completar en re-pass)

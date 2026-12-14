@@ -1,4 +1,5 @@
 # WL-574 — El software que ayuda a reparar todas las Memorias usb
+![Thumbnail](https://i.ytimg.com/vi/teSkZI3KCbg/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-91/2026-05-31-el-software-que-ayuda-a-reparar-todas-las-memorias-usb-reparacion-software-usb-p.md` ([Vídeo](https://www.youtube.com/watch?v=teSkZI3KCbg))
 - **Canal**: Repara su Memoria USB

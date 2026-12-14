@@ -1,4 +1,5 @@
 # WL-626 — MOHO en la PARED: Cómo Matar el Moho Tóxico en Menos de 5 Minutos
+![Thumbnail](https://i.ytimg.com/vi/gQ_GMAMBvws/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-08-29-moho-en-la-pared-como-matar-el-moho-toxico-en-menos-de-5-minutos.md` ([Vídeo](https://www.youtube.com/watch?v=gQ_GMAMBvws))
 - **Canal**: El Constructor Libre / The Free Builder (Tomás — 3.ª fuente del canal: WL-564 «El líquido de $3 que frena la humedad» en casa-calefaccion; WL-315 citado aquí antes por error era de El Bit Informado — corregido en la consolidación T10) — 1.ª mano (su propio cuento: la pieza alquilada con moho)

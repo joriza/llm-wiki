@@ -1,4 +1,5 @@
 # Resumen: Inductores Explicados
+![Thumbnail](https://i.ytimg.com/vi/Gckb8cS1h5g/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-inductores-explicados.md` ([YouTube](https://www.youtube.com/watch?v=Gckb8cS1h5g), FAV-501, carpeta Electromecanica/Electronica)
 - **Canal**: Engineering Mindset (Mentalidad De Ingeniería)

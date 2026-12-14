@@ -1,4 +1,5 @@
 # Resumen: Sí, la IA te quitará el trabajo. Pero lo que viene después es peor
+![Thumbnail](https://i.ytimg.com/vi/3QuOl29PxyQ/hqdefault.jpg)
 
 - **Fuente original**: [raw/ia-critica-y-fronteras/2026-02-05-si-la-ia-te-quitara-el-trabajo-pero-lo-que-viene-despues-es-peor.md](../../raw/ia-critica-y-fronteras/2026-02-05-si-la-ia-te-quitara-el-trabajo-pero-lo-que-viene-despues-es-peor.md) ([vídeo](https://www.youtube.com/watch?v=3QuOl29PxyQ))
 - **Canal**: Roberto Vaquero

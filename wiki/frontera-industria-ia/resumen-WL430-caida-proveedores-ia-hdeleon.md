@@ -1,4 +1,5 @@
 # WL-430 — ChatGPT, Claude y Gemini están caídos: miles de usuarios afectados
+![Thumbnail](https://i.ytimg.com/vi/vb-0C1GdxdU/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-09-03-chatgpt-claude-y-gemini-estan-caidos-miles-de-usuarios-afectados-dev-ai.md` ([vídeo](https://www.youtube.com/watch?v=vb-0C1GdxdU))
 - **Canal**: hdeleon.net · **Publicado**: 2026-09-03 · **Duración**: 00:56 · **Dominio**: frontera-industria-ia

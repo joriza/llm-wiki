@@ -1,4 +1,5 @@
 # WL-881 — HOW AIR CONDITIONERS Are MADE: por qué tu minisplit tira agua y deja de enfriar
+![Thumbnail](https://i.ytimg.com/vi/GJvp3EAkZFg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2026-12-12-asi-se-fabrican-los-aires-acondicionados-por-que-tu-minisplit-tira-agua-y-deja-d.md`
 - **Video**: https://www.youtube.com/watch?v=GJvp3EAkZFg

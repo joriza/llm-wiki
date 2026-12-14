@@ -1,4 +1,5 @@
 # Resumen: Every Programming Language Explained in 16 Minutes
+![Thumbnail](https://i.ytimg.com/vi/uerEG_yigco/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

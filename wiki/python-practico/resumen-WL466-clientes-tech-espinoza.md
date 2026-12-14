@@ -1,4 +1,5 @@
 # WL-466 — Clientes Tech: 5 comportamientos extraños que no sabías cómo detectar
+![Thumbnail](https://i.ytimg.com/vi/bD1TtmelIws/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-77/2026-08-28-clientes-tech-5-comportamientos-extranos-que-no-sabias-como-detectar.md` ([Vídeo](https://www.youtube.com/watch?v=bD1TtmelIws))
 - **Canal**: Código Espinoza - Automatiza tu Vida

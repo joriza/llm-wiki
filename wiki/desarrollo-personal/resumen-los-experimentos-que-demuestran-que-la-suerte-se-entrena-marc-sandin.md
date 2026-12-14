@@ -1,4 +1,5 @@
 # Resumen: Los Experimentos que Demuestran que la SUERTE se ENTRENA
+![Thumbnail](https://i.ytimg.com/vi/X9mF_cZSaNI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

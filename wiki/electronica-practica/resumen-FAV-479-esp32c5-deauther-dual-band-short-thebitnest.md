@@ -1,4 +1,5 @@
 # FAV-479 — WiFi Hacking Device: deauther dual band ESP32-C5 (theBitnest, Short)
+![Thumbnail](https://i.ytimg.com/vi/NOH1t-q8KP8/hqdefault.jpg)
 
 - **Fuente**: [Short en YouTube](https://www.youtube.com/shorts/NOH1t-q8KP8) — Canal **theBitnest**, publicado 2025-06-21, 00:33, EN (subtítulos automáticos).
 - **Raw**: `raw/electronica-practica/2026-11-15-esp32c5-dual-band-deauther-short.md`

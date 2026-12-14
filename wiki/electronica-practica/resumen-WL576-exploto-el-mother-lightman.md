@@ -1,4 +1,5 @@
 # WL-576 — Exploto el mother!
+![Thumbnail](https://i.ytimg.com/vi/O0KGMH28JF0/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-08-06-exploto-el-mother.md` ([Vídeo](https://www.youtube.com/watch?v=O0KGMH28JF0))
 - **Canal**: David Lightman

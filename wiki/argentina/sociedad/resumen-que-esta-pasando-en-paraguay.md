@@ -1,4 +1,5 @@
 # Resumen: ¿Qué está pasando en Paraguay?
+![Thumbnail](https://i.ytimg.com/vi/uDRUfbrCdGM/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-11-10-que-esta-pasando-en-paraguay.md](../../raw/argentina/sociedad/2026-11-10-que-esta-pasando-en-paraguay.md) ([vídeo](https://www.youtube.com/watch?v=uDRUfbrCdGM))
 - **Canal**: Draugr Txikito

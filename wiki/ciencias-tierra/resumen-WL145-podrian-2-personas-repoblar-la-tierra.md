@@ -1,4 +1,5 @@
 # Resumen: ¿Podrían 2 Personas Repoblar la Tierra? La Respuesta Te Sorprenderá
+![Thumbnail](https://i.ytimg.com/vi/qhZcvJLBvcI/hqdefault.jpg)
 
 | | |
 |---|---|

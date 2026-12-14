@@ -1,4 +1,5 @@
 # Resumen: El millonario de Microsoft que salvó al gaming en Linux
+![Thumbnail](https://i.ytimg.com/vi/wmWrwL9-Nco/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

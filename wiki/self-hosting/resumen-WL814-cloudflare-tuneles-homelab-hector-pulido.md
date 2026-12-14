@@ -1,4 +1,5 @@
 # WL-814 — CLOUDFLARE: La forma MÁS FÁCIL de acceder a tu NUBE CASERA | Odisea Homelab #2
+![Thumbnail](https://i.ytimg.com/vi/l3ot7jD7XOY/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2025-05-25-cloudflare-la-forma-mas-facil-de-acceder-a-tu-nube-casera-odisea-homelab-2.md`
 - **Video**: https://www.youtube.com/watch?v=l3ot7jD7XOY

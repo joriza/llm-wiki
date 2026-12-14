@@ -1,4 +1,5 @@
 # FAV-482 — La IA va más rápido que la educación… y esto es un problema (MoureDev)
+![Thumbnail](https://i.ytimg.com/vi/_HEC-ioPY6I/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=_HEC-ioPY6I) — Canal **MoureDev by Brais Moure**, publicado 2026-04-22, 12:22, ES (subtítulos automáticos). `list=WL` del bookmark ignorado por S4 (video suelto).
 - **Raw**: `raw/informatica/2026-11-15-ia-va-mas-rapido-que-la-educacion-mouredev.md`

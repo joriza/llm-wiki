@@ -1,4 +1,5 @@
 # FAV-354 — Sensores industriales 4–20 mA con ESP32 (SIN PLC) (TR3BOL Argentina)
+![Thumbnail](https://i.ytimg.com/vi/XkdxKrvYVnc/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2025-10-15-sensores-industriales-4-20ma-esp32-tr3bol.md` — https://www.youtube.com/watch?v=XkdxKrvYVnc — canal TR3BOL Argentina, 2025-10-15, 14:27, español (subs automáticos).
 - **Dominio**: `electronica-practica/`.

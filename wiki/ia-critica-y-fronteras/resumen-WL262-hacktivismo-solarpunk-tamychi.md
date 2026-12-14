@@ -1,4 +1,5 @@
 # WL-262 — Hablemos de Hacktivismo 🌐... ¿es Solarpunk? ✴
+![Thumbnail](https://i.ytimg.com/vi/eoYC4gIw_Zs/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-09-21-hablemos-de-hacktivismo-es-solarpunk.md`
 - **Video**: [Hablemos de Hacktivismo 🌐... es Solarpunk? ✴](https://www.youtube.com/watch?v=eoYC4gIw_Zs)

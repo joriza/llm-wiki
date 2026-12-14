@@ -1,4 +1,5 @@
 # WL-487 — Cómo la gira RÉCORD de The Police DESTRUYÓ a la banda
+![Thumbnail](https://i.ytimg.com/vi/Gl7-4k15Ku4/hqdefault.jpg)
 
 - **Fuente original**: `raw/general\2026-01-19-como-la-gira-record-de-the-police-destruyo-a-la-banda.md` ([Vídeo](https://www.youtube.com/watch?v=Gl7-4k15Ku4))
 - **Canal**: Rock Eterno (1.ª fuente WL)

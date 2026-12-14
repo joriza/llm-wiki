@@ -1,4 +1,5 @@
 # Resumen: 7 Cosas que Queman Más Grasa que Caminar 10.000 Pasos Diarios
+![Thumbnail](https://i.ytimg.com/vi/aCN6DzRrxzY/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-08-02-7-cosas-que-queman-mas-grasa-que-caminar-10-000-pasos-diarios.md](../../raw/salud-fitness/2026-08-02-7-cosas-que-queman-mas-grasa-que-caminar-10-000-pasos-diarios.md) ([vídeo](https://www.youtube.com/watch?v=aCN6DzRrxzY))
 - **Canal**: The Saiyan Kiwi (persona de «8 % de grasa corporal» y «mundial de culturismo natural» no verificable; español con mezcla de dialectos — «qué güey», «mi amor», «flipar» — probable guion sintético)

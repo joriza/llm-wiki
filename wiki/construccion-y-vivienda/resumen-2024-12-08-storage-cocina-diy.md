@@ -1,4 +1,5 @@
 # Resumen: 10 Simple Kitchen Storage Ideas — 10 proyectos DIY de almacenamiento de cocina
+![Thumbnail](https://i.ytimg.com/vi/Hvt8CQWgoUk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

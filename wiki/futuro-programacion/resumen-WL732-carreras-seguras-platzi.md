@@ -1,4 +1,5 @@
 # WL-732 — Por qué ya no existen las carreras seguras (Platzi)
+![Thumbnail](https://i.ytimg.com/vi/X3G2C15azIs/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-21-por-que-ya-no-existen-las-carreras-seguras.md`
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

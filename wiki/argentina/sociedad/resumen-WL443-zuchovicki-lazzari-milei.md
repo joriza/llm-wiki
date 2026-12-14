@@ -1,4 +1,5 @@
 # WL-443 — ¡BOMBAZO ECONÓMICO! Zuchovicki y Lacha Lazzari filtran todo de Milei
+![Thumbnail](https://i.ytimg.com/vi/iirjR_vFUso/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-73/2026-08-28-bombazo-economico-zuchovicki-y-lacha-lazzari-filtran-todo-de-milei.md` ([Vídeo](https://www.youtube.com/watch?v=iirjR_vFUso))
 - **Canal**: Liberalismo Al Palo (stream con Claudio Zuchovicki, «Lacha» Lazzari e invitados)

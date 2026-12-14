@@ -1,4 +1,5 @@
 # WL-231 — GPT-6 Astra convierte fotos en un mundo 3D que puedes recorrer
+![Thumbnail](https://i.ytimg.com/vi/9a5eJ3nkB54/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-08-gpt-6-astra-convierte-fotos-en-un-mundo-3d-que-puedes-recorrer.md`
 - **Video**: [GPT-6 Astra convierte fotos en un mundo 3D que puedes recorrer](https://www.youtube.com/watch?v=9a5eJ3nkB54)

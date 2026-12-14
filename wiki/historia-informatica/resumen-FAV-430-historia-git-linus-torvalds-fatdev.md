@@ -1,4 +1,5 @@
 # FAV-430 — Cómo un Solo Developer Humilló a Toda la Industria con Git (fatdev)
+![Thumbnail](https://i.ytimg.com/vi/fi4YiZvbLXU/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=fi4YiZvbLXU) — Canal **fatdev**, publicado 2026-04-04, 13:21, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-como-linus-creo-git-fatdev.md`

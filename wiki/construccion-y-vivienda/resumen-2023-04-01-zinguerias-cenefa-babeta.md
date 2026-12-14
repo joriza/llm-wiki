@@ -1,4 +1,5 @@
 # Resumen: Zinguerías — cenefa y babeta de chapa (lo mejor para evitar filtraciones)
+![Thumbnail](https://i.ytimg.com/vi/YToZbxaYRg0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

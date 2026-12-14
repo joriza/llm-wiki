@@ -1,4 +1,5 @@
 # FAV-419 — Cómo generar un LLM a partir de tus documentos (RAG con agentes) — TuTechGuy
+![Thumbnail](https://i.ytimg.com/vi/j_R3Do3WwgU/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-11-15-rag-documentos-ollama-langchain.md (YouTube j_R3Do3WwgU, canal TuTechGuy, 2025-11-04, ES con subs automáticos, 15:50).
 - **Dominio**: `electronica-practica/` (asignación por defecto). **Fuente claramente de INFORMÁTICA/IA — candidata a dominio informatica** (decisión del usuario en consolidación).

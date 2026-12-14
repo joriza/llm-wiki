@@ -1,4 +1,5 @@
 # FAV-440 — Aprende SOLID en 5 minutos (explicado fácil)
+![Thumbnail](https://i.ytimg.com/vi/vHDgTolPMGM/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=vHDgTolPMGM) — Canal **Torti Code**, publicado 2026-03-24, 05:15, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-solid-en-5-minutos-torti-code.md`

@@ -1,4 +1,5 @@
 # WL-316 — ¡James Webb acaba de observar Plutón por primera vez y es IMPACTANTE!
+![Thumbnail](https://i.ytimg.com/vi/ahNg1-lLkvQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-10-28-james-webb-acaba-de-observar-pluton-por-primera-vez-y-es-impactante.md`
 - **Video**: [ahNg1-lLkvQ](https://www.youtube.com/watch?v=ahNg1-lLkvQ) (30:00, publicado 2026-10-28)

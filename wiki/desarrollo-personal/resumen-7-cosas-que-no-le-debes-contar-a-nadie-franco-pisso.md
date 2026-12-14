@@ -1,4 +1,5 @@
 # Resumen: 7 COSAS QUE NO LE DEBES CONTAR A NADIE
+![Thumbnail](https://i.ytimg.com/vi/U92p5eKmI_k/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

@@ -1,4 +1,5 @@
 # WL-287 — «Cómo funciona un índice en una base de datos (explicado facil)» (Torti Code)
+![Thumbnail](https://i.ytimg.com/vi/ya_eWbTfHXE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-25-como-funciona-un-indice-en-una-base-de-datos-explicado-facil.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=ya_eWbTfHXE · Canal Torti Code · Publicado 2026-09-24 · 13:33 · Subtítulos automáticos es

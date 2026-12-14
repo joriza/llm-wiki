@@ -1,4 +1,5 @@
 # Resumen: Sistema constructivo SIP — casa prefabricada (entrevista a Arq. Cecilia Sal)
+![Thumbnail](https://i.ytimg.com/vi/8xbV0YX0hlY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

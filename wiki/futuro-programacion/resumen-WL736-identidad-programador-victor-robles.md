@@ -1,4 +1,5 @@
 # WL-736 — Renuncié a mi identidad como programador (Victor Robles WEB)
+![Thumbnail](https://i.ytimg.com/vi/WGlr2XyeVcQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-16-renuncie-a-mi-identidad-como-programador.md`
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

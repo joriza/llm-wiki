@@ -1,4 +1,5 @@
 # WL-444 — LACHA LAZZARI EDUCÓ A PERIODISTA ANTI-MILEI "¡NO ES SU CULPA!"
+![Thumbnail](https://i.ytimg.com/vi/rPnbf39mDMI/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-74/2026-08-30-lacha-lazzari-educo-a-periodista-anti-milei-no-es-su-culpa.md` ([Vídeo](https://www.youtube.com/watch?v=rPnbf39mDMI))
 - **Canal**: Fijap Liberal

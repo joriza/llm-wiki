@@ -1,4 +1,5 @@
 # Resumen: ¿La IA Más Potente Ya Funciona En Un PC Normal?
+![Thumbnail](https://i.ytimg.com/vi/Qp620li6xZE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

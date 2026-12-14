@@ -1,4 +1,5 @@
 # Resumen: Pensión por viudez, hijos y concubina
+![Thumbnail](https://i.ytimg.com/vi/eGx7XdPTjxg/hqdefault.jpg)
 
 - **Fuente original**: [raw/2021-02-28-pension-por-viudez-hijos-y-concubina.md](../../raw/argentina/economia/2021-02-28-pension-por-viudez-hijos-y-concubina.md) ([vídeo](https://www.youtube.com/watch?v=eGx7XdPTjxg))
 - **Canal**: no identificado (metadatos UNKNOWN; la expositora se presenta como **Cintia Cotur**, abogada)

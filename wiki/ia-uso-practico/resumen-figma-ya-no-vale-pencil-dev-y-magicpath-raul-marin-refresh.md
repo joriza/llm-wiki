@@ -1,4 +1,5 @@
 # Resumen: ¿Figma ya no vale? Pencil.dev y MagicPath cambian el juego
+![Thumbnail](https://i.ytimg.com/vi/Ieanl2rmqkg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña: herramientas de diseño + IA bidireccionales).
 - **Canal**: Raúl Marín - Refresh | Lo último sin hype (página de entidad pendiente de consolidación).

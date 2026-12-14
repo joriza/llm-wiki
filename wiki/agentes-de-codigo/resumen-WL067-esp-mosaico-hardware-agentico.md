@@ -1,4 +1,5 @@
 # Resumen: ¿ESP-Mosaico podría ser el fin de la programación con Arduino?
+![Thumbnail](https://i.ytimg.com/vi/E-Q8tX1SFRA/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-07-esp-mosaico-podria-ser-el-fin-de-la-programacion-con-arduino.md` (WL-67, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=E-Q8tX1SFRA

@@ -1,4 +1,5 @@
 # WL-436 · FreeToken me Decepcionó: ¿realmente es más RÁPIDO que llama.cpp?
+![Thumbnail](https://i.ytimg.com/vi/T1o7X2Uz4oo/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=T1o7X2Uz4oo) · raw: `2026-08-27-freetoken-me-decepciono-realmente-es-mas-rapido-que-llama-cpp.md`
 - **Canal**: Nichonauta (8.ª fuente WL)

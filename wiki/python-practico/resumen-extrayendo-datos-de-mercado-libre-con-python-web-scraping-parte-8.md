@@ -1,4 +1,5 @@
 # Resumen: Extrayendo datos de Mercado Libre con Python | Web Scraping PARTE 8
+![Thumbnail](https://i.ytimg.com/vi/6VRKj8KTKm0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

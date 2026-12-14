@@ -1,4 +1,5 @@
 # OLED: I²C vs SPI explicados para Arduino y ESP32
+![Thumbnail](https://i.ytimg.com/vi/ICXznCN3NOI/hqdefault.jpg)
 
 **Fuente**: [¡No elijas la pantalla OLED equivocada! Explicación de I²C y SPI para Arduino y ESP32](https://www.youtube.com/watch?v=ICXznCN3NOI)
 **Canal**: Mario's Ideas · **Publicado**: 2026-02-28 · **Duración**: 19:46 · **Idioma**: en (subs automáticos)

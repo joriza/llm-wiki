@@ -1,4 +1,5 @@
 # WL-877 — Así aprende una IA por dentro, explicado desde cero
+![Thumbnail](https://i.ytimg.com/vi/HGKGbF-Bpgo/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica-teoria/2026-12-03-asi-aprende-una-ia-por-dentro-explicado-desde-cero.md`
 - **Video**: https://www.youtube.com/watch?v=HGKGbF-Bpgo

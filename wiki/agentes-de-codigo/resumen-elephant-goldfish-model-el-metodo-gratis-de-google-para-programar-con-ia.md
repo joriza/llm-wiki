@@ -1,4 +1,5 @@
 # Resumen: Elephant-Goldfish Model: el método gratis de Google para programar con IA
+![Thumbnail](https://i.ytimg.com/vi/TBcgwD9sygM/hqdefault.jpg)
 
 - **Fuente original**: [raw/agentes-de-codigo/2026-11-08-elephant-goldfish-model-el-metodo-gratis-de-google-para-programar-con-ia.md](../../raw/agentes-de-codigo/2026-11-08-elephant-goldfish-model-el-metodo-gratis-de-google-para-programar-con-ia.md) ([vídeo](https://www.youtube.com/watch?v=TBcgwD9sygM))
 - **Canal**: InzideTech

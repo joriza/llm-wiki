@@ -1,4 +1,5 @@
 # Trivy: Escáner de Vulnerabilidades en Docker
+![Thumbnail](https://i.ytimg.com/vi/i2vDJgtGAA4/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=i2vDJgtGAA4)
 - **Canal**: No Solo Hacking (Carlos Larante / «Carlos maluche» en el ASR)

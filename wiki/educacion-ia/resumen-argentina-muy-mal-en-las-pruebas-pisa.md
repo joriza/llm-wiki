@@ -1,4 +1,5 @@
 # Resumen: Argentina, muy mal en las pruebas PISA — 6 de cada 10 chicos no comprenden textos básicos
+![Thumbnail](https://i.ytimg.com/vi/SPo6zvWal0w/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-09-08-argentina-muy-mal-en-las-pruebas-pisa.md](../../raw/argentina/sociedad/2026-09-08-argentina-muy-mal-en-las-pruebas-pisa.md) ([vídeo](https://www.youtube.com/watch?v=SPo6zvWal0w))
 - **Canal**: Telenoche (noticiero televisivo; conductores citados en el audio: Dominique [Metzger] y Federico)

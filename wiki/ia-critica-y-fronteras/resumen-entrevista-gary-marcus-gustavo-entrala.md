@@ -1,4 +1,5 @@
 # Resumen: Entrevista a Gary Marcus — «¿Qué sabe este pionero de la IA para vaticinar el fracaso inminente de la industria?»
+![Thumbnail](https://i.ytimg.com/vi/0a7tFu6Gq0M/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (entrevista de divulgación, podcast).
 - **Canal**: [[gustavo-entrala]]. **Entrevistado**: [[gary-marcus]].

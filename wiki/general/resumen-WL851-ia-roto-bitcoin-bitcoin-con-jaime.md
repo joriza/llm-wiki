@@ -1,4 +1,5 @@
 # WL-851 — Dicen que la IA ha ROTO Bitcoin. ESTO es lo que encontró de verdad
+![Thumbnail](https://i.ytimg.com/vi/jEk9ULhFEOs/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2026-11-30-si-la-ia-descifra-esto-se-cae-tu-banco-tu-whatsapp-y-tu-bitcoin.md`
 - **Video**: https://www.youtube.com/watch?v=h8LrtVtz_0Q

@@ -1,4 +1,5 @@
 # Resumen: El día que la verdad dejó de importar
+![Thumbnail](https://i.ytimg.com/vi/p0E5VAFfzGg/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2023-11-26-el-dia-que-la-verdad-dejo-de-importar.md](../../raw/general/2023-11-26-el-dia-que-la-verdad-dejo-de-importar.md) ([vídeo](https://www.youtube.com/watch?v=p0E5VAFfzGg))
 - **Canal**: Mitos y Mentes

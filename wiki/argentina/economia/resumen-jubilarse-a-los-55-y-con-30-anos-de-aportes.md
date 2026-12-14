@@ -1,4 +1,5 @@
 # Resumen: Jubilarse a los 55 y con 30 años de aportes
+![Thumbnail](https://i.ytimg.com/vi/YkGAEULBuy0/hqdefault.jpg)
 
 - **Fuente original**: [raw/2021-09-23-jubilarse-a-los-55-y-con-30-anos-de-aportes.md](../../raw/argentina/economia/2021-09-23-jubilarse-a-los-55-y-con-30-anos-de-aportes.md) ([vídeo](https://www.youtube.com/watch?v=YkGAEULBuy0))
 - **Canal**: no identificado (metadatos UNKNOWN; nota periodística con entrevista a la abogada Clara Salguero)

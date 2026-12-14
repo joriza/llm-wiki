@@ -1,4 +1,5 @@
 # Resumen: I Used Odysseus AI for 30 Days — Here's the Truth
+![Thumbnail](https://i.ytimg.com/vi/1PfwLK1TuZc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

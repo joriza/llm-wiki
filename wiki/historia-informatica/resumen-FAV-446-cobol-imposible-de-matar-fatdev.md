@@ -1,4 +1,5 @@
 # FAV-446 — Por qué es IMPOSIBLE matar a COBOL (fatdev)
+![Thumbnail](https://i.ytimg.com/vi/IMnwlfGqeCU/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=IMnwlfGqeCU) — Canal **fatdev**, publicado 2026-07-08, 18:49, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-por-que-es-imposible-matar-cobol-fatdev.md`

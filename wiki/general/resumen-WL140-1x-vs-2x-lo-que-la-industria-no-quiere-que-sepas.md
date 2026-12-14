@@ -1,4 +1,5 @@
 # WL-140 — 1x vs. 2x: Lo que la industria no quiere que sepas
+![Thumbnail](https://i.ytimg.com/vi/PdrpkqDWRNg/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-11-1x-vs-2x-lo-que-la-industria-no-quiere-que-sepas.md` (`PdrpkqDWRNg`, [Modo Ciclista](https://www.youtube.com/watch?v=PdrpkqDWRNg), 2026-09-11, 24:59).
 - **Canal**: Modo Ciclista

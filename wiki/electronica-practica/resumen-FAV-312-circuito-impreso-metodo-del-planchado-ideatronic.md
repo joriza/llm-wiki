@@ -1,4 +1,5 @@
 # Circuito impreso con el METODO DEL PLANCHADO (Ideatronic)
+![Thumbnail](https://i.ytimg.com/vi/MX9_9U6Wnu8/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=MX9_9U6Wnu8)
 - **Canal**: Ideatronic

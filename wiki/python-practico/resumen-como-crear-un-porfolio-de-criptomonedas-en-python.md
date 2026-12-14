@@ -1,4 +1,5 @@
 # Resumen: Cómo crear un porfolio de criptomonedas en Python fácil con una estrategia de compra venta
+![Thumbnail](https://i.ytimg.com/vi/xs6eiVPbCNQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

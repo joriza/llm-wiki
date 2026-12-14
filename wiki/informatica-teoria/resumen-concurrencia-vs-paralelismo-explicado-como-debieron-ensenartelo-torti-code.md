@@ -1,4 +1,5 @@
 # Resumen: Concurrencia vs Paralelismo explicado como debieron enseñártelo
+![Thumbnail](https://i.ytimg.com/vi/7WkswDqDMhI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

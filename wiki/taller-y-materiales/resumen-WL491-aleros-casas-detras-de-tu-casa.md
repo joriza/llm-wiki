@@ -1,4 +1,5 @@
 # WL-491 — ¿Por qué las casas NUEVAS ya NO tienen aleros?
+![Thumbnail](https://i.ytimg.com/vi/HKmhn2f6eJQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-11-14-por-que-las-casas-nuevas-ya-no-tienen-aleros.md` ([Vídeo](https://www.youtube.com/watch?v=HKmhn2f6eJQ))
 - **Canal**: Detrás de tu Casa (1.ª fuente WL)

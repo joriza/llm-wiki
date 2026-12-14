@@ -1,4 +1,5 @@
 # Resumen: Capacitores Explicados
+![Thumbnail](https://i.ytimg.com/vi/h_m6qFRNITU/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-capacitores-explicados.md` ([YouTube](https://www.youtube.com/watch?v=h_m6qFRNITU), FAV-500, carpeta Electromecanica/Electronica)
 - **Canal**: Engineering Mindset (Mentalidad De Ingeniería)

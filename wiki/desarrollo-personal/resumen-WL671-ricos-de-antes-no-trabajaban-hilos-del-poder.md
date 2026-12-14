@@ -1,4 +1,5 @@
 # WL-671 — Qué compra realmente el dinero (los aristócratas ya lo sabían) / Por qué los ricos de antes nunca trabajaban
+![Thumbnail](https://i.ytimg.com/vi/ifWaZE5_4xg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=ifWaZE5_4xg) · Canal: Hilos del Poder (1.ª fuente del canal) · 2026-11-19 · 13:19 · Raw: `raw/desarrollo-personal/2026-11-19-que-compra-realmente-el-dinero-los-aristocratas-ya-lo-sabian.md`
 

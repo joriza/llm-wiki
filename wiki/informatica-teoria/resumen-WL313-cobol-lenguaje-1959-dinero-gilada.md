@@ -1,4 +1,5 @@
 # WL-313 — ¿Qué hace un lenguaje de 1959 manejando nuestro dinero?
+![Thumbnail](https://i.ytimg.com/vi/RsQv7VecLoI/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-14-que-hace-un-lenguaje-de-1959-manejando-nuestro-dinero.md`
 - **Video**: [RsQv7VecLoI](https://www.youtube.com/watch?v=RsQv7VecLoI) (16:38, publicado 2026-11-14)

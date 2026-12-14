@@ -1,4 +1,5 @@
 # Resumen: MinAgent 🤖 El Mejor Agente IA Gratis — Guía de INSTALACIÓN y Uso
+![Thumbnail](https://i.ytimg.com/vi/APszMDLxf-o/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

@@ -1,4 +1,5 @@
 # Resumen: Detector profundo con indicador de distancia por luz (DHT Project)
+![Thumbnail](https://i.ytimg.com/vi/PP9lmebXGMc/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-detector-profundo-indicador-distancia.md` ([YouTube](https://www.youtube.com/watch?v=PP9lmebXGMc), FAV-517, carpeta Electromecanica/Proyectos)
 - **Canal**: DHT Project

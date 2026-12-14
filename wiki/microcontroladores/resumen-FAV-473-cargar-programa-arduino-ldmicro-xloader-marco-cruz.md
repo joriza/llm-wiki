@@ -1,4 +1,5 @@
 # FAV-473 — Cargar un programa en Arduino con LDmicro y Xloader (marco cruz)
+![Thumbnail](https://i.ytimg.com/vi/VcrODftwUFc/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=VcrODftwUFc) — Canal **marco cruz**, publicado 2018-10-15, 03:32, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-cargar-programa-arduino-ldmicro-xloader-marco-cruz.md`

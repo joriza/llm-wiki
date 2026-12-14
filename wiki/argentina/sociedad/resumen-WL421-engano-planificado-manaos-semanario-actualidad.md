@@ -1,4 +1,5 @@
 # WL-421 — Un engaño planificado y Manaos: el drama de una joven que le debe mil millones de pesos al fisco
+![Thumbnail](https://i.ytimg.com/vi/pFc4N3bj4Bo/hqdefault.jpg)
 
 - **Fuente**: `2026-09-05-un-engano-planificado-y-manaos-el-drama-de-una-joven-que-le-debe-mil-millones-de.md` (`pFc4N3bj4Bo`, https://www.youtube.com/watch?v=pFc4N3bj4Bo)
 - **Canal**: Semanario Actualidad

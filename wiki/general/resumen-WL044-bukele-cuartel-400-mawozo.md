@@ -1,4 +1,5 @@
 # Resumen: Bukele cumple su amenaza y pulveriza el cuartel de 400 Mawozo
+![Thumbnail](https://i.ytimg.com/vi/680tYusDEJk/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-10-bukele-cumple-su-amenaza-y-pulveriza-el-cuartel-de-400-mawozo.md` (WL-44, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=680tYusDEJk

@@ -1,4 +1,5 @@
 # Resumen: Me equivoqué con Ornith 9B 🧪 Comparativa de RENDIMIENTO y Calidad con Qwen
+![Thumbnail](https://i.ytimg.com/vi/SLt4-2aIgAs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

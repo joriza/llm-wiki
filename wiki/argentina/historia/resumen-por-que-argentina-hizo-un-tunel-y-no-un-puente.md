@@ -1,4 +1,5 @@
 # ¿Por Qué Argentina Hizo un Túnel y No un Puente? (Del Plano al Hierro, 2026-11-06)
+![Thumbnail](https://i.ytimg.com/vi/_SRrSNtco28/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2026-11-06-por-que-argentina-hizo-un-tunel-y-no-un-puente-del-plano-al-hierro.md`](../../raw/argentina/historia/2026-11-06-por-que-argentina-hizo-un-tunel-y-no-un-puente-del-plano-al-hierro.md) · **Video**: [youtube.com/watch?v=_SRrSNtco28](https://www.youtube.com/watch?v=_SRrSNtco28) · **Entidad**: [[del-plano-al-hierro]] · **Duración**: 09:48
 

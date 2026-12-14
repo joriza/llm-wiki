@@ -1,4 +1,5 @@
 # Resumen: Curso evaluación LLM con Promptfoo — episodio 1
+![Thumbnail](https://i.ytimg.com/vi/nGaHoH9HHu0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (curso/tutorial técnico: evaluación de LLMs con Promptfoo).
 - **Canal**: [[la-hora-maker]].

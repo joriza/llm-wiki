@@ -1,4 +1,5 @@
 # Resumen: Sacarse un 10 sin saber nada: la educación en la era de ChatGPT
+![Thumbnail](https://i.ytimg.com/vi/agup9snAhUw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/` (afín a IA: cruce con `ia-uso-practico/`).

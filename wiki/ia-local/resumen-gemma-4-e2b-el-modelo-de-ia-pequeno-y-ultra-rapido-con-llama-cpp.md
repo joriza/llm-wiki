@@ -1,4 +1,5 @@
 # Resumen: Gemma 4 E2B — el Modelo de IA Pequeño y ULTRA RÁPIDO con Llama.cpp
+![Thumbnail](https://i.ytimg.com/vi/3YFQG_mpAzM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

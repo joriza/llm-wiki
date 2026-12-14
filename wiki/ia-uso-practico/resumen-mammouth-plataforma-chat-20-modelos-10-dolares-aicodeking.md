@@ -1,4 +1,5 @@
 # Resumen: Mammouth — plataforma de chat con IA con más de 20 modelos por 10 USD/mes
+![Thumbnail](https://i.ytimg.com/vi/dfBQ3Rui1Gw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña de plataforma/servicio de IA).
 - **Canal**: AICodeKing (página de entidad pendiente de consolidación).

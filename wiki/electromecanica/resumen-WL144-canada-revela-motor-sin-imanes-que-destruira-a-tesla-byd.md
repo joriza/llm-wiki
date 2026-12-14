@@ -1,4 +1,5 @@
 # Resumen: Canadá Acaba de REVELAR el Motor Secreto que DESTRUIRÁ a Tesla, BYD y a Toda la Industria Eléctrica
+![Thumbnail](https://i.ytimg.com/vi/yDrc9Y-bx44/hqdefault.jpg)
 
 | | |
 |---|---|

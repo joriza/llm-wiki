@@ -1,4 +1,5 @@
 # WL-290 — «Qwen 3.8 me decepcionó ⚠️ La VERDAD tras la comparación con Qwen 3.6» (Nichonauta)
+![Thumbnail](https://i.ytimg.com/vi/Zx9hXpCemZQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-09-24-qwen-3-8-me-decepciono-la-verdad-tras-la-comparacion-con-qwen-3-6.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=Zx9hXpCemZQ · Canal Nichonauta · Publicado 2026-09-24 · 09:03 · Subtítulos automáticos es

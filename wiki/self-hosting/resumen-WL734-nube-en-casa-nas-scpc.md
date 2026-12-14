@@ -1,4 +1,5 @@
 # WL-734 — Tu propia NUBE en casa: Adiós Google Drive, Dropbox e iCloud (SCPC Informática)
+![Thumbnail](https://i.ytimg.com/vi/WyqST9B0xMU/hqdefault.jpg)
 
 - **Fuente original**: `raw/self-hosting/2026-11-14-tu-propia-nube-en-casa-adios-google-drive-dropbox-e-icloud.md`
 - **Dominio definitivo**: `self-hosting` (consolidación T25, tramo 105)

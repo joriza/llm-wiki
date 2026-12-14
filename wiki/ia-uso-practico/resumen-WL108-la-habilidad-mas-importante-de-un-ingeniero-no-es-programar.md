@@ -1,4 +1,5 @@
 # Resumen: La habilidad más importante de un Ingeniero no es programar
+![Thumbnail](https://i.ytimg.com/vi/vl6LOZNku1U/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-11-01-la-habilidad-mas-importante-de-un-ingeniero-no-es-programar.md` (WL-108, tramo 9)
 - **Canal**: BettaTech

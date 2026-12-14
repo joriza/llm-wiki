@@ -1,4 +1,5 @@
 # Dokploy: PaaS open source autoalojado (NextGen)
+![Thumbnail](https://i.ytimg.com/vi/FywVewJ6ooQ/hqdefault.jpg)
 
 - **Dominio**: `self-hosting/`
 - **Fuente original**: `raw/self-hosting/2026-10-22-como-desplegar-tus-apps-con-dokploy-alternativa-open-source-a-vercel-o-netlify.md` ([vídeo](https://www.youtube.com/watch?v=FywVewJ6ooQ))

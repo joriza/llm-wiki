@@ -1,4 +1,5 @@
 # WL-298 — Que es JEV? Y porque fue destronado por LAYA
+![Thumbnail](https://i.ytimg.com/vi/WKsRwtR1D3I/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-22-que-es-jev-y-porque-fue-destronado-por-laya.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=WKsRwtR1D3I

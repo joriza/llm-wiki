@@ -1,4 +1,5 @@
 # WL-247 — MCP vs RAG vs API vs A2A: el mapa de la IA explicado en 19 minutos
+![Thumbnail](https://i.ytimg.com/vi/no3pI3vGS5g/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-05-mcp-vs-rag-vs-api-vs-a2a-el-mapa-de-la-ia-explicado-en-19-minutos.md`
 - **Video**: [MCP vs RAG vs API vs A2A: el mapa de la IA explicado en 19 minutos](https://www.youtube.com/watch?v=no3pI3vGS5g)

@@ -1,4 +1,5 @@
 # WL-409 — Asimov ya había imaginado el problema que hoy preocupa a la inteligencia artificial
+![Thumbnail](https://i.ytimg.com/vi/lb1uyeDVI3w/hqdefault.jpg)
 
 - **Fuente**: `raw/ia-critica-y-fronteras/2026-09-10-asimov-ya-habia-imaginado-el-problema-que-hoy-preocupa-a-la-inteligencia-artific.md` (`lb1uyeDVI3w`, https://www.youtube.com/watch?v=lb1uyeDVI3w)
 - **Canal**: Infobae — columna «La Lupa» con Tomás Trapé (1.ª fuente WL)

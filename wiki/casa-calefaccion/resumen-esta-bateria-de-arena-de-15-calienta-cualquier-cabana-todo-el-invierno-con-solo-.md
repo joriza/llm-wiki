@@ -1,4 +1,5 @@
 # Resumen: Esta batería de arena de $15 calienta cualquier cabaña todo el invierno con solo 2 horas de sol
+![Thumbnail](https://i.ytimg.com/vi/zxAi9AH8FZA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

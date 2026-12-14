@@ -1,4 +1,5 @@
 # Resumen: Odysseus AI tiene algo INCREIBLE
+![Thumbnail](https://i.ytimg.com/vi/gqgGPSd52E4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

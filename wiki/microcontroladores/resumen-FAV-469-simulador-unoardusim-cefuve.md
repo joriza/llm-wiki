@@ -1,4 +1,5 @@
 # FAV-469 — Simulador para Arduino: UnoArduSim (Cefuve)
+![Thumbnail](https://i.ytimg.com/vi/ph0tcXAkOrQ/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=ph0tcXAkOrQ) — Canal **Cefuve**, publicado 2019-12-06, 09:41, ES (subtítulos automáticos, **ASR muy degradado** — contenido reconstruido en el resumen).
 - **Raw**: `raw/microcontroladores/2026-11-15-simulador-unoardusim-cefuve.md`

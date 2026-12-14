@@ -1,4 +1,5 @@
 # Resumen: Wrap copper tubing around an old fan. Save a lot of dollars this winter
+![Thumbnail](https://i.ytimg.com/vi/mY-_RkYDRuM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

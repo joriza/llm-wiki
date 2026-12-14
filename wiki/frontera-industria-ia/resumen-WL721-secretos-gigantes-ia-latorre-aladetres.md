@@ -1,4 +1,5 @@
 # WL-721 — Los SECRETOS de los GIGANTES de la IA - José Ignacio Latorre | Aladetres 210
+![Thumbnail](https://i.ytimg.com/vi/aXpnL_17jmg/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-19-los-secretos-de-los-gigantes-de-la-ia-jose-ignacio-latorre-aladetres-210.md`
 - **Dominio definitivo**: `ia-critica-y-fronteras` (consolidación T25, tramo 105)

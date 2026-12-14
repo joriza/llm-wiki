@@ -1,4 +1,5 @@
 # WL-270 — «Aprende a crear aplicaciones con DeepSeek y Técnicas con LLMs confrontadas» (NullSafe Architect)
+![Thumbnail](https://i.ytimg.com/vi/40rc2-QBQ5g/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2025-02-17-aprende-a-crear-aplicaciones-con-deepseek-y-tecnicas-con-llms-confrontadas.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=40rc2-QBQ5g · Canal NullSafe Architect · Publicado 2025-02-17 · 29:42 · Subtítulos automáticos es

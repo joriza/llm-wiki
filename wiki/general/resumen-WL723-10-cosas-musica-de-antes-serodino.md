@@ -1,4 +1,5 @@
 # WL-723 — 10 cosas que tenía la música de antes que desaparecieron (Leandro Serodino)
+![Thumbnail](https://i.ytimg.com/vi/SF3a6yjr4iE/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-21-10-cosas-que-tenia-la-musica-de-antes-que-desaparecieron.md`
 - **Dominio definitivo**: `general` (consolidación T25, tramo 105)

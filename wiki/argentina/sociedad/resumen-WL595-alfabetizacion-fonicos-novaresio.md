@@ -1,4 +1,5 @@
 # WL-595 — Esto es una tragedia porque sabemos cómo evitarlo y no lo estamos haciendo | Novaresio en A24
+![Thumbnail](https://i.ytimg.com/vi/YIc5MWMdzBo/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-08-14-esto-es-una-tragedia-porque-sabemos-como-evitarlo-y-no-lo-estamos-haciendo-novar.md` ([Vídeo](https://www.youtube.com/watch?v=YIc5MWMdzBo))
 - **Canal**: Andrés Rieznik (entrevista a Diego Novaresio, A24)

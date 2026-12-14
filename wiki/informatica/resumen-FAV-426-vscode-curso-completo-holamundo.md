@@ -1,4 +1,5 @@
 # FAV-426 — Aprende VS Code ahora! curso completo desde CERO (HolaMundo)
+![Thumbnail](https://i.ytimg.com/vi/Ei1y51K8jQk/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Ei1y51K8jQk) — Canal **HolaMundo**, publicado 2022-10-14, 65:41, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-vscode-curso-holamundo.md`

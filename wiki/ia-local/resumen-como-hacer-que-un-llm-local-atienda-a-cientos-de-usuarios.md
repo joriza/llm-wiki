@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer que un LLM LOCAL atienda a CIENTOS de usuarios a la vez
+![Thumbnail](https://i.ytimg.com/vi/Zri8dLpRnaU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

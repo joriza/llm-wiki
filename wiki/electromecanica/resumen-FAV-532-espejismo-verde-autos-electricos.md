@@ -1,4 +1,5 @@
 # Resumen: El espejismo verde — la realidad de los autos eléctricos (MundoTech2050)
+![Thumbnail](https://i.ytimg.com/vi/3Zcmz5n19as/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-espejismo-verde-autos-electricos.md` ([YouTube](https://www.youtube.com/watch?v=3Zcmz5n19as), FAV-532, carpeta Electromecanica/Energias Renovables)
 - **Canal**: MundoTech2050

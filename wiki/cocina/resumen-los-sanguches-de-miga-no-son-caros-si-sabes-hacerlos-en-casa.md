@@ -1,4 +1,5 @@
 # Resumen: Los sanguches de Miga no son caros si sabés hacerlos en casa
+![Thumbnail](https://i.ytimg.com/vi/uYMJuIMsdvs/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2023-12-17-los-sanguches-de-miga-no-son-caros-si-sabes-hacerlos-en-casa.md](../../raw/cocina/2023-12-17-los-sanguches-de-miga-no-son-caros-si-sabes-hacerlos-en-casa.md) ([vídeo](https://www.youtube.com/watch?v=uYMJuIMsdvs))
 - **Canal**: Paulina Cocina

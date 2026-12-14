@@ -1,4 +1,5 @@
 # WL-207 · ¿Cómo Recablear Bien un Depto? Completo. Paso a Paso
+![Thumbnail](https://i.ytimg.com/vi/nVPV-5aKfTY/hqdefault.jpg)
 
 - **Fuente original**: `raw/electromecanica/2026-10-15-como-re-cablear-bien-un-depto-completo-paso-a-paso.md`
 - **Video**: [¿Cómo Recablear Bien un Depto? Completo. Paso a Paso](https://www.youtube.com/watch?v=nVPV-5aKfTY)

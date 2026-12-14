@@ -1,4 +1,5 @@
 # Resumen: Cómo Clonar la VOZ en Segundos por IA GRATIS y SIN Límites
+![Thumbnail](https://i.ytimg.com/vi/1PUzFg1CdbU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña-guía: clonación de voz por 3 métodos).
 - **Canal**: Alejavi Rivera (ver [[alejavi-rivera]], 7.ª fuente del lote).

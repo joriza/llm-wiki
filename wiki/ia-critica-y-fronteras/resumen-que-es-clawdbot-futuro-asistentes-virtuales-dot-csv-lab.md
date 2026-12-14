@@ -1,4 +1,5 @@
 # Resumen: ¿Qué es CLAWDBOT? ¡El Futuro de los ASISTENTES VIRTUALES!
+![Thumbnail](https://i.ytimg.com/vi/59GrCryltng/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña en profundidad tras 48 horas de uso: asistente virtual open source).
 - **Canal**: [[dot-csv-lab]].

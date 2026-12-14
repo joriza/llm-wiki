@@ -1,4 +1,5 @@
 # FAV-371 — Arduino desde cero, cap. 54: pantalla TFT ILI9341 por SPI
+![Thumbnail](https://i.ytimg.com/vi/F4ZKMscBlIQ/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=F4ZKMscBlIQ) · canal Bitwise Ar · 2020-02-08 · 28:27 · FAV-371
 - **Transcripción**: `raw/microcontroladores/2020-02-08-arduino-desde-cero-cap54-tft-ili9341-bitwise-ar.md`

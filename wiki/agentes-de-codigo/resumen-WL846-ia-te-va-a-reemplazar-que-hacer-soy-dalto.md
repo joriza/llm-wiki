@@ -1,4 +1,5 @@
 # WL-846 — La IA te va a reemplazar pero aún podés hacer ESTO
+![Thumbnail](https://i.ytimg.com/vi/kCGV1yt-54o/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-03-la-ia-te-va-a-reemplazar-pero-aun-podes-hacer-esto.md`
 - **Video**: https://www.youtube.com/watch?v=kCGV1yt-54o

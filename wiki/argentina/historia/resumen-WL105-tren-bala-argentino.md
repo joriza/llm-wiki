@@ -1,4 +1,5 @@
 # Resumen: Tren bala argentino — US$ 4.000 millones y ni un metro de vía
+![Thumbnail](https://i.ytimg.com/vi/jsIZS6WhqcQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-11-02-tren-bala-argentino-us-4-000-millones-y-ni-un-metro-de-via.md` (WL-105, tramo 8)
 - **URL**: https://www.youtube.com/watch?v=jsIZS6WhqcQ

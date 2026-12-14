@@ -1,4 +1,5 @@
 # WL-311 — 📢 Escándalo en Avellaneda con la funcionaria Sabrina Soledad González por cámaras vecinales
+![Thumbnail](https://i.ytimg.com/vi/AmmmNOYGOR8/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-12-escandalo-en-avellaneda-con-la-funcionaria-sabrina-soledad-gonzalez-por-camaras-.md`
 - **Video**: [AmmmNOYGOR8](https://www.youtube.com/watch?v=AmmmNOYGOR8) (10:32, publicado 2026-11-12)

@@ -1,4 +1,5 @@
 # WL-236 — ¿Argentina perdió US$1.000 M con el oro? ⛔
+![Thumbnail](https://i.ytimg.com/vi/9tpxlK7dKiI/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-12-argentina-perdio-us-1-000-m-con-el-oro.md`
 - **Video**: [¿Argentina perdió US$1.000 M con el oro? ⛔](https://www.youtube.com/watch?v=9tpxlK7dKiI)

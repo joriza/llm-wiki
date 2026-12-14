@@ -1,4 +1,5 @@
 # Resumen: How to Soundproof a Wall (Budget DIY to Pro, 2025 Edition)
+![Thumbnail](https://i.ytimg.com/vi/AMtPQKrP2_U/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

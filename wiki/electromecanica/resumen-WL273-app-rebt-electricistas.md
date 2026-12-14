@@ -1,4 +1,5 @@
 # WL-273 — «APP del REBT para Electricistas» (Carlos | PCA Electricidad)
+![Thumbnail](https://i.ytimg.com/vi/HpE2RWpMxxA/hqdefault.jpg)
 
 - **Fuente original**: `raw/electromecanica/2026-10-04-app-del-rebt-para-electricistas.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=HpE2RWpMxxA · Canal Carlos | PCA Electricidad · Publicado 2026-10-04 · 08:33 · Subtítulos automáticos es

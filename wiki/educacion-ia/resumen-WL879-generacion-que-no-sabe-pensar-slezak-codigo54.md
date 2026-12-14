@@ -1,4 +1,5 @@
 # WL-879 — Experto en IA: estamos creando una generación que no sabe pensar (Diego Fernández Slezak)
+![Thumbnail](https://i.ytimg.com/vi/ReHz58RsdRU/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/educacion-ia/2026-12-11-experto-en-ia-estamos-creando-una-generacion-que-no-sabe-pensar-diego-slezak.md`
 - **Video**: https://www.youtube.com/watch?v=ReHz58RsdRU

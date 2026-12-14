@@ -1,4 +1,5 @@
 # WL-348 — Google Sheets como base de datos: el momento exacto en que revienta
+![Thumbnail](https://i.ytimg.com/vi/QKq3pffWbVA/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-19-google-sheets-como-base-de-datos-el-momento-exacto-en-que-revienta.md` ([vídeo](https://www.youtube.com/watch?v=QKq3pffWbVA))
 - **Canal**: Código Espinoza - Automatiza tu Vida

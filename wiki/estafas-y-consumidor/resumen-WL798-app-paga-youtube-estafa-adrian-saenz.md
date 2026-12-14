@@ -1,4 +1,5 @@
 # WL-798 — Pruebo La Nueva App Que Paga Por Ver YouTube
+![Thumbnail](https://i.ytimg.com/vi/4vrsafivGyg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/estafas-y-consumidor/2025-12-09-pruebo-la-nueva-app-que-paga-por-ver-youtube.md`
 - **Video**: https://www.youtube.com/watch?v=4vrsafivGyg

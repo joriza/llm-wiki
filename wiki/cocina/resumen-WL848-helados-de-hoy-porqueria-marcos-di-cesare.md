@@ -1,4 +1,5 @@
 # WL-848 — Por qué los HELADOS de hoy son una PORQUERÍA
+![Thumbnail](https://i.ytimg.com/vi/U5499fCeYZo/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/cocina/2026-11-29-por-que-los-helados-de-hoy-son-una-porqueria.md`
 - **Video**: https://www.youtube.com/watch?v=U5499fCeYZo

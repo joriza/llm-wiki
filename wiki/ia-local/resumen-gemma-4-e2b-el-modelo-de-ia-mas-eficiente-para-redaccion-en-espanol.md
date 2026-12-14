@@ -1,4 +1,5 @@
 # Resumen: Gemma 4 E2B — el modelo de IA más eficiente para redacción en español
+![Thumbnail](https://i.ytimg.com/vi/yeyKPVQuiNA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

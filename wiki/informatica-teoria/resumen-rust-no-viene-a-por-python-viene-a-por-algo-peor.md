@@ -1,4 +1,5 @@
 # Resumen: Rust no viene a por Python. Viene a por algo peor
+![Thumbnail](https://i.ytimg.com/vi/qI_t-NeBlZo/hqdefault.jpg)
 
 - **Fuente original**: [raw/informatica-teoria/2026-11-07-rust-no-viene-a-por-python-viene-a-por-algo-peor.md](../../raw/informatica-teoria/2026-11-07-rust-no-viene-a-por-python-viene-a-por-algo-peor.md) ([vídeo](https://www.youtube.com/watch?v=qI_t-NeBlZo))
 - **Canal**: CD

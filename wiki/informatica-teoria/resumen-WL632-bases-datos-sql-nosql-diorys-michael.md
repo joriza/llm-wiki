@@ -1,4 +1,5 @@
 # WL-632 — Aprende BASES DE DATOS en Minutos | SQL, MySQL y NoSQL Explicados
+![Thumbnail](https://i.ytimg.com/vi/Xzs3iaI7pTs/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-17-aprende-bases-de-datos-en-minutos-sql-mysql-y-nosql-explicados.md` ([Vídeo](https://www.youtube.com/watch?v=Xzs3iaI7pTs))
 - **Canal**: Diorys Michael (1.ª fuente; dominicano — ejemplo con Santo Domingo/Santiago)

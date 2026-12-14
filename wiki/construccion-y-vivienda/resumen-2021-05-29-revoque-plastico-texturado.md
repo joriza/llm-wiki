@@ -1,4 +1,5 @@
 # Resumen: Cómo aplicar revestimiento plástico texturado — revoque plástico paso a paso
+![Thumbnail](https://i.ytimg.com/vi/s0py4jIXh4U/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

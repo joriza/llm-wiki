@@ -1,4 +1,5 @@
 # Resumen: Microsoft acaba de perder en los Países Bajos ¡el gobierno se está pasando a Linux!
+![Thumbnail](https://i.ytimg.com/vi/0IYqMCE97Vg/hqdefault.jpg)
 
 - **Fuente original**: [raw/critica-tecnologica/2026-11-10-microsoft-acaba-de-perder-en-los-paises-bajos-el-gobierno-se-esta-pasando-a-linux.md](../../raw/critica-tecnologica/2026-11-10-microsoft-acaba-de-perder-en-los-paises-bajos-el-gobierno-se-esta-pasando-a-linux.md) ([vídeo](https://www.youtube.com/watch?v=0IYqMCE97Vg))
 - **Canal**: El Bit Informado

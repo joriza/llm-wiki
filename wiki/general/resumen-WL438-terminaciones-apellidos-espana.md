@@ -1,4 +1,5 @@
 # WL-438 · Las dos últimas letras de tu apellido revelan EXACTAMENTE de dónde proviene tu familia
+![Thumbnail](https://i.ytimg.com/vi/LBBwdvDVfb0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=LBBwdvDVfb0) · raw: `2026-08-22-las-dos-ultimas-letras-de-tu-apellidos-revelan-exactamente-de-donde-proviene-tu-.md`
 - **Canal**: Todo donde todo comenzó (genealogía/historia)

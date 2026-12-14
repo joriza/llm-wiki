@@ -1,4 +1,5 @@
 # WL-716 — DevTalles 279: 40 términos de IA que todo dev debe conocer (Fernando Herrera)
+![Thumbnail](https://i.ytimg.com/vi/snyVpalf6ho/hqdefault.jpg)
 
 - **Fuente original**: `raw/educacion-ia/2026-11-01-devtalles-279-40-terminos-de-ai-que-todo-dev-debe-de-conocer.md` ([Vídeo](https://www.youtube.com/watch?v=snyVpalf6ho))
 - **Dominio definitivo**: `educacion-ia` (consolidación T25, tramo 105)

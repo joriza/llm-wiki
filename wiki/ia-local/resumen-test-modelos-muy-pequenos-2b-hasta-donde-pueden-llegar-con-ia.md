@@ -1,4 +1,5 @@
 # Resumen: Test Modelos Muy Pequeños 2B — ¿hasta dónde pueden llegar con IA?
+![Thumbnail](https://i.ytimg.com/vi/muiow8wjgIU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

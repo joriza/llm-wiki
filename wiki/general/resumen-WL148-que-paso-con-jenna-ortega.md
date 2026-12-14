@@ -1,4 +1,5 @@
 # WL-148 · ¿Qué pasó con Jenna Ortega después de Merlina? | Documental
+![Thumbnail](https://i.ytimg.com/vi/w2ehTs7pinc/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-28-que-paso-con-jenna-ortega-despues-de-merlina-documental.md`
 - **Video**: [w2ehTs7pinc](https://www.youtube.com/watch?v=w2ehTs7pinc)

@@ -1,4 +1,5 @@
 # WL-274 — «OpenRouter está usando un modelo de IA DEBILITADO (y podrías estar usando el endpoint equivocado)» (Cognix)
+![Thumbnail](https://i.ytimg.com/vi/AwWRZgbLExU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-08-openrouter-esta-usando-un-modelo-de-ia-debilitado-y-podrias-estar-usando-el-endp.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=AwWRZgbLExU · Canal Cognix · Publicado 2026-10-08 · 16:10 · Subtítulos automáticos es

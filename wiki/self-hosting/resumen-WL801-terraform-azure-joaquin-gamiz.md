@@ -1,4 +1,5 @@
 # WL-801 — AUTOMATIZA tu Infraestructura CLOUD con TERRAFORM | Guía Completa y Laboratorio Práctico con Azure
+![Thumbnail](https://i.ytimg.com/vi/VffXZcuzBqc/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2025-02-09-automatiza-tu-infraestructura-cloud-con-terraform-guia-completa-y-laboratorio-pr.md`
 - **Video**: https://www.youtube.com/watch?v=VffXZcuzBqc

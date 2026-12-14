@@ -1,4 +1,5 @@
 # FAV-433 — Big O explicado con ejemplos de la vida real (Torti Code)
+![Thumbnail](https://i.ytimg.com/vi/EhS3Q5XvyBY/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=EhS3Q5XvyBY) — Canal **Torti Code**, publicado 2026-07-16, 17:48, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-big-o-vida-real-torti-code.md`

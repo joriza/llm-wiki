@@ -1,4 +1,5 @@
 # Resumen: La INDUSTRIA CULTURAL y la hegemonía del CAPITALISMO | Th. Adorno y M. Horkheimer
+![Thumbnail](https://i.ytimg.com/vi/Pf8RyANE1I4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y teoría de la cultura).
 - **Canal**: [[cafe-kyoto]].

@@ -1,4 +1,5 @@
 # WL-744 — ¿Sigue siendo RENTABLE el ARBITRAJE P2P en 2026? (Santiago Amat)
+![Thumbnail](https://i.ytimg.com/vi/Pfkk72h8J3E/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-10-21-sigue-siendo-rentable-el-arbitraje-p2p-en-2026.md` ([YouTube](https://www.youtube.com/watch?v=Pfkk72h8J3E))
 - **Canal**: Santiago Amat (1.ª fuente en la wiki)

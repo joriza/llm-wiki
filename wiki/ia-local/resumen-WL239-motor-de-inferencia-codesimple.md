@@ -1,4 +1,5 @@
 # WL-239 — El secreto detrás de ChatGPT: ¿qué es un motor de inferencia?
+![Thumbnail](https://i.ytimg.com/vi/HwNaAPvs31I/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-12-el-secreto-detras-de-chatgpt-que-es-un-motor-de-inferencia.md`
 - **Video**: [El secreto detrás de ChatGPT: ¿qué es un motor de inferencia?](https://www.youtube.com/watch?v=HwNaAPvs31I)

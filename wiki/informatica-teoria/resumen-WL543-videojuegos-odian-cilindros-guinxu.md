@@ -1,4 +1,5 @@
 # WL-543 — ¿Por qué los videojuegos ODIAN los cilindros?
+![Thumbnail](https://i.ytimg.com/vi/OXFTmaf-54g/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-06-13-por-que-los-videojuegos-odian-los-cilindros.md` ([Vídeo](https://www.youtube.com/watch?v=OXFTmaf-54g))
 - **Canal**: Guinxu

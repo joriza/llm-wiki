@@ -1,4 +1,5 @@
 # Resumen: 7 cosas «caras» en las que sí vale la pena gastar
+![Thumbnail](https://i.ytimg.com/vi/7N5UlLWTddo/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/7N5UlLWTddo.md](../../raw/general/7N5UlLWTddo.md) ([vídeo](https://www.youtube.com/watch?v=7N5UlLWTddo))
 - **Canal**: no identificado en los metadatos (metadatos UNKNOWN); auto-nombrado en el contenido como «sesgos financieros» (canal de finanzas personales, registro coloquial latinoamericano)

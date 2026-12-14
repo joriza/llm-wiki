@@ -1,4 +1,5 @@
 # FAV-368 — Cómo hacer que tus proyectos IoT duren AÑOS: powerTimer (Consumo Cero)
+![Thumbnail](https://i.ytimg.com/vi/sy0iTkA_p64/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=sy0iTkA_p64) · canal DevelopOnChip · 2026-04-12 · 07:57 · FAV-368
 - **Transcripción**: `raw/electronica-practica/2026-04-12-powertimer-consumo-cero-developonchip.md`

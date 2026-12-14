@@ -1,4 +1,5 @@
 # Resumen: La casa más pequeña de Tokio, Japón — 3 m × 6 m (Visitando Airbnb's)
+![Thumbnail](https://i.ytimg.com/vi/074Wl2F7SSw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

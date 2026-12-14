@@ -1,4 +1,5 @@
 # WL-496 — El invento simple que saca todo el calor de tu casa
+![Thumbnail](https://i.ytimg.com/vi/ib0Fzc1mOcw/hqdefault.jpg)
 
 - **Fuente original**: `raw/casa-calefaccion/2025-02-08-el-invento-simple-que-saca-todo-el-calor-de-tu-casa.md` ([Vídeo](https://www.youtube.com/watch?v=ib0Fzc1mOcw))
 - **Canal**: Permacultura Holistica (1.ª fuente WL)

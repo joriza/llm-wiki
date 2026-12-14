@@ -1,4 +1,5 @@
 # FAV-361 — Qué pines usar en ESP32 (y cuáles NO tocar)
+![Thumbnail](https://i.ytimg.com/vi/hU49p8zBJjU/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=hU49p8zBJjU) · canal TR3BOL Argentina · 2025-09-20 · 09:34 · FAV-361
 - **Transcripción**: `raw/microcontroladores/2025-09-20-que-pines-usar-esp32-tr3bol.md`

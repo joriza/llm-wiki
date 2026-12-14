@@ -1,4 +1,5 @@
 # Resumen: Things I Stopped Self-Hosting (And Why Cloud Won in My Home Lab)
+![Thumbnail](https://i.ytimg.com/vi/-W-ayVXtFQs/hqdefault.jpg)
 
 - **Fuente**: raw/self-hosting/2026-01-09-things-i-stopped-self-hosting-and-why-cloud-won-in-my-home-lab.md ([video](https://www.youtube.com/watch?v=-W-ayVXtFQs))
 - **Canal**: VirtualizationHowto (Brandon Lee)

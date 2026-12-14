@@ -1,4 +1,5 @@
 # FAV-434 — si programás con IA, sos un bolud* (otro más de sistemas)
+![Thumbnail](https://i.ytimg.com/vi/zuLt9uU_86Q/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=zuLt9uU_86Q) — Canal **otro más de sistemas** (Ezequiel, trabajo en multinacional de cloud + desarrollo freelance autodidacta), publicado 2026-07-13, 11:17, ES-AR (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-vibe-coding-cinco-agujeros-otro-mas-de-sistemas.md`

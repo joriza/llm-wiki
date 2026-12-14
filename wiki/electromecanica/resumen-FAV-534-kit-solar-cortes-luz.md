@@ -1,4 +1,5 @@
 # Resumen: Kit solar para cortes de luz — bajo costo (Electgpl)
+![Thumbnail](https://i.ytimg.com/vi/12CNQP9LSLc/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-kit-solar-cortes-luz.md` ([YouTube](https://www.youtube.com/watch?v=12CNQP9LSLc), FAV-534, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Electgpl

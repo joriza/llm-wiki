@@ -1,4 +1,5 @@
 # WL-293 — «Así se arma un agente de código a tu medida con Pi» (Fazt)
+![Thumbnail](https://i.ytimg.com/vi/umfFbfApSAc/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-24-asi-se-arma-un-agente-de-codigo-a-tu-medida-con-pi.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=umfFbfApSAc · Canal Fazt · Publicado 2026-09-24 · 49:30 · Subtítulos automáticos es

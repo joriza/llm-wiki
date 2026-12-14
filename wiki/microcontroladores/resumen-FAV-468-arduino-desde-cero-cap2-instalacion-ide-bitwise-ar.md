@@ -1,4 +1,5 @@
 # FAV-468 — Arduino desde cero en Español, Capítulo 2: primer programa e instalación del IDE (Bitwise Ar)
+![Thumbnail](https://i.ytimg.com/vi/GUuWgk3dXd0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=GUuWgk3dXd0) — Canal **Bitwise Ar**, publicado 2017-02-19, 15:36, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-arduino-desde-cero-cap2-instalacion-ide-bitwise-ar.md`

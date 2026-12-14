@@ -1,4 +1,5 @@
 # WL-307 — ¿Cómo Duermen Los Camioneros A -50 °C Cuando El Motor Podría Averiarse Durante la Noche?
+![Thumbnail](https://i.ytimg.com/vi/5HemqDqXJDQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-11-02-como-duermen-los-camioneros-a-50-c-cuando-el-motor-podria-averiarse-durante-la-n.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=5HemqDqXJDQ

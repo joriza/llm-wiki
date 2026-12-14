@@ -1,4 +1,5 @@
 # Crear circuitos impresos con EasyEDA (Kriss Electronics)
+![Thumbnail](https://i.ytimg.com/vi/ttUVIRd8Lsg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=ttUVIRd8Lsg)
 - **Canal**: Kriss Electronics

@@ -1,4 +1,5 @@
 # WL-667 — Vuelta de Obligado 1845: cadenas y cañones contra la flota anglofrancesa (CM | Historia y Decisiones)
+![Thumbnail](https://i.ytimg.com/vi/dYgh5M2dPOg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=dYgh5M2dPOg) · Canal: CM | Historia y Decisiones · 2026-11-20 · 15:00 · Raw: `raw/argentina/historia/2026-11-20-vuelta-de-obligado-1845-cadenas-y-canones-contra-la-flota-anglofrancesa.md`
 

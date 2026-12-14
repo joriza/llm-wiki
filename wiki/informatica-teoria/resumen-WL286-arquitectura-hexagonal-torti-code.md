@@ -1,4 +1,5 @@
 # WL-286 — «¿Qué es la arquitectura hexagonal y qué gano con ella?» (Torti Code)
+![Thumbnail](https://i.ytimg.com/vi/lsSe7kOkVjE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-20-que-es-la-arquitectura-hexagonal-y-que-gano-con-ella.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=lsSe7kOkVjE · Canal Torti Code · Publicado 2026-09-20 · 13:24 · Subtítulos automáticos es

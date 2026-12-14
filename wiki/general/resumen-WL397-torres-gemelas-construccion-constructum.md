@@ -1,4 +1,5 @@
 # WL-397 — Cómo se CONSTRUYERON las Torres Gemelas y por qué nadie lo repitió
+![Thumbnail](https://i.ytimg.com/vi/DxNnqLEiYco/hqdefault.jpg)
 
 - **Fuente**: `raw/general/2026-09-11-como-se-construyeron-las-torres-gemelas-y-por-que-nadie-lo-repitio.md` (`DxNnqLEiYco`, https://www.youtube.com/watch?v=DxNnqLEiYco)
 - **Canal**: CONSTRUCTUM (1.ª fuente WL)

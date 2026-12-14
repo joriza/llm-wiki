@@ -1,4 +1,5 @@
 # Resumen: 6 Estiramientos de Monje Shaolin que Resuelven el 95% de tus Problemas de Movilidad
+![Thumbnail](https://i.ytimg.com/vi/LVW8akHqvoY/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-03-01-6-estiramientos-de-monje-shaolin-que-resuelven-el-95-de-tus-problemas-de-movilid.md](../../raw/salud-fitness/2026-03-01-6-estiramientos-de-monje-shaolin-que-resuelven-el-95-de-tus-problemas-de-movilid.md) ([vídeo](https://www.youtube.com/watch?v=LVW8akHqvoY))
 - **Canal**: Tipo Gris

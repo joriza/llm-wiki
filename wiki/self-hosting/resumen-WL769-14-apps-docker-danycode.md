@@ -1,4 +1,5 @@
 # WL-769 — 🚀 14 Aplicaciones Docker que Puedes Instalar en Tu Propio Servidor (DanyCode)
+![Thumbnail](https://i.ytimg.com/vi/lRtugzugiCk/hqdefault.jpg)
 
 - **Fuente original**: `raw/self-hosting/2026-09-30-14-aplicaciones-docker-que-puedes-instalar-en-tu-propio-servidor.md` ([YouTube](https://www.youtube.com/watch?v=lRtugzugiCk))
 - **Canal**: DanyCode (1.ª fuente en la wiki — divulgación técnica/self-hosting en español; el título promete 14 aplicaciones pero el video cierra a las 10, las 4 restantes quedan para el siguiente episodio de la serie — parte 1/2, señalado)

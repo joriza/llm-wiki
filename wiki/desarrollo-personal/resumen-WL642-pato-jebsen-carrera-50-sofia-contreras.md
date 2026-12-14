@@ -1,4 +1,5 @@
 # WL-642 — De Mercado Libre y Rappi a reinventarse a los 50 | Pato Jebsen (Sofia Contreras)
+![Thumbnail](https://i.ytimg.com/vi/6tX0XUvzsnk/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-11-16-de-mercado-libre-y-rappi-a-reinventarse-a-los-50-pato-jebsen.md` ([Vídeo](https://www.youtube.com/watch?v=6tX0XUvzsnk))
 - **Canal**: Sofia Contreras (podcast de entrevistas, 1.ª fuente del canal en la wiki) — invitada: Patricia «Pato» Jebsen, directiva y creadora de contenido sobre trabajo

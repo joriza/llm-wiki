@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer un sobretecho de chapa — paso a paso (transcripción inutilizable)
+![Thumbnail](https://i.ytimg.com/vi/0rwLwL6I6rk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

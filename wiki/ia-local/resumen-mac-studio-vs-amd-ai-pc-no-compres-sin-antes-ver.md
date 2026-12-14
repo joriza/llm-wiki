@@ -1,4 +1,5 @@
 # Resumen: Mac Studio vs AMD AI PC No Compres Sin Antes Ver Este Video
+![Thumbnail](https://i.ytimg.com/vi/V7eLZRugtSQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

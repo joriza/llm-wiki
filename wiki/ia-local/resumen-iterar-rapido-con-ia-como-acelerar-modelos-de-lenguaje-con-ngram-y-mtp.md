@@ -1,4 +1,5 @@
 # Resumen: Iterar Rápido con IA — acelerar Modelos de Lenguaje con Ngram y MTP
+![Thumbnail](https://i.ytimg.com/vi/pe2SuSIaU8A/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

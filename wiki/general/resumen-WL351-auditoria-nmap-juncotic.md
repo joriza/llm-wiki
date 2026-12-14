@@ -1,4 +1,5 @@
 # WL-351 — ¿Qué hay conectado en tu red? Auditoría práctica con Nmap
+![Thumbnail](https://i.ytimg.com/vi/oGZQnexwp44/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-18-que-hay-conectado-en-tu-red-auditoria-practica-con-nmap.md` ([vídeo](https://www.youtube.com/watch?v=oGZQnexwp44))
 - **Canal**: JuncoTIC (Diego)

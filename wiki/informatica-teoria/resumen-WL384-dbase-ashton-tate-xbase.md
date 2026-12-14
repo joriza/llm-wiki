@@ -1,4 +1,5 @@
 # WL-384 — dBASE: el padre de FoxPro y Clipper que quiso ser dueño de su idioma
+![Thumbnail](https://i.ytimg.com/vi/WKeVHGRUf9s/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-14-dbase-el-padre-de-foxpro-y-clipper-que-quiso-ser-dueno-de-su-idioma.md`
 - **Canal**: Archivo del Futuro

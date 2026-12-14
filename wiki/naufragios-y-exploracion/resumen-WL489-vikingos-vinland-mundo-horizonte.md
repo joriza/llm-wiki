@@ -1,4 +1,5 @@
 # WL-489 — ¿Cómo los vikingos perdieron AMÉRICA: la cruel MASACRE y la VERGONZOSA huida hacia GROENLANDIA?!
+![Thumbnail](https://i.ytimg.com/vi/7qde1Engmg0/hqdefault.jpg)
 
 - **Fuente original**: `raw/naufragios-y-exploracion/2026-10-04-como-los-vikingos-perdieron-america-la-cruel-masacre-y-la-vergonzosa-huida-hacia.md` ([Vídeo](https://www.youtube.com/watch?v=7qde1Engmg0))
 - **Canal**: El Mundo Más Allá del Horizonte (1.ª fuente WL)

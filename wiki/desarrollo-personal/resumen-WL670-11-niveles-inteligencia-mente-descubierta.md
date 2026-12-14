@@ -1,4 +1,5 @@
 # WL-670 — Los 11 Niveles de Inteligencia Humana — ¿En Cuál Estás Tú?
+![Thumbnail](https://i.ytimg.com/vi/ULy_yQ3T9c0/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=ULy_yQ3T9c0) · Canal: Mente Descubierta (2.ª fuente del canal) · 2026-10-11 · 21:15 · Raw: `raw/desarrollo-personal/2026-10-11-los-11-niveles-de-inteligencia-humana-en-cual-estas-tu.md`
 

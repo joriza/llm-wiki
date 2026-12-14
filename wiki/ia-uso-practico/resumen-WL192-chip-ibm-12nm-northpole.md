@@ -1,4 +1,5 @@
 # Resumen — El chip de IBM de 12 nm ridiculiza a Nvidia de 4 nm (NorthPole)
+![Thumbnail](https://i.ytimg.com/vi/aGFaZF81Fz8/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-18-el-chip-de-ibm-de-12-nm-ridiculiza-a-nvidia-de-4-nm.md` (video `aGFaZF81Fz8`, canal Marfil Lab, 2026-10-18, 25:50, subtítulos automáticos)
 - **Dominio provisional**: wl (tramo-25) — consolidación diferida (L12)

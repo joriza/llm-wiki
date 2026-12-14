@@ -1,4 +1,5 @@
 # WL-334 — Serverless: cuándo te conviene y cuándo sale más caro
+![Thumbnail](https://i.ytimg.com/vi/KkG4fSMRmXE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-09-23-serverless-cuando-te-conviene-y-cuando-sale-mas-caro.md` ([vídeo](https://www.youtube.com/watch?v=KkG4fSMRmXE))
 - **Canal**: Torti Code

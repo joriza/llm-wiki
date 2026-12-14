@@ -1,4 +1,5 @@
 # Resumen: Mac Studio vs $200 al mes en IA — ¿Cuál merece más la pena?
+![Thumbnail](https://i.ytimg.com/vi/pTPrIlbE1rk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

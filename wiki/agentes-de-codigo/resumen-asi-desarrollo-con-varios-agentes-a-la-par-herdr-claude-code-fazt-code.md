@@ -1,4 +1,5 @@
 # Resumen: Así desarrollo con varios agentes a la par (Herdr + Claude Code)
+![Thumbnail](https://i.ytimg.com/vi/Hr693AAnCV0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

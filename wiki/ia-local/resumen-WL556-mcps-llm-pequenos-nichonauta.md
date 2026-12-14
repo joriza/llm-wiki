@@ -1,4 +1,5 @@
 # WL-556 — MCPs para LLM muy pequeños 🚀 Potencia tus Modelos Locales con Context 7 y Playwright
+![Thumbnail](https://i.ytimg.com/vi/MeipNmJyWg0/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-24-mcps-para-llm-muy-pequenos-potencia-tus-modelos-locales-con-context-7-y-playwrig.md` ([Vídeo](https://www.youtube.com/watch?v=MeipNmJyWg0))
 - **Canal**: Nichonauta

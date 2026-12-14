@@ -1,4 +1,5 @@
 # Resumen: Si la IA hace la web, ¿qué estás vendiendo?
+![Thumbnail](https://i.ytimg.com/vi/7fD40ftA6c8/hqdefault.jpg)
 
 - **Fuente original**: [raw/ia-uso-practico/2026-11-10-si-la-ia-hace-la-web-que-estas-vendiendo.md](../../raw/ia-uso-practico/2026-11-10-si-la-ia-hace-la-web-que-estas-vendiendo.md) ([vídeo](https://www.youtube.com/watch?v=7fD40ftA6c8))
 - **Canal**: Raiola Networks (Eloy Rodríguez, CEO y cofundador; hosting con ~95.000 clientes auto-declarados)

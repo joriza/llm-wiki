@@ -1,4 +1,5 @@
 # WL-668 — No pensás igual con la cuenta en rojo
+![Thumbnail](https://i.ytimg.com/vi/J21xQXXWopg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=J21xQXXWopg) · Canal: Santiago Bilinkis («Futuro en Construcción») · 2026-09-18 · 21:46 · Raw: `raw/desarrollo-personal/2026-09-18-no-pensas-igual-con-la-cuenta-en-rojo.md`
 

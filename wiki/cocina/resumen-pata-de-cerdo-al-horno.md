@@ -1,4 +1,5 @@
 # Resumen: Pata de cerdo al horno
+![Thumbnail](https://i.ytimg.com/vi/fJ7FLpykx3A/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-pata-de-cerdo-al-horno.md](../../raw/cocina/UNKNOWN-fecha-pata-de-cerdo-al-horno.md) ([vídeo](https://www.youtube.com/watch?v=fJ7FLpykx3A))
 - **Canal**: UNKNOWN (el cierre del vídeo se autodenomina «Cocina y Rock and Roll»; el metadato de canal quedó vacío)

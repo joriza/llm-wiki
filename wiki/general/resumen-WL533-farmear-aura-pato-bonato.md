@@ -1,4 +1,5 @@
 # WL-533 — La nueva moda de FARMEAR AURA
+![Thumbnail](https://i.ytimg.com/vi/6Ueagbb_aOA/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-26-la-nueva-moda-de-farmear-aura.md` ([Vídeo](https://www.youtube.com/watch?v=6Ueagbb_aOA))
 - **Canal**: Pato Bonato (1.ª fuente WL)

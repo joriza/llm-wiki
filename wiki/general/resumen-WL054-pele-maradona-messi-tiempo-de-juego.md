@@ -1,4 +1,5 @@
 # Resumen: Científicos midieron algo impresionante del fútbol de Pelé, Maradona y Messi
+![Thumbnail](https://i.ytimg.com/vi/ryLPKvemrCk/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-06-cientificos-midieron-algo-impresionante-del-futbol-de-pele-maradona-y-messi.md` (WL-54, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=ryLPKvemrCk

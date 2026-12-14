@@ -1,4 +1,5 @@
 # WL-226 · Este El Niño acaba de igualar al de 1877
+![Thumbnail](https://i.ytimg.com/vi/I0U59agWSxo/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra/2026-10-14-este-el-nino-acaba-de-igualar-al-de-1877-esto-fue-lo-que-paso-entonces.md`
 - **Video**: [Este El Niño Acaba de Igualar al de 1877. Esto Fue lo Que Pasó Entonces.](https://www.youtube.com/watch?v=I0U59agWSxo)

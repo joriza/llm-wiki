@@ -1,4 +1,5 @@
 # WL-219 · Experto En Comunicación Revela Cómo Hacerte Respetar Al Instante | Fernando Miralles
+![Thumbnail](https://i.ytimg.com/vi/b5VTu29RTIk/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-09-24-experto-en-comunicacion-revela-como-hacerte-respetar-al-instante-fernando-mirall.md`
 - **Video**: [Experto En Comunicación Revela Cómo Hacerte Respetar Al Instante | Fernando Miralles](https://www.youtube.com/watch?v=b5VTu29RTIk)

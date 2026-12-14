@@ -1,4 +1,5 @@
 # Resumen: PARÁSITOS MENTALES
+![Thumbnail](https://i.ytimg.com/vi/gthW3hGebB0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica política).
 - **Canal**: [[cafe-kyoto]].

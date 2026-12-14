@@ -1,4 +1,5 @@
 # WL-905 — Sacar el celular no alcanza para salvar la escuela
+![Thumbnail](https://i.ytimg.com/vi/saiFmBJStz4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-100/2026-10-02-sacar-el-celular-no-alcanza-para-salvar-la-escuela.md`
 - **Video**: https://www.youtube.com/watch?v=saiFmBJStz4

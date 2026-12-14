@@ -1,4 +1,5 @@
 # Resumen: Cómo realizar el cableado de PLC LOGO! 12/24RCE
+![Thumbnail](https://i.ytimg.com/vi/0gEZE2ubCZE/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-cableado-plc-logo-1224rce.md` ([YouTube](https://www.youtube.com/watch?v=0gEZE2ubCZE), FAV-491, carpeta Electromecanica/PLC)
 - **Canal**: Automatizando Ideas

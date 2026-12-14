@@ -1,4 +1,5 @@
 # La película de 1982 que explica la Argentina de hoy — *Plata dulce* (Puchito Cine, 2025-09-22)
+![Thumbnail](https://i.ytimg.com/vi/0duEzaF1FwE/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2025-09-22-la-pelicula-de-1982-que-explica-la-argentina-de-hoy-puchito-cine.md`](../../raw/argentina/historia/2025-09-22-la-pelicula-de-1982-que-explica-la-argentina-de-hoy-puchito-cine.md) · **Video**: [youtube.com/watch?v=0duEzaF1FwE](https://www.youtube.com/watch?v=0duEzaF1FwE) · **Entidad**: [[puchito-cine]] (página de entidad en general/ desde la reestructuración de 2026-11-12) · **Duración**: 15:15
 

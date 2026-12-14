@@ -1,4 +1,5 @@
 # LEDs voltaje y corriente 🤓✌️ #ingedarwin #electrónica (short)
+![Thumbnail](https://i.ytimg.com/vi/SEXx1eYsvAQ/hqdefault.jpg)
 
 - **Fuente**: [Short en YouTube](https://www.youtube.com/shorts/SEXx1eYsvAQ)
 - **Canal**: IngE Darwin

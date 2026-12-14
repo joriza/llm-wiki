@@ -1,4 +1,5 @@
 # Resumen: Así se usa la IA en 2026 (¡Olvida los prompts!)
+![Thumbnail](https://i.ytimg.com/vi/1E1y9iQcu6I/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (guía de niveles de adopción de IA + errores comunes).
 - **Canal**: Xavier Mitjana.

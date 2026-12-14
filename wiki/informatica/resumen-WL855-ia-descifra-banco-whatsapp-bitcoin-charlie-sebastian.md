@@ -1,4 +1,5 @@
 # WL-855 — Si la IA descifra ESTO, se cae tu banco, tu WhatsApp y tu Bitcoin
+![Thumbnail](https://i.ytimg.com/vi/jEk9ULhFEOs/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-11-30-si-la-ia-descifra-esto-se-cae-tu-banco-tu-whatsapp-y-tu-bitcoin.md`
 - **Video**: https://www.youtube.com/watch?v=jEk9ULhFEOs

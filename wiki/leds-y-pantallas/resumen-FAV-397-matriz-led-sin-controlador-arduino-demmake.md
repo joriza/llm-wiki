@@ -1,4 +1,5 @@
 # Matriz LED sin controlador con Arduino (deMMake)
+![Thumbnail](https://i.ytimg.com/vi/_vqPmitnlxA/hqdefault.jpg)
 
 **Fuente**: [👾 Matriz LED Sin Controlador - Arduino - Conexion y Codigo](https://www.youtube.com/watch?v=_vqPmitnlxA)
 **Canal**: deMMake · **Publicado**: 2019-02-20 · **Duración**: 19:59 · **Idioma**: es (subs automáticos)

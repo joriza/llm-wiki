@@ -1,4 +1,5 @@
 # WL-248 — Hice la misma app en Python, Electron y Tauri: la más liviana no es la que todos dicen
+![Thumbnail](https://i.ytimg.com/vi/vvCCnOivQhE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-12-hice-la-misma-app-en-python-electron-y-tauri-la-mas-liviana-no-es-la-que-todos-d.md`
 - **Video**: [Hice la misma app en Python, Electron y Tauri: la más liviana no es la que todos dicen](https://www.youtube.com/watch?v=vvCCnOivQhE)

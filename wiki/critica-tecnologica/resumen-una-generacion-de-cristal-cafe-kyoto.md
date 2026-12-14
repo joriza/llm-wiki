@@ -1,4 +1,5 @@
 # Resumen: Una GENERACIÓN de CRISTAL
+![Thumbnail](https://i.ytimg.com/vi/SGoWw1XMRR4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica política).
 - **Canal**: [[cafe-kyoto]].

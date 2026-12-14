@@ -1,4 +1,5 @@
 # WL-730 — El MIT acaba de alertar a todas las Universidades (Serudda)
+![Thumbnail](https://i.ytimg.com/vi/wANICtuUV-Q/hqdefault.jpg)
 
 - **Fuente original**: `raw/educacion-ia/2026-09-15-el-mit-acaba-de-alertar-a-todas-las-universidades.md`
 - **Dominio definitivo**: `educacion-ia` (consolidación T25, tramo 105)

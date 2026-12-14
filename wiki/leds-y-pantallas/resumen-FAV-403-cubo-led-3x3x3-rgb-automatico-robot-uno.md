@@ -1,4 +1,5 @@
 # CUBO LED 3×3×3 con LEDs RGB automáticos (Robot UNO)
+![Thumbnail](https://i.ytimg.com/vi/tItvqXAkzBk/hqdefault.jpg)
 
 **Fuente**: [CUBO LED 3x3x3 muy facil de hacer || Leds RGB automáticos || [Explicado paso a paso]](https://www.youtube.com/watch?v=tItvqXAkzBk)
 **Canal**: Robot UNO · **Publicado**: 2021-02-04 · **Duración**: 12:31 · **Idioma**: es (subs automáticos)

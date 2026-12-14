@@ -1,4 +1,5 @@
 # WL-588 — No mas Interruptores de Pared, en su lugar usa un Transistor MOSFET
+![Thumbnail](https://i.ytimg.com/vi/mD4zkcNCnok/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-05-31-no-mas-interruptores-de-pared-en-su-lugar-usa-un-transistor-mosfet.md` ([Vídeo](https://www.youtube.com/watch?v=mD4zkcNCnok))
 - **Canal**: ElectroRobotica3D («profe Nelson»)

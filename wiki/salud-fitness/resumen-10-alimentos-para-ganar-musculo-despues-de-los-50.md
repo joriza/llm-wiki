@@ -1,4 +1,5 @@
 # Resumen: 10 ALIMENTOS para GANAR MÚSCULO Después de los CINCUENTA AÑOS
+![Thumbnail](https://i.ytimg.com/vi/xtzuF3Tijl8/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/xtzuF3Tijl8.md](../../raw/salud-fitness/xtzuF3Tijl8.md) ([vídeo](https://www.youtube.com/watch?v=xtzuF3Tijl8))
 - **Canal**: Médico Vegano

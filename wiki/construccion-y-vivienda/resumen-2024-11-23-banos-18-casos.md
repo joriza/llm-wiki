@@ -1,4 +1,5 @@
 # Resumen: Analizo ERRORES y Aciertos en 18 BAÑOS Modernos
+![Thumbnail](https://i.ytimg.com/vi/5vbSnkBlnf8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

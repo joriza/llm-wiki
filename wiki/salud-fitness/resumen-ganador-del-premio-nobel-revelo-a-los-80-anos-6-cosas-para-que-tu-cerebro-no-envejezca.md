@@ -1,4 +1,5 @@
 # Resumen: Ganador del Premio Nobel: REVELÓ a los 80 años 6 cosas para que tu cerebro no envejezca
+![Thumbnail](https://i.ytimg.com/vi/DJLjzr_wbvE/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-11-10-ganador-del-premio-nobel-revelo-a-los-80-anos-6-cosas-para-que-tu-cerebro-no-envejezca.md](../../raw/general/2026-11-10-ganador-del-premio-nobel-revelo-a-los-80-anos-6-cosas-para-que-tu-cerebro-no-envejezca.md) ([vídeo](https://www.youtube.com/watch?v=DJLjzr_wbvE))
 - **Canal**: Sabiduría Joven

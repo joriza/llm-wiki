@@ -1,4 +1,5 @@
 # Resumen: Claude + Google Flow Plan Gratuito = $13.000/mes
+![Thumbnail](https://i.ytimg.com/vi/ZD9VE4l0WnI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: fábrica de vídeos estilo «Sen» con IA gratuita).
 - **Canal**: Valeria Londoño (entidad pendiente de consolidación).

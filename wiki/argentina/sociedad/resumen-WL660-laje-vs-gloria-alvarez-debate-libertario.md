@@ -1,4 +1,5 @@
 # WL-660 — Laje contó cómo acabó con la carrera de Gloria Álvarez
+![Thumbnail](https://i.ytimg.com/vi/IrtI_McB0UA/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=IrtI_McB0UA) · Canal: Soldado-Cultural · 2026-03-10 · 16:08 · Raw: `raw/argentina/sociedad/2026-03-10-laje-conto-como-acabo-con-la-carrera-de-gloria-alvarez.md`
 

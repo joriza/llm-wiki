@@ -1,4 +1,5 @@
 # WL-874 — Mi respuesta a SHAUNTRACK: ¿es el reggaetón realmente una basura?
+![Thumbnail](https://i.ytimg.com/vi/9L2vFoZV4g4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2023-10-31-mi-respuesta-a-shauntrack-es-el-reggaeton-realmente-una-basura.md`
 - **Video**: https://www.youtube.com/watch?v=9L2vFoZV4g4

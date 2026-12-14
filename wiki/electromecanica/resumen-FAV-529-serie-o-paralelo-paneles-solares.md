@@ -1,4 +1,5 @@
 # Resumen: Serie o paralelo — errores comunes en paneles solares (Energía Solar Lab)
+![Thumbnail](https://i.ytimg.com/vi/Wr08jWeee4Y/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-serie-o-paralelo-paneles-solares.md` ([YouTube](https://www.youtube.com/watch?v=Wr08jWeee4Y), FAV-529, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Energía Solar Lab

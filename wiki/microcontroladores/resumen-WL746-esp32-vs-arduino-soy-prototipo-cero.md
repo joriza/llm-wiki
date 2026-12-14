@@ -1,4 +1,5 @@
 # WL-746 — Lo que el ESP32 hace y tu Arduino no (por 5 dólares) (Soy Prototipo Cero)
+![Thumbnail](https://i.ytimg.com/vi/3pLG1FhKCFk/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-11-18-lo-que-el-esp32-hace-y-tu-arduino-no-por-5-dolares.md` ([YouTube](https://www.youtube.com/watch?v=3pLG1FhKCFk))
 - **Canal**: Soy Prototipo Cero (1.ª fuente en la wiki)

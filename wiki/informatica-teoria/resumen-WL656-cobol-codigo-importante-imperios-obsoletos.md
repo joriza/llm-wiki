@@ -1,4 +1,5 @@
 # WL-656 — Por Qué COBOL Es El Código Más Importante Que Nadie Puede Reemplazar (Imperios Obsoletos)
+![Thumbnail](https://i.ytimg.com/vi/tuZcKGvSRFc/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=tuZcKGvSRFc) — Canal **Imperios Obsoletos**, publicado 2026-11-18, 51:02, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica-teoria/2026-11-18-por-que-cobol-es-el-codigo-mas-importante-que-nadie-puede-reemplazar.md`

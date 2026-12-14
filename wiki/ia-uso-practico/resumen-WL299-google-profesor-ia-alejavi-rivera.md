@@ -1,4 +1,5 @@
 # WL-299 — Adiós Tutoriales... Google te Regala un PROFESOR con IA GRATIS
+![Thumbnail](https://i.ytimg.com/vi/MDZoiwPl2QU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-24-adios-tutoriales-google-te-regala-un-profesor-con-ia-gratis.md` (subtítulos manuales es-ES, transcripción intacta)
 - **Video**: https://www.youtube.com/watch?v=MDZoiwPl2QU

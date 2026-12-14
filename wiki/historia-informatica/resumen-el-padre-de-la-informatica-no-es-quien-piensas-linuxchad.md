@@ -1,4 +1,5 @@
 # Resumen: El padre de la informática no es quien piensas
+![Thumbnail](https://i.ytimg.com/vi/7_uXIerQoxc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

@@ -1,4 +1,5 @@
 # Resumen: Así hago la pizza ahora (pizza casera)
+![Thumbnail](https://i.ytimg.com/vi/G3LmiPpjMgY/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-asi-hago-la-pizza-ahora-pizza-casera-paulina-on-fire.md](../../raw/cocina/UNKNOWN-fecha-asi-hago-la-pizza-ahora-pizza-casera-paulina-on-fire.md) ([vídeo](https://www.youtube.com/watch?v=G3LmiPpjMgY))
 - **Canal**: UNKNOWN (el propio título menciona «Paulina on fire», presumiblemente la canalera; el metadato de canal quedó vacío)

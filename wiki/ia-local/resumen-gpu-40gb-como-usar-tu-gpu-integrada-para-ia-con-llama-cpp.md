@@ -1,4 +1,5 @@
 # Resumen: GPU 40GB — cómo usar tu GPU INTEGRADA para IA con llama.cpp
+![Thumbnail](https://i.ytimg.com/vi/4ZZT0ZTAJAI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

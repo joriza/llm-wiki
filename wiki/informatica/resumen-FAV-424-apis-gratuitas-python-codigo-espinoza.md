@@ -1,4 +1,5 @@
 # FAV-424 — Todo sobre las API gratuitas de Python explicado en 10 minutos (Código Espinoza)
+![Thumbnail](https://i.ytimg.com/vi/CNCUtZ9BiHI/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=CNCUtZ9BiHI) — Canal **Código Espinoza - Automatiza tu Vida**, publicado 2026-08-12, 10:21, ES (subtítulos automáticos).
 - **Raw**: `raw/electronica-practica/2026-11-15-apis-gratuitas-python.md`

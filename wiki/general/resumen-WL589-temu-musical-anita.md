@@ -1,4 +1,5 @@
 # WL-589 — Compré TODO esto en Temu ¿LO VALE?
+![Thumbnail](https://i.ytimg.com/vi/eSQal7Vi8SA/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-01-06-compre-todo-esto-en-temu-lo-vale-musicalizate.md` ([Vídeo](https://www.youtube.com/watch?v=eSQal7Vi8SA))
 - **Canal**: Anita de Musicalízate (profesora de música, clases online)

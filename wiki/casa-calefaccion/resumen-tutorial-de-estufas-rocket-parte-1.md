@@ -1,4 +1,5 @@
 # Resumen: Tutorial de estufas rocket (Parte 1)
+![Thumbnail](https://i.ytimg.com/vi/ir5EeyGp1Mg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

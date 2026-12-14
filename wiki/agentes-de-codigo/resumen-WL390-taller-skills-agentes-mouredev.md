@@ -1,4 +1,5 @@
 # WL-390 — Taller de Skills para Agentes de IA desde cero: Claude Code, OpenCode, Codex, Cursor, VS Code
+![Thumbnail](https://i.ytimg.com/vi/UGh6q6rKVM4/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-10-taller-de-skills-para-agentes-de-ia-desde-cero-claude-code-opencode-codex-cursor.md`
 - **Canal**: MoureDev by Brais Moure

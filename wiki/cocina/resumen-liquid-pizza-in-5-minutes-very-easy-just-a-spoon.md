@@ -1,4 +1,5 @@
 # Resumen: Pizza líquida en 5 minutos (molde de cucharón)
+![Thumbnail](https://i.ytimg.com/vi/KFqwVORPc5E/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-liquid-pizza-in-5-minutes-very-easy-just-a-spoon.md](../../raw/cocina/UNKNOWN-fecha-liquid-pizza-in-5-minutes-very-easy-just-a-spoon.md) ([vídeo](https://www.youtube.com/watch?v=KFqwVORPc5E))
 - **Canal**: UNKNOWN (metadato vacío; el estilo de narración — molde de 26-28 cm, harina tipo 0/00, sémola, «mi marido» — sugiere una receta de origen italiano traducida al español)

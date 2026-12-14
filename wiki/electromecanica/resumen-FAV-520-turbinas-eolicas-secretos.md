@@ -1,4 +1,5 @@
 # Resumen: Cómo funcionan realmente las turbinas eólicas (Mentalidad De Ingeniería)
+![Thumbnail](https://i.ytimg.com/vi/Uk4LlN7qIaA/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-turbinas-eolicas-secretos.md` ([YouTube](https://www.youtube.com/watch?v=Uk4LlN7qIaA), FAV-520, carpeta Electromecanica/Energias Renovables)
 - **Canal**: Mentalidad De Ingeniería (traducción de The Engineering Mindset)

@@ -1,4 +1,5 @@
 # FAV-363 — Pinout ESP32-S3
+![Thumbnail](https://i.ytimg.com/vi/TeSy1EyjZPM/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=TeSy1EyjZPM) (`list=` de playlist ajena ignorado, regla S4) · canal Bit Micro Lab · 2026-03-13 · 09:55 · FAV-363
 - **Transcripción**: `raw/microcontroladores/2026-03-13-pinout-esp32-s3-bit-micro-lab.md`

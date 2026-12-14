@@ -1,4 +1,5 @@
 # FAV-370 — Arduino desde cero, cap. 1: Introducción Arduino e inicio del curso
+![Thumbnail](https://i.ytimg.com/vi/eBVvD85Ml2c/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=eBVvD85Ml2c) · canal Bitwise Ar · 2017-02-19 · 05:20 · FAV-370
 - **Transcripción**: `raw/microcontroladores/2017-02-19-arduino-desde-cero-cap1-intro-bitwise-ar.md`

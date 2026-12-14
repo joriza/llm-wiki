@@ -1,4 +1,5 @@
 # Resumen: La Mejor Inteligencia Artificial Gratis para Trading en 2025
+![Thumbnail](https://i.ytimg.com/vi/aGaD7noI2xQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial/reseña de IA aplicada al trading algorítmico).
 - **Canal**: Código Trading (página de entidad pendiente de consolidación).

@@ -1,4 +1,5 @@
 # WL-126 — Tren Urquiza: 7 cosas que NO SABES y el proyecto que NO fue
+![Thumbnail](https://i.ytimg.com/vi/49QT0KNgonA/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-10-30-tren-urquiza-7-cosas-que-no-sabes-y-el-proyecto-que-no-fue.md` (`49QT0KNgonA`, [Ojo Urbano](https://www.youtube.com/watch?v=49QT0KNgonA), 2026-10-30, 11:37).
 - **Canal**: Ojo Urbano

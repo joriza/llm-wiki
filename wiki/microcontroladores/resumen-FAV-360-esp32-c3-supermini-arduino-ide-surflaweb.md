@@ -1,4 +1,5 @@
 # FAV-360 — ESP32-C3 Supermini en Arduino IDE
+![Thumbnail](https://i.ytimg.com/vi/WpXzMHdGwI0/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=WpXzMHdGwI0) · canal surflaweb · 2025-03-08 · 02:08 · FAV-360
 - **Transcripción**: `raw/microcontroladores/2025-03-08-esp32-c3-supermini-arduino-ide-surflaweb.md`

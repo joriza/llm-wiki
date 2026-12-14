@@ -1,4 +1,5 @@
 # WL-182 · Manaos: La Gaseosa más polémica de Argentina
+![Thumbnail](https://i.ytimg.com/vi/8_OsOsEnidQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-09-22-manaos-la-gaseosa-mas-polemica-de-argentina.md`
 - **Video**: [Manaos: La Gaseosa mas polémica de Argentina](https://www.youtube.com/watch?v=8_OsOsEnidQ) · Canal: Andru - Impetu · Publicado: 2026-09-22 · Duración: 13:27

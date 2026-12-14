@@ -1,4 +1,5 @@
 # WL-594 — Comparativa SLMs en Programación 🤖 Gemma vs Ornith vs Qwen vs LFM
+![Thumbnail](https://i.ytimg.com/vi/ArABLzPR5Ok/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-16-comparativa-slms-en-programacion-gemma-vs-ornith-vs-qwen-vs-lfm.md` ([Vídeo](https://www.youtube.com/watch?v=ArABLzPR5Ok))
 - **Canal**: Nichonauta

@@ -1,4 +1,5 @@
 # WL-355 — La IA SIN CENSURA cuesta solo $5… y NADIE puede detenerla
+![Thumbnail](https://i.ytimg.com/vi/oK86HLPmdAg/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-09-18-la-ia-sin-censura-cuesta-solo-5-y-nadie-puede-detenerla.md` ([vídeo](https://www.youtube.com/watch?v=oK86HLPmdAg))
 - **Canal**: Cognix

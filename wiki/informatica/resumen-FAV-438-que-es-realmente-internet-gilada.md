@@ -1,4 +1,5 @@
 # FAV-438 — ¿Qué es realmente internet? ¿Qué lo hace funcionar o caerse?
+![Thumbnail](https://i.ytimg.com/vi/JhuiIzA5E2s/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=JhuiIzA5E2s) — Canal **Gilada**, publicado 2026-07-11, 18:25, ES-419 (subtítulos manuales).
 - **Raw**: `raw/informatica/2026-11-15-que-es-realmente-internet-gilada.md`

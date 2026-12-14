@@ -1,4 +1,5 @@
 # WL-726 — Arquitectura de Software usando IA — Curso Completo (SDD, ODD, Vertical Slicing, Hexagonal) (aDevSays)
+![Thumbnail](https://i.ytimg.com/vi/2p_iy9C5mz0/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-21-arquitectura-de-software-usando-ia-curso-completo-sdd-odd-vertical-slicing-hexag.md`
 - **Dominio definitivo**: `agentes-de-codigo` (consolidación T25, tramo 105)

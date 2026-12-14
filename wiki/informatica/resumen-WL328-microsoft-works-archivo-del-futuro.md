@@ -1,4 +1,5 @@
 # Microsoft Works: el programa que casi todos tenían y casi nadie eligió
+![Thumbnail](https://i.ytimg.com/vi/SthQ9b4SB8Y/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-09-21-microsoft-works-el-programa-que-casi-todos-tenian-y-casi-nadie-eligio.md` (`SthQ9b4SB8Y`, WL-328, índice 21 del cache fresco de 04:52)
 - **Canal**: ARCHIVO DEL FUTURO

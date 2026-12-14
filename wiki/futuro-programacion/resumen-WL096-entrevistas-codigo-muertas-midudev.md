@@ -1,4 +1,5 @@
 # Resumen: Las pruebas técnicas de programación son… (entrevistas de código muertas)
+![Thumbnail](https://i.ytimg.com/vi/Cy_Sh7vy-Sw/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-03-las-pruebas-tecnicas-de-programacion-son.md` (WL-96, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=Cy_Sh7vy-Sw

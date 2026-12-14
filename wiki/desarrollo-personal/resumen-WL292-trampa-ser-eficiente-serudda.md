@@ -1,4 +1,5 @@
 # WL-292 — «La trampa de ser eficiente...» (Serudda)
+![Thumbnail](https://i.ytimg.com/vi/V9vXL8S2yLc/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-09-22-la-trampa-de-ser-eficiente.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=V9vXL8S2yLc · Canal Serudda · Publicado 2026-09-22 · 11:38 · Subtítulos automáticos es

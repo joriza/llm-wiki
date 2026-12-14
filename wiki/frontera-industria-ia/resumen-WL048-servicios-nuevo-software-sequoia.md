@@ -1,4 +1,5 @@
 # Resumen: Los servicios son el nuevo software — la tesis de Sequoia sobre copilotos y pilotos automáticos
+![Thumbnail](https://i.ytimg.com/vi/yVbkVbZ__XY/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-10-26-los-servicios-son-el-nuevo-software-la-tesis-de-sequoia-sobre-copilotos-y-piloto.md` (WL-48, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=yVbkVbZ__XY

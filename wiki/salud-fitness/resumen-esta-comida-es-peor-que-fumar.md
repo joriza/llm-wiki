@@ -1,4 +1,5 @@
 # Resumen: Esta comida es peor que fumar
+![Thumbnail](https://i.ytimg.com/vi/hpTq8MYLgAg/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-04-02-esta-comida-es-peor-que-fumar.md](../../raw/general/2026-04-02-esta-comida-es-peor-que-fumar.md) ([vídeo](https://www.youtube.com/watch?v=hpTq8MYLgAg))
 - **Canal**: Santiago Bilinkis («Futuro en construcción»)

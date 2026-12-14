@@ -1,4 +1,5 @@
 # WL-761 — «He CONOCIDO el INFIERNO»: las CONFESIONES de las EMPRESAS de IA (Aladetres)
+![Thumbnail](https://i.ytimg.com/vi/p0IeN4OyPi4/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-24-he-conocido-el-infierno-las-confesiones-de-las-empresas-de-ia.md` ([YouTube](https://www.youtube.com/watch?v=p0IeN4OyPi4))
 - **Canal**: Aladetres (2.ª aparición del podcast — espejo del episodio 210 con Latorre, WL-721)

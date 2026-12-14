@@ -1,4 +1,5 @@
 # Resumen: Craft Anything acabó con TODO — copia cualquier app fácil y gratis
+![Thumbnail](https://i.ytimg.com/vi/hclMMYHiMtI/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-12-craft-anything-acabo-con-todo-copia-cualquier-app-facil-y-gratis.md` (WL-59, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=hclMMYHiMtI

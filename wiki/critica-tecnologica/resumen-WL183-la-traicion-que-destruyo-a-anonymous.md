@@ -1,4 +1,5 @@
 # WL-183 · La Traición que DESTRUYÓ a Anonymous para siempre
+![Thumbnail](https://i.ytimg.com/vi/IDdFTlLXnz0/hqdefault.jpg)
 
 - **Fuente original**: `raw/critica-tecnologica/2026-07-12-la-traicion-que-destruyo-a-anonymous-para-siempre.md`
 - **Video**: [La Traición que DESTRUYÓ a Anonymous para siempre](https://www.youtube.com/watch?v=IDdFTlLXnz0) · Canal: Historias De Hackers · Publicado: 2026-07-12 · Duración: 44:41

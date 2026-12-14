@@ -1,4 +1,5 @@
 # GRABOIS fue a INFOBAE y dejó a todos sin palabras sobre la IA
+![Thumbnail](https://i.ytimg.com/vi/wbbt4J8iLGU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-09-19-grabois-fue-a-infobae-y-dejo-a-todos-sin-palabras-sobre-la-ia.md` (`wbbt4J8iLGU`, WL-330, índice 23 del cache fresco de 04:52)
 - **Canal**: CASA 13 (Juan Grabois re-emite y comenta la entrevista de Infobae)

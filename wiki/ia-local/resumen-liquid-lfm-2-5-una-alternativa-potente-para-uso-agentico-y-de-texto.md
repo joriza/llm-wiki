@@ -1,4 +1,5 @@
 # Resumen: Liquid LFM 2.5 — una alternativa potente para uso agéntico y de texto
+![Thumbnail](https://i.ytimg.com/vi/bq7sJ3hOpbk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

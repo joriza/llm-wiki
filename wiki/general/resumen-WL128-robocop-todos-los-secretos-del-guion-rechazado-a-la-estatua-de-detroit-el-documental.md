@@ -1,4 +1,5 @@
 # WL-128 — ROBOCOP: Todos los secretos, del guion rechazado a la estatua de Detroit | El documental
+![Thumbnail](https://i.ytimg.com/vi/2tWLB_MDvd4/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-09-robocop-todos-los-secretos-del-guion-rechazado-a-la-estatua-de-detroit-el-docume.md` (`2tWLB_MDvd4`, [Baul de la Nostalgia](https://www.youtube.com/watch?v=2tWLB_MDvd4), 2026-10-08, 39:43).
 - **Canal**: Baul de la Nostalgia

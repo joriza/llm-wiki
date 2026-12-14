@@ -1,4 +1,5 @@
 # WL-480 — La trágica historia de los náufragos en la isla Tromelin
+![Thumbnail](https://i.ytimg.com/vi/WTGC0Tysflk/hqdefault.jpg)
 
 - **Fuente original**: `raw/naufragios-y-exploracion/2026-09-14-la-tragica-historia-de-los-naufragos-en-la-isla-tromelin.md` ([Vídeo](https://www.youtube.com/watch?v=WTGC0Tysflk))
 - **Canal**: Secretos de la Vida Cósmica (1.ª fuente WL)

@@ -1,4 +1,5 @@
 # Resumen: POO — el error de confundir sus 4 pilares
+![Thumbnail](https://i.ytimg.com/vi/ixDm_lVDcFQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

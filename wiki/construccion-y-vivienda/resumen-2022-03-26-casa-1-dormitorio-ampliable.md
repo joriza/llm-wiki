@@ -1,4 +1,5 @@
 # Resumen: Diseños de casas simples — plano de casa de 1 dormitorio ampliable
+![Thumbnail](https://i.ytimg.com/vi/r58UzpTQZW4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

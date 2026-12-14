@@ -1,4 +1,5 @@
 # Resumen: Cómo funciona la suerte | ¿EXISTE LA SUERTE?
+![Thumbnail](https://i.ytimg.com/vi/aelpYjJBrV8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/` (primera fuente del dominio, creado el 2026-11-12 con confirmación del usuario).

@@ -1,4 +1,5 @@
 # Resumen: Hall o recibidor de entrada de una casa — las 6 ventajas que nadie mira
+![Thumbnail](https://i.ytimg.com/vi/uSYqd-NhhvQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

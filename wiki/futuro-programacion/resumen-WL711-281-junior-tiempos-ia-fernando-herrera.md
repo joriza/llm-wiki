@@ -1,4 +1,5 @@
 # WL-711 — 281 junior en tiempos de IA (episodio completo)
+![Thumbnail](https://i.ytimg.com/vi/l7xLYdYirRo/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-11-22-281-junior-en-tiempos-de-ia-episodio-completo.md` ([Vídeo](https://www.youtube.com/watch?v=l7xLYdYirRo))
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

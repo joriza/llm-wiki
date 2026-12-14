@@ -1,4 +1,5 @@
 # WL-615 — ¿Por Fin Es Barata La RAM?
+![Thumbnail](https://i.ytimg.com/vi/QhWqDcA8fn8/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=QhWqDcA8fn8))
 - **Canal**: Jorge Marfil (1.ª fuente; respuesta al título: no — la RAM cuesta ~4× lo de hace un año)

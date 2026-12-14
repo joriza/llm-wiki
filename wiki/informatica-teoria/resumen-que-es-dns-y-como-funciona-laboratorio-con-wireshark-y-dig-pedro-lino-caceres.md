@@ -1,4 +1,5 @@
 # Resumen: Qué es DNS y cómo funciona — laboratorio con Wireshark y dig
+![Thumbnail](https://i.ytimg.com/vi/5KazKLtnf-I/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

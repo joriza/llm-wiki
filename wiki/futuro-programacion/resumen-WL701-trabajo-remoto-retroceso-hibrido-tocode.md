@@ -1,4 +1,5 @@
 # WL-701 — ESTO pasó con el TRABAJO REMOTO
+![Thumbnail](https://i.ytimg.com/vi/UWbka3qpVro/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=UWbka3qpVro) · Canal: TodoCode · 2026-10-15 · 28:09 · Raw: `raw/futuro-programacion/2026-10-15-esto-paso-con-el-trabajo-remoto.md`
 

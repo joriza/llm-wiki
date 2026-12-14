@@ -1,4 +1,5 @@
 # Resumen: Sofovich y el robo a ATC — el caso de corrupción más escandaloso de la TV argentina
+![Thumbnail](https://i.ytimg.com/vi/FuLfzuQ_zOM/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-10-31-sofovich-y-el-robo-a-atc-el-caso-de-corrupcion-mas-escandaloso-de-la-tv-argentin.md` (WL-73, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=FuLfzuQ_zOM

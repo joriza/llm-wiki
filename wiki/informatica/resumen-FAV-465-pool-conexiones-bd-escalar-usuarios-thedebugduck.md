@@ -1,4 +1,5 @@
 # FAV-465 — El secreto para que tu Base de Datos soporte miles de usuarios (TheDebugDuck)
+![Thumbnail](https://i.ytimg.com/vi/UJnsiQk11Dc/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=UJnsiQk11Dc) — Canal **TheDebugDuck**, publicado 2026-08-02, 12:32, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-pool-conexiones-bd-miles-usuarios-thedebugduck.md`

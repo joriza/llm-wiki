@@ -1,4 +1,5 @@
 # WL-230 — Así creo skills de IA que realmente uso todos los días (7 tips)
+![Thumbnail](https://i.ytimg.com/vi/oZTXrgHRi-k/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-13-asi-creo-skills-de-ia-que-realmente-uso-todos-los-dias-7-tips.md`
 - **Video**: [Así creo skills de IA que realmente uso todos los días (7 tips)](https://www.youtube.com/watch?v=oZTXrgHRi-k)

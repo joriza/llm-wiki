@@ -1,4 +1,5 @@
 # Resumen: 6 Ejercicios Que Los Japoneses Hacen Para Doblar la Fuerza de Sus Piernas Después de los 60
+![Thumbnail](https://i.ytimg.com/vi/KdMPpwc9A3w/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2025-11-20-6-ejercicios-que-los-japoneses-hacen-para-doblar-la-fuerza-de-sus-piernas-despue.md](../../raw/salud-fitness/2025-11-20-6-ejercicios-que-los-japoneses-hacen-para-doblar-la-fuerza-de-sus-piernas-despue.md) ([vídeo](https://www.youtube.com/watch?v=KdMPpwc9A3w))
 - **Canal**: Fuerza y Forma

@@ -1,4 +1,5 @@
 # Resumen: La mejor pizza de muzzarella al molde argentina
+![Thumbnail](https://i.ytimg.com/vi/wl3r2aMD9Mk/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2024-07-01-la-mejor-pizza-de-muzzarella-al-molde-argentina-de-tu-vida-l-umami.md](../../raw/cocina/2024-07-01-la-mejor-pizza-de-muzzarella-al-molde-argentina-de-tu-vida-l-umami.md) ([vídeo](https://www.youtube.com/watch?v=wl3r2aMD9Mk))
 - **Canal**: Umami

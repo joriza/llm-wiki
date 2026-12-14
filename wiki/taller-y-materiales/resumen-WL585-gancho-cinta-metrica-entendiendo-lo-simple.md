@@ -1,4 +1,5 @@
 # WL-585 — ¿Por qué el gancho de la cinta métrica siempre está flojo?
+![Thumbnail](https://i.ytimg.com/vi/_8vCpqjbsvc/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-08-12-por-que-el-gancho-de-la-cinta-metrica-siempre-esta-flojo-no-es-un-defecto-de-fab.md` ([Vídeo](https://www.youtube.com/watch?v=_8vCpqjbsvc))
 - **Canal**: Entendiendo Lo Simple

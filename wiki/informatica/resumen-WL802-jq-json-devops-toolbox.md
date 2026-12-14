@@ -1,4 +1,5 @@
 # WL-802 — You've been parsing JSON Wrong
+![Thumbnail](https://i.ytimg.com/vi/YrVR09v78Dc/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2025-10-10-you-ve-been-parsing-json-wrong.md`
 - **Video**: https://www.youtube.com/watch?v=YrVR09v78Dc

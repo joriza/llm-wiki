@@ -1,4 +1,5 @@
 # FAV-362 — Arquitectura del ESP32
+![Thumbnail](https://i.ytimg.com/vi/j3V70WSTgiE/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=j3V70WSTgiE) · canal Bit Micro Lab · 2026-03-10 · 12:52 · FAV-362
 - **Transcripción**: `raw/microcontroladores/2026-03-10-arquitectura-esp32-bit-micro-lab.md`

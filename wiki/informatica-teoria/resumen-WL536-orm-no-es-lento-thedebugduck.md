@@ -1,4 +1,5 @@
 # WL-536 — Tu ORM no es lento, lo estás usando mal
+![Thumbnail](https://i.ytimg.com/vi/sOsCAIbhxOY/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-08-23-tu-orm-no-es-lento-lo-estas-usando-mal.md` ([Vídeo](https://www.youtube.com/watch?v=sOsCAIbhxOY))
 - **Canal**: TheDebugDuck (5.ª fuente WL; entidad de canal candidata — ver WL-261 nota)

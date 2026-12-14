@@ -1,4 +1,5 @@
 # Resumen: Casa angosta de 3 m de frente en dos pisos (3×15, patio interior)
+![Thumbnail](https://i.ytimg.com/vi/Gxubgqqb0Jo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

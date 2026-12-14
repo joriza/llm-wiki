@@ -1,4 +1,5 @@
 # WL-399 — Así compruebo que la IA leyó mis instrucciones
+![Thumbnail](https://i.ytimg.com/vi/qRCNuOG9bh8/hqdefault.jpg)
 
 - **Fuente**: `raw/agentes-de-codigo/2026-09-11-asi-compruebo-que-la-ia-leyo-mis-instrucciones-dev-ia-ai.md` (`qRCNuOG9bh8`, https://www.youtube.com/watch?v=qRCNuOG9bh8)
 - **Canal**: hdeleon.net ([[hdeleon-net]], 2.ª fuente WL)

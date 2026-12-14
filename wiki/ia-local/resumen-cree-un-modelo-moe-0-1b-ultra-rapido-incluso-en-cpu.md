@@ -1,4 +1,5 @@
 # Resumen: Creé un modelo MoE 0.1B — ultra rápido incluso en CPU
+![Thumbnail](https://i.ytimg.com/vi/QZ18qtz9WJ8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

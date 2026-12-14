@@ -1,4 +1,5 @@
 # Resumen — Cómo un barco burló a 42 navíos y cientos de cañones (Bartholomew Roberts)
+![Thumbnail](https://i.ytimg.com/vi/SIj9VZCfUQY/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-22-42.md` (video `SIj9VZCfUQY`, canal Веер Империй, 2026-08-22, 57:09, subtítulos manuales en español)
 - **Dominio provisional**: wl (tramo-26) — consolidación diferida (L12)

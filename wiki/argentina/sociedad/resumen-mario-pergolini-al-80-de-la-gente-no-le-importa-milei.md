@@ -1,4 +1,5 @@
 # Resumen: Mario Pergolini — «Al 80 % de la gente no le importa Milei» (540º con O'Donnell y Tenembaum)
+![Thumbnail](https://i.ytimg.com/vi/0zhcJlj9L7o/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-10-06-mario-pergolini-al-80-de-la-gente-no-le-importa-milei-540-con-odonnell-y-tenembaum.md](../../raw/argentina/sociedad/2026-10-06-mario-pergolini-al-80-de-la-gente-no-le-importa-milei-540-con-odonnell-y-tenembaum.md) ([vídeo](https://www.youtube.com/watch?v=0zhcJlj9L7o))
 - **Canal**: Cenital (programa 540º, con Ernesto Tenembaum y María O'Donnell)

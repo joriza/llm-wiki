@@ -1,4 +1,5 @@
 # Resumen: Introducción a los paneles SIP — TAO Soluciones Constructivas
+![Thumbnail](https://i.ytimg.com/vi/pUsV_t-XcLk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

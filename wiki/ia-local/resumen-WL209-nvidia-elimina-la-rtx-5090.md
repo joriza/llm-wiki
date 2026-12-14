@@ -1,4 +1,5 @@
 # WL-209 · NVIDIA elimina la RTX 5090… ¿Qué GPU deberías comprar AHORA?
+![Thumbnail](https://i.ytimg.com/vi/SpPYUVjVaTg/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-17-nvidia-elimina-la-rtx-5090-que-gpu-deberias-comprar-ahora.md`
 - **Video**: [NVIDIA elimina la RTX 5090… ¿Qué GPU deberías comprar AHORA?](https://www.youtube.com/watch?v=SpPYUVjVaTg)

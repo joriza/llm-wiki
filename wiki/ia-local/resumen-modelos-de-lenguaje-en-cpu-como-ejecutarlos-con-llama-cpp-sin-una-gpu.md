@@ -1,4 +1,5 @@
 # Resumen: Modelos de Lenguaje en CPU — CÓMO Ejecutarlos con llama.cpp sin una GPU
+![Thumbnail](https://i.ytimg.com/vi/EyZMuU9SE3g/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

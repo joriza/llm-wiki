@@ -1,4 +1,5 @@
 # Resumen: Elecciones en Estados Unidos — qué cambia para el mundo y para Milei cuando Trump pierde el Congreso
+![Thumbnail](https://i.ytimg.com/vi/dVPKRslTL_8/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-07-elecciones-en-estados-unidos-que-cambia-para-el-mundo-y-para-milei-cuando-trump-.md` (WL-66, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=dVPKRslTL_8

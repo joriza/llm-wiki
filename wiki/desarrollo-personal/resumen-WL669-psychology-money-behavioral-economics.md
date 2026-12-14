@@ -1,4 +1,5 @@
 # WL-669 — Once You Master Psychology, You Master MONEY [PART #10]
+![Thumbnail](https://i.ytimg.com/vi/Qx4MnBsX5c8/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=Qx4MnBsX5c8) · Canal: LITTLE BIT BETTER · 2026-11-12 · 55:00 · inglés (ASR) · Raw: `raw/desarrollo-personal/2026-11-12-once-you-master-psychology-you-master-money-part-10.md`
 

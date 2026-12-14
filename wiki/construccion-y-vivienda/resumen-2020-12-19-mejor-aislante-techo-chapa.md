@@ -1,4 +1,5 @@
 # Resumen: Cuál es el mejor aislante para un techo de chapa
+![Thumbnail](https://i.ytimg.com/vi/ot9uqpaJLas/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

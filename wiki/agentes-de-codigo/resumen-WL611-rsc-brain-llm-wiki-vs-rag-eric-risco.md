@@ -1,4 +1,5 @@
 # WL-611 — Cómo usar agentes de IA sin empezar de cero cada día (RSC Brain: LLM Wiki vs. RAG)
+![Thumbnail](https://i.ytimg.com/vi/XCaI7do8Nkk/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=XCaI7do8Nkk))
 - **Canal**: Eric Risco | Inteligencia Artificial (1.ª fuente; autor de RSC Brain, RSC Factory, docente)

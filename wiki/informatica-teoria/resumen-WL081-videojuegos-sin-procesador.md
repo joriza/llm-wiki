@@ -1,4 +1,5 @@
 # Resumen: ¿Cómo funcionaban los videojuegos sin procesador?
+![Thumbnail](https://i.ytimg.com/vi/x1N0-uv-D_U/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-02-como-funcionaban-los-videojuegos-sin-procesador.md` (WL-81, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=x1N0-uv-D_U

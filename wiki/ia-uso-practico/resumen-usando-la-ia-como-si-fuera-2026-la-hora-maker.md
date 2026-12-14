@@ -1,4 +1,5 @@
 # Resumen: Usando la Inteligencia Artificial como si fuera 2026
+![Thumbnail](https://i.ytimg.com/vi/d6moRNMK5ik/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña-guía: panorama de IA aplicada para fabricación digital).
 - **Canal**: [[la-hora-maker]].

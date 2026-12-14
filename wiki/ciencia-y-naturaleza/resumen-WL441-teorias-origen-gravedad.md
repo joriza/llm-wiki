@@ -1,4 +1,5 @@
 # WL-441 — Todas las teorías sobre el origen real de la gravedad
+![Thumbnail](https://i.ytimg.com/vi/c_OG6HALDKI/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-73/2026-08-26-todas-las-teorias-sobre-el-origen-real-de-la-gravedad.md` ([Vídeo](https://www.youtube.com/watch?v=c_OG6HALDKI))
 - **Canal**: Bitácora del Cosmos

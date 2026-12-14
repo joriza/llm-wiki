@@ -1,4 +1,5 @@
 # WL-223 · RX 580: por qué AMD nunca volverá a repetir ese error
+![Thumbnail](https://i.ytimg.com/vi/tdLRNfeTow8/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-11-rx-580-por-que-amd-nunca-volvera-a-repetir-ese-error.md`
 - **Video**: [RX 580: Why AMD Will NEVER Repeat That Mistake](https://www.youtube.com/watch?v=tdLRNfeTow8) (título en YouTube en inglés; contenido en español)

@@ -1,4 +1,5 @@
 # Resumen WL-369: LA VERDAD DEL CAFÉ: Torrado, Cápsulas, Instantáneo y Filtrado — Marcos Di Cesare
+![Thumbnail](https://i.ytimg.com/vi/SuMIzDZOkV0/hqdefault.jpg)
 
 **Fuente original:** `raw/cocina/2026-09-13-la-verdad-del-cafe-torrado-capsulas-instantaneo-y-filtrado.md` (YouTube: `SuMIzDZOkV0`, canal **Marcos Di Cesare**, publicado 2026-09-13, 21:29).
 

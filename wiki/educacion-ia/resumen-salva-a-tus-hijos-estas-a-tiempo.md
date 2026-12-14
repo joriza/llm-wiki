@@ -1,4 +1,5 @@
 # Resumen: Salvá a tus hijos (estás a tiempo)
+![Thumbnail](https://i.ytimg.com/vi/rfRFwXnk660/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-04-30-salva-a-tus-hijos-estas-a-tiempo.md](../../raw/general/2026-04-30-salva-a-tus-hijos-estas-a-tiempo.md) ([vídeo](https://www.youtube.com/watch?v=rfRFwXnk660))
 - **Canal**: Santiago Bilinkis («Futuro en construcción»)

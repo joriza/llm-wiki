@@ -1,4 +1,5 @@
 # Resumen: Google crea tu PROFESOR PARTICULAR con IA (y es GRATIS)
+![Thumbnail](https://i.ytimg.com/vi/IH__GK4XBbU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: NotebookLM como tutor adaptativo en Gemini).
 - **Canal**: Migue Baena IA (entidad pendiente de consolidación).

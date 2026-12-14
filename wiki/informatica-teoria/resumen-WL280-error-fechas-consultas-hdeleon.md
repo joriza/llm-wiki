@@ -1,4 +1,5 @@
 # WL-280 — «Este ERROR con FECHAS está matando tus consultas» (hdeleon.net)
+![Thumbnail](https://i.ytimg.com/vi/LoCT067AuLc/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-28-este-error-con-fechas-esta-matando-tus-consultas.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=LoCT067AuLc · Canal hdeleon.net · Publicado 2026-09-28 · 09:24 · Subtítulos automáticos es

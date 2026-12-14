@@ -1,4 +1,5 @@
 # FAV-351 — ¿Qué es un FPGA? ¿Es el final de Arduino? (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/RYAk5bZtj4U/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2018-08-15-que-es-un-fpga-profe-garcia.md` — https://www.youtube.com/watch?v=RYAk5bZtj4U — canal El profe García, 2018-08-15, 25:27, español (subs automáticos; `list=` de playlist ajena ignorado por regla S4).
 - **Dominio**: `electronica-practica/`.

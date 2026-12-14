@@ -1,4 +1,5 @@
 # WL-300 — Por qué crear gentle-ai casi me destruye
+![Thumbnail](https://i.ytimg.com/vi/0FXJWS6Dens/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-09-24-por-que-crear-gentle-ai-casi-me-destruye.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=0FXJWS6Dens

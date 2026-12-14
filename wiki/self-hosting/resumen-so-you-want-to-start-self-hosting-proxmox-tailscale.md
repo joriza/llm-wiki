@@ -1,4 +1,5 @@
 # Resumen: So, you want to start self-hosting? Part 1 - How to install Proxmox and pick your hardware
+![Thumbnail](https://i.ytimg.com/vi/zngSuqCM4d8/hqdefault.jpg)
 
 - **Fuente**: raw/self-hosting/2025-05-21-so-you-want-to-start-self-hosting-part-1-how-to-install-proxmox-and-pick-your-ha.md ([video](https://www.youtube.com/watch?v=zngSuqCM4d8))
 - **Canal**: Tailscale

@@ -1,4 +1,5 @@
 # WL-818 — ¿Por qué todos estamos tan cansados? | Martha Debayle
+![Thumbnail](https://i.ytimg.com/vi/J2RV2mwXBYE/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2021-12-03-por-que-todos-estamos-tan-cansados-martha-debayle.md`
 - **Video**: https://www.youtube.com/watch?v=J2RV2mwXBYE

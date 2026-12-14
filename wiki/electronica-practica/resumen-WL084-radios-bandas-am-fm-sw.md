@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué los radios tenían tantas bandas? AM, FM, SW, LW, VHF y UHF
+![Thumbnail](https://i.ytimg.com/vi/zjlTDnhGl-8/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-11-02-por-que-los-radios-tenian-tantas-bandas-am-fm-sw-lw-vhf-y-uhf.md` (WL-84, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=zjlTDnhGl-8

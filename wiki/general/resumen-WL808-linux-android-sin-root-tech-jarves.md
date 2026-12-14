@@ -1,4 +1,5 @@
 # WL-808 — Install Linux on Android Without Root, Without Termux (2026)
+![Thumbnail](https://i.ytimg.com/vi/WICZCLT2dlE/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2025-02-27-install-linux-on-android-without-root-without-termux-2026-rootless-linux-install.md`
 - **Video**: https://www.youtube.com/watch?v=WICZCLT2dlE

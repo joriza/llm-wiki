@@ -1,4 +1,5 @@
 # Resumen: Qué es Kafka, para qué sirve y cómo funciona (más simple de lo que crees)
+![Thumbnail](https://i.ytimg.com/vi/ah3ZObUM7_4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

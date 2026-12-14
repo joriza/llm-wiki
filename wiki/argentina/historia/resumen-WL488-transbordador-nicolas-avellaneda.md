@@ -1,4 +1,5 @@
 # WL-488 — Quedan ocho en el mundo y a este la Nación lo quiso vender como chatarra: Transbordador, La Boca
+![Thumbnail](https://i.ytimg.com/vi/X7uYr-6cOww/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-argentina\2026-11-11-quedan-ocho-en-el-mundo-y-a-este-la-nacion-lo-quiso-vender-como-chatarra-transbo.md` ([Vídeo](https://www.youtube.com/watch?v=X7uYr-6cOww))
 - **Canal**: El Ocaso Austral (1.ª fuente WL; serie «La Buenos Aires que se apagó»)

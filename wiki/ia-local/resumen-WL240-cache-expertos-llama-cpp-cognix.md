@@ -1,4 +1,5 @@
 # WL-240 — Esta nueva CACHÉ hace que la IA local sea 2 VECES más rápida
+![Thumbnail](https://i.ytimg.com/vi/Ac_imYXldYo/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-13-esta-nueva-cache-hace-que-la-ia-local-sea-2-veces-mas-rapida.md`
 - **Video**: [Esta nueva CACHÉ hace que la IA local sea 2 VECES más rápida](https://www.youtube.com/watch?v=Ac_imYXldYo)

@@ -1,4 +1,5 @@
 # Resumen: A qué se van a dedicar los programadores ahora?
+![Thumbnail](https://i.ytimg.com/vi/Ey39AmkkKbc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

@@ -1,4 +1,5 @@
 # WL-834 — La Ciencia Descubrió un Truco de 4 Minutos que Activa la Autofagia
+![Thumbnail](https://i.ytimg.com/vi/c42irGBk8CY/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/salud-fitness/2026-06-04-la-ciencia-descubrio-un-truco-de-4-minutos-que-activa-la-autofagia.md`
 - **Video**: https://www.youtube.com/watch?v=c42irGBk8CY

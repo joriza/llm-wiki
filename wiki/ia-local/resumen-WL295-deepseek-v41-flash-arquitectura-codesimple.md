@@ -1,4 +1,5 @@
 # WL-295 — «DeepSeek V4.1 Flash vs. El resto: ¿El fin de los LLM tradicionales?» (CodeSimple)
+![Thumbnail](https://i.ytimg.com/vi/ai0bifuwDOQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-09-19-deepseek-v4-1-flash-vs-el-resto-el-fin-de-los-llm-tradicionales.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=ai0bifuwDOQ · Canal CodeSimple · Publicado 2026-09-19 · 25:18 · Subtítulos automáticos es

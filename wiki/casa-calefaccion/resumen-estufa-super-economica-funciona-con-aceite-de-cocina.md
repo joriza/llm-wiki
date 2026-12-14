@@ -1,4 +1,5 @@
 # Resumen: Estufa súper económica, funciona con aceite de cocina
+![Thumbnail](https://i.ytimg.com/vi/kRmKtfWPYeg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

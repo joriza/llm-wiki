@@ -1,4 +1,5 @@
 # Resumen: CURSO DE KIVY CON PYTHON - Hola mundo
+![Thumbnail](https://i.ytimg.com/vi/tleQtdMcUTI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

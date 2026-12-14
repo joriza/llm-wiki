@@ -1,4 +1,5 @@
 # WL-763 — Lo que he descubierto en Google DeepMind sobre el futuro de la AGI (Inteligencia Artificial / Jon Vägüé)
+![Thumbnail](https://i.ytimg.com/vi/5LUxLcFs3us/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-11-24-lo-que-he-descubierto-en-google-deepmind-sobre-el-futuro-de-la-agi.md` ([YouTube](https://www.youtube.com/watch?v=5LUxLcFs3us))
 - **Canal**: Inteligencia Artificial (Jon — «el que dice IA»; garbiñeos ASR señalados: «Dimma/Deepmine»=DeepMind, «Demis Hasabis»=Demis Hassabis, «Shane Lake/Shaleck/Shaneck»=Shane Legg, «Mustafa Suleiman»=Mustafa Suleyman, «Martin Ris/Reins»=Martin Rees, «debits de MK»=debates de Munk)

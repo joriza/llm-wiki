@@ -1,4 +1,5 @@
 # Resumen: Factor de Potencia Explicado
+![Thumbnail](https://i.ytimg.com/vi/wpubuxVCJtE/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-factor-de-potencia-explicado.md` ([YouTube](https://www.youtube.com/watch?v=wpubuxVCJtE), FAV-498, carpeta Electromecanica/Electricidad)
 - **Canal**: Engineering Mindset (Mentalidad De Ingeniería)

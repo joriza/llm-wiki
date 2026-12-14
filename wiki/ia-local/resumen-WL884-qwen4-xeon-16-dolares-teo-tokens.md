@@ -1,4 +1,5 @@
 # WL-884 — Probé Qwen 4 en un procesador de 16 $ (sin gráfica)
+![Thumbnail](https://i.ytimg.com/vi/CoTI6x9UHqw/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ia-local/2026-12-11-probe-qwen-4-en-un-procesador-de-16-sin-grafica.md`
 - **Video**: https://www.youtube.com/watch?v=CoTI6x9UHqw

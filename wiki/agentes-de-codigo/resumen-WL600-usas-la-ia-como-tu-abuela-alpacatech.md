@@ -1,4 +1,5 @@
 # WL-600 — Usas la IA como tu Abuela: 5 Cosas que lo Cambian Todo
+![Thumbnail](https://i.ytimg.com/vi/yP_bunmMrsw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-11-usas-la-ia-como-tu-abuela-5-cosas-que-lo-cambian-todo.md` ([Vídeo](https://www.youtube.com/watch?v=yP_bunmMrsw))
 - **Canal**: Alpaca Tech (desarrollador en empresa, equipo de 6)

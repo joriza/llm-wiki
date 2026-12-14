@@ -1,4 +1,5 @@
 # Resumen: Capacitación Sistema Constructivo PROPANEL
+![Thumbnail](https://i.ytimg.com/vi/tRxEm2fdD38/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

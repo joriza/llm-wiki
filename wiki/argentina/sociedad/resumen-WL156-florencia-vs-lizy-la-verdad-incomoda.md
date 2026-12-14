@@ -1,4 +1,5 @@
 # WL-156 · Florencia vs Lizy: la verdad incómoda que nadie se anima a decir
+![Thumbnail](https://i.ytimg.com/vi/w5DnMsCZ4K4/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2025-03-18-florencia-vs-lizy-la-verdad-incomoda-que-nadie-se-anima-a-decir.md`
 - **Video**: [w5DnMsCZ4K4](https://www.youtube.com/watch?v=w5DnMsCZ4K4)

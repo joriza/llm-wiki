@@ -1,4 +1,5 @@
 # WL-653 — Experto en Conducta Humana: «Si tienes la cara de esta forma, eres…» (A lo Grande Podcast)
+![Thumbnail](https://i.ytimg.com/vi/zjxTZMS37i8/hqdefault.jpg)
 
 - **Fuente**: `raw/general/2026-11-16-experto-en-conducta-humana-si-tienes-la-cara-de-esta-forma-eres.md`
 - **Video**: https://www.youtube.com/watch?v=zjxTZMS37i8 · Canal: A lo Grande Podcast (Marian Gamboa) · 2026-11-16 · 112:40 · subtítulos manuales es

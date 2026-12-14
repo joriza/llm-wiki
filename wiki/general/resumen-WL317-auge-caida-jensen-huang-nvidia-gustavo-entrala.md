@@ -1,4 +1,5 @@
 # WL-317 — Auge y caída del fundador de NVIDIA, el hombre más poderoso de la IA
+![Thumbnail](https://i.ytimg.com/vi/cHUvtGd6GSg/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-14-auge-y-caida-del-fundador-de-nvidia-el-hombre-mas-poderoso-de-la-ia.md`
 - **Video**: [cHUvtGd6GSg](https://www.youtube.com/watch?v=cHUvtGd6GSg) (47:09, publicado 2026-11-14)

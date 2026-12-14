@@ -1,4 +1,5 @@
 # La estupidez humana no reconoce límites (y yo tengo pruebas)
+![Thumbnail](https://i.ytimg.com/vi/dKBqYYXaZB0/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-24-la-estupidez-humana-no-reconoce-limites-y-yo-tengo-pruebas.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=dKBqYYXaZB0))
 - **Canal**: Roxana Kreimer

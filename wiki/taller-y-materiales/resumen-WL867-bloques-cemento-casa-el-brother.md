@@ -1,4 +1,5 @@
 # WL-867 — Ahorra dinero haciendo tus propios bloques de cemento: el método del experto
+![Thumbnail](https://i.ytimg.com/vi/_8IO3cWO2WQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-08-09-ahorra-dinero-haciendo-tus-propios-bloques-de-cemento-el-metodo-del-experto.md`
 - **Video**: https://www.youtube.com/watch?v=_8IO3cWO2WQ

@@ -1,4 +1,5 @@
 # WL-603 — Así usa la IA una ingeniera de SpaceX
+![Thumbnail](https://i.ytimg.com/vi/PXd2KzUhDUc/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=PXd2KzUhDUc))
 - **Canal**: ConquerAI (resumen de una entrevista ajena de 57 min — fuente 2.ª mano)

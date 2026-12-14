@@ -1,4 +1,5 @@
 # Resumen: Todas las Bibliotecas de Python | Explicadas en 8 minutos
+![Thumbnail](https://i.ytimg.com/vi/4fmsMg5oxcs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

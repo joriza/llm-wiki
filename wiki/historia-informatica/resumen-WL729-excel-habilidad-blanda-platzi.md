@@ -1,4 +1,5 @@
 # WL-729 — Por qué Excel es una habilidad blanda (Platzi)
+![Thumbnail](https://i.ytimg.com/vi/axd8Aoc1ods/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/2024-07-13-por-que-excel-es-una-habilidad-blanda.md`
 - **Dominio definitivo**: `historia-informatica` (consolidación T25, tramo 105)

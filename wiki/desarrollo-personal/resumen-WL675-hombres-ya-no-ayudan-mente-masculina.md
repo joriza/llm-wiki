@@ -1,4 +1,5 @@
 # WL-675 — ¿Por qué los hombres ya no ayudan a las mujeres?
+![Thumbnail](https://i.ytimg.com/vi/WD25syjyAlo/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=WD25syjyAlo) · Canal: Mente Masculina (1.ª fuente del canal) · 2026-11-05 · 16:30 · Raw: `raw/desarrollo-personal/2026-11-05-por-que-los-hombres-ya-no-ayudan-a-las-mujeres.md` (ASR)
 

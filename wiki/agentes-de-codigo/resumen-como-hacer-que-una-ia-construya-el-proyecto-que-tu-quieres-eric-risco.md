@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer que una IA construya el proyecto que tú quieres
+![Thumbnail](https://i.ytimg.com/vi/4hzSdtikHNs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

@@ -1,4 +1,5 @@
 # Resumen: Inteligencia artificial: 7 reglas si recién empezás a programar
+![Thumbnail](https://i.ytimg.com/vi/Qt99CqIJTMI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

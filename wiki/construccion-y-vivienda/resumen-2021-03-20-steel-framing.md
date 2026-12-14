@@ -1,4 +1,5 @@
 # Resumen: Steel framing — ¿funciona este sistema de construcción en seco?
+![Thumbnail](https://i.ytimg.com/vi/2iDetld_wes/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

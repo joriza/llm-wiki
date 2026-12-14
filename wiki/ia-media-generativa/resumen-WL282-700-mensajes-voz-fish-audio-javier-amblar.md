@@ -1,4 +1,5 @@
 # WL-282 — «700 Mensajes con Tu Voz Sin GRABAR Ni Uno (Fish Audio)» (Javier Amblar)
+![Thumbnail](https://i.ytimg.com/vi/ZVs7kE-TOmg/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-media-generativa/2026-09-26-700-mensajes-con-tu-voz-sin-grabar-ni-uno-fish-audio.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=ZVs7kE-TOmg · Canal Javier Amblar: Estrategia · IA · Negocio · Publicado 2026-09-26 · 19:34 · Subtítulos automáticos es

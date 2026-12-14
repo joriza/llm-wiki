@@ -1,4 +1,5 @@
 # Resumen: El caso de la espía CHINA de NVIDIA es PEOR de lo que pensábamos: TRUMP lo sabía
+![Thumbnail](https://i.ytimg.com/vi/mIPIl8eHECM/hqdefault.jpg)
 
 - **Fuente original**: [raw/ia-critica-y-fronteras/2026-11-10-el-caso-de-la-espia-china-de-nvidia-es-peor-de-lo-que-pensabamos.md](../../raw/ia-critica-y-fronteras/2026-11-10-el-caso-de-la-espia-china-de-nvidia-es-peor-de-lo-que-pensabamos.md) ([vídeo](https://www.youtube.com/watch?v=mIPIl8eHECM))
 - **Canal**: VisualPolitik

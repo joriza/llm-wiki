@@ -1,4 +1,5 @@
 # Resumen: NUEVO método para caminar: ¿2 veces mejor que correr? (Lo probé)
+![Thumbnail](https://i.ytimg.com/vi/HZSqhLG-w7I/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-01-19-nuevo-metodo-para-caminar-2-veces-mejor-que-correr-lo-probe.md](../../raw/salud-fitness/2026-01-19-nuevo-metodo-para-caminar-2-veces-mejor-que-correr-lo-probe.md) ([vídeo](https://www.youtube.com/watch?v=HZSqhLG-w7I))
 - **Canal**: Jeremy Ethier en Español

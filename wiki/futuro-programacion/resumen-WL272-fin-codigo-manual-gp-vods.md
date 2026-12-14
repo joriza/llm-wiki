@@ -1,4 +1,5 @@
 # WL-272 — «El fin de escribir código manual» (Gentleman Programming Vods)
+![Thumbnail](https://i.ytimg.com/vi/URVBSQCeU_c/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-08-el-fin-de-escribir-codigo-manual.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=URVBSQCeU_c · Canal Gentleman Programming Vods · Publicado 2026-10-08 · 06:52 · Subtítulos manuales es-419

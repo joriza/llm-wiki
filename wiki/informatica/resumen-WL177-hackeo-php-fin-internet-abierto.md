@@ -1,4 +1,5 @@
 # Por qué el hackeo a PHP es el fin del internet abierto
+![Thumbnail](https://i.ytimg.com/vi/F3EmYmJjIoQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-24-por-que-el-hackeo-a-php-es-el-fin-del-internet-abierto.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=F3EmYmJjIoQ))
 - **Canal**: Platzi (Freddy Vega)

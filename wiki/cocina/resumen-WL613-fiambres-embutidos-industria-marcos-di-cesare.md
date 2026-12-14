@@ -1,4 +1,5 @@
 # WL-613 — Por qué el FIAMBRE de hoy es una PORQUERÍA.
+![Thumbnail](https://i.ytimg.com/vi/vTs_x07Zhe0/hqdefault.jpg)
 
 - **Fuente original**: `raw/cocina/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=vTs_x07Zhe0))
 - **Canal**: Marcos Di Cesare (cocinero, ~250.000 suscriptores; serie «Cómo nos rompe las pelotas la industria») — 1.ª fuente profesional

@@ -1,4 +1,5 @@
 # Resumen: Every Type of API Simply Explained in 9 Minutes!
+![Thumbnail](https://i.ytimg.com/vi/pBASqUbZgkY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

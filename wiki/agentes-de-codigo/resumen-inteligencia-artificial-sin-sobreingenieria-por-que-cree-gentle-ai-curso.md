@@ -1,4 +1,5 @@
 # Resumen: Inteligencia artificial sin sobreingeniería: por qué creé Gentle AI (curso)
+![Thumbnail](https://i.ytimg.com/vi/mjG1w1RjDKg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=mjG1w1RjDKg) (fuente 51/57 del lote IA-Recursos)
 - **Canal**: [[gentleman-programming]].

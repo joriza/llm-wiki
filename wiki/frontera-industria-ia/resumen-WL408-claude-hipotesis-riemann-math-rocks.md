@@ -1,4 +1,5 @@
 # WL-408 — CLAUDE rompe la Hipótesis de RIEMANN
+![Thumbnail](https://i.ytimg.com/vi/myRrOq1G_fg/hqdefault.jpg)
 
 - **Fuente**: `raw/frontera-industria-ia/2026-09-03-claude-rompe-la-hipotesis-de-riemann-lo-mas-dificil-en-matematica.md` (`myRrOq1G_fg`, https://www.youtube.com/watch?v=myRrOq1G_fg)
 - **Canal**: Math Rocks (profe John; 1.ª fuente WL)

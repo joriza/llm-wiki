@@ -1,4 +1,5 @@
 # Resumen: Programación Real con IA Local — Guía Paso a Paso desde Cero con Pi Agent
+![Thumbnail](https://i.ytimg.com/vi/Q8U438iPzc4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

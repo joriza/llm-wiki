@@ -1,4 +1,5 @@
 # Resumen: Cómo crear una WEB con PYTHON desde CERO
+![Thumbnail](https://i.ytimg.com/vi/h8Tn0ITRoQs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

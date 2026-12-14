@@ -1,4 +1,5 @@
 # WL-853 — Por qué ya nadie puede concentrarse
+![Thumbnail](https://i.ytimg.com/vi/V3ZWRsyEzFA/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2026-11-30-por-que-ya-nadie-puede-concentrarse.md`
 - **Video**: https://www.youtube.com/watch?v=V3ZWRsyEzFA

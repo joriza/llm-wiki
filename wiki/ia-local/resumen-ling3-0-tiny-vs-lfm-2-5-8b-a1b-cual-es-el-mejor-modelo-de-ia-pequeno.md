@@ -1,4 +1,5 @@
 # Resumen: Ling 3.0 Tiny vs LFM 2.5 8B A1B — ¿cuál es el mejor modelo de IA pequeño?
+![Thumbnail](https://i.ytimg.com/vi/yfo3KCvllCw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

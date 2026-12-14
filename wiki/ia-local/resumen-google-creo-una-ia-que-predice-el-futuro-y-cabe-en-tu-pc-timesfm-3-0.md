@@ -1,4 +1,5 @@
 # Resumen: Google Creó una IA que PREDICE EL FUTURO y Cabe en tu PC | TimesFM 3.0
+![Thumbnail](https://i.ytimg.com/vi/bQ6vVjVg1JI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

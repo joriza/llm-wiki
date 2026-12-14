@@ -1,4 +1,5 @@
 # WL-325 — Inteligencia artificial: por qué hace lo que le pedís y sale mal
+![Thumbnail](https://i.ytimg.com/vi/7CZLMLnfIiw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-21-inteligencia-artificial-por-que-hace-lo-que-le-pedis-y-sale-mal.md`
 - **Video**: [7CZLMLnfIiw](https://www.youtube.com/watch?v=7CZLMLnfIiw) (~19:30, publicado 2026-09-21)

@@ -1,4 +1,5 @@
 # Arduino Uno y TFT 2,2" SPI 240x320
+![Thumbnail](https://i.ytimg.com/vi/L3uvcPo682k/hqdefault.jpg)
 
 **Fuente**: [Arduino Uno y TFT 2.2" SPI 240x320](https://www.youtube.com/watch?v=L3uvcPo682k)
 **Canal**: ARDUINOLOVER · **Publicado**: 2018-07-13 · **Duración**: 11:09

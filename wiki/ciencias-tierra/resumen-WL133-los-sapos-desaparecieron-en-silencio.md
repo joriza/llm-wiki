@@ -1,4 +1,5 @@
 # WL-133 — Los Sapos Desaparecieron en Silencio… y la Gente Empezó a Enfermar
+![Thumbnail](https://i.ytimg.com/vi/pimDRIsdq40/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra/2026-10-23-los-sapos-desaparecieron-en-silencio-y-la-gente-empezo-a-enfermar.md` (`pimDRIsdq40`, [Naturaleza Insólita](https://www.youtube.com/watch?v=pimDRIsdq40), 2026-10-23, 12:36).
 - **Canal**: Naturaleza Insólita

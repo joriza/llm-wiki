@@ -1,4 +1,5 @@
 # WL-591 — Millones de dolares a la basura... ya no más.
+![Thumbnail](https://i.ytimg.com/vi/w5t3nWe_mIw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-14-millones-de-dolares-a-la-basura-ya-no-mas.md` ([Vídeo](https://www.youtube.com/watch?v=w5t3nWe_mIw))
 - **Canal**: HolaMundo

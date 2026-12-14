@@ -1,4 +1,5 @@
 # WL-770 — La Famosa Nube infinita y Gratis ya se actualizo !! (Compucenter33)
+![Thumbnail](https://i.ytimg.com/vi/TgFgSXL_J2M/hqdefault.jpg)
 
 - **Fuente original**: `raw/self-hosting/2026-11-17-la-famosa-nube-infinita-y-gratis-ya-se-actualizo.md` ([YouTube](https://www.youtube.com/watch?v=TgFgSXL_J2M))
 - **Canal**: Compucenter33 (1.ª fuente en la wiki — tutoriales informática en español rioplatense; video-secuela de uno previo del propio canal con 126.000 vistas que no está en la wiki)

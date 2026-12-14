@@ -1,4 +1,5 @@
 # Resumen: Tu mejor momento no es a los 20 (tengo una noticia para darte)
+![Thumbnail](https://i.ytimg.com/vi/WY3ngY913eE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

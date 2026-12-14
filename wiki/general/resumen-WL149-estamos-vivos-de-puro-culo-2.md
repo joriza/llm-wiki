@@ -1,4 +1,5 @@
 # WL-149 · Estamos vivos de puro c*lo 2: otras 10 cosas peligrosas de nuestra infancia
+![Thumbnail](https://i.ytimg.com/vi/Ic-qgq6KTWM/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-28-estamos-vivos-de-puro-c-lo-2-otras-10-cosas-peligrosas-de-nuestra-infancia.md`
 - **Video**: [Ic-qgq6KTWM](https://www.youtube.com/watch?v=Ic-qgq6KTWM)

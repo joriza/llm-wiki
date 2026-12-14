@@ -1,4 +1,5 @@
 # WL-471 — Cómo medir componentes en una placa electrónica: lo que ningún tutorial te explica
+![Thumbnail](https://i.ytimg.com/vi/xTpWXWoR2FI/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-78/2026-08-24-como-medir-componentes-en-una-placa-electronica-lo-que-ningun-tutorial-te-explic.md` ([Vídeo](https://www.youtube.com/watch?v=xTpWXWoR2FI))
 - **Canal**: TR3BOL ARGENTINA

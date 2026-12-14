@@ -1,4 +1,5 @@
 # Resumen: Qwen 4 27B — ¿el nuevo rey de la IA local?
+![Thumbnail](https://i.ytimg.com/vi/kvs5MgxEhU8/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-11-12-qwen-4-27b-el-nuevo-rey-de-la-ia-local.md` (WL-60, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=kvs5MgxEhU8

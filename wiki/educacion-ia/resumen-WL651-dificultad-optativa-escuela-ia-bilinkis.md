@@ -1,4 +1,5 @@
 # WL-651 — Sacar el celular no alcanza para salvar la escuela (Santiago Bilinkis)
+![Thumbnail](https://i.ytimg.com/vi/saiFmBJStz4/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-100/2026-10-02-sacar-el-celular-no-alcanza-para-salvar-la-escuela.md` ([Vídeo](https://www.youtube.com/watch?v=saiFmBJStz4))
 - **Canal**: Santiago Bilinkis — Futuro en Construcción (1.ª fuente del canal en la wiki)

@@ -1,4 +1,5 @@
 # WL-887 — La IA destruyó mi futuro en China, y la de muchos jóvenes
+![Thumbnail](https://i.ytimg.com/vi/l6BXssmS9p0/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/futuro-programacion/2026-12-09-la-ia-destruyo-mi-futuro-en-china-y-la-de-muchos-jovenes.md`
 - **Video**: https://www.youtube.com/watch?v=l6BXssmS9p0

@@ -1,4 +1,5 @@
 # WL-217 · El Lenguaje Latinoamericano Que Supera A Python
+![Thumbnail](https://i.ytimg.com/vi/VW9WXSZ7HfE/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-13-el-lenguaje-latinoamericano-que-supera-a-python.md`
 - **Video**: [El Lenguaje Latinoamericano Que Supera A Python 🦅🐍](https://www.youtube.com/watch?v=VW9WXSZ7HfE)

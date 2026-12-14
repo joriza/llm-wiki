@@ -1,4 +1,5 @@
 # Por qué la costa argentina está tan vacía (Mundo Olvidado, 2026-08-12)
+![Thumbnail](https://i.ytimg.com/vi/HyEX7YuKFO8/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2026-08-12-por-que-la-costa-argentina-esta-tan-vacia-mundo-olvidado.md`](../../raw/argentina/historia/2026-08-12-por-que-la-costa-argentina-esta-tan-vacia-mundo-olvidado.md) · **Video**: [youtube.com/watch?v=HyEX7YuKFO8](https://www.youtube.com/watch?v=HyEX7YuKFO8) · **Entidad**: [[mundo-olvidado]] · **Duración**: 20:22
 

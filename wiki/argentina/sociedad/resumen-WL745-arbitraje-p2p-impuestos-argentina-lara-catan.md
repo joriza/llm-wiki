@@ -1,4 +1,5 @@
 # WL-745 — Arbitraje P2P e impuestos en Argentina: lo que tenés que saber | Charla con contador (Lara Catán)
+![Thumbnail](https://i.ytimg.com/vi/H--ga6ZJ8DM/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-10-18-arbitraje-p2p-e-impuestos-en-argentina-lo-que-tenes-que-saber-charla-con-contado.md` ([YouTube](https://www.youtube.com/watch?v=H--ga6ZJ8DM))
 - **Canal**: Lara Catán (1.ª fuente en la wiki); contador invitado: Sergio (estudio propio, trabaja con el canal desde 2021)

@@ -1,4 +1,5 @@
 # FAV-444 — Quitar protección contra escritura de una USB en Windows
+![Thumbnail](https://i.ytimg.com/vi/NsaSKp2Lwaw/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=NsaSKp2Lwaw) — Canal **Wondershare Recoverit Español**, publicado 2021-11-19, 03:02, ES (subtítulos automáticos; el `&t=66s` del bookmark se ignora por S4).
 - **Raw**: `raw/informatica/2026-11-15-quitar-proteccion-escritura-usb-windows.md`

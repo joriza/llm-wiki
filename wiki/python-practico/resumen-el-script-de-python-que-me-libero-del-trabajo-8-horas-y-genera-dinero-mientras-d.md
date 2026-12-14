@@ -1,4 +1,5 @@
 # Resumen: El Script de Python que Me Liberó del Trabajo 8 Horas (y genera dinero mientras duermes)
+![Thumbnail](https://i.ytimg.com/vi/Clx5JvcJfYY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

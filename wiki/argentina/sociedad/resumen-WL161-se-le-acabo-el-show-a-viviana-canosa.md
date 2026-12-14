@@ -1,4 +1,5 @@
 # ¡SE LE ACABÓ EL SHOW A VIVIANA CANOSA!
+![Thumbnail](https://i.ytimg.com/vi/1owxolZN1QQ/hqdefault.jpg)
 
 - **Fuente**: `raw/argentina/sociedad/2026-05-26-se-le-acabo-el-show-a-viviana-canosa.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=1owxolZN1QQ))
 - **Canal**: Themateoteo

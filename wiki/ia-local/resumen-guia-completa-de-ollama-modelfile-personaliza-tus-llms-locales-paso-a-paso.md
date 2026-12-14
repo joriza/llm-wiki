@@ -1,4 +1,5 @@
 # Resumen: Guía Completa de Ollama Modelfile — Personaliza tus LLMs Locales Paso a Paso
+![Thumbnail](https://i.ytimg.com/vi/N7Shyx_7N58/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

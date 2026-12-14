@@ -1,4 +1,5 @@
 # WL-604 — Cómo crear software que de verdad aporte valor
+![Thumbnail](https://i.ytimg.com/vi/WIriMsfscYw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=WIriMsfscYw))
 - **Canal**: Factoria de Agentes (School of Agents)

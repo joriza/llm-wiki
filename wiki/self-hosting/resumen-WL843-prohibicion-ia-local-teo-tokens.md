@@ -1,4 +1,5 @@
 # WL-843 — Acaban de Prohibir la IA Local en Tu Casa (Sin Que Te Des Cuenta)
+![Thumbnail](https://i.ytimg.com/vi/bRJ93kpbgOA/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2026-12-03-acaban-de-prohibir-la-ia-local-en-tu-casa-sin-que-te-des-cuenta.md`
 - **Video**: https://www.youtube.com/watch?v=bRJ93kpbgOA

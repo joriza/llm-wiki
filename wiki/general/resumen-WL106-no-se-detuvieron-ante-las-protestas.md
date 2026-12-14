@@ -1,4 +1,5 @@
 # Resumen: No se detuvieron ante las protestas
+![Thumbnail](https://i.ytimg.com/vi/--wYmLW7mtA/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-28-no-se-detuvieron-ante-las-protestas.md` (WL-106, tramo 8)
 - **URL**: https://www.youtube.com/watch?v=--wYmLW7mtA

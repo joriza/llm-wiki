@@ -1,4 +1,5 @@
 # WL-605 — Microsoft Perdió Contra Lotus y Volvió con Excel por la Puerta de Apple
+![Thumbnail](https://i.ytimg.com/vi/poUx6yhbcfg/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=poUx6yhbcfg))
 - **Canal**: Un Junior Más (1.ª fuente)

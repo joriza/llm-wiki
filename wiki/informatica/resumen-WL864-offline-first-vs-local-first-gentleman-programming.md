@@ -1,4 +1,5 @@
 # WL-864 — Offline-first vs local-first: dónde vive el dato y por qué importa
+![Thumbnail](https://i.ytimg.com/vi/KevETd53nmc/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-11-23-offline-first-vs-local-first-donde-vive-el-dato-y-por-que-importa.md`
 - **Video**: https://www.youtube.com/watch?v=KevETd53nmc

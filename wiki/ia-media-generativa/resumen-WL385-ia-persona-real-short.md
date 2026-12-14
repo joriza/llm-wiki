@@ -1,4 +1,5 @@
 # WL-385 — SI LA IA FUESE UNA PERSONA REAL
+![Thumbnail](https://i.ytimg.com/vi/Me4PCYNZZ-Y/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-media-generativa/2026-09-13-si-la-ia-fuese-una-persona-real.md`
 - **Canal**: Maxi Fontán

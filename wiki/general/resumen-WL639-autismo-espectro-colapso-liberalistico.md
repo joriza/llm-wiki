@@ -1,4 +1,5 @@
 # WL-639 — «El AUTISMO ha colapsado»: investigadores se disculpan y advierten de los peligros del espectro (Liberalístico)
+![Thumbnail](https://i.ytimg.com/vi/91XWXI1aWIw/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-02-el-autismo-ha-colapsado-investigadores-se-disculpan-y-advierten-de-los-peligros-.md` ([Vídeo](https://www.youtube.com/watch?v=91XWXI1aWIw))
 - **Canal**: Liberalístico — Cristina Soto, neuropsicóloga (1.ª fuente del canal en la wiki)

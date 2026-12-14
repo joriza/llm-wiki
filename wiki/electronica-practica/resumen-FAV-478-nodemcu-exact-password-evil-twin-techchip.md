@@ -1,4 +1,5 @@
 # FAV-478 — Capturar la contraseña WiFi con NodeMCU: ataque Evil Twin (TechChip, hindi)
+![Thumbnail](https://i.ytimg.com/vi/VeMaF27B0nA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=VeMaF27B0nA) — Canal **TechChip** (Anil), publicado 2024-08-18, 10:00, HI (subtítulos automáticos en hindi, transcripción literal; interpretación al español en este resumen, nombres propios según el ASR con incertidumbre señalada).
 - **Raw**: `raw/electronica-practica/2026-11-15-nodemcu-exact-password-hindi.md`

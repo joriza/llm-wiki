@@ -1,4 +1,5 @@
 # Resumen: Videotutorial 8 — Taller Práctico Programación con Python. Funciones, módulos y paquetes
+![Thumbnail](https://i.ytimg.com/vi/emLz-uzBScc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

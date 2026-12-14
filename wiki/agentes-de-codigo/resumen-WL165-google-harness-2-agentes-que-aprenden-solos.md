@@ -1,4 +1,5 @@
 # WL-165 · Google Harness 2: Cómo Crear Agentes de IA que Aprenden Solos (Sin Reentrenar el Modelo)
+![Thumbnail](https://i.ytimg.com/vi/Rrwnak3RRIw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-21-google-harness-2-como-crear-agentes-de-ia-que-aprenden-solos-sin-reentrenar-el-m.md`
 - **Video**: [Rrwnak3RRIw](https://www.youtube.com/watch?v=Rrwnak3RRIw) · Canal: InzideTech · Publicado: 2026-10-21 · Duración: 14:49

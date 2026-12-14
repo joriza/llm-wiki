@@ -1,4 +1,5 @@
 # Resumen: 7 Librerías de Python Que Usan los Micro-SaaS Rentables
+![Thumbnail](https://i.ytimg.com/vi/_DhehxYPt7o/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

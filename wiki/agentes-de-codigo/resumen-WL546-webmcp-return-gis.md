@@ -1,4 +1,5 @@
 # WL-546 — WebMCP explicado: El futuro de la interacción IA y Web
+![Thumbnail](https://i.ytimg.com/vi/4xYRa4R_f0k/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-26-webmcp-explicado-el-futuro-de-la-interaccion-ia-y-web.md` ([Vídeo](https://www.youtube.com/watch?v=4xYRa4R_f0k))
 - **Canal**: return(GiS); (desarrolladora divulgadora .NET/web)

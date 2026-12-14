@@ -1,4 +1,5 @@
 # WL-297 — El Final de Mazinger Z (1978) Que Nadie Recuerda
+![Thumbnail](https://i.ytimg.com/vi/VR7rCjFX660/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-15-el-final-de-mazinger-z-1978-que-nadie-recuerda.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=VR7rCjFX660

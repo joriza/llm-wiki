@@ -1,4 +1,5 @@
 # Resumen: ¿Qué le PASA a nuestra GENERACIÓN? | CÓMO (NO) SER FELIZ
+![Thumbnail](https://i.ytimg.com/vi/TGHJl3Jq91k/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica social).
 - **Canal**: [[cafe-kyoto]].

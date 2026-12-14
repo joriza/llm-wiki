@@ -1,4 +1,5 @@
 # WL-725 — Cómo renunciar a tu trabajo para emprender sin desesperarte (Cami del Villar)
+![Thumbnail](https://i.ytimg.com/vi/Xv_PJjnmdy4/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-11-21-como-renunciar-a-tu-trabajo-para-emprender-sin-desesperarte.md`
 - **Dominio definitivo**: `desarrollo-personal` (consolidación T25, tramo 105)

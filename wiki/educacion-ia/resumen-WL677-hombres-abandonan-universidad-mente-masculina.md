@@ -1,4 +1,5 @@
 # WL-677 — Por qué los hombres están abandonando la universidad (y el sistema está colapsando)
+![Thumbnail](https://i.ytimg.com/vi/d6BEtxDqdWE/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=d6BEtxDqdWE) · Canal: Mente Masculina (2.ª fuente del canal, par de WL-675) · 2026-11-09 · 22:21 · Raw: `raw/desarrollo-personal/2026-11-09-por-que-los-hombres-estan-abandonando-la-universidad-y-el-sistema-esta-colapsand.md` (ASR)
 

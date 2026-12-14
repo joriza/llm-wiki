@@ -1,4 +1,5 @@
 # Resumen: Herdr es increíble — apréndelo gratis ahora con certificado incluido
+![Thumbnail](https://i.ytimg.com/vi/FxgzAcQfro0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

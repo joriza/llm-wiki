@@ -1,4 +1,5 @@
 # Resumen: Una IA sin censura cuesta 5 dólares hacerla. Por qué casi nunca compensa
+![Thumbnail](https://i.ytimg.com/vi/H3KvXUB4SmY/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-11-01-una-ia-sin-censura-cuesta-5-dolares-hacerla-por-que-casi-nunca-compensa.md` (WL-93, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=H3KvXUB4SmY

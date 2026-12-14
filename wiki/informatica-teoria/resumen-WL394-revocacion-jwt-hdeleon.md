@@ -1,4 +1,5 @@
 # WL-394 — ¡Así saqué al Hacker que entró a mi Sistema!
+![Thumbnail](https://i.ytimg.com/vi/ATycm0kKRh8/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica-teoria/2026-09-12-asi-saque-al-hacker-que-entro-a-mi-sistema.md` (`ATycm0kKRh8`, https://www.youtube.com/watch?v=ATycm0kKRh8)
 - **Canal**: hdeleon.net ([[hdeleon-net]], 2.ª fuente WL del tramo 63 + esta — ver consolidación)

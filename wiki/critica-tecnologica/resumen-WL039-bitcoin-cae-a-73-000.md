@@ -1,4 +1,5 @@
 # Resumen: Bitcoin cae a 73.000 $ — ¿qué está pasando realmente?
+![Thumbnail](https://i.ytimg.com/vi/7skQAZe4XYI/hqdefault.jpg)
 
 - **Fuente original**: `raw/critica-tecnologica/2026-11-12-bitcoin-cae-a-73-000-que-esta-pasando-realmente.md` (WL-39, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=7skQAZe4XYI

@@ -1,4 +1,5 @@
 # WL-463 — El problema de los coches eléctricos que descubrí demasiado tarde
+![Thumbnail](https://i.ytimg.com/vi/qjy0s3hoiKg/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-09-el-problema-de-los-coches-electricos-que-descubri-demasiado-tarde.md` ([Vídeo](https://www.youtube.com/watch?v=qjy0s3hoiKg))
 - **Canal**: Anastasia (rusa que habla español, vive en Noruega)

@@ -1,4 +1,5 @@
 # WL-747 — Los ISP saben lo que descargas vía BitTorrent (Pelado Nerd)
+![Thumbnail](https://i.ytimg.com/vi/hkA85I5m7xo/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2024-05-07-los-isp-saben-lo-que-descargas-via-bittorrent.md` ([YouTube](https://www.youtube.com/watch?v=hkA85I5m7xo))
 - **Canal**: Pelado Nerd — 5.ª fuente, véase [[pelado-nerd]]

@@ -1,4 +1,5 @@
 # WL-353 — Jev es el lanzamiento de IA más importante desde ChatGPT
+![Thumbnail](https://i.ytimg.com/vi/nkhWIRCfprU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-18-jev-es-el-lanzamiento-de-ia-mas-importante-desde-chatgpt.md` ([vídeo](https://www.youtube.com/watch?v=nkhWIRCfprU))
 - **Canal**: EDteam (Álvaro + «tío Alexis»)

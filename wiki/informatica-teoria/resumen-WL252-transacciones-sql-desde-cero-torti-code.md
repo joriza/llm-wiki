@@ -1,4 +1,5 @@
 # WL-252 — Transacciones SQL desde cero: lo que necesitas para usarlas
+![Thumbnail](https://i.ytimg.com/vi/9N-ndDvIzWo/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-11-transacciones-sql-desde-cero-lo-que-necesitas-para-usarlas.md`
 - **Video**: [Transacciones SQL desde cero: lo que necesitas para usarlas](https://www.youtube.com/watch?v=9N-ndDvIzWo)

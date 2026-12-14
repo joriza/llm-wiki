@@ -1,4 +1,5 @@
 # WL-592 — El peligro oculto de usar un ventilador
+![Thumbnail](https://i.ytimg.com/vi/yawsxCoARtc/hqdefault.jpg)
 
 - **Fuente original**: `raw/casa-calefaccion/2026-08-12-el-peligro-oculto-de-usar-un-ventilador.md` ([Vídeo](https://www.youtube.com/watch?v=yawsxCoARtc))
 - **Canal**: PorQué

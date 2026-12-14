@@ -1,4 +1,5 @@
 # WL-451 — ¿CHIP OBLIGATORIO? Estalló un feroz debate por la distopía digital que nos quieren imponer
+![Thumbnail](https://i.ytimg.com/vi/sIt8PzVVrbM/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-75/2026-08-25-chip-obligatorio-estallo-un-feroz-debate-por-la-distopia-digital-que-nos-quieren.md` ([Vídeo](https://www.youtube.com/watch?v=sIt8PzVVrbM))
 - **Canal**: Danann

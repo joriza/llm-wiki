@@ -1,4 +1,5 @@
 # Resumen: Crea Web APIs con Python y FastAPI paso a paso
+![Thumbnail](https://i.ytimg.com/vi/wPJ7q2V4s3Y/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

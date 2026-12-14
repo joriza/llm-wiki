@@ -1,4 +1,5 @@
 # WL-807 — Azure: opciones para desplegar contenedores
+![Thumbnail](https://i.ytimg.com/vi/2hDOotY_3qw/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2023-05-06-azure-opciones-para-desplegar-contenedores.md`
 - **Video**: https://www.youtube.com/watch?v=2hDOotY_3qw

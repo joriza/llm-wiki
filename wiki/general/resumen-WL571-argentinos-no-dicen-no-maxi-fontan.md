@@ -1,4 +1,5 @@
 # WL-571 — COMO LOS ARGENTINOS EVITAN DECIR "NO"
+![Thumbnail](https://i.ytimg.com/vi/KRElAmuRTUE/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-19-como-los-argentinos-evitan-decir-no.md` ([Vídeo](https://www.youtube.com/watch?v=KRElAmuRTUE))
 - **Canal**: Maxi Fontán

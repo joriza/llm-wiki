@@ -1,4 +1,5 @@
 # WL-699 — Cómo los Soviéticos Clonaban Microchips con un Microscopio
+![Thumbnail](https://i.ytimg.com/vi/UI0JtKuyEFQ/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=UI0JtKuyEFQ) · Canal: Herschel González. · 2026-11-20 · 12:10 · Raw: `raw/historia-informatica/2026-11-20-como-los-sovieticos-clonaban-microchips-con-un-microscopio.md`
 

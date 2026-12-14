@@ -1,4 +1,5 @@
 # WL-202 · Argentina: 20 Secretos Geográficos Que Parecen Mentira
+![Thumbnail](https://i.ytimg.com/vi/iC7MSnz1n24/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-10-15-argentina-20-secretos-geograficos-que-parecen-mentira.md`
 - **Video**: [Argentina: 20 Secretos Geográficos Que Parecen Mentira](https://www.youtube.com/watch?v=iC7MSnz1n24)

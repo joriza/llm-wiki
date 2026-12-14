@@ -1,4 +1,5 @@
 # Resumen: Automatiza CUALQUIER TAREA de EDICIÓN de IMÁGENES — Flux Kontext [DEV]
+![Thumbnail](https://i.ytimg.com/vi/Le-ZOJ9ydtQ/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (anuncio/tutorial técnico de modelo de edición de imágenes por instrucciones).
 - **Canal**: Xavier Mitjana - Lab (sub-canal de [[xavier-mitjana]]).

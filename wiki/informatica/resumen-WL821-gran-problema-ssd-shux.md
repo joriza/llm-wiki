@@ -1,4 +1,5 @@
 # WL-821 — El GRAN PROBLEMA de LOS SSD
+![Thumbnail](https://i.ytimg.com/vi/LovGnSKMPhI/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2025-10-26-el-gran-problema-de-los-ssd.md`
 - **Video**: https://www.youtube.com/watch?v=LovGnSKMPhI

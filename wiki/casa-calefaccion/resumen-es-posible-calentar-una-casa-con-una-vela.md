@@ -1,4 +1,5 @@
 # Resumen: ¿Es posible calentar una casa con una vela?
+![Thumbnail](https://i.ytimg.com/vi/6OlD-sTUe64/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

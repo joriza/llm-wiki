@@ -1,4 +1,5 @@
 # WL-186 · 20 Trucos de Cocina que Descubrí Demasiado Tarde!
+![Thumbnail](https://i.ytimg.com/vi/kV_5yDtDWnA/hqdefault.jpg)
 
 - **Fuente original**: `raw/cocina/2026-01-12-20-trucos-de-cocina-que-descubri-demasiado-tarde.md` (`kV_5yDtDWnA`)
 - **Canal**: Astiavo · **Publicado**: 2026-01-12 · **Duración**: ~2:39 · **Idioma**: español (subtítulos automáticos)

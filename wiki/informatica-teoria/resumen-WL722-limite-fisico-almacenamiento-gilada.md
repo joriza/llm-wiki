@@ -1,4 +1,5 @@
 # WL-722 — El LÍMITE físico de tecnología que nadie quiere ver (Gilada)
+![Thumbnail](https://i.ytimg.com/vi/dqdYoAhuY4M/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-22-el-limite-fisico-de-tecnologia-que-nadie-quiere-ver.md`
 - **Dominio definitivo**: `informatica-teoria` (consolidación T25, tramo 105)

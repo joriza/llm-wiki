@@ -1,4 +1,5 @@
 # WL-697 — Los Dueños de Argentina Abandonan a Milei
+![Thumbnail](https://i.ytimg.com/vi/K-_AoFe1YP0/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=K-_AoFe1YP0) · Canal: Gonzalo Finlez · 2026-11-12 · 15:08 · Raw: `raw/argentina/economia/2026-11-12-los-duenos-de-argentina-abandonan-a-milei.md`
 

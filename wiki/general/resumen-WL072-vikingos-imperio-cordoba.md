@@ -1,4 +1,5 @@
 # Resumen: El día que los vikingos entendieron lo que era un verdadero imperio (Björn Ironside y el Emirato de Córdoba, 859-862)
+![Thumbnail](https://i.ytimg.com/vi/RMvUNjE_Oyo/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-14-el-dia-que-los-vikingos-entendieron-lo-que-era-un-verdadero-imperio.md` (WL-72, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=RMvUNjE_Oyo

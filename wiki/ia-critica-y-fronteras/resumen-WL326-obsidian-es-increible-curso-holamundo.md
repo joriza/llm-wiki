@@ -1,4 +1,5 @@
 # Obsidian es increíble! Apréndelo ahora gratis con certificado incluído
+![Thumbnail](https://i.ytimg.com/vi/SQUiLmKH5Cc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-09-22-obsidian-es-increible-aprendelo-ahora-gratis-con-certificado-incluido.md` (`SQUiLmKH5Cc`, WL-326, índice 19 del cache fresco de 04:52)
 - **Canal**: [[holamundo]] (Nicolás Schurmann)

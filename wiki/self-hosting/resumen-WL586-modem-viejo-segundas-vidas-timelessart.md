@@ -1,4 +1,5 @@
 # WL-586 — 🚀 ¿Todavía guardas un módem viejo? ¡No lo tires!
+![Thumbnail](https://i.ytimg.com/vi/BnC1OFs4OUY/hqdefault.jpg)
 
 - **Fuente original**: `raw/self-hosting/2026-07-16-todavia-guardas-un-modem-viejo-no-lo-tires.md` ([Vídeo](https://www.youtube.com/watch?v=BnC1OFs4OUY))
 - **Canal**: timelessart

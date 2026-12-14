@@ -1,4 +1,5 @@
 # WL-358 — Microsoft Access: el archivo que nadie se anima a tocar
+![Thumbnail](https://i.ytimg.com/vi/NllJOVKk9kI/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-16-microsoft-access-el-archivo-que-nadie-se-anima-a-tocar.md` ([vídeo](https://www.youtube.com/watch?v=NllJOVKk9kI))
 - **Canal**: Archivo del Futuro

@@ -1,4 +1,5 @@
 # WL-455 — Granite 4.2 ⚡ ¿Vale la pena este Nuevo Modelo de IBM? Review y COMPARATIVA
+![Thumbnail](https://i.ytimg.com/vi/CuvIvOnhUjc/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-28-granite-4-2-vale-la-pena-este-nuevo-modelo-de-ibm-review-y-comparativa.md` ([Vídeo](https://www.youtube.com/watch?v=CuvIvOnhUjc))
 - **Canal**: Nichonauta

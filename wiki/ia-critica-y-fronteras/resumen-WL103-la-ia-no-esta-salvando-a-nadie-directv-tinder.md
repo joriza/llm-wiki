@@ -1,4 +1,5 @@
 # Resumen: La IA no está salvando a nadie — DirecTV y Tinder en problemas
+![Thumbnail](https://i.ytimg.com/vi/EbohAJufhnE/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-24-la-ia-no-esta-salvando-a-nadie-directv-y-tinder-en-problemas-recopilacion.md` (WL-103, tramo 8)
 - **URL**: https://www.youtube.com/watch?v=EbohAJufhnE

@@ -1,4 +1,5 @@
 # WL-141 — BURLARSE de la gente le salió CARO | Así SANTUTU estrelló su carrera
+![Thumbnail](https://i.ytimg.com/vi/BQiFdcxMPOk/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-02-10-burlarse-de-la-gente-le-salio-caro-asi-santutu-estrello-su-carrera.md` (`BQiFdcxMPOk`, [Themateoteo](https://www.youtube.com/watch?v=BQiFdcxMPOk), 2026-02-10, 24:39).
 - **Canal**: Themateoteo

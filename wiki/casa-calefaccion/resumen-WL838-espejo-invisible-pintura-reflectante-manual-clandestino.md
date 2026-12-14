@@ -1,4 +1,5 @@
 # WL-838 — El "espejo invisible" de $2 que baja 18°C el calor de tu casa AL INSTANTE
+![Thumbnail](https://i.ytimg.com/vi/pLio3IsbbIg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2026-06-04-el-espejo-invisible-de-2-que-baja-18c-el-calor-de-tu-casa-al-instante-el-secreto.md`
 - **Video**: https://www.youtube.com/watch?v=pLio3IsbbIg

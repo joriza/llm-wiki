@@ -1,4 +1,5 @@
 # WL-590 — Psicología de la comunicación: 5 expresiones secretas para detectar cuando alguien miente
+![Thumbnail](https://i.ytimg.com/vi/dtz3-spg3gM/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-15-psicologia-de-la-comunicacion-5-expresiones-secretas-para-detectar-cuando-alguie.md` ([Vídeo](https://www.youtube.com/watch?v=dtz3-spg3gM))
 - **Canal**: Secretos de Ella

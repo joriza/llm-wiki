@@ -1,4 +1,5 @@
 # Resumen: Regulador de voltaje casero para equipo solar (JCA Ecosistemas)
+![Thumbnail](https://i.ytimg.com/vi/m7oZseAx6r8/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-regulador-voltaje-casero-solar.md` ([YouTube](https://www.youtube.com/watch?v=m7oZseAx6r8), FAV-533, carpeta Electromecanica/Energias Renovables)
 - **Canal**: JCA Ecosistemas

@@ -1,4 +1,5 @@
 # Resumen: La irrazonable eficacia del HTML: por qué el equipo de Claude Code ya casi no usa Markdown
+![Thumbnail](https://i.ytimg.com/vi/MBWwn15rmXU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

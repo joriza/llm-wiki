@@ -1,4 +1,5 @@
 # Resumen: Probé Todos los 4 Bits de Qwen3.8-27B — Este es el Mejor para tu GPU
+![Thumbnail](https://i.ytimg.com/vi/cNgD4JDNLd4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

@@ -1,4 +1,5 @@
 # Resumen: Epidemia imágenes IA — la pérdida de la originalidad
+![Thumbnail](https://i.ytimg.com/vi/od3dgRzplSk/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-media-generativa/2026-11-02-epidemia-imagenes-ai-la-perdida-de-la-originalidad.md` (WL-90, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=od3dgRzplSk

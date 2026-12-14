@@ -1,4 +1,5 @@
 # WL-310 — ¡SAL Fundida: El Líquido MÁS PELIGROSO!
+![Thumbnail](https://i.ytimg.com/vi/7BpAOEqIY18/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-11-14-sal-fundida-el-liquido-mas-peligroso.md` (transcripción automática intacta)
 - **Video**: https://www.youtube.com/watch?v=7BpAOEqIY18

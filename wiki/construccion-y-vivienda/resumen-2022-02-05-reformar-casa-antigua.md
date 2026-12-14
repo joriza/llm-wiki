@@ -1,4 +1,5 @@
 # Resumen: Cómo reformar una casa antigua con poco dinero — 7 consejos
+![Thumbnail](https://i.ytimg.com/vi/Kml5NCVwDy0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

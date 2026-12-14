@@ -1,4 +1,5 @@
 # Resumen: Cómo escribir documentación útil (y cuándo no hacerlo)
+![Thumbnail](https://i.ytimg.com/vi/hybyw-qnhgM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

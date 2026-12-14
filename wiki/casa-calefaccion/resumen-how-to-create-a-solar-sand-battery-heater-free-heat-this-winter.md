@@ -1,4 +1,5 @@
 # Resumen: How To Create A Solar Sand Battery Heater | Free Heat This Winter!
+![Thumbnail](https://i.ytimg.com/vi/X6KOWGN6C28/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

@@ -1,4 +1,5 @@
 # WL-876 — LAS MÁQUINAS NO PIENSAN | OpenAI vs Humanos | Análisis paranoicos
+![Thumbnail](https://i.ytimg.com/vi/U4Mq5-xW24g/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2022-08-26-las-maquinas-no-piensan-open-ai-vs-humanos-analisis-paranoicos.md`
 - **Video**: https://www.youtube.com/watch?v=U4Mq5-xW24g

@@ -1,4 +1,5 @@
 # Resumen: Lo que Viene Después del Súper El Niño Es Peor
+![Thumbnail](https://i.ytimg.com/vi/bH7JU4ctpu8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo de divulgación científica).
 - **Canal**: [[coordenada-critica]].

@@ -1,4 +1,5 @@
 # Resumen: ¡Haz tu propio AIRE ACONDICIONADO en casa Fácil y Rápido!
+![Thumbnail](https://i.ytimg.com/vi/d8slxpnFdF4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

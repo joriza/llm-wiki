@@ -1,4 +1,5 @@
 # Resumen WL-376: ¿VAS A UN PC QUE NO ES EL TUYO? 10 PROGRAMAS IMPRESCINDIBLES EN TU USB — Ebm Informática
+![Thumbnail](https://i.ytimg.com/vi/cXomGhea2v0/hqdefault.jpg)
 
 **Fuente original:** `raw/electronica-practica/2026-09-03-vas-a-un-pc-que-no-es-el-tuyo-10-programas-imprescindibles-en-tu-usb.md` (YouTube: `cXomGhea2v0`, canal **Ebm Informática**, publicado 2026-09-03, 10:58).
 

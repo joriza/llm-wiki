@@ -1,4 +1,5 @@
 # Resumen: Plato de detector VLF — cómo funciona (Desenterrado)
+![Thumbnail](https://i.ytimg.com/vi/39f9RJkPJNk/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-plato-detector-vlf-como-funciona.md` ([YouTube](https://www.youtube.com/watch?v=39f9RJkPJNk), FAV-513, carpeta Electromecanica/Proyectos)
 - **Canal**: Desenterrado

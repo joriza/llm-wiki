@@ -1,4 +1,5 @@
 # Resumen: Casa pequeña y moderna 3×15 m — 39 m² (visualización sin narración)
+![Thumbnail](https://i.ytimg.com/vi/07zvz2KTuEo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

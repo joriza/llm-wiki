@@ -1,4 +1,5 @@
 # Resumen: Milei, Trump y la fuga de Bolsonaro: el papelón internacional
+![Thumbnail](https://i.ytimg.com/vi/v4hYfc-gUCA/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-01-milei-trump-y-la-fuga-de-bolsonaro-el-papelon-internacional-pais-de-boludos-pdb.md` (WL-112, tramo 10)
 - **Canal**: PDB (País de Boludos)

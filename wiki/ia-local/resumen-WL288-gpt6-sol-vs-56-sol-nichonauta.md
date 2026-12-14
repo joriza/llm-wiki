@@ -1,4 +1,5 @@
 # WL-288 — «GPT 6 Sol es más tonto 📉 COMPARATIVA con el 5.6 SOL para ver si EMPEORÓ» (Nichonauta)
+![Thumbnail](https://i.ytimg.com/vi/EjpkHj0m0NQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-09-22-gpt-6-sol-es-mas-tonto-comparativa-con-el-5-6-sol-para-ver-si-empeoro.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=EjpkHj0m0NQ · Canal Nichonauta · Publicado 2026-09-22 · 04:01 · Subtítulos automáticos es

@@ -1,4 +1,5 @@
 # Resumen: El Futuro de las Empresas: De la IA a los Criterios ESG
+![Thumbnail](https://i.ytimg.com/vi/5F49Op3IMwU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-29-el-futuro-de-las-empresas-de-la-ia-a-los-criterios-esg.md` (WL-120, tramo 11)
 - **Canal**: GSG Business Hub (podcast)

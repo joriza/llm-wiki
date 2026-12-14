@@ -1,4 +1,5 @@
 # FAV-364 — ¿Microcontroladores en la industria: mito o realidad?
+![Thumbnail](https://i.ytimg.com/vi/kgdIz0SuABI/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=kgdIz0SuABI) · canal TR3BOL Argentina · 2025-03-20 · 11:10 · FAV-364
 - **Transcripción**: `raw/microcontroladores/2025-03-20-microcontroladores-industria-mito-tr3bol.md`

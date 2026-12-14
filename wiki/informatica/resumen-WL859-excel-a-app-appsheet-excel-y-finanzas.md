@@ -1,4 +1,5 @@
 # WL-859 — Cómo transformar Excel en una App para tu móvil, sin código (AppSheet)
+![Thumbnail](https://i.ytimg.com/vi/aPnABXEtOlY/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2021-03-05-como-transformar-excel-en-una-app-para-tu-movil-sin-codigo-appsheet.md`
 - **Video**: https://www.youtube.com/watch?v=aPnABXEtOlY

@@ -1,4 +1,5 @@
 # Resumen: ¿Te RADICALIZASTE durante 2020? | Los algoritmos y la IDEOLOGÍA
+![Thumbnail](https://i.ytimg.com/vi/uRBL7io48kU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica tecnológica).
 - **Canal**: [[cafe-kyoto]].

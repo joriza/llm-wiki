@@ -1,4 +1,5 @@
 # WL-544 — No doy crédito!
+![Thumbnail](https://i.ytimg.com/vi/5fa5wfgPi1I/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-20-no-doy-credito.md` ([Vídeo](https://www.youtube.com/watch?v=5fa5wfgPi1I))
 - **Canal**: Ramsey Ferrero

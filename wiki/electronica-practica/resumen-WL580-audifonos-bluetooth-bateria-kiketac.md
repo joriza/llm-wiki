@@ -1,4 +1,5 @@
 # WL-580 — No tires tus audífonos: cómo se reparan tus audífonos Bluetooth
+![Thumbnail](https://i.ytimg.com/vi/xe95IbY7aZQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-07-31-no-tires-tus-audifonos-como-se-reparan-tus-audifonos-bluetooth.md` ([Vídeo](https://www.youtube.com/watch?v=xe95IbY7aZQ))
 - **Canal**: Kike tac

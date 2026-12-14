@@ -1,4 +1,5 @@
 # WL-283 — «Compilar llama.cpp [Comparativa] ⚡ ¿Vale la PENA frente al precompilado?» (Nichonauta)
+![Thumbnail](https://i.ytimg.com/vi/R94y_vpg_UM/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-09-28-compilar-llama-cpp-comparativa-vale-la-pena-frente-al-precompilado.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=R94y_vpg_UM · Canal Nichonauta · Publicado 2026-09-27 · 08:53 · Subtítulos automáticos es

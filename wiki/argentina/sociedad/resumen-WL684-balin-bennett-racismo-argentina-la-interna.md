@@ -1,4 +1,5 @@
 # WL-684 — El Balín Bennett explotó cuando se refirieron al "racismo en Argentina"
+![Thumbnail](https://i.ytimg.com/vi/vXdMPl1Zasg/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=vXdMPl1Zasg) · Canal: La Interna (Honduras, 1.ª fuente) · 2026-07-28 · 07:18 · Raw: `raw/argentina/sociedad/2026-07-28-el-balin-bennett-exploto-cuando-se-refirieron-al-racismo-en-argentina.md` (ASR)
 

@@ -1,4 +1,5 @@
 # WL-393 — La IA me dejó sin trabajo
+![Thumbnail](https://i.ytimg.com/vi/OZ9wVTSe8VU/hqdefault.jpg)
 
 - **Fuente**: `raw/futuro-programacion/2026-09-12-la-ia-me-dejo-sin-trabajo.md` (`OZ9wVTSe8VU`, https://www.youtube.com/watch?v=OZ9wVTSe8VU)
 - **Canal**: CodinEric (Eric; ingeniero de datos uruguayo, 7 años — analista → ingeniero de datos → gobernanza; 1.ª fuente WL)

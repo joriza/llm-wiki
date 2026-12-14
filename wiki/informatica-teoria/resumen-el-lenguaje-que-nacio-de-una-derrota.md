@@ -1,4 +1,5 @@
 # Resumen: El lenguaje que nació de una DERROTA
+![Thumbnail](https://i.ytimg.com/vi/7RVrXtg5NAk/hqdefault.jpg)
 
 - **Fuente original**: [raw/informatica-teoria/2026-11-11-el-lenguaje-que-nacio-de-una-derrota.md](../../raw/informatica-teoria/2026-11-11-el-lenguaje-que-nacio-de-una-derrota.md) ([vídeo](https://www.youtube.com/watch?v=7RVrXtg5NAk))
 - **Canal**: fatdev

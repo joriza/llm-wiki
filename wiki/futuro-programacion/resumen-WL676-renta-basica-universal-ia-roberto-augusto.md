@@ -1,4 +1,5 @@
 # WL-676 — ¿La renta básica universal es inevitable? La IA lo cambia todo
+![Thumbnail](https://i.ytimg.com/vi/qxHR-r37YW4/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=qxHR-r37YW4) · Canal: Roberto Augusto | Filosofía de la IA (1.ª fuente del canal) · 2026-11-19 · 15:43 · Raw: `raw/futuro-programacion/2026-11-19-la-renta-basica-universal-es-inevitable-la-ia-lo-cambia-todo.md`
 

@@ -1,4 +1,5 @@
 # Resumen: Los multimillonarios de Silicon Valley que quieren gobernar el mundo
+![Thumbnail](https://i.ytimg.com/vi/Kg7TQr1lXYE/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-31-los-multimillonarios-de-silicon-valley-que-quieren-gobernar-el-mundo.md` (WL-121, tramo 11)
 - **Canal**: Roxana Kreimer

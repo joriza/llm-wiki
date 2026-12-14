@@ -1,4 +1,5 @@
 # WL-551 — Descargar Qwen 4 MoE 🚀 Todo sobre la NUEVA Arquitectura y su Lanzamiento
+![Thumbnail](https://i.ytimg.com/vi/Fuy_URUQErs/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-25-descargar-qwen-4-moe-todo-sobre-la-nueva-arquitectura-y-su-lanzamiento.md` ([Vídeo](https://www.youtube.com/watch?v=Fuy_URUQErs))
 - **Canal**: Nichonauta

@@ -1,4 +1,5 @@
 # FAV-472 — ¡7 fantásticos simuladores de Arduino para 2026! (ToP Projects Compilation)
+![Thumbnail](https://i.ytimg.com/vi/FFQk0DiTtPE/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=FFQk0DiTtPE) — Canal **ToP Projects Compilation**, publicado 2025-10-03, 24:38, EN (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-7-simuladores-arduino-2026-top-projects.md`

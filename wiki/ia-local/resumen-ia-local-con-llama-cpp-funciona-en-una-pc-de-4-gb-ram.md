@@ -1,4 +1,5 @@
 # Resumen: IA Local con llama.cpp — ¿funciona en una PC de 4 GB RAM?
+![Thumbnail](https://i.ytimg.com/vi/UW_QkuIko2w/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

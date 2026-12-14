@@ -1,4 +1,5 @@
 # Resumen: ¡6 Ejercicios que Lamentarás Haber Ignorado Dentro de 10 Años!
+![Thumbnail](https://i.ytimg.com/vi/WSIll9uBVzA/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2025-04-13-6-ejercicios-que-lamentaras-haber-ignorado-dentro-de-10-anos.md](../../raw/salud-fitness/2025-04-13-6-ejercicios-que-lamentaras-haber-ignorado-dentro-de-10-anos.md) ([vídeo](https://www.youtube.com/watch?v=WSIll9uBVzA))
 - **Canal**: El Alpha Muscular

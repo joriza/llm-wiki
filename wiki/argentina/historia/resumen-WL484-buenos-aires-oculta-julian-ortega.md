@@ -1,4 +1,5 @@
 # WL-484 — Buenos Aires Esconde Algo Que La Mayoría de los Argentinos No Sabe Que Existe
+![Thumbnail](https://i.ytimg.com/vi/WbQnT7xKXHA/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-11-14-buenos-aires-esconde-algo-que-la-mayoria-de-los-argentinos-no-sabe-que-existe.md` ([Vídeo](https://www.youtube.com/watch?v=WbQnT7xKXHA))
 - **Canal**: Julian Ortega (1.ª fuente WL)

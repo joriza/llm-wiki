@@ -1,4 +1,5 @@
 # Resumen: Cómo dejar de ser gordo compu y ser gordo empresarial
+![Thumbnail](https://i.ytimg.com/vi/NUr6WVl1u0k/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/` (afín a emprendimiento/programación: cruce con `agentes-de-codigo/`).

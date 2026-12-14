@@ -1,4 +1,5 @@
 # Resumen: Sand Battery Heaters — How To Build DIY Solar Powered Heat Drums
+![Thumbnail](https://i.ytimg.com/vi/tQZjVMPRDiY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

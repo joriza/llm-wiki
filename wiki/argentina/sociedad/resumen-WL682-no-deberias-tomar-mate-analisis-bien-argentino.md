@@ -1,4 +1,5 @@
 # WL-682 — NO deberías tomar mate...
+![Thumbnail](https://i.ytimg.com/vi/vtMBf4uQEXw/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=vtMBf4uQEXw) · Canal: Análisis Bien Argentino (1.ª fuente, Rosendo Grob desde Corrientes) · 2026-06-21 · 14:46 · Raw: `raw/argentina/sociedad/2026-06-21-no-deberias-tomar-mate.md` (ASR)
 

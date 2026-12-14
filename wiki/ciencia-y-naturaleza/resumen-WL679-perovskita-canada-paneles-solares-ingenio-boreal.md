@@ -1,4 +1,5 @@
 # WL-679 — El Nuevo Invento de Canadá que Reemplazará los Paneles Solares para Siempre
+![Thumbnail](https://i.ytimg.com/vi/lOjlVAYRIuc/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=lOjlVAYRIuc) · Canal: Ingenio Boreal (1.ª fuente) · 2026-11-19 · 23:35 · Raw: `raw/ciencia-y-naturaleza/2026-11-20-el-nuevo-invento-de-canada-que-reemplazara-los-paneles-solares-para-siempre.md` (ASR)
 

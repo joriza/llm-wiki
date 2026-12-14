@@ -1,4 +1,5 @@
 # WL-871 — Software 3.0, año y medio después: el prompt que escribe los programas
+![Thumbnail](https://i.ytimg.com/vi/_djtNO8YvK4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-29-software-3-0-ano-y-medio-despues-el-prompt-que-escribe-los-programas.md`
 - **Video**: https://www.youtube.com/watch?v=_djtNO8YvK4

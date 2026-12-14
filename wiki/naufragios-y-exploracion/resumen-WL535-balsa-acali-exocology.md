@@ -1,4 +1,5 @@
 # WL-535 — 101 DÍAS DE BRUTALIDAD Y BELLEZA: El Experimento de la Balsa Acali
+![Thumbnail](https://i.ytimg.com/vi/4e1dlf-rQi8/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-04-101-dias-de-brutalidad-y-belleza-el-experimento-de-la-balsa-acali.md` ([Vídeo](https://www.youtube.com/watch?v=4e1dlf-rQi8))
 - **Canal**: Exocology (1.ª fuente WL)

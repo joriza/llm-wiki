@@ -1,4 +1,5 @@
 # Resumen: 5 trucos de diseño de casas (Parte 2)
+![Thumbnail](https://i.ytimg.com/vi/xteeXKbsz7c/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

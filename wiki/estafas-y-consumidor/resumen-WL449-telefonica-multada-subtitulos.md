@@ -1,4 +1,5 @@
 # WL-449 — Telefónica multada por no subtitular
+![Thumbnail](https://i.ytimg.com/vi/JIQAkm9TSxc/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-75/2026-08-25-telefonica-multada-por-no-subtitular.md` ([Vídeo](https://www.youtube.com/watch?v=JIQAkm9TSxc))
 - **Canal**: DotTech-ES

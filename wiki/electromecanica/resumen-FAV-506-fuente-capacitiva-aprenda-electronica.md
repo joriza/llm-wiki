@@ -1,4 +1,5 @@
 # Resumen: Fuente capacitiva 120 V → 12 V (Aprenda Electrónica)
+![Thumbnail](https://i.ytimg.com/vi/yBCiz6xEB-4/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-fuente-capacitiva-aprenda-electronica.md` ([YouTube](https://www.youtube.com/watch?v=yBCiz6xEB-4), FAV-506, carpeta Electromecanica/Proyectos)
 - **Canal**: Aprenda Electronica

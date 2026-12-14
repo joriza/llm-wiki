@@ -1,4 +1,5 @@
 # FAV-435 — Empieza a hacer apps sin saber programar (podcast Lunaticoin con Alan Buscaglia)
+![Thumbnail](https://i.ytimg.com/vi/5Ts_EX73o1Y/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=5Ts_EX73o1Y) — Podcast **Lunaticoin** (Luna, Bitcoin/soberanía/tecnología), invitado **Alan Buscaglia** («Gentleman Programming», desarrollador ~16 años, Microsoft MVP y Google Developer Expert en Angular, Argentina→Barcelona), publicado 2026-09-10, 90:54, ES-AR (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-podcast-lunaticoin-alan-buscaglia-apps-sin-programar.md`

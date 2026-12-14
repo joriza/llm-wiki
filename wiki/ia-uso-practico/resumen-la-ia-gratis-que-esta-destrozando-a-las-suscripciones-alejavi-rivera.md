@@ -1,4 +1,5 @@
 # Resumen: La IA GRATIS que está DESTROZANDO a las Suscripciones de Pago
+![Thumbnail](https://i.ytimg.com/vi/VAw9w_IRMEs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña-guía: 5-6 herramientas open source privadas).
 - **Canal**: Alejavi Rivera (ver [[alejavi-rivera]], 6.ª fuente del lote).

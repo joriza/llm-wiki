@@ -1,4 +1,5 @@
 # WL-741 — ¿A quién hacerle caso? Padre Rico vs Padre Pobre (según los números)
+![Thumbnail](https://i.ytimg.com/vi/q5gwldBRk4A/hqdefault.jpg)
 
 - **ID**: WL-741 · **Índice del cache**: 33/35 (relevo 7, tramo 105).
 - **Fuente original**: `raw/desarrollo-personal/2026-11-20-a-quien-hacerle-caso-padre-rico-vs-padre-pobre-segun-los-numeros.md` (subtítulos manuales es).

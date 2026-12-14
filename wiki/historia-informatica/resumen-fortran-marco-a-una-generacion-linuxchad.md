@@ -1,4 +1,5 @@
 # Resumen: FORTRAN marcó a una generación
+![Thumbnail](https://i.ytimg.com/vi/KWn9gL2PCQc/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `historia-informatica/`.

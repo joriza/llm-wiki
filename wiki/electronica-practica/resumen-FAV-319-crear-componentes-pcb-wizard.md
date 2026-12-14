@@ -1,4 +1,5 @@
 # Cómo crear componentes en PCB Wizard (Kriss Electronics)
+![Thumbnail](https://i.ytimg.com/vi/iT3pGlj_hec/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=iT3pGlj_hec)
 - **Canal**: Kriss Electronics

@@ -1,4 +1,5 @@
 # WL-222 · Google cierra Android en 2027 (y nadie lo va a parar)
+![Thumbnail](https://i.ytimg.com/vi/NLxyj4uwksA/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-15-google-cierra-android-en-2027-y-nadie-lo-va-a-parar.md`
 - **Video**: [Google cierra Android en 2027 (y nadie lo va a parar)](https://www.youtube.com/watch?v=NLxyj4uwksA)

@@ -1,4 +1,5 @@
 # Una Resistencia Sensible a la Luz. Fotoresistencia (LDR)
+![Thumbnail](https://i.ytimg.com/vi/1vWbqf7cHLg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=1vWbqf7cHLg)
 - **Canal**: Cienciabit: Ciencia y Tecnología

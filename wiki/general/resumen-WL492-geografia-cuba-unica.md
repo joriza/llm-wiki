@@ -1,4 +1,5 @@
 # WL-492 — ¿Por Qué la Geografía de CUBA es Única en el Mundo?
+![Thumbnail](https://i.ytimg.com/vi/DI6gvqENrLo/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-30-por-que-la-geografia-de-cuba-es-unica-en-el-mundo.md` ([Vídeo](https://www.youtube.com/watch?v=DI6gvqENrLo))
 - **Canal**: Planeta al Descubierto (1.ª fuente WL)

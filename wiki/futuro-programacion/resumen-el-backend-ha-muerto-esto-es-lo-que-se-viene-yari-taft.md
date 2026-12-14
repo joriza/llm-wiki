@@ -1,4 +1,5 @@
 # Resumen: El Backend Ha MUERTO: Esto es Lo Que Se Viene
+![Thumbnail](https://i.ytimg.com/vi/jXlCBAUvfos/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

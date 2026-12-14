@@ -1,4 +1,5 @@
 # WL-841 — ¿Cómo Diseñé un Pozo Canadiense para Climatizar mi Casa de 100 m²? | Diseño, Cálculos y Resultados
+![Thumbnail](https://i.ytimg.com/vi/yj7TuMqm-lU/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2026-09-07-como-disene-un-pozo-canadiense-para-climatizar-mi-casa-de-100-m2-diseno-calculos.md`
 - **Video**: https://www.youtube.com/watch?v=yj7TuMqm-lU

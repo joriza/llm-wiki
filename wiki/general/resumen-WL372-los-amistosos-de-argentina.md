@@ -1,4 +1,5 @@
 # Resumen WL-372: LOS AMISTOSOS DE ARGENTINA — Maxi Fontán
+![Thumbnail](https://i.ytimg.com/vi/NiFrUdMVjKw/hqdefault.jpg)
 
 **Fuente original:** `raw/general/2026-09-11-los-amistosos-de-argentina.md` (YouTube: `NiFrUdMVjKw`, canal **Maxi Fontán**, publicado 2026-09-11, 0:54).
 

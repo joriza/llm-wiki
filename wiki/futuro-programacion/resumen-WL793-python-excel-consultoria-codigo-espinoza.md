@@ -1,4 +1,5 @@
 # WL-793 — Python + Excel: el combo que puede pagar $80/hora en consultoría
+![Thumbnail](https://i.ytimg.com/vi/Y2HxIerdLAQ/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/futuro-programacion/2026-02-24-python-excel-el-combo-que-puede-pagar-80-hora-en-consultoria.md`
 - **Video**: https://www.youtube.com/watch?v=Y2HxIerdLAQ

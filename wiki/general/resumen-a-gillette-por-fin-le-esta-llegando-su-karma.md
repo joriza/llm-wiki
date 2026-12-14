@@ -1,4 +1,5 @@
 # Resumen: A Gillette (por fin) le está llegando su KARMA…
+![Thumbnail](https://i.ytimg.com/vi/pf2MtrMHc7g/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-11-09-a-gillette-por-fin-le-esta-llegando-su-karma.md](../../raw/general/2026-11-09-a-gillette-por-fin-le-esta-llegando-su-karma.md) ([vídeo](https://www.youtube.com/watch?v=pf2MtrMHc7g))
 - **Canal**: Se Lo Buscaron

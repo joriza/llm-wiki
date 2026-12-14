@@ -1,4 +1,5 @@
 # WL-318 — 15 SITIOS WEB BRUTALES que deberías guardar en FAVORITOS
+![Thumbnail](https://i.ytimg.com/vi/vy587lRWmv0/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-11-13-15-sitios-web-brutales-que-deberias-guardar-en-favoritos.md`
 - **Video**: [vy587lRWmv0](https://www.youtube.com/watch?v=vy587lRWmv0) (08:20, publicado 2026-11-13)

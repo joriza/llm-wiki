@@ -1,4 +1,5 @@
 # Resumen: 25 años presa por posteo racista en este país
+![Thumbnail](https://i.ytimg.com/vi/RwP-eyiios0/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-02-13-25-anos-presa-por-posteo-racista-en-este-pais.md](../../raw/argentina/sociedad/2026-02-13-25-anos-presa-por-posteo-racista-en-este-pais.md) ([vídeo](https://www.youtube.com/watch?v=RwP-eyiios0))
 - **Canal**: SupervivenciaModerna

@@ -1,4 +1,5 @@
 # Resumen: 25+ Algorithms Simply Explained in 40 Minutes
+![Thumbnail](https://i.ytimg.com/vi/AU9tsGVnmvM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

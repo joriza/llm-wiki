@@ -1,4 +1,5 @@
 # WL-752 — El Gallinero que Funciona SIN Olor y SIN Limpieza Diaria... Y Además Abona tu Huerta (Sabiduría Rural)
+![Thumbnail](https://i.ytimg.com/vi/g-pSuTc4z3U/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-10-27-el-gallinero-que-funciona-sin-olor-y-sin-limpieza-diaria-y-ademas-abona-tu-huert.md` ([YouTube](https://www.youtube.com/watch?v=g-pSuTc4z3U))
 - **Canal**: Sabiduría Rural (1.ª fuente en la wiki)

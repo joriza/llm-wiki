@@ -1,4 +1,5 @@
 # WL-550 — Vas a ALQUILAR tu próximo teléfono
+![Thumbnail](https://i.ytimg.com/vi/rVVzsM9Zock/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-25-vas-a-alquilar-tu-proximo-telefono.md` ([Vídeo](https://www.youtube.com/watch?v=rVVzsM9Zock))
 - **Canal**: SupraPixel (formato after/debate con el editor «Flan»)

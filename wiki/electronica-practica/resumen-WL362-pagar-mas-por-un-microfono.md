@@ -1,4 +1,5 @@
 # Resumen WL-362: Pagar más por un micrófono, ¿vale la pena? — SupraPixel
+![Thumbnail](https://i.ytimg.com/vi/L2iMZIVYMAg/hqdefault.jpg)
 
 **Fuente original:** `raw/electronica-practica/2026-09-29-pagar-mas-por-un-microfono-vale-la-pena.md` (YouTube: `L2iMZIVYMAg`, canal **SupraPixel**, publicado 2026-09-29, 21:09).
 

@@ -1,4 +1,5 @@
 # Resumen: El secreto de por qué Grido es tan barato (recorrido por la fábrica)
+![Thumbnail](https://i.ytimg.com/vi/1eU5LvRfAYg/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-31-el-secreto-de-por-que-grido-es-tan-barato.md` (WL-99, tramo 7)
 - **URL**: https://www.youtube.com/watch?v=1eU5LvRfAYg

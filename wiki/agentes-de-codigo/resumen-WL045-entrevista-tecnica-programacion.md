@@ -1,4 +1,5 @@
 # Resumen: Así se supera una entrevista técnica de programación
+![Thumbnail](https://i.ytimg.com/vi/y0dQRmx9ZZM/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-12-asi-se-supera-una-entrevista-tecnica-de-programacion.md` (WL-45, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=y0dQRmx9ZZM

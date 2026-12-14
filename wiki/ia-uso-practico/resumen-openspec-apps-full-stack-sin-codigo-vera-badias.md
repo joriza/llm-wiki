@@ -1,4 +1,5 @@
 # Resumen: ¡Gratis! OpenSpec te CONSTRUYE apps full stack sin código como lo hacen los EXPERTOS de la IA
+![Thumbnail](https://i.ytimg.com/vi/oHDbRdfDUc8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: desarrollo dirigido por especificaciones con OpenSpec).
 - **Canal**: Vera Badías (página de entidad pendiente de consolidación).

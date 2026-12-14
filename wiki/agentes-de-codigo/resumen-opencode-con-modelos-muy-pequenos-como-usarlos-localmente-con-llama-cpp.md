@@ -1,4 +1,5 @@
 # Resumen: OpenCode con Modelos Muy Pequeños — cómo usarlos localmente con llama.cpp
+![Thumbnail](https://i.ytimg.com/vi/d38_pBOYjFk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

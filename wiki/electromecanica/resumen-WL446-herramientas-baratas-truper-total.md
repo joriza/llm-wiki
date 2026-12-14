@@ -1,4 +1,5 @@
 # WL-446 — Cómo te ESTAFAN las herramientas "baratas": lección práctica con Truper y Total
+![Thumbnail](https://i.ytimg.com/vi/7XhrQCGiL7Y/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-74/2025-09-23-como-te-estafan-las-herramientas-baratas-leccion-practica-con-truper-y-total.md` ([Vídeo](https://www.youtube.com/watch?v=7XhrQCGiL7Y))
 - **Canal**: Global Cars (voz «Auto Diesel Hub» — discrepancia de marca de canal, metadatos mandan: Global Cars)

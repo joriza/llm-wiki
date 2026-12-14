@@ -1,4 +1,5 @@
 # FAV-463 — ANÉCDOTA: Base de datos SIN RELACIONES y sin PK (TodoCode)
+![Thumbnail](https://i.ytimg.com/vi/gNAQL-4hxUw/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=gNAQL-4hxUw) — Canal **TodoCode** (Luisina), publicado 2026-05-17, 14:09, ES (subtítulos automáticos). Serie «anécdotas de suscriptores».
 - **Raw**: `raw/informatica/2026-11-15-anecdota-bd-sin-relaciones-tocode.md`

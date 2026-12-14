@@ -1,4 +1,5 @@
 # WL-357 — Esfuerzo, estudio, trabajo: NADA ALCANZA (Mayra Arena en #LaCumbre)
+![Thumbnail](https://i.ytimg.com/vi/AZCDAoOb6lc/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-09-14-esfuerzo-estudio-trabajo-nada-alcanza-mayra-arena-en-lacumbre.md` ([vídeo](https://www.youtube.com/watch?v=AZCDAoOb6lc))
 - **Canal**: SE VIENE

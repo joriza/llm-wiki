@@ -1,4 +1,5 @@
 # Resumen: FastHTML — El nuevo framework para crear webs con Python
+![Thumbnail](https://i.ytimg.com/vi/wzyriWPkh8U/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

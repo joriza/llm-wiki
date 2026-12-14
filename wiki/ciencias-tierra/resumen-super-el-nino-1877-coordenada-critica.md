@@ -1,4 +1,5 @@
 # Resumen: El Súper El Niño Ya Iguala al de 1877 — Esto Es lo que Pasó Entonces
+![Thumbnail](https://i.ytimg.com/vi/uDBXpyhokfI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo de divulgación científica).
 - **Canal**: [[coordenada-critica]].

@@ -1,4 +1,5 @@
 # Resumen: ¿Programar bien? PEP8, Linters, Formatters y Git Hooks
+![Thumbnail](https://i.ytimg.com/vi/NtobWmD1A0w/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

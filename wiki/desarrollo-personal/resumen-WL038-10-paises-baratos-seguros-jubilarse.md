@@ -1,4 +1,5 @@
 # Resumen: Los 10 países más baratos y seguros para jubilarse y retirarse
+![Thumbnail](https://i.ytimg.com/vi/Ujx3oOO0C9M/hqdefault.jpg)
 
 - **Fuente original**: `raw/desarrollo-personal/2026-10-13-los-10-paises-mas-baratos-y-seguros-para-jubilarse-y-retirarse.md` (WL-38, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=Ujx3oOO0C9M

@@ -1,4 +1,5 @@
 # WL-753 — Cisterna Antigua de 5.000 Litros: Agua de Lluvia Limpia Todo el Año SIN Pozo y SIN Electricidad (Tierra Sabia)
+![Thumbnail](https://i.ytimg.com/vi/be3Tgco3VMQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-11-07-cisterna-antigua-de-5-000-litros-agua-de-lluvia-limpia-todo-el-ano-sin-pozo-y-si.md` ([YouTube](https://www.youtube.com/watch?v=be3Tgco3VMQ))
 - **Canal**: Tierra Sabia (1.ª fuente en la wiki)

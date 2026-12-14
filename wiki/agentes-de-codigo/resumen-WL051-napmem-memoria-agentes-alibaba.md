@@ -1,4 +1,5 @@
 # Resumen: Tu agente no debería recibir recuerdos: debería navegarlos (NapMem, Alibaba)
+![Thumbnail](https://i.ytimg.com/vi/rl-a2bZ1vKA/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-09-tu-agente-no-deberia-recibir-recuerdos-deberia-navegarlos-napmem-alibaba.md` (WL-51, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=rl-a2bZ1vKA

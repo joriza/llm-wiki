@@ -1,4 +1,5 @@
 # FAV-443 — Liberar espacio en Disco C / optimizar PC Windows 7–11
+![Thumbnail](https://i.ytimg.com/vi/QjzAA-vRCp0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=QjzAA-vRCp0) — Canal **La Mano Tecno**, publicado 2022-10-24, 12:12, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-liberar-espacio-disco-c-windows.md`

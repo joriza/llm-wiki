@@ -1,4 +1,5 @@
 # WL-532 — El nuevo trabajo tech que paga una fortuna (Forward Deploy Engineer)
+![Thumbnail](https://i.ytimg.com/vi/euaPTPTd8u0/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-27-el-nuevo-trabajo-tech-que-paga-una-fortuna.md` ([Vídeo](https://www.youtube.com/watch?v=euaPTPTd8u0))
 - **Canal**: hdeleon.net — Héctor de León (2.ª fuente WL; [[hdeleon-net]] +1)

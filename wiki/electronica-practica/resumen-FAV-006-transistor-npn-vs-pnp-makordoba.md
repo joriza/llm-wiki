@@ -1,4 +1,5 @@
 # Transistor NPN y PNP: La Guía Definitiva para NO volver a confundirlos
+![Thumbnail](https://i.ytimg.com/vi/XRVzR1HwNk0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=XRVzR1HwNk0)
 - **Canal**: El Aula Virtual de makordoba

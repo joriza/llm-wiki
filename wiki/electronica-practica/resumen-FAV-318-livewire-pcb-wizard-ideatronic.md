@@ -1,4 +1,5 @@
 # LiveWire y PCB Wizard 2017 (Ideatronic)
+![Thumbnail](https://i.ytimg.com/vi/Ik3_e90AhPQ/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Ik3_e90AhPQ)
 - **Canal**: Ideatronic

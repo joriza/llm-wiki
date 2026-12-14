@@ -1,4 +1,5 @@
 # Resumen: Repara o modifica tu cautín — con datos (A. Electronic)
+![Thumbnail](https://i.ytimg.com/vi/uyFW6-19NDo/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-reparar-modificar-cautin.md` ([YouTube](https://www.youtube.com/watch?v=uyFW6-19NDo), FAV-542, carpeta Electromecanica)
 - **Canal**: A. Electronic

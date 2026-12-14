@@ -1,4 +1,5 @@
 # WL-555 — Amplificador Technics SAGX505 detonado
+![Thumbnail](https://i.ytimg.com/vi/MDpKSVRBvKM/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-08-21-amplificador-technics-sagx505-detonado.md` ([Vídeo](https://www.youtube.com/watch?v=MDpKSVRBvKM))
 - **Canal**: David Lightman (reparación de electrónica)

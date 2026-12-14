@@ -1,4 +1,5 @@
 # Resumen: ¿Vale la pena construir con paneles SIP? Lo bueno y lo malo antes de decidir
+![Thumbnail](https://i.ytimg.com/vi/iVs_uerLjiM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

@@ -1,4 +1,5 @@
 # WL-203 · Claude Opus 5.5: La revolución en la creación de videos
+![Thumbnail](https://i.ytimg.com/vi/sHfxp_AVRlw/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-28-claude-opus-5-5-la-revolucion-en-la-creacion-de-videos.md`
 - **Video**: [Claude Opus 5.5: La revolución en la creación de videos](https://www.youtube.com/watch?v=sHfxp_AVRlw)

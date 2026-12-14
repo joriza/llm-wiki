@@ -1,4 +1,5 @@
 # WL-412 — ¿Buscar trabajo volvió a ser como antes?
+![Thumbnail](https://i.ytimg.com/vi/qEvVAyWo3_s/hqdefault.jpg)
 
 - **Fuente**: `raw/argentina/sociedad/2026-09-10-buscar-trabajo-volvio-a-ser-como-antes.md` (`qEvVAyWo3_s`, https://www.youtube.com/watch?v=qEvVAyWo3_s)
 - **Canal**: Dos Dager (2.ª fuente WL; WL-146)

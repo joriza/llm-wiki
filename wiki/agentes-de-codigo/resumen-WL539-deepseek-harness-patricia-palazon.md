@@ -1,4 +1,5 @@
 # WL-539 — DeepSeek Harness CAMBIA las reglas: ¿Adiós a Claude Code y Codex?
+![Thumbnail](https://i.ytimg.com/vi/Ly2R2-Ga8e4/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-26-deepseek-harness-cambia-las-reglas-adios-a-claude-code-y-codex.md` ([Vídeo](https://www.youtube.com/watch?v=Ly2R2-Ga8e4))
 - **Canal**: Patricia Palazón | IA

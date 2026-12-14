@@ -1,4 +1,5 @@
 # Resumen: Creando una API Flask Python — Super fácil — Ven y crea tu primer API
+![Thumbnail](https://i.ytimg.com/vi/6Otaw6XhXf0/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

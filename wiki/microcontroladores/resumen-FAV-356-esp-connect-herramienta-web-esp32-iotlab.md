@@ -1,4 +1,5 @@
 # FAV-356 — Si NO USAS esta Herramienta, estás PERDIENDO TIEMPO con tu ESP32
+![Thumbnail](https://i.ytimg.com/vi/lnS9YQuderI/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=lnS9YQuderI) · canal IoT Lab · 2025-12-21 · 13:26 · FAV-356
 - **Transcripción**: `raw/microcontroladores/2025-12-21-esp-connect-herramienta-web-esp32-iotlab.md`

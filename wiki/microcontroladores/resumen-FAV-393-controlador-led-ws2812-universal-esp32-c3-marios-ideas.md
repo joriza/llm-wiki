@@ -1,4 +1,5 @@
 # Controlador LED WS2812 universal con ESP32-C3
+![Thumbnail](https://i.ytimg.com/vi/wHnuPH63Hng/hqdefault.jpg)
 
 **Fuente**: [Construcción de un controlador LED universal WS2812 con ESP32-C3](https://www.youtube.com/watch?v=wHnuPH63Hng)
 **Canal**: Mario's Ideas · **Publicado**: 2025-11-26 · **Duración**: 14:46 · **Idioma**: en (subs automáticos)

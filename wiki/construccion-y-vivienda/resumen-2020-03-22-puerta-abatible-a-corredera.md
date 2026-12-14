@@ -1,4 +1,5 @@
 # Resumen: Cómo convertir una puerta abatible en una puerta corredera (sin obra)
+![Thumbnail](https://i.ytimg.com/vi/ZCuSYZ7aPQ4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

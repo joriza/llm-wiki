@@ -1,4 +1,5 @@
 # WL-331 — OpenClaw 2.0: la actualización que puede cambiarlo todo en la IA
+![Thumbnail](https://i.ytimg.com/vi/mZAwl0XqlaY/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-21-openclaw-2-0-la-actualizacion-que-puede-cambiarlo-todo-en-la-ia.md` ([vídeo](https://www.youtube.com/watch?v=mZAwl0XqlaY))
 - **Canal**: CodeSimple

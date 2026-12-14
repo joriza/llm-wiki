@@ -1,4 +1,5 @@
 # El mayor TIMO de la informática? (Y2K)
+![Thumbnail](https://i.ytimg.com/vi/KfC_gkjZewM/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/2026-10-11-el-mayor-timo-de-la-informatica.md`
 - **Video**: [El mayor TIMO de la informática?](https://www.youtube.com/watch?v=KfC_gkjZewM)

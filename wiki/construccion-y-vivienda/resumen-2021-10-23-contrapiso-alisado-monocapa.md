@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer un contrapiso de cemento alisado (solera lista para colocar pisos)
+![Thumbnail](https://i.ytimg.com/vi/UljqVUbQFkk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

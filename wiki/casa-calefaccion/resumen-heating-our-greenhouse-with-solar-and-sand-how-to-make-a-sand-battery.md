@@ -1,4 +1,5 @@
 # Resumen: Heating Our Greenhouse With Solar And Sand! How To Make A Sand Battery
+![Thumbnail](https://i.ytimg.com/vi/g1V6d8y3rqg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

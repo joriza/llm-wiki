@@ -1,4 +1,5 @@
 # Resumen: Clase de Recorridos de Grafos en Python (04.nov.2021)
+![Thumbnail](https://i.ytimg.com/vi/4pHDA85H6pw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

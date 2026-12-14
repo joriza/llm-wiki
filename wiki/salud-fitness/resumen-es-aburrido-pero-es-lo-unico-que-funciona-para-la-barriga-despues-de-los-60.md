@@ -1,4 +1,5 @@
 # Resumen: Es aburrido, pero es lo único que funciona para la BARRIGA después de los 60
+![Thumbnail](https://i.ytimg.com/vi/uo25nq42dc8/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-10-07-es-aburrido-pero-es-lo-unico-que-funciona-para-la-barriga-despues-de-los-60.md](../../raw/general/2026-10-07-es-aburrido-pero-es-lo-unico-que-funciona-para-la-barriga-despues-de-los-60.md) ([vídeo](https://www.youtube.com/watch?v=uo25nq42dc8))
 - **Canal**: Marc te cuida (cierre con «aquí en Vitónica te cuida» — canal vinculado a la marca Vitónica [ASR — verificar])

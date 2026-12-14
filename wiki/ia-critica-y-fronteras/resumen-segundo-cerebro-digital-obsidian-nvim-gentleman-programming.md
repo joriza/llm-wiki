@@ -1,4 +1,5 @@
 # Resumen: Construye tu Segundo Cerebro Digital | Obsidian + NVIM | Organiza Tu Vida
+![Thumbnail](https://i.ytimg.com/vi/6HSc2l0oyws/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial: segundo cerebro con Obsidian y Neovim, flujo manual).
 - **Canal**: [[gentleman-programming]] (Alan).

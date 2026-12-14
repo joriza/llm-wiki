@@ -1,4 +1,5 @@
 # Resumen: Lo que NO QUIEREN que SEPAS del SISTEMA EDUCATIVO | Noam Chomsky
+![Thumbnail](https://i.ytimg.com/vi/KB7IV_GhjTY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía política y educación).
 - **Canal**: [[cafe-kyoto]].

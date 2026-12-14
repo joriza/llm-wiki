@@ -1,4 +1,5 @@
 # WL-629 — Esta mezcla de $3 ENFRÍA tu techo de lámina PARA SIEMPRE
+![Thumbnail](https://i.ytimg.com/vi/uw017W74bM8/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-08-05-esta-mezcla-de-3-enfria-tu-techo-de-lamina-para-siempre-las-grandes-marcas-ocult.md` ([Vídeo](https://www.youtube.com/watch?v=uw017W74bM8))
 - **Canal**: El Manual Clandestino (1.ª fuente; formato content-farm mexicano — «las grandes marcas OCULTARON el secreto»)

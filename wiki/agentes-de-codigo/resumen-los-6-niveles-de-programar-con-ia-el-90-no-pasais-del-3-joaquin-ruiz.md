@@ -1,4 +1,5 @@
 # Resumen: Los 6 NIVELES de programar con IA (el 90% NO pasáis del 3)
+![Thumbnail](https://i.ytimg.com/vi/acpGOnJ-iAk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

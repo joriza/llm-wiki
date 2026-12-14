@@ -1,4 +1,5 @@
 # WL-321 — El MIT quiere cambiar la educación universitaria para siempre por la IA
+![Thumbnail](https://i.ytimg.com/vi/iPWiJr1StJA/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-11-14-el-mit-quiere-cambiar-la-educacion-universitaria-para-siempre-por-la-ia.md`
 - **Video**: [iPWiJr1StJA](https://www.youtube.com/watch?v=iPWiJr1StJA) (21:31, publicado 2026-11-14)

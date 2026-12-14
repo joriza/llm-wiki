@@ -1,4 +1,5 @@
 # Método de serigrafía casera PCB (Ideatronic)
+![Thumbnail](https://i.ytimg.com/vi/fpGmO3iJMoA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=fpGmO3iJMoA)
 - **Canal**: Ideatronic

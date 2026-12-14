@@ -1,4 +1,5 @@
 # Resumen: Tutorial Flask: Framework de Python para Aplicaciones Web (Desde Cero)
+![Thumbnail](https://i.ytimg.com/vi/-1DmVCPB6H8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

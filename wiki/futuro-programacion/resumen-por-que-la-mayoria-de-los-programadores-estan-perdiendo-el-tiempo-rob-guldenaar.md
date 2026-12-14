@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué la mayoría de los programadores están perdiendo el tiempo?
+![Thumbnail](https://i.ytimg.com/vi/8e_GT2Jmv88/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

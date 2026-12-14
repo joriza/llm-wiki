@@ -1,4 +1,5 @@
 # WL-189 · ¿Es el Final de los LLMs? (NCM)
+![Thumbnail](https://i.ytimg.com/vi/LKBe_Z2A0fU/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-22-es-el-final-de-los-llms-ncm.md` (`LKBe_Z2A0fU`)
 - **Canal**: Marfil Lab · **Publicado**: 2026-10-22 · **Duración**: ~31 min · **Idioma**: español (subtítulos automáticos)

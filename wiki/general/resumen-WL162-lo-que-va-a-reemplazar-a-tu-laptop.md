@@ -1,4 +1,5 @@
 # Lo que va a reemplazar a tu laptop ya está en tu bolsillo
+![Thumbnail](https://i.ytimg.com/vi/lgC7MZS_R30/hqdefault.jpg)
 
 - **Fuente**: `raw/general/2026-10-21-lo-que-va-a-reemplazar-a-tu-laptop-ya-esta-en-tu-bolsillo.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=lgC7MZS_R30))
 - **Canal**: Titanes Tecnológicos

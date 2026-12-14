@@ -1,4 +1,5 @@
 # Resumen: La verdadera razón por la que América Latina nunca alcanzó a Estados Unidos
+![Thumbnail](https://i.ytimg.com/vi/k_dB7KyOjYI/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-10-30-la-verdadera-razon-por-la-que-america-latina-nunca-alcanzo-a-estados-unidos.md` (WL-77, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=k_dB7KyOjYI

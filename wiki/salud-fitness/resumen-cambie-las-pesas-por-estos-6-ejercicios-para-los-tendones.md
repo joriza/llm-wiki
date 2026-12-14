@@ -1,4 +1,5 @@
 # Resumen: Cambié las pesas por estos 6 ejercicios para los tendones — resultados impactantes
+![Thumbnail](https://i.ytimg.com/vi/G8TVKkW122g/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/2026-11-09-cambie-las-pesas-por-estos-6-ejercicios-para-los-tendones.md](../../raw/general/2026-11-09-cambie-las-pesas-por-estos-6-ejercicios-para-los-tendones.md) ([vídeo](https://www.youtube.com/watch?v=G8TVKkW122g))
 - **Canal**: Fuerza y Forma

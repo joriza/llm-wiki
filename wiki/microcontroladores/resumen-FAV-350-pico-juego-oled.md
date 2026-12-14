@@ -1,4 +1,5 @@
 # FAV-350 — El primer juego con Raspberry Pi Pico: pantalla OLED y librerías (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/SavAmyic_J4/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2021-03-22-pico-juego-oled-space-invaders.md` — https://www.youtube.com/watch?v=SavAmyic_J4 — canal El profe García, 2021-03-22, 08:05, español (subs automáticos). La URL lleva `list=` e `index=` de playlist ajena — procesado como video suelto (regla S4).
 - **Dominio**: `electronica-practica/`.

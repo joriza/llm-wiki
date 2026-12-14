@@ -1,4 +1,5 @@
 # Resumen: Licor de miel artesanal casero
+![Thumbnail](https://i.ytimg.com/vi/sHoHYS-g01s/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2023-08-06-no-me-esperaba-esta-delicia-como-hacer-licor-de-miel-artesanal-casero.md](../../raw/cocina/2023-08-06-no-me-esperaba-esta-delicia-como-hacer-licor-de-miel-artesanal-casero.md) ([vídeo](https://www.youtube.com/watch?v=sHoHYS-g01s))
 - **Canal**: NoSoyNormal Cerveceria

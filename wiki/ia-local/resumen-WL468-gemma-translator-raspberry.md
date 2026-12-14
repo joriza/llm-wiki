@@ -1,4 +1,5 @@
 # WL-468 — Build the Gemma Translator: No Internet Required
+![Thumbnail](https://i.ytimg.com/vi/tyELRiuEG40/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-23-build-the-gemma-translator-no-internet-required.md` ([Vídeo](https://www.youtube.com/watch?v=tyELRiuEG40))
 - **Canal**: DroneBot Workshop

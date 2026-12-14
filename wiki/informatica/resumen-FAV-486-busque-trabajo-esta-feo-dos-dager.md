@@ -1,4 +1,5 @@
 # FAV-486 — Intenté buscar trabajo y está feo (Dos Dager)
+![Thumbnail](https://i.ytimg.com/vi/U8TTljf4hWk/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=U8TTljf4hWk) — Canal **Dos Dager**, publicado 2026-05-08, 11:03, ES (subtítulos automáticos; tono informal argentino).
 - **Raw**: `raw/informatica/2026-11-15-busque-trabajo-y-esta-feo-dos-dager.md`

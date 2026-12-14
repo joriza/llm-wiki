@@ -1,4 +1,5 @@
 # Resumen: Curso completo cómo construir una casa de 2 pisos (tráiler de playlist)
+![Thumbnail](https://i.ytimg.com/vi/ScKGWLWiUhg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

@@ -1,4 +1,5 @@
 # Resumen: Cuánto tienes que Caminar para Perder Grasa y Vivir más?
+![Thumbnail](https://i.ytimg.com/vi/8tx_ISdZpa8/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2024-12-26-cuanto-tienes-que-caminar-para-perder-grasa-y-vivir-mas.md](../../raw/salud-fitness/2024-12-26-cuanto-tienes-que-caminar-para-perder-grasa-y-vivir-mas.md) ([vídeo](https://www.youtube.com/watch?v=8tx_ISdZpa8))
 - **Canal**: DR LA ROSA (Sebastián La Rosa — médico clínico, ex-sanatorio, referencias de escalada/Aconcagua verificables en su historia personal)

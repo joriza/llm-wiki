@@ -1,4 +1,5 @@
 # La verdad sobre Simón Bolívar detrás del mito (El Canal del Coronel, 2024-06-11)
+![Thumbnail](https://i.ytimg.com/vi/w_SAGllbThI/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2024-06-11-la-verdad-sobre-simon-bolivar-detras-del-mito-el-canal-del-coronel.md`](../../raw/argentina/historia/2024-06-11-la-verdad-sobre-simon-bolivar-detras-del-mito-el-canal-del-coronel.md) · **Video**: [youtube.com/watch?v=w_SAGllbThI](https://www.youtube.com/watch?v=w_SAGllbThI) · **Canal/entidad**: [[marcelo-gullo-omodeo]] · **Duración**: 06:16
 

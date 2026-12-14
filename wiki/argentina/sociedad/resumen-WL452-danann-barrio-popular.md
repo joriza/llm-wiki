@@ -1,4 +1,5 @@
 # WL-452 — EMMANUEL DANANN REVIENTA CONTRA LA IZQUIERDA POR OFRECER SOLUCIONES "MÁGICAS" PARA LA GENTE
+![Thumbnail](https://i.ytimg.com/vi/yogPCU6X6kQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-75/2026-08-24-emmanuel-danann-revienta-contra-la-izquierda-por-ofrecer-solucionas-magicas-para.md` ([Vídeo](https://www.youtube.com/watch?v=yogPCU6X6kQ))
 - **Canal**: Danann

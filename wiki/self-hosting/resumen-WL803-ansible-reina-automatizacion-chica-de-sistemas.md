@@ -1,4 +1,5 @@
 # WL-803 — ANSIBLE: LA REINA DE LA AUTOMATIZACIÓN
+![Thumbnail](https://i.ytimg.com/vi/yB7oWJbMd3A/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2023-09-18-ansible-la-reina-de-la-automatizacion.md`
 - **Video**: https://www.youtube.com/watch?v=yB7oWJbMd3A

@@ -1,4 +1,5 @@
 # Resumen: Proxy Atómico — creé un potenciador IA infinito y gratis
+![Thumbnail](https://i.ytimg.com/vi/OdK6iUHGamo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

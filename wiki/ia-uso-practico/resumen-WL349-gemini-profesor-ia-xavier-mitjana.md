@@ -1,4 +1,5 @@
 # WL-349 — Google lanza el PROFESOR con IA definitivo (y es gratis)
+![Thumbnail](https://i.ytimg.com/vi/4_fM3Nv8BB0/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-09-16-google-lanza-el-profesor-con-ia-definitivo-y-es-gratis.md` ([vídeo](https://www.youtube.com/watch?v=4_fM3Nv8BB0))
 - **Canal**: Xavier Mitjana

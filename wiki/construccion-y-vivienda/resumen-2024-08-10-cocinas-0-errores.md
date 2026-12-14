@@ -1,4 +1,5 @@
 # Resumen: Diseño de cocinas modernas — 0 % errores (recorrido de aciertos y errores)
+![Thumbnail](https://i.ytimg.com/vi/zLJNYTGXwKA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

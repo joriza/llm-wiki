@@ -1,4 +1,5 @@
 # Resumen: Una casa residencial económica — Casa 51 (Éntasis Arquitectura | Obras Ajenas)
+![Thumbnail](https://i.ytimg.com/vi/RhfFOrEQbKg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

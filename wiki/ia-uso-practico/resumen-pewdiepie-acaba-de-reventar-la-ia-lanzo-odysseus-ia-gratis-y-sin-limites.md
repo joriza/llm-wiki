@@ -1,4 +1,5 @@
 # Resumen: ¡PewDiePie acaba de reventar la IA! Lanzó Odysseus, IA gratis y sin límites
+![Thumbnail](https://i.ytimg.com/vi/80o7xdT7ZiM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-uso-practico/`.

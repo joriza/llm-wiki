@@ -1,4 +1,5 @@
 # Resumen: ¡C# 15 ya está aquí! Estas son sus novedades
+![Thumbnail](https://i.ytimg.com/vi/ryRpsa0TAis/hqdefault.jpg)
 
 - **Fuente original**: [raw/informatica-teoria/2026-11-10-c-sharp-15-ya-esta-aqui-estas-son-sus-novedades.md](../../raw/informatica-teoria/2026-11-10-c-sharp-15-ya-esta-aqui-estas-son-sus-novedades.md) ([vídeo](https://www.youtube.com/watch?v=ryRpsa0TAis))
 - **Canal**: hdeleon.net (Héctor de León)

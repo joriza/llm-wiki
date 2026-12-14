@@ -1,4 +1,5 @@
 # FAV-455 — Arquivo .env: boas práticas, segurança e erros comuns (Adriano AOli - Tech)
+![Thumbnail](https://i.ytimg.com/vi/u1sWHiMBQL0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=u1sWHiMBQL0) — Canal **Adriano AOli - Tech**, publicado 2026-05-18, 26:10, PT (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-arquivo-env-boas-praticas-adriano-aoli.md`

@@ -1,4 +1,5 @@
 # Resumen: Dejé de pagar 4 suscripciones de IA por ESTOS repos
+![Thumbnail](https://i.ytimg.com/vi/5JJgfcJxyyg/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=5JJgfcJxyyg) (fuente 50/57 del lote IA-Recursos)
 - **Canal**: [[fazt]]

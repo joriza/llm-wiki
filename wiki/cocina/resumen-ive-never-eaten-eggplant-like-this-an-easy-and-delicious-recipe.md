@@ -1,4 +1,5 @@
 # Resumen: Berenjenas al horno con costra de queso («Nunca comí berenjenas así»)
+![Thumbnail](https://i.ytimg.com/vi/1pFwv4uS8oY/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-ive-never-eaten-eggplant-like-this-an-easy-and-delicious-recipe.md](../../raw/cocina/UNKNOWN-fecha-ive-never-eaten-eggplant-like-this-an-easy-and-delicious-recipe.md) ([vídeo](https://www.youtube.com/watch?v=1pFwv4uS8oY))
 - **Canal**: UNKNOWN (metadato vacío; el título original quedó además truncado en la descarga)

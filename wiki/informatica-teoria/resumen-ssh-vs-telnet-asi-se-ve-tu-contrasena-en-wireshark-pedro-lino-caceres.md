@@ -1,4 +1,5 @@
 # Resumen: SSH vs Telnet — así se ve tu contraseña en Wireshark (y cómo protegerla)
+![Thumbnail](https://i.ytimg.com/vi/NqMFuDbk-Lg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

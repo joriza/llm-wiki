@@ -1,4 +1,5 @@
 # WL-899 — Las empresas pequeñas no quieren pagar API: por qué el MCP le ganó al RAG
+![Thumbnail](https://i.ytimg.com/vi/mX1DJ2g3pL4/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/agentes-de-codigo/2026-12-05-las-empresas-pequenas-no-quieren-pagar-api-por-que-el-mcp-le-gano-al-rag.md`
 - **Video**: https://www.youtube.com/watch?v=mX1DJ2g3pL4

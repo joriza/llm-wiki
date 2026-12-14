@@ -1,4 +1,5 @@
 # Resumen: Ideas con pollo entero — fiambre de pechuga, arrollado de pata-muslo y relleno de empanadas
+![Thumbnail](https://i.ytimg.com/vi/gLcAr-TETSw/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2026-11-08-ideas-con-pollo-entero.md](../../raw/cocina/2026-11-08-ideas-con-pollo-entero.md) ([vídeo](https://www.youtube.com/watch?v=gLcAr-TETSw))
 - **Canal**: Antonella Belén arboscelli (creadora argentina individual, registro coloquial rioplatense; ASR es automático)

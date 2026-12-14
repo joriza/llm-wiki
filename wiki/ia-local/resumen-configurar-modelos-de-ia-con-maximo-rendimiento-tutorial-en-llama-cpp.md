@@ -1,4 +1,5 @@
 # Resumen: Configurar Modelos de IA con Máximo RENDIMIENTO — Tutorial en llama.cpp
+![Thumbnail](https://i.ytimg.com/vi/FMuUEe-QWXg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

@@ -1,4 +1,5 @@
 # WL-204 · La solución de $0,50 para que duren 4 veces más (lámparas LED automotrices)
+![Thumbnail](https://i.ytimg.com/vi/Hibdwr8SOLI/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-09-29-la-solucion-de-0-50-para-que-duren-4-veces-mas.md`
 - **Video**: [La solución de $0,50 para que duren 4 veces más](https://www.youtube.com/watch?v=Hibdwr8SOLI)

@@ -1,4 +1,5 @@
 # WL-767 — ¿Cómo Funciona una Computadora Cuántica y un Qubit? En Simple (SoyFinantech)
+![Thumbnail](https://i.ytimg.com/vi/-Miqi060k9c/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencia-y-naturaleza/2026-11-24-como-funciona-una-computadora-cuantica-y-un-qubit-en-simple.md` ([YouTube](https://www.youtube.com/watch?v=-Miqi060k9c))
 - **Canal**: SoyFinantech (1.ª fuente en la wiki — divulgación tecnología-financiera; cierra derivando a un «reportaje en Kia News» externo, señalado como autopromoción excluida)

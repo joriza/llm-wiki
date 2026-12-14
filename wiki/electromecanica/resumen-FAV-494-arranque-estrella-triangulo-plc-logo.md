@@ -1,4 +1,5 @@
 # Resumen: Arranque Estrella Triángulo en PLC LOGO! Siemens
+![Thumbnail](https://i.ytimg.com/vi/zo-dp7Wk3QM/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-arranque-estrella-triangulo-plc-logo.md` ([YouTube](https://www.youtube.com/watch?v=zo-dp7Wk3QM), FAV-494, carpeta Electromecanica/PLC)
 - **Canal**: Antonio Delg

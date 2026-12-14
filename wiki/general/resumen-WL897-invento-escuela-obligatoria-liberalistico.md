@@ -1,4 +1,5 @@
 # WL-897 — Así se inventó la escuela obligatoria: el secreto mejor guardado de la educación
+![Thumbnail](https://i.ytimg.com/vi/rB3ex6b5H4A/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2025-08-22-asi-se-invento-la-escuela-obligatoria-el-secreto-mejor-guardado-de-la-educacion-.md`
 - **Video**: https://www.youtube.com/watch?v=rB3ex6b5H4A

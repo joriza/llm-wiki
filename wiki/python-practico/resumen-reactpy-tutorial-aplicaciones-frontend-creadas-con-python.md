@@ -1,4 +1,5 @@
 # Resumen: ReactPy Tutorial — Aplicaciones Frontend creadas con Python
+![Thumbnail](https://i.ytimg.com/vi/EE3wnE0nb4U/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

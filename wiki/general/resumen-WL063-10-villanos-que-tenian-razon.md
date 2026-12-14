@@ -1,4 +1,5 @@
 # Resumen: La verdad sobre estos 10 villanos — ¿eran realmente malos?
+![Thumbnail](https://i.ytimg.com/vi/2h986U9AKVA/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-06-05-la-verdad-sobre-estos-10-villanos-eran-realmente-malos.md` (WL-63, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=2h986U9AKVA

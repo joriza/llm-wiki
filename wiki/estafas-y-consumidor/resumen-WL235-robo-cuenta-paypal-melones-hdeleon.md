@@ -1,4 +1,5 @@
 # WL-235 — 🍈 ¡Me ROBARON la cuenta para comprar MELONES!
+![Thumbnail](https://i.ytimg.com/vi/eeiarbg6fg0/hqdefault.jpg)
 
 - **Fuente original**: `raw/estafas-y-consumidor/2026-10-13-me-robaron-la-cuenta-para-comprar-melones.md`
 - **Video**: [🍈 ¡Me ROBARON la cuenta para comprar MELONES!](https://www.youtube.com/watch?v=eeiarbg6fg0)

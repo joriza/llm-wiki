@@ -1,4 +1,5 @@
 # Resumen: 50 curiosidades de Les Luthiers
+![Thumbnail](https://i.ytimg.com/vi/eeuv_gca0G8/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-10-30-50-curiosidades-de-les-luthiers.md` (WL-110, tramo 9)
 - **Canal**: Capitán Milanesa

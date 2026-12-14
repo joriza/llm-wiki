@@ -1,4 +1,5 @@
 # WL-634 — Le pedimos a la IA que encontrara la ATLÁNTIDA
+![Thumbnail](https://i.ytimg.com/vi/SvOoH6bJHuc/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-12-le-pedimos-a-la-ia-que-encontrara-la-atlantida.md` ([Vídeo](https://www.youtube.com/watch?v=SvOoH6bJHuc))
 - **Canal**: Código Paranoia (1.ª fuente; transcripción manual, es-ES)

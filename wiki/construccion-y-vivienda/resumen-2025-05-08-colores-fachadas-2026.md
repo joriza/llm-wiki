@@ -1,4 +1,5 @@
 # Resumen: Colores para Fachadas 2026 — Más de 100 Ideas y Combinaciones Modernas
+![Thumbnail](https://i.ytimg.com/vi/UdFUUnX7CpY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

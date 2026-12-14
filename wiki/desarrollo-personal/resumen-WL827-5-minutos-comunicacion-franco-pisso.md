@@ -1,4 +1,5 @@
 # WL-827 — 5 MINUTOS por día que cambiarán cómo te escuchan
+![Thumbnail](https://i.ytimg.com/vi/w-E9kyPpNOA/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2025-09-29-5-minutos-por-dia-que-cambiaran-como-te-escuchan.md`
 - **Video**: https://www.youtube.com/watch?v=w-E9kyPpNOA

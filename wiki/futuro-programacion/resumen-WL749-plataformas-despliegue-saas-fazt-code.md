@@ -1,4 +1,5 @@
 # WL-749 — 7 Plataformas para desplegar tu SaaS sin complicarte en 2026 (Fazt Code)
+![Thumbnail](https://i.ytimg.com/vi/dOL1BY_ia2Y/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2026-02-18-7-plataformas-para-desplegar-tu-saas-sin-complicarte-en-2026.md` ([YouTube](https://www.youtube.com/watch?v=dOL1BY_ia2Y))
 - **Canal**: Fazt Code (20.ª fuente — [[fazt]])

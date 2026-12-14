@@ -1,4 +1,5 @@
 # Resumen: Introducción a Serverless con Python
+![Thumbnail](https://i.ytimg.com/vi/1bLWSsocsxI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

@@ -1,4 +1,5 @@
 # WL-542 — 💩 LA INTERFAZ DE OFFICE APESTA - #Noticia | La red de Mario
+![Thumbnail](https://i.ytimg.com/vi/nC93ZJc6dPs/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-08-26-la-interfaz-de-office-apesta-noticia-la-red-de-mario.md` ([Vídeo](https://www.youtube.com/watch?v=nC93ZJc6dPs))
 - **Canal**: La red de Mario (Directos) — directo editado (Twitch)

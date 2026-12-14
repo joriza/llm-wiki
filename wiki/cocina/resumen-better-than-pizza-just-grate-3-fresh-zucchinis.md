@@ -1,4 +1,5 @@
 # Resumen: Mejor que pizza — tarta de calabacines rallados
+![Thumbnail](https://i.ytimg.com/vi/IwihxJo8t1Y/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/2024-03-09-better-than-pizza-just-grate-3-fresh-zucchinis.md](../../raw/cocina/2024-03-09-better-than-pizza-just-grate-3-fresh-zucchinis.md) ([vídeo](https://www.youtube.com/watch?v=IwihxJo8t1Y))
 - **Canal**: PRATİK YEMEKLER (canal turco de recetario rápido; el título original del vídeo está en turco — «SADECE 3 KABAĞI RENDELEYİN…» — y los subtítulos en español son manuales traducidos)

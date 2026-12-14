@@ -1,4 +1,5 @@
 # WL-278 — «VIBECODING con Kimchi - Usando Kimi, GLM, Minimax» (Pelado Nerd)
+![Thumbnail](https://i.ytimg.com/vi/f2laroE5zgE/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-29-vibecoding-con-kimchi-usando-kimi-glm-minimax.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=f2laroE5zgE · Canal Pelado Nerd · Publicado 2026-09-29 · 21:09 · Subtítulos automáticos es

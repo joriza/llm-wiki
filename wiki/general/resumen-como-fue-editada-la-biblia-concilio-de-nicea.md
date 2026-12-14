@@ -1,4 +1,5 @@
 # Resumen: ¿Cómo fue editada la Biblia? La verdad oscura del Concilio de Nicea
+![Thumbnail](https://i.ytimg.com/vi/-nTiFo0EMQk/hqdefault.jpg)
 
 - **Fuente original**: [raw/2026-01-16-como-fue-editada-la-biblia-concilio-de-nicea-iluminando-la-mente.md](../../raw/general/2026-01-16-como-fue-editada-la-biblia-concilio-de-nicea-iluminando-la-mente.md) ([vídeo](https://www.youtube.com/watch?v=-nTiFo0EMQk))
 - **Canal**: Iluminando la Mente

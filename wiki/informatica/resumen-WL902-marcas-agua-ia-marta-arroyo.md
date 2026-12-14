@@ -1,4 +1,5 @@
 # WL-902 — Así pueden saber que usaste IA
+![Thumbnail](https://i.ytimg.com/vi/ZFzkZnJbxGI/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-12-02-asi-pueden-saber-que-usaste-ia.md`
 - **Video**: https://www.youtube.com/watch?v=ZFzkZnJbxGI

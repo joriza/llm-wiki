@@ -1,4 +1,5 @@
 # Resumen: Secreto para silenciar techos de chapa y bloquear el ruido de la lluvia
+![Thumbnail](https://i.ytimg.com/vi/vnWeccCWToI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

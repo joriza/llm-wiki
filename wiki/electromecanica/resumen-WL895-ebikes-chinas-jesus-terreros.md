@@ -1,4 +1,5 @@
 # WL-895 — La VERDAD sobre las eBikes Chinas | Lankeleisi RX600 PRO
+![Thumbnail](https://i.ytimg.com/vi/RJAwmoOvVwk/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/electromecanica/2026-07-16-la-verdad-sobre-las-ebikes-chinas-lankeleisi-rx600-pro.md`
 - **Video**: https://www.youtube.com/watch?v=RJAwmoOvVwk

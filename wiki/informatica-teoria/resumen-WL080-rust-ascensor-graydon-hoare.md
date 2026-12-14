@@ -1,4 +1,5 @@
 # Resumen: Su ascensor se rompió — creó Rust
+![Thumbnail](https://i.ytimg.com/vi/BIy9mNZAb_U/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-17-son-ascenseur-est-tombe-en-panne-il-a-cree-rust.md` (WL-80, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=BIy9mNZAb_U

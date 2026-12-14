@@ -1,4 +1,5 @@
 # Resumen: No Compres Hardware Para IA Local Hasta Que Veas Este Video
+![Thumbnail](https://i.ytimg.com/vi/3ht97XIKhJY/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

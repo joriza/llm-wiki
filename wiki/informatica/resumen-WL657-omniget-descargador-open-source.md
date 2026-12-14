@@ -1,4 +1,5 @@
 # WL-657 — OMNIGET: open source, descarga todo en tu PC gratis
+![Thumbnail](https://i.ytimg.com/vi/9M9K-qkdPdA/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=9M9K-qkdPdA) · Canal: Manifestiax · 2026-09-26 · 14:17 · Raw: `raw/informatica/2026-09-26-omniget-open-source-desgarga-todo-en-tu-pc-gratis.md`
 

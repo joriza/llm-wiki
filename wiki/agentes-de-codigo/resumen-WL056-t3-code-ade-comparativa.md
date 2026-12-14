@@ -1,4 +1,5 @@
 # Resumen: Probé T3 Code — ¿es mejor que Herder y Orca?
+![Thumbnail](https://i.ytimg.com/vi/dxTdFiE-dQI/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-11-11-probe-t3-code-es-mejor-que-herder-y-orca.md` (WL-56, tramo 4)
 - **URL**: https://www.youtube.com/watch?v=dxTdFiE-dQI

@@ -1,4 +1,5 @@
 # WL-269 — «Todo el machine learning en un solo video: los 6 modelos que usa tu empresa, escritos en Python» (Código Espinoza)
+![Thumbnail](https://i.ytimg.com/vi/n_lfGiKs3qQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-07-todo-el-machine-learning-en-un-solo-video-los-6-modelos-que-usa-tu-empresa-escri.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=n_lfGiKs3qQ · Canal Código Espinoza - IA y Machine Learning · Publicado 2026-10-07 · 16:47 · Subtítulos automáticos es

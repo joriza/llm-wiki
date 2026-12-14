@@ -1,4 +1,5 @@
 # WL-457 — Este ERROR en la música de Terminator cambió la historia del cine
+![Thumbnail](https://i.ytimg.com/vi/8-WT6e736OE/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-26-este-error-en-la-musica-de-terminator-cambio-la-historia-del-cine.md` ([Vídeo](https://www.youtube.com/watch?v=8-WT6e736OE))
 - **Canal**: Jordi Longán | Compositor

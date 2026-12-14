@@ -1,4 +1,5 @@
 # WL-494 — Primer Vistazo A Qwen 4: Qué Es Real Y Qué Es Rumor
+![Thumbnail](https://i.ytimg.com/vi/UP2g330Nj14/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-11-16-primer-vistazo-a-qwen-4-que-es-real-y-que-es-rumor.md` ([Vídeo](https://www.youtube.com/watch?v=UP2g330Nj14))
 - **Canal**: Jorge Marfil (entidad wiki: [[marcos-di-cesare]] no aplica — canal propio; ver Señales)

@@ -1,4 +1,5 @@
 # WL-610 — Recursos humanos NO es tu amigo
+![Thumbnail](https://i.ytimg.com/vi/ZqbnQzskYOI/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=ZqbnQzskYOI))
 - **Canal**: afor digital (1.ª fuente, con casos citados de un abogado laboralista y testimonios propios)

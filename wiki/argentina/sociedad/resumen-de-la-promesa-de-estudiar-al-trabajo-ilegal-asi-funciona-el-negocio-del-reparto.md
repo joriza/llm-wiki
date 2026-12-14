@@ -1,4 +1,5 @@
 # Resumen: De la promesa de estudiar al trabajo ilegal: así funciona el negocio del reparto
+![Thumbnail](https://i.ytimg.com/vi/wfhiHqrEal4/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/sociedad/2026-05-01-de-la-promesa-de-estudiar-al-trabajo-ilegal-asi-funciona-el-negocio-del-reparto.md](../../raw/argentina/sociedad/2026-05-01-de-la-promesa-de-estudiar-al-trabajo-ilegal-asi-funciona-el-negocio-del-reparto.md) ([vídeo](https://www.youtube.com/watch?v=wfhiHqrEal4))
 - **Canal**: DW Documental (Deutsche Welle)

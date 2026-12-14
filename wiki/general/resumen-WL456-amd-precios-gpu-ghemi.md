@@ -1,4 +1,5 @@
 # WL-456 — AMD dejó a TODOS LOS YOUTUBERS EN RIDÍCULO (Incluyéndome) y a los Fanboys. NADIE esperaba esto.
+![Thumbnail](https://i.ytimg.com/vi/VSICnkVttQo/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-76/2026-08-27-amd-dejo-a-todos-los-youtubers-en-ridiculo-incluyendome-y-a-los-fanboys-nadie-es.md` ([Vídeo](https://www.youtube.com/watch?v=VSICnkVttQo))
 - **Canal**: Guille Ghemi

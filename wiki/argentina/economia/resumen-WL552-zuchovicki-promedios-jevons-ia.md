@@ -1,4 +1,5 @@
 # WL-552 — Claudio Zuchovicki: «nunca se guíen por los promedios»
+![Thumbnail](https://i.ytimg.com/vi/rYB6fEV6wsY/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/economia/2026-08-25-claudio-zuchovicki-nunca-se-guien-por-los-promedios.md` ([Vídeo](https://www.youtube.com/watch?v=rYB6fEV6wsY))
 - **Canal**: Cuando mis hijos tengan mi edad (Ariel Tarico) — episodio completo (~53 min), invitados Claudio Zuchovicki (columna de IA y economía) y Pablo (fintech/real estate) + Nicolás; homenaje a Juan Carlos De Pablo

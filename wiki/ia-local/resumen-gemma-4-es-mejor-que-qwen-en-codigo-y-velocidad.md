@@ -1,4 +1,5 @@
 # Resumen: Gemma 4 es MEJOR que Qwen en código y velocidad
+![Thumbnail](https://i.ytimg.com/vi/0pa-Fy4hsBA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

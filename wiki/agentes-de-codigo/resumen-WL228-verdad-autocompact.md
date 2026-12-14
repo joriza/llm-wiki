@@ -1,4 +1,5 @@
 # WL-228 · La verdad sobre el autocompact (y tips)
+![Thumbnail](https://i.ytimg.com/vi/KeMRKkhLvEw/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-10-14-inteligencia-artificial-la-verdad-sobre-el-autocompact-y-tips.md`
 - **Video**: [Inteligencia artificial: la verdad sobre el autocompact (y tips)](https://www.youtube.com/watch?v=KeMRKkhLvEw)

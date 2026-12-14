@@ -1,4 +1,5 @@
 # WL-791 — Americanos super Clásicos para Recordar
+![Thumbnail](https://i.ytimg.com/vi/9eTyt57l1uc/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2020-10-27-americanos-super-clasicos-para-recordar.md`
 - **Video**: https://www.youtube.com/watch?v=9eTyt57l1uc

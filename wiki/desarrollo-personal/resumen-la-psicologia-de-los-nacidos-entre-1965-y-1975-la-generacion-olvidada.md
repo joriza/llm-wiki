@@ -1,4 +1,5 @@
 # Resumen: La Psicología de los Nacidos entre 1965 y 1975 (La Generación Olvidada)
+![Thumbnail](https://i.ytimg.com/vi/Yvb7JkCnr2s/hqdefault.jpg)
 
 - **Fuente original**: [raw/desarrollo-personal/2026-04-23-la-psicologia-de-los-nacidos-entre-1965-y-1975-la-generacion-olvidada-el-guion-interno.md](../../raw/desarrollo-personal/2026-04-23-la-psicologia-de-los-nacidos-entre-1965-y-1975-la-generacion-olvidada-el-guion-interno.md) ([vídeo](https://www.youtube.com/watch?v=Yvb7JkCnr2s))
 - **Canal**: El Guion Interno

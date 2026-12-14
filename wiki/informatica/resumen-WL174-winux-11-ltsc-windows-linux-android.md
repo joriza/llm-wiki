@@ -1,4 +1,5 @@
 # Windows 11 + Linux + Android en 1 Solo Sistema | WinUX 11 LTSC
+![Thumbnail](https://i.ytimg.com/vi/3-mwREsdKfQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica/2026-10-14-windows-11-linux-android-en-1-solo-sistema-winux-11-ltsc.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=3-mwREsdKfQ))
 - **Canal**: Soy David PC Tech

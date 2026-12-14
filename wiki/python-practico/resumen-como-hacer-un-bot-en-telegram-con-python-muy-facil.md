@@ -1,4 +1,5 @@
 # Resumen: Cómo hacer un BOT en TELEGRAM (CON PYTHON MUY FACIL)
+![Thumbnail](https://i.ytimg.com/vi/wxOeEb2ElSU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

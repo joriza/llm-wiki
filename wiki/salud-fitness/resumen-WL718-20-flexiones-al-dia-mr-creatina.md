@@ -1,4 +1,5 @@
 # WL-718 — Lo que 20 flexiones al día le hacen a tu cuerpo (Mr. Creatina)
+![Thumbnail](https://i.ytimg.com/vi/KpO4hWd5zUk/hqdefault.jpg)
 
 - **Fuente original**: `raw/salud-fitness/2026-11-07-lo-que-20-flexiones-al-dia-le-hacen-a-tu-cuerpo.md` ([Vídeo](https://www.youtube.com/watch?v=KpO4hWd5zUk))
 - **Dominio definitivo**: `salud-fitness` (consolidación T25, tramo 105)

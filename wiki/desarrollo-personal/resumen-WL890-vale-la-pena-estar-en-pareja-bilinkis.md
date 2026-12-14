@@ -1,4 +1,5 @@
 # WL-890 — ¿Vale la pena estar en pareja?
+![Thumbnail](https://i.ytimg.com/vi/Zm70uYmPZpo/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/desarrollo-personal/2026-07-08-vale-la-pena-estar-en-pareja.md`
 - **Video**: https://www.youtube.com/watch?v=Zm70uYmPZpo

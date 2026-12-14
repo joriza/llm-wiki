@@ -1,4 +1,5 @@
 # WL-847 — Haiku OS: el sistema operativo que ignora a Windows y Linux
+![Thumbnail](https://i.ytimg.com/vi/8ezBeW-Iegw/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/informatica/2026-12-01-haiku-os-el-sistema-operativo-que-ignora-a-windows-y-linux.md`
 - **Video**: https://www.youtube.com/watch?v=8ezBeW-Iegw

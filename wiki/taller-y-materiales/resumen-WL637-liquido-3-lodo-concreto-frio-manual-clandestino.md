@@ -1,4 +1,5 @@
 # WL-637 — Este líquido de $3 ENDURECE el lodo AL INSTANTE. Los constructores quieren que se BORRE.
+![Thumbnail](https://i.ytimg.com/vi/42tnvwHl-jA/hqdefault.jpg)
 
 - **Fuente original**: `raw/taller-y-materiales/2026-07-12-este-liquido-de-3-endurece-el-lodo-al-instante-los-constructores-quieren-que-se-.md` ([Vídeo](https://www.youtube.com/watch?v=42tnvwHl-jA))
 - **Canal**: El Manual Clandestino (4.ª fuente de la entidad; formato content-farm habitual)

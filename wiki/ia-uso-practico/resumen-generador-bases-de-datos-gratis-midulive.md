@@ -1,4 +1,5 @@
 # Resumen: Este Generador de Bases de Datos GRATIS es una LOCURA
+![Thumbnail](https://i.ytimg.com/vi/QVpxZyI1Iqk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña/herramienta: generación de bases de datos con lenguaje natural).
 - **Canal**: midulive (página de entidad pendiente de consolidación).

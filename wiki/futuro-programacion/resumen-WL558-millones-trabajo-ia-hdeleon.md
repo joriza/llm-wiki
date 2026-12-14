@@ -1,4 +1,5 @@
 # WL-558 — Millones perderán su trabajo por la IA… ¿y después?
+![Thumbnail](https://i.ytimg.com/vi/VYCoK_DgEqw/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-08-24-millones-perderan-su-trabajo-por-la-ia-y-despues.md` ([Vídeo](https://www.youtube.com/watch?v=VYCoK_DgEqw))
 - **Canal**: hdeleon.net (Héctor de León)

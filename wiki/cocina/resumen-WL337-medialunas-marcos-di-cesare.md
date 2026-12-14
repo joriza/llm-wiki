@@ -1,4 +1,5 @@
 # WL-337 · Por qué las medialunas de hoy SON UNA PORQUERÍA
+![Thumbnail](https://i.ytimg.com/vi/go62rrp8rEE/hqdefault.jpg)
 
 - **Fuente**: [`raw/cocina/2026-09-20-por-que-las-medialunas-de-hoy-son-una-porqueria.md`](../../raw/general/2026-09-20-por-que-las-medialunas-de-hoy-son-una-porqueria.md) — vídeo de YouTube `go62rrp8rEE`
 - **Canal**: Marcos Di Cesare

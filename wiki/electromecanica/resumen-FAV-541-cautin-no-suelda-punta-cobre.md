@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué mi cautín no suelda? — punta de cobre casera (Electricidad y Algo Mas)
+![Thumbnail](https://i.ytimg.com/vi/NoaLWJ6qsdA/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-cautin-no-suelda-punta-cobre.md` ([YouTube](https://www.youtube.com/watch?v=NoaLWJ6qsdA), FAV-541, carpeta Electromecanica)
 - **Canal**: Electricidad y Algo Mas

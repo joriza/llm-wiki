@@ -1,4 +1,5 @@
 # WL-540 — Si TODO te interesa, tenes que conocer ÉSTE SISTEMA
+![Thumbnail](https://i.ytimg.com/vi/bkjm6wtrpig/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-20-si-todo-te-interesa-tenes-que-conocer-este-sistema.md` ([Vídeo](https://www.youtube.com/watch?v=bkjm6wtrpig))
 - **Canal**: Franco Pisso

@@ -1,4 +1,5 @@
 # Resumen: Cómo aprender Rust si ya sabes programar (roadmap 2026)
+![Thumbnail](https://i.ytimg.com/vi/UYvUvRntUNA/hqdefault.jpg)
 
 - **Fuente original**: [raw/informatica-teoria/2026-11-10-como-aprender-rust-si-ya-sabes-programar-roadmap-2026.md](../../raw/informatica-teoria/2026-11-10-como-aprender-rust-si-ya-sabes-programar-roadmap-2026.md) ([vídeo](https://www.youtube.com/watch?v=UYvUvRntUNA))
 - **Canal**: CD

@@ -1,4 +1,5 @@
 # La lluvia del siglo de Buenos Aires (Ventosa Periodismo, 2025-05-30)
+![Thumbnail](https://i.ytimg.com/vi/c1waR__69gY/hqdefault.jpg)
 
 **Tipo**: resumen de fuente · **Fuente**: [`raw/argentina/historia/2025-05-30-la-increible-lluvia-del-siglo-en-buenos-aires-ventosa-periodismo.md`](../../raw/argentina/historia/2025-05-30-la-increible-lluvia-del-siglo-en-buenos-aires-ventosa-periodismo.md) · **Video**: [youtube.com/watch?v=c1waR__69gY](https://www.youtube.com/watch?v=c1waR__69gY) · **Entidad**: [[ventosa-periodismo]] · **Duración**: 08:08
 

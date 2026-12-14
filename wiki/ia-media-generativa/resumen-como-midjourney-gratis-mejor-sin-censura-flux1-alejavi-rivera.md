@@ -1,4 +1,5 @@
 # Resumen: Como Midjourney pero… GRATIS, MEJOR y SIN Censura — Tutorial y trucos con FLUX.1
+![Thumbnail](https://i.ytimg.com/vi/223beR6eoAw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial/reseña de acceso gratuito a FLUX.1 para generación y edición de imágenes).
 - **Canal**: Alejavi Rivera ([[alejavi-rivera]]).

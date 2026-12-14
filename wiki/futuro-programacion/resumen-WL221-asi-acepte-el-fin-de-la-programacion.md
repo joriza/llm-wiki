@@ -1,4 +1,5 @@
 # WL-221 · Así acepté el fin de la programación
+![Thumbnail](https://i.ytimg.com/vi/VW6g4lydpNc/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-14-asi-acepte-el-fin-de-la-programacion.md`
 - **Video**: [Así acepté el fin de la programación](https://www.youtube.com/watch?v=VW6g4lydpNc)

@@ -1,4 +1,5 @@
 # Resumen: Del PANÓPTICO al SCROLL INFINITO
+![Thumbnail](https://i.ytimg.com/vi/_2lQ-xepUbU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica tecnológica).
 - **Canal**: [[cafe-kyoto]].

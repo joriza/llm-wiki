@@ -1,4 +1,5 @@
 # Resumen: El lado oscuro de Mercado Libre es peor de lo que imaginas
+![Thumbnail](https://i.ytimg.com/vi/TqXGQEalsec/hqdefault.jpg)
 
 - **Fuente original**: [raw/argentina/economia/2026-01-13-el-lado-oscuro-de-mercado-libre-es-peor-de-lo-que-imaginas.md](../../raw/argentina/economia/2026-01-13-el-lado-oscuro-de-mercado-libre-es-peor-de-lo-que-imaginas.md) ([vídeo](https://www.youtube.com/watch?v=TqXGQEalsec))
 - **Canal**: Jhonny Vendo

@@ -1,4 +1,5 @@
 # WL-388 — Llevé código generado por IA a PRODUCCIÓN
+![Thumbnail](https://i.ytimg.com/vi/b15ferbj7KI/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-14-lleve-codigo-generado-por-ia-a-produccion.md`
 - **Canal**: hdeleon.net (Héctor de León)

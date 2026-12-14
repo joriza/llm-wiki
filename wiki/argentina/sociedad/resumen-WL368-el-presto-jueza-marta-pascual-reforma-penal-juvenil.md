@@ -1,4 +1,5 @@
 # Resumen WL-368: EL PRESTO EXPLOTÓ contra La Jueza Marta Pascual que FRENÓ la Reforma Penal Juvenil — El Presto
+![Thumbnail](https://i.ytimg.com/vi/N_X2vIbH0v4/hqdefault.jpg)
 
 **Fuente original:** `raw/argentina/sociedad/2026-09-15-el-presto-exploto-contra-la-jueza-marta-pascual-que-freno-la-reforma-penal-juven.md` (YouTube: `N_X2vIbH0v4`, canal **El Presto**, publicado 2026-09-15, 15:42).
 

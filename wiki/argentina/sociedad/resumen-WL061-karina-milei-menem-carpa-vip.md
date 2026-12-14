@@ -1,4 +1,5 @@
 # Resumen: El Presto muestra las pruebas — Karina Milei, los Menem y el escándalo de la carpa VIP
+![Thumbnail](https://i.ytimg.com/vi/q5up4N0c1Hw/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-12-el-presto-muestra-las-pruebas-karina-milei-los-menem-y-el-escandalo-de-la-carpa-.md` (WL-61, tramo 5 — primera fuente con la nueva estructura de carpetas)
 - **URL**: https://www.youtube.com/watch?v=q5up4N0c1Hw

@@ -1,4 +1,5 @@
 # WL-703 — Por qué tienes que parecer un fracasado para escapar de la carrera de la rata
+![Thumbnail](https://i.ytimg.com/vi/zF8HqsNQw0E/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=zF8HqsNQw0E) · Canal: Luis Finance · 2026-09-21 · 24:08 · Raw: `raw/general/2026-09-21-por-que-tienes-que-parecer-un-fracasado-para-escapar-de-la-carrera-de-la-rata.md`
 

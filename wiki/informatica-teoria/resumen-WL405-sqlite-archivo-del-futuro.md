@@ -1,4 +1,5 @@
 # WL-405 — La Base de Datos que Está Dentro de Casi Todo: SQLite
+![Thumbnail](https://i.ytimg.com/vi/oUPpYo0thFg/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica-teoria/2026-09-11-la-base-de-datos-que-esta-dentro-de-casi-todo-sqlite.md` (`oUPpYo0thFg`, https://www.youtube.com/watch?v=oUPpYo0thFg)
 - **Canal**: ARCHIVO DEL FUTURO (2.ª+ fuente WL — entidad ya confirmada en consolidaciones previas)

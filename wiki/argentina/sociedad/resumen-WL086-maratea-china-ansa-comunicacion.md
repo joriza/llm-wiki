@@ -1,4 +1,5 @@
 # Resumen: Santi Maratea vs la «China» Ansa — una clase de comunicación 5 estrellas
+![Thumbnail](https://i.ytimg.com/vi/9Ritj0x6fO4/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-11-02-santi-maratea-vs-la-china-ansa-una-clase-de-comunicacion-5-estrellas.md` (WL-86, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=9Ritj0x6fO4

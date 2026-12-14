@@ -1,4 +1,5 @@
 # Resumen: Reboco fácil y rápido — el método de la regla de 3 metros (obra solidaria)
+![Thumbnail](https://i.ytimg.com/vi/1FOnQ4vy6v4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

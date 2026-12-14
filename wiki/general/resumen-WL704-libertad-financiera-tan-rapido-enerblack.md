@@ -1,4 +1,5 @@
 # WL-704 — Libertad financiera tan rápido que es casi injusto
+![Thumbnail](https://i.ytimg.com/vi/pOz17tVRa7Q/hqdefault.jpg)
 
 **Fuente**: [Vídeo](https://www.youtube.com/watch?v=pOz17tVRa7Q) · Canal: Enerblack · 2026-11-20 · 03:44 · Raw: `raw/general/2026-11-20-libertad-financiera-tan-rapido-que-es-casi-injusto.md`
 

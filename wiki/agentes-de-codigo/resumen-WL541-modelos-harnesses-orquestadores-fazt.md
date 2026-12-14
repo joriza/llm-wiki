@@ -1,4 +1,5 @@
 # WL-541 — Modelos, Harnesses y Orquestadores: Lo Único que Importa en IA
+![Thumbnail](https://i.ytimg.com/vi/_HxDbdItVcs/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-26-modelos-harnesses-y-orquestadores-lo-unico-que-importa-en-ia.md` ([Vídeo](https://www.youtube.com/watch?v=_HxDbdItVcs))
 - **Canal**: Fazt Code

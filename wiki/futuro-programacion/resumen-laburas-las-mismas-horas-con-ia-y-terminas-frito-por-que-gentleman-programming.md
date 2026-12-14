@@ -1,4 +1,5 @@
 # Resumen: Laburás las mismas horas con IA y terminás frito. Por qué
+![Thumbnail](https://i.ytimg.com/vi/czO_0iGbg7c/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo/`.

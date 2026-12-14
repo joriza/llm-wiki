@@ -1,4 +1,5 @@
 # Resumen: Vende Estos 10 Artículos Antes De Jubilarte Para Vivir Mejor
+![Thumbnail](https://i.ytimg.com/vi/KzX6kdbMjNk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/`.

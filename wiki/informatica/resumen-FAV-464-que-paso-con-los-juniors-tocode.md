@@ -1,4 +1,5 @@
 # FAV-464 — ESTO es lo que pasó con los JUNIORS (TodoCode)
+![Thumbnail](https://i.ytimg.com/vi/hlHJ8mqgo9E/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=hlHJ8mqgo9E) — Canal **TodoCode** (Luisina), publicado 2026-09-08, 27:17, ES (subtítulos automáticos). Formato extenso tipo podcast.
 - **Raw**: `raw/informatica/2026-11-15-que-paso-con-los-juniors-tocode.md`

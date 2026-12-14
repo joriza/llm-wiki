@@ -1,4 +1,5 @@
 # WL-205 · La IA nos hace más rápidos. Pero no más RICOS
+![Thumbnail](https://i.ytimg.com/vi/W2kN5MvOi0g/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-critica-y-fronteras/2026-10-16-la-ia-nos-hace-mas-rapidos-pero-no-mas-ricos.md`
 - **Video**: [La IA nos hace más rápidos. Pero no más RICOS](https://www.youtube.com/watch?v=W2kN5MvOi0g)

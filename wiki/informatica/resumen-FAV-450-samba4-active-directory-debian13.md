@@ -1,4 +1,5 @@
 # FAV-450 — Reemplaza Windows Active Directory con Samba 4 en Debian 13 (VM & Cloud Master)
+![Thumbnail](https://i.ytimg.com/vi/k8Dl9RVYNLA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=k8Dl9RVYNLA) — Canal **VM & Cloud Master**, publicado 2026-08-17, 19:38, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-samba4-active-directory-debian13.md`

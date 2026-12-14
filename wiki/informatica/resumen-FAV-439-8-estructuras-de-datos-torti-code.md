@@ -1,4 +1,5 @@
 # FAV-439 — Las 8 Estructuras de Datos que TODO Programador Usa
+![Thumbnail](https://i.ytimg.com/vi/9ifwAPFxpu0/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=9ifwAPFxpu0) — Canal **Torti Code**, publicado 2026-04-17, 20:29, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-8-estructuras-de-datos-torti-code.md`

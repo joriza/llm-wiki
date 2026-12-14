@@ -1,4 +1,5 @@
 # FAV-466 — El error con UUIDs que destruye el rendimiento de tu Base de Datos (TheDebugDuck)
+![Thumbnail](https://i.ytimg.com/vi/KiuZT8XYYdw/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=KiuZT8XYYdw) — Canal **TheDebugDuck**, publicado 2026-09-12, 17:40, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-error-uuids-rendimiento-bd-thedebugduck.md`

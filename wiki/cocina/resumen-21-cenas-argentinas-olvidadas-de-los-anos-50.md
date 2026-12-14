@@ -1,4 +1,5 @@
 # Resumen: 21 cenas argentinas olvidadas de los años 50
+![Thumbnail](https://i.ytimg.com/vi/8cl8SY-EXYs/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-21-cenas-argentinas-olvidadas-de-los-anos-50.md](../../raw/cocina/UNKNOWN-fecha-21-cenas-argentinas-olvidadas-de-los-anos-50.md) ([vídeo](https://www.youtube.com/watch?v=8cl8SY-EXYs))
 - **Canal**: UNKNOWN (canal de divulgación histórico-culinaria con narración en off, estilo listicle «sin rostro» — no se identifica autor ni se citan fuentes)

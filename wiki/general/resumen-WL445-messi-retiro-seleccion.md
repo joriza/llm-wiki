@@ -1,4 +1,5 @@
 # WL-445 — ¡CARUSO REVELÓ LA VERDAD TRAS MESSI RETIRARSE DE LA SELECCIÓN!
+![Thumbnail](https://i.ytimg.com/vi/KFfZxxpolDs/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-74/2026-08-31-caruso-revelo-la-verdad-tras-messi-retirarse-de-la-seleccion.md` ([Vídeo](https://www.youtube.com/watch?v=KFfZxxpolDs))
 - **Canal**: Fulbito TV

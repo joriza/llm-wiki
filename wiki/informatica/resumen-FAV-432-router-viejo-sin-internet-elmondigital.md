@@ -1,4 +1,5 @@
 # FAV-432 — 4+6 Cosas que puedes hacer con un Router Viejo sin Internet (elmondigital)
+![Thumbnail](https://i.ytimg.com/vi/JnzMXLeI1AI/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=JnzMXLeI1AI) — Canal **elmondigital**, publicado 2026-05-19, 13:41, ES (subtítulos automáticos; voz sintética ElevenLabs declarada).
 - **Raw**: `raw/informatica/2026-11-15-router-viejo-sin-internet-elmondigital.md`

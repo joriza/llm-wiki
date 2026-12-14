@@ -1,4 +1,5 @@
 # Resumen: Cómo la ULTRADERECHA te ROBÓ a un AMIGO | La CONSTRUCCIÓN del ACONTECIMIENTO y la RADICALIZACIÓN
+![Thumbnail](https://i.ytimg.com/vi/YP-hPDsz-XA/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en comunicación/semiótica y crítica política).
 - **Canal**: [[cafe-kyoto]].

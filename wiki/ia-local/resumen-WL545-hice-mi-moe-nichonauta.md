@@ -1,4 +1,5 @@
 # WL-545 — Hice mi MoE 🚀 Cómo Crear un Mezcla de Expertos LLM
+![Thumbnail](https://i.ytimg.com/vi/aS8eLlm-vTM/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-25-hice-mi-moe-como-crear-un-mezcla-de-expertos-llm.md` ([Vídeo](https://www.youtube.com/watch?v=aS8eLlm-vTM))
 - **Canal**: Nichonauta

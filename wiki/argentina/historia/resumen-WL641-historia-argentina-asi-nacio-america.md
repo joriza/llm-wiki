@@ -1,4 +1,5 @@
 # WL-641 — La historia completa de Argentina: el país que perdió TRES vecinos y ganó la Patagonia (Así Nació América)
+![Thumbnail](https://i.ytimg.com/vi/BUOMjaTjW44/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/historia/2026-11-16-la-historia-completa-de-argentina-el-pais-que-perdio-tres-vecinos-y-gano-la-pata.md` ([Vídeo](https://www.youtube.com/watch?v=BUOMjaTjW44))
 - **Canal**: Así Nació América (1.ª fuente del canal en la wiki)

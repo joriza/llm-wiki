@@ -1,4 +1,5 @@
 # Resumen: Los ÚNICOS 6 Ejercicios que Necesitas para Construir Músculos Después de los 40 Años
+![Thumbnail](https://i.ytimg.com/vi/w5qxvEuSkQc/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2025-03-07-los-unicos-6-ejercicios-que-necesitas-para-construir-musculos-despues-de-los-40-.md](../../raw/salud-fitness/2025-03-07-los-unicos-6-ejercicios-que-necesitas-para-construir-musculos-despues-de-los-40-.md) ([vídeo](https://www.youtube.com/watch?v=w5qxvEuSkQc))
 - **Canal**: El Método Fitness Alpha 50®

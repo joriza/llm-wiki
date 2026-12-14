@@ -1,4 +1,5 @@
 # WL-338 · El experimento prohibido: la historia que la medicina no quiere contar
+![Thumbnail](https://i.ytimg.com/vi/4E7Ma9jGqvM/hqdefault.jpg)
 
 - **Fuente**: [`raw/general/2026-09-21-el-experimento-prohibido-la-historia-que-la-medicina-no-quiere-contar.md`](../../raw/general/2026-09-21-el-experimento-prohibido-la-historia-que-la-medicina-no-quiere-contar.md) — vídeo de YouTube `4E7Ma9jGqvM`
 - **Canal**: La Traumatóloga Geek (doctora Inés)

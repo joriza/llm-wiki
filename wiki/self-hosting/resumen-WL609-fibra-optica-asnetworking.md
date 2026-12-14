@@ -1,4 +1,5 @@
 # WL-609 — Todo Lo Que Necesitas Saber Sobre Fibra Óptica
+![Thumbnail](https://i.ytimg.com/vi/f34u4ivZK8k/hqdefault.jpg)
 
 - **Fuente original**: `raw/self-hosting/` — ver campo Fuente original corregido ([Vídeo](https://www.youtube.com/watch?v=f34u4ivZK8k))
 - **Canal**: ASNetworking (1.ª fuente)

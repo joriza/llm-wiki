@@ -1,4 +1,5 @@
 # WL-836 — El lago de datos de tus agentes: qué es un agent lake y por qué LangChain apuesta por él
+![Thumbnail](https://i.ytimg.com/vi/3YelQjapueA/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/agentes-de-codigo/2026-11-27-el-lago-de-datos-de-tus-agentes-que-es-un-agent-lake-y-por-que-langchain-apuesta.md`
 - **Video**: https://www.youtube.com/watch?v=3YelQjapueA

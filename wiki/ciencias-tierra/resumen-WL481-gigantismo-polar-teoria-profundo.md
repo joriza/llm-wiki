@@ -1,4 +1,5 @@
 # WL-481 — ¿Por Qué El Océano Antártico Convierte A Los Animales En Gigantes?
+![Thumbnail](https://i.ytimg.com/vi/mqKrz3IS8Xs/hqdefault.jpg)
 
 - **Fuente original**: `raw/ciencias-tierra\2026-11-05-por-que-el-oceano-antartico-convierte-a-los-animales-en-gigantes.md` ([Vídeo](https://www.youtube.com/watch?v=mqKrz3IS8Xs))
 - **Canal**: La Teoría de lo Profundo (1.ª fuente WL)

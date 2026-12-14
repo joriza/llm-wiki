@@ -1,4 +1,5 @@
 # Resumen: Estas 5 librerías hacen que el resto sea INNECESARIO
+![Thumbnail](https://i.ytimg.com/vi/F9_iusp2b2Y/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

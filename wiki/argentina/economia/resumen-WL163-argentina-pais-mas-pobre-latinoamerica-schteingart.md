@@ -1,4 +1,5 @@
 # WL-163 · ¿ARGENTINA es de los países más POBRES de LATINOAMÉRICA? | Análisis de Daniel Schteingart
+![Thumbnail](https://i.ytimg.com/vi/Z-2AmgbpHe4/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/economia/2026-10-21-argentina-es-de-los-paises-mas-pobres-de-latinoamerica-analisis-de-daniel-schtei.md`
 - **Video**: [Z-2AmgbpHe4](https://www.youtube.com/watch?v=Z-2AmgbpHe4) · Canal: Ciudadano news · Publicado: 2026-10-21 · Duración: 23:01

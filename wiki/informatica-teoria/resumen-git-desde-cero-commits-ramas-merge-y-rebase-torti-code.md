@@ -1,4 +1,5 @@
 # Resumen: Git desde cero — commits, ramas, merge y rebase
+![Thumbnail](https://i.ytimg.com/vi/qLadfs6N8aU/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

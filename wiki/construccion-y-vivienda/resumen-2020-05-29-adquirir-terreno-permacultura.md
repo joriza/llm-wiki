@@ -1,4 +1,5 @@
 # Resumen: Consejos prácticos para adquirir un terreno, parcela o lote (visión permacultural)
+![Thumbnail](https://i.ytimg.com/vi/MpS5dwxU7sE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

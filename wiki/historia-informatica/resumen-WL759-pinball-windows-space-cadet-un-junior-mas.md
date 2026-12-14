@@ -1,4 +1,5 @@
 # WL-759 — Pinball de Windows: Microsoft lo Borró Porque Nadie Entendía Cómo Funcionaba (Un Junior Más)
+![Thumbnail](https://i.ytimg.com/vi/PldDHaMpwNQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/historia-informatica/2026-11-23-pinball-de-windows-microsoft-lo-borro-porque-nadie-entendia-como-funcionaba.md` ([YouTube](https://www.youtube.com/watch?v=PldDHaMpwNQ))
 - **Canal**: Un Junior Más (1.ª fuente en la wiki)

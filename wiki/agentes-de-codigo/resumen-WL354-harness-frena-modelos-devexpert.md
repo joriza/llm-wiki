@@ -1,4 +1,5 @@
 # WL-354 — Tu harness puede frenar a los nuevos modelos
+![Thumbnail](https://i.ytimg.com/vi/Hx2M-L4Iw1c/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-09-17-tu-harness-puede-frenar-a-los-nuevos-modelos.md` ([vídeo](https://www.youtube.com/watch?v=Hx2M-L4Iw1c))
 - **Canal**: DevExpert — IA para Desarrolladores

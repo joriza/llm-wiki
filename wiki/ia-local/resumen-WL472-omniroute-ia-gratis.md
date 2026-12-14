@@ -1,4 +1,5 @@
 # WL-472 — Lo consiguió! Omniroute Regala la Mejor IA GRATIS y SIN Límites
+![Thumbnail](https://i.ytimg.com/vi/q1hFEja170A/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-27-lo-consiguio-omniroute-regala-la-mejor-ia-gratis-y-sin-limites.md` ([Vídeo](https://www.youtube.com/watch?v=q1hFEja170A))
 - **Canal**: Alejavi Rivera

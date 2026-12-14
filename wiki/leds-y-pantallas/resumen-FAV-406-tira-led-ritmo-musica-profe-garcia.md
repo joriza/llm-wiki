@@ -1,4 +1,5 @@
 # Tira LED al ritmo de la música (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/ZsMuX1fI0Fs/hqdefault.jpg)
 
 **Fuente**: [✅ Tira LED al Ritmo de la Música, muy fácil de hacer en casa](https://www.youtube.com/watch?v=ZsMuX1fI0Fs)
 **Canal**: El profe García · **Publicado**: 2021-01-20 · **Duración**: 11:46 · **Idioma**: es (subs automáticos)

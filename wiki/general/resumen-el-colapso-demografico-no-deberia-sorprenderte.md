@@ -1,4 +1,5 @@
 # Resumen: El colapso demográfico no debería sorprenderte
+![Thumbnail](https://i.ytimg.com/vi/NG4z806AHls/hqdefault.jpg)
 
 - **Fuente original**: [raw/general/UNKNOWN-fecha-el-colapso-demografico-no-deberia-sorprenderte.md](../../raw/general/UNKNOWN-fecha-el-colapso-demografico-no-deberia-sorprenderte.md) ([vídeo](https://www.youtube.com/watch?v=NG4z806AHls))
 - **Canal**: no identificado (metadatos del raw: UNKNOWN; el contenido es chileno — «todos los medios de noticias en Chile», cifras en pesos chilenos — y el código de afiliados del patrocinio suena en el ASR como «Dart/Dark Global», posible pista del nombre del canal; completar identificación en re-pass)

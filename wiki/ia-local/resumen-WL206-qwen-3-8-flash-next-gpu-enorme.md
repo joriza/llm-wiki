@@ -1,4 +1,5 @@
 # WL-206 · Ya no necesitas una GPU enorme (Qwen 3.8 Flash Next)
+![Thumbnail](https://i.ytimg.com/vi/dOodDUDYd0U/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-10-17-ya-no-necesitas-una-gpu-enorme-qwen-3-8-flash-next.md`
 - **Video**: [Ya No Necesitas Una GPU Enorme (Qwen 3.8 Flash Next)](https://www.youtube.com/watch?v=dOodDUDYd0U)

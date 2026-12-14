@@ -1,4 +1,5 @@
 # WL-880 — SE ACABÓ EL CURRO de promocionar CASINOS
+![Thumbnail](https://i.ytimg.com/vi/AnL5QAdkjVA/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/estafas-y-consumidor/2026-12-10-se-acabo-el-curro-de-promocionar-casinos.md`
 - **Video**: https://www.youtube.com/watch?v=AnL5QAdkjVA

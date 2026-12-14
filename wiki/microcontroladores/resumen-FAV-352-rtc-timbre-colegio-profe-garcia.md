@@ -1,4 +1,5 @@
 # FAV-352 — Proyecto timbre de un colegio: reloj de tiempo real RTC (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/tYuSah73zxY/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2017-06-28-reloj-tiempo-real-rtc-profe-garcia.md` — https://www.youtube.com/watch?v=tYuSah73zxY — canal El profe García, 2017-06-28, 14:43, español (subtítulos manuales es-419; `list=` de playlist ajena ignorado por regla S4).
 - **Dominio**: `electronica-practica/`.

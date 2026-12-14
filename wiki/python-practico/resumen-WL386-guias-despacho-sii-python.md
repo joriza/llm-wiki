@@ -1,4 +1,5 @@
 # WL-386 — Chile cambia las guías de despacho en noviembre: la app de Python que las PYMEs van a pagar
+![Thumbnail](https://i.ytimg.com/vi/ePp-OJJOQfI/hqdefault.jpg)
 
 - **Fuente original**: `raw/python-practico/2026-09-14-chile-cambia-las-guias-de-despacho-en-noviembre-la-app-de-python-que-las-pymes-v.md`
 - **Canal**: Código Espinoza — Automatiza tu Vida

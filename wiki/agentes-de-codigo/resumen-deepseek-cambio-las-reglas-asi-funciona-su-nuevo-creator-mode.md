@@ -1,4 +1,5 @@
 # Resumen: 🔥 DeepSeek Cambió las Reglas: ¡Así Funciona su Nuevo Creator Mode!
+![Thumbnail](https://i.ytimg.com/vi/wVWr0LOTq0Q/hqdefault.jpg)
 
 - **Fuente original**: [raw/agentes-de-codigo/2026-11-11-deepseek-cambio-las-reglas-asi-funciona-su-nuevo-creator-mode.md](../../raw/agentes-de-codigo/2026-11-11-deepseek-cambio-las-reglas-asi-funciona-su-nuevo-creator-mode.md) ([vídeo](https://www.youtube.com/watch?v=wVWr0LOTq0Q))
 - **Canal**: Informática DP

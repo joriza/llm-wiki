@@ -1,4 +1,5 @@
 # WL-830 — 🚀 Cómo Usar ZOOM Para Dar Clases Virtuales | CONSEJOS
+![Thumbnail](https://i.ytimg.com/vi/bfrpUAspBAI/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/general/2020-03-28-como-usar-zoom-para-dar-clases-virtuales-consejos.md`
 - **Video**: https://www.youtube.com/watch?v=bfrpUAspBAI

@@ -1,4 +1,5 @@
 # Resumen: El efecto ENJAMBRE y el FIN de la HUMANIDAD | Franco "Bifo" Berardi
+![Thumbnail](https://i.ytimg.com/vi/MDRCJ5vgSJk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (vídeo-ensayo de divulgación en filosofía y crítica tecnológica).
 - **Canal**: [[cafe-kyoto]].

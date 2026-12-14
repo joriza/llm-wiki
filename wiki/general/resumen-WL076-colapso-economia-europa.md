@@ -1,4 +1,5 @@
 # Resumen: Así fue como destruyeron la economía de Europa — el colapso que nadie vio venir
+![Thumbnail](https://i.ytimg.com/vi/e1JMd3Kinpk/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-03-asi-fue-como-destruyeron-la-economia-de-europa-el-colapso-que-nadie-vio-venir-do.md` (WL-76, tramo 6)
 - **URL**: https://www.youtube.com/watch?v=e1JMd3Kinpk

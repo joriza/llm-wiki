@@ -1,4 +1,5 @@
 # FAV-409 — Walter: la placa IoT definitiva con IA (El Próximo Framework en Ingeniería)
+![Thumbnail](https://i.ytimg.com/vi/Q1hAE8VwkZY/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Q1hAE8VwkZY) · `raw/microcontroladores/2026-11-15-walter-placa-iot-definitiva-con-ia.md`
 - **Canal**: El Próximo Framework en Ingeniería (ES, ASR)

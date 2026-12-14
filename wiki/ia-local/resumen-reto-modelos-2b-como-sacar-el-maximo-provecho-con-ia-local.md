@@ -1,4 +1,5 @@
 # Resumen: Reto Modelos 2B — cómo sacar el MÁXIMO provecho con IA Local
+![Thumbnail](https://i.ytimg.com/vi/C_nBDT9cIGM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `modelos-llm-locales`.

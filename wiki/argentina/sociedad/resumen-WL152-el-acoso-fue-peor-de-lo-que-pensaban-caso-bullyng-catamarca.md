@@ -1,4 +1,5 @@
 # WL-152 · EL ACOSO fue PEOR de lo que PENSABAN — Caso Bullying Catamarca
+![Thumbnail](https://i.ytimg.com/vi/7eI3D54Raig/hqdefault.jpg)
 
 - **Fuente original**: `raw/argentina/sociedad/2026-10-27-el-acoso-fue-peor-de-lo-que-pensaban-caso-bullyng-catamarca.md`
 - **Video**: [7eI3D54Raig](https://www.youtube.com/watch?v=7eI3D54Raig)

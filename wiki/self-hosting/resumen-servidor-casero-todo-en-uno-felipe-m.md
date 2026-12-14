@@ -1,4 +1,5 @@
 # Mi Servidor Casero Todo en Uno: CasaOS, Docker, Pi-hole, n8n, File Browser y Cloudflare 🔥
+![Thumbnail](https://i.ytimg.com/vi/5Wq4DTyp944/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=5Wq4DTyp944)
 - **Resumen de**: `raw/self-hosting/2025-07-21-mi-servidor-casero-todo-en-uno-casaos-docker-pi-hole-n8n-file-browser-y-cloudfla.md`

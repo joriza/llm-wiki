@@ -1,4 +1,5 @@
 # Resumen: Golpe en Haití — Bukele recupera el estadio Silvio Cator
+![Thumbnail](https://i.ytimg.com/vi/V5v3sqyhGO8/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-13-golpe-en-haiti-bukele-recupera-el-estadio-silvio-cator.md` (WL-43, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=V5v3sqyhGO8

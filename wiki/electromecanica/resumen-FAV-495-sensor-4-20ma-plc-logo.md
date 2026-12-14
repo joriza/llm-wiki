@@ -1,4 +1,5 @@
 # Resumen: Cómo leer un sensor analógico 4–20 mA (autosen AP016) en PLC LOGO!
+![Thumbnail](https://i.ytimg.com/vi/oK0rGYagn8s/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-sensor-analogico-4-20ma-plc-logo.md` ([YouTube](https://www.youtube.com/watch?v=oK0rGYagn8s), FAV-495, carpeta Electromecanica/PLC)
 - **Canal**: AV Smart Solutions

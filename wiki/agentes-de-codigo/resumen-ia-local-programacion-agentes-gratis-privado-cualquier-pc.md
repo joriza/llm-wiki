@@ -1,4 +1,5 @@
 # Resumen: IA Local, programación con agentes. Gratis, privado y en cualquier PC
+![Thumbnail](https://i.ytimg.com/vi/21RgOoFI5XI/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `agentes-de-codigo`.

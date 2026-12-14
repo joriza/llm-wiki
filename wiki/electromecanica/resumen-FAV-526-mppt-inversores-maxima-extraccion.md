@@ -1,4 +1,5 @@
 # Resumen: El MPPT de los inversores — extraer el máximo (CIAE)
+![Thumbnail](https://i.ytimg.com/vi/S3F_7JHVOx0/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-mppt-inversores-maxima-extraccion.md` ([YouTube](https://www.youtube.com/watch?v=S3F_7JHVOx0), FAV-526, carpeta Electromecanica/Energias Renovables)
 - **Canal**: CIAE

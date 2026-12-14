@@ -1,4 +1,5 @@
 # WL-392 — ¿Por qué no comemos carne de hipopótamo?
+![Thumbnail](https://i.ytimg.com/vi/GeVX2kwD98Y/hqdefault.jpg)
 
 - **Fuente**: `raw/ciencias-tierra/2026-09-05-por-que-no-comemos-carne-de-hipopotamo.md` (`GeVX2kwD98Y`, https://www.youtube.com/watch?v=GeVX2kwD98Y)
 - **Canal**: VerdeSecreto (1.ª fuente WL)

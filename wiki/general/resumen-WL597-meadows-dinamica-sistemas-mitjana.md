@@ -1,4 +1,5 @@
 # WL-597 — Domina CUALQUIER TEMA con IA. El método que el MIT inventó en 1972
+![Thumbnail](https://i.ytimg.com/vi/l_tMctYN2k8/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-16-domina-cualquier-tema-con-ia-el-metodo-que-el-mit-invento-en-1972.md` ([Vídeo](https://www.youtube.com/watch?v=l_tMctYN2k8))
 - **Canal**: Xavier Mitjana

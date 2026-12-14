@@ -1,4 +1,5 @@
 # FAV-373 — Explicación y simulación del algoritmo LMS
+![Thumbnail](https://i.ytimg.com/vi/-2ySB6ZNL2A/hqdefault.jpg)
 
 - **Fuente**: [YouTube](https://www.youtube.com/watch?v=-2ySB6ZNL2A) · canal Alberto Pardo · 2017-12-13 · 21:53 · FAV-373
 - **Transcripción**: `raw/electronica-practica/2017-12-13-algoritmo-lms-explicacion-simulacion-alberto-pardo.md`

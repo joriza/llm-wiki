@@ -1,4 +1,5 @@
 # WL-766 — OTRAS 30 PÁGINAS WEB ÚTILES Y GRATIS QUE NO CONOCÍAS (SIN INSTALAR NADA) (Ebm Informatica)
+![Thumbnail](https://i.ytimg.com/vi/YRUklZKKvtM/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-23-otras-30-paginas-web-utiles-y-gratis-que-no-conocias-sin-instalar-nada.md` ([YouTube](https://www.youtube.com/watch?v=YRUklZKKvtM))
 - **Canal**: Ebm Informatica (1.ª fuente en la wiki — tutorial de informática básica en español; el propio video cierra con una ronda de promoción de sus otros dos canales, Brumas del pasado y Yassu Render, excluida de la síntesis)

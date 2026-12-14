@@ -1,4 +1,5 @@
 # Resumen: Obliga a tu cuerpo a quemar grasa visceral con esta rutina
+![Thumbnail](https://i.ytimg.com/vi/uDr_HvBtXVM/hqdefault.jpg)
 
 - **Fuente original**: [raw/salud-fitness/2026-01-23-obliga-a-tu-cuerpo-a-quemar-grasa-visceral-con-esta-rutina.md](../../raw/salud-fitness/2026-01-23-obliga-a-tu-cuerpo-a-quemar-grasa-visceral-con-esta-rutina.md) ([vídeo](https://www.youtube.com/watch?v=uDr_HvBtXVM))
 - **Canal**: Lo Interesante De La Vida NV

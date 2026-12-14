@@ -1,4 +1,5 @@
 # WL-892 — Si tienes múltiples intereses, aprovecha los próximos 2 años
+![Thumbnail](https://i.ytimg.com/vi/u04c3yWZNSU/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/futuro-programacion/2026-11-29-si-tienes-multiples-intereses-por-favor-aprovecha-los-proximos-2-anos.md`
 - **Video**: https://www.youtube.com/watch?v=u04c3yWZNSU

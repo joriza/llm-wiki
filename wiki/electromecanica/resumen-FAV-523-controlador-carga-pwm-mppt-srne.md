@@ -1,4 +1,5 @@
 # Resumen: Controlador de carga solar PWM vs MPPT + inversor SRNE (El Angelito)
+![Thumbnail](https://i.ytimg.com/vi/TNuNPWx3n9U/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-controlador-carga-pwm-mppt-srne.md` ([YouTube](https://www.youtube.com/watch?v=TNuNPWx3n9U), FAV-523, carpeta Electromecanica/Energias Renovables)
 - **Canal**: EL ANGELITO

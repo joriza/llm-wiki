@@ -1,4 +1,5 @@
 # FAV-459 — Sabes SOLID pero te faltan estos 4 principios
+![Thumbnail](https://i.ytimg.com/vi/ZjfopQLBH1E/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=ZjfopQLBH1E) — Canal **Torti Code** («Torti»), publicado 2026-07-13, 14:41, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-sabes-solid-te-faltan-4-principios-torti-code.md`

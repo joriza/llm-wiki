@@ -1,4 +1,5 @@
 # WL-241 — «El software ha muerto»: la verdad detrás del post que explotó en Twitter
+![Thumbnail](https://i.ytimg.com/vi/pn-lBojduEs/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-13-el-software-ha-muerto-la-verdad-detras-del-post-que-exploto-en-twitter.md`
 - **Video**: [«El software ha muerto»: la verdad detrás del post que explotó en Twitter](https://www.youtube.com/watch?v=pn-lBojduEs)

@@ -1,4 +1,5 @@
 # WL-842 — "¡Adiós al Aire Acondicionado! ❄️ El Truco de la Tierra para Enfriar tu Casa GRATIS"
+![Thumbnail](https://i.ytimg.com/vi/H2257DPyN0U/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/casa-calefaccion/2026-03-29-adios-al-aire-acondicionado-el-truco-de-la-tierra-para-enfriar-tu-casa-gratis.md`
 - **Video**: https://www.youtube.com/watch?v=H2257DPyN0U

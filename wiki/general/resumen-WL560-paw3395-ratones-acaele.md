@@ -1,4 +1,5 @@
 # WL-560 — Funciona sobre VIDRIO transparente | PAW3950
+![Thumbnail](https://i.ytimg.com/vi/wlTHJeXv38g/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-08-18-funciona-sobre-vidrio-transparente-o-en-practicamente-cualquier-superficie-paw39.md` ([Vídeo](https://www.youtube.com/watch?v=wlTHJeXv38g))
 - **Canal**: acaele

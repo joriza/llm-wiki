@@ -1,4 +1,5 @@
 # Resumen: Trading con Python #1 🐍 — Indicadores de análisis técnico
+![Thumbnail](https://i.ytimg.com/vi/oKpisYJ-CMw/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.

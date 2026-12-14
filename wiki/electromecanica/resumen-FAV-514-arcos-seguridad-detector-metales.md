@@ -1,4 +1,5 @@
 # Resumen: ¿Por qué «pitan» los arcos de seguridad?
+![Thumbnail](https://i.ytimg.com/vi/COqjxrG9aJc/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-arcos-seguridad-detector-metales.md` ([YouTube](https://www.youtube.com/watch?v=COqjxrG9aJc), FAV-514, carpeta Electromecanica/Proyectos)
 - **Canal**: rubenuzumaki87

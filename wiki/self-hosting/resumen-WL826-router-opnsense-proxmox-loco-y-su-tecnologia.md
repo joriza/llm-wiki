@@ -1,4 +1,5 @@
 # WL-826 — Así he montado mi nuevo router BESTIA con OPNSense y Proxmox 🔥 (Más AliExpress que nunca)
+![Thumbnail](https://i.ytimg.com/vi/0hb16nuJCaA/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/self-hosting/2025-03-17-asi-he-montado-mi-nuevo-router-bestia-con-opnsense-y-proxmox-mas-aliexpress-que-.md`
 - **Video**: https://www.youtube.com/watch?v=0hb16nuJCaA

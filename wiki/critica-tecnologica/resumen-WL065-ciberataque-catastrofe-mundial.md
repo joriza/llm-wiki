@@ -1,4 +1,5 @@
 # Resumen: ¿Estamos a un CIBERATAQUE de una catástrofe mundial?
+![Thumbnail](https://i.ytimg.com/vi/V9O2sdPfSSU/hqdefault.jpg)
 
 - **Fuente original**: `raw/critica-tecnologica/2026-11-07-estamos-a-un-ciberataque-de-una-catastrofe-mundial.md` (WL-65, tramo 5)
 - **URL**: https://www.youtube.com/watch?v=V9O2sdPfSSU

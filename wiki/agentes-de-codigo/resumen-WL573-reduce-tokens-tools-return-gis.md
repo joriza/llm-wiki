@@ -1,4 +1,5 @@
 # WL-573 — Reduce tus tokens a la mitad con este consejo
+![Thumbnail](https://i.ytimg.com/vi/OIQYiXr5-f8/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-10-reduce-tus-tokens-a-la-mitad-con-este-consejo-shorts-ia-dev.md` ([Vídeo](https://www.youtube.com/watch?v=OIQYiXr5-f8))
 - **Canal**: return(GiS);

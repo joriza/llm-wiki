@@ -1,4 +1,5 @@
 # WL-415 — 🔥 Hackearon mi sistema… pero estaba preparado
+![Thumbnail](https://i.ytimg.com/vi/iRNQELLy7F8/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica-teoria/2026-09-10-hackearon-mi-sistema-pero-estaba-preparado.md` (`iRNQELLy7F8`, https://www.youtube.com/watch?v=iRNQELLy7F8)
 - **Canal**: hdeleon.net (Héctor de León; 5.ª fuente WL — WL-399 y anteriores)

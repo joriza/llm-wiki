@@ -1,4 +1,5 @@
 # Resumen: Tipos de ventilación natural
+![Thumbnail](https://i.ytimg.com/vi/h2tV0T2Lob8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `casa-calefaccion/`.

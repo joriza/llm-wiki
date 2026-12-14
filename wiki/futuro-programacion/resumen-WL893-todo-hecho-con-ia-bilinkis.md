@@ -1,4 +1,5 @@
 # WL-893 — ¿Por qué diablos ahora TODO está hecho con IA?
+![Thumbnail](https://i.ytimg.com/vi/ABHR4NxBggg/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/futuro-programacion/2026-12-04-por-que-diablos-ahora-todo-esta-hecho-con-ia.md`
 - **Video**: https://www.youtube.com/watch?v=ABHR4NxBggg

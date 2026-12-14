@@ -1,4 +1,5 @@
 # Resumen: Generador eólico casero reciclando ventilador roto (El Angelito)
+![Thumbnail](https://i.ytimg.com/vi/wwaFaeprHAA/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-generador-eolico-casero-ventilador.md` ([YouTube](https://www.youtube.com/watch?v=wwaFaeprHAA), FAV-549, carpeta Electromecanica)
 - **Canal**: EL ANGELITO

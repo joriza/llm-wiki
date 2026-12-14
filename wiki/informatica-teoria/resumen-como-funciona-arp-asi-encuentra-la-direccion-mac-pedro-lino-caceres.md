@@ -1,4 +1,5 @@
 # Resumen: Cómo funciona ARP — así encuentra la dirección MAC
+![Thumbnail](https://i.ytimg.com/vi/-_iOilVB3gg/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `informatica-teoria/`.

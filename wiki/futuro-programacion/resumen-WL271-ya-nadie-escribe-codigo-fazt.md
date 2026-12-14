@@ -1,4 +1,5 @@
 # WL-271 — «Ya nadie escribe código. El trabajo real es otro» (Fazt)
+![Thumbnail](https://i.ytimg.com/vi/QoTuEx4J-DA/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-09-ya-nadie-escribe-codigo-el-trabajo-real-es-otro.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=QoTuEx4J-DA · Canal Fazt · Publicado 2026-10-09 · 22:12 · Subtítulos automáticos es

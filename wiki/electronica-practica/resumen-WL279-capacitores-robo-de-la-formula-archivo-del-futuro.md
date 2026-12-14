@@ -1,4 +1,5 @@
 # WL-279 — «Capacitores: el robo de la fórmula que nadie pudo probar» (Archivo del Futuro)
+![Thumbnail](https://i.ytimg.com/vi/rDw8rz60U1w/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-09-28-capacitores-el-robo-de-la-formula-que-nadie-pudo-probar.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=rDw8rz60U1w · Canal ARCHIVO DEL FUTURO · Publicado 2026-09-28 · 25:31 · Subtítulos automáticos es

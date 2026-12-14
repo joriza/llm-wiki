@@ -1,4 +1,5 @@
 # Resumen: Diseño de Casas ACCESIBLES: ¡EVITA estos 7 Errores de Movilidad!
+![Thumbnail](https://i.ytimg.com/vi/BmroqUOSkto/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

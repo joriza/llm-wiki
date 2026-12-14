@@ -1,4 +1,5 @@
 # WL-728 — ¿Qué es un perceptrón? Fundamentos de redes neuronales y simulación en Python (Bóson Treinamentos)
+![Thumbnail](https://i.ytimg.com/vi/hd1J6mz8cHU/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-11-20-o-que-e-um-perceptron-fundamentos-de-redes-neurais-e-simulacao-em-python.md`
 - **Dominio definitivo**: `informatica-teoria` (consolidación T25, tramo 105)

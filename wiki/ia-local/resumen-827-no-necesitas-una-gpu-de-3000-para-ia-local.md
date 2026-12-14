@@ -1,4 +1,5 @@
 # Resumen: 827 — No Necesitas una GPU de 3000€ para IA Local
+![Thumbnail](https://i.ytimg.com/vi/2EAtjJbnEVk/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

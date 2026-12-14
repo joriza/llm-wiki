@@ -1,4 +1,5 @@
 # WL-470 — 40 Años de Gildo Insfrán | ¿El Fin del Dictador de Formosa?
+![Thumbnail](https://i.ytimg.com/vi/Vug7SClQgt4/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-77/2026-08-27-40-anos-de-gildo-insfran-el-fin-del-dictador-de-formosa.md` ([Vídeo](https://www.youtube.com/watch?v=Vug7SClQgt4))
 - **Canal**: Los Herederos de Alberdi

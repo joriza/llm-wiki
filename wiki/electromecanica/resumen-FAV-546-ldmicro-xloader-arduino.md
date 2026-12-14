@@ -1,4 +1,5 @@
 # Resumen: Lenguaje escalera en Arduino con LDmicro y XLoader (Fernando Torres Ortiz)
+![Thumbnail](https://i.ytimg.com/vi/5bnanIe51QE/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-ldmicro-xloader-arduino.md` ([YouTube](https://www.youtube.com/watch?v=5bnanIe51QE), FAV-546, carpeta Electromecanica)
 - **Canal**: Fernando Torres Ortiz

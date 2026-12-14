@@ -1,4 +1,5 @@
 # WL-737 — Renuncié a mi trabajo: la IA lo cambió todo (Yıldız Dikme)
+![Thumbnail](https://i.ytimg.com/vi/0wZu8FPRiEs/hqdefault.jpg)
 
 - **Fuente original**: `raw/futuro-programacion/2026-10-22-yazlmcym-isten-ayrldm-yapay-zeka-her-seyi-degistirdi.md`
 - **Dominio definitivo**: `futuro-programacion` (consolidación T25, tramo 105)

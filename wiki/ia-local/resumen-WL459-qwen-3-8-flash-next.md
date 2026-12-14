@@ -1,4 +1,5 @@
 # WL-459 — Mejor que DeepSeek V4 Pro en mi PC 🚀 Qwen 3.8 Flash Next es INCREÍBLE
+![Thumbnail](https://i.ytimg.com/vi/RirKlGTe9fE/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-local/2026-08-28-mejor-que-deepseek-v4-pro-en-mi-pc-qwen-3-8-flash-next-es-increible.md` ([Vídeo](https://www.youtube.com/watch?v=RirKlGTe9fE))
 - **Canal**: Nichonauta

@@ -1,4 +1,5 @@
 # Resumen: El PROBLEMA con LinkedIn...
+![Thumbnail](https://i.ytimg.com/vi/S4Zo0TuaZCM/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `desarrollo-personal/` (transversal: mundo laboral/redes).

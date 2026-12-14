@@ -1,4 +1,5 @@
 # Resumen: Deja de perder tiempo configurando agentes de IA en cada ordenador
+![Thumbnail](https://i.ytimg.com/vi/Jctradr7k-Q/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Jctradr7k-Q) (fuente 47/57 del lote IA-Recursos)
 - **Canal**: [[fazt]]

@@ -1,4 +1,5 @@
 # Resumen: Solución económica para colocar losetas
+![Thumbnail](https://i.ytimg.com/vi/7z_0fBwK7pE/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `construccion-y-vivienda/`.

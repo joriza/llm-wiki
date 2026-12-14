@@ -1,4 +1,5 @@
 # WL-819 — GPT-3: La nueva Inteligencia Artificial de OpenAI | Platzi LIVE
+![Thumbnail](https://i.ytimg.com/vi/VJ2mIFLxVTk/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/ia-critica-y-fronteras/2020-07-24-gpt-3-la-nueva-inteligencia-artificial-de-openai-platzi-live.md`
 - **Video**: https://www.youtube.com/watch?v=VJ2mIFLxVTk

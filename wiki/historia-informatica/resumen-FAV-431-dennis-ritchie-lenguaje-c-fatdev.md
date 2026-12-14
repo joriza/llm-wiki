@@ -1,4 +1,5 @@
 # FAV-431 — Cómo un Ingeniero Creó a los Developers — C (fatdev)
+![Thumbnail](https://i.ytimg.com/vi/C2OMJXfRNnI/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=C2OMJXfRNnI) — Canal **fatdev**, publicado 2026-05-03, 16:47, ES (subtítulos automáticos).
 - **Raw**: `raw/informatica/2026-11-15-dennis-ritchie-lenguaje-c-fatdev.md`

@@ -1,4 +1,5 @@
 # WL-266 — Esto es lo más grande que ha pasado desde ChatGPT
+![Thumbnail](https://i.ytimg.com/vi/d1fKvNlEj60/hqdefault.jpg)
 
 - **Fuente original**: `raw/ia-uso-practico/2026-10-09-esto-es-lo-mas-grande-que-ha-pasado-desde-chatgpt.md`
 - **Video**: [Esto es lo más grande que ha pasado desde ChatGPT](https://www.youtube.com/watch?v=d1fKvNlEj60)

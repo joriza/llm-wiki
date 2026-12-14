@@ -1,4 +1,5 @@
 # Resumen: Entrena tu propia IA... ¡GRATIS! Olvida CHATGPT
+![Thumbnail](https://i.ytimg.com/vi/Fn36INn_EAo/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (tutorial-guía de personalización/fine-tuning de modelos).
 - **Canal**: Xavier Mitjana ([[xavier-mitjana]]).

@@ -1,4 +1,5 @@
 # WL-218 · Todo lo que la IA descubrió sola y nadie sabe explicar
+![Thumbnail](https://i.ytimg.com/vi/Be-nO6yOOLQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/frontera-industria-ia/2026-10-16-todo-lo-que-la-ia-descubrio-sola-y-nadie-sabe-explicar.md`
 - **Video**: [Todo lo que la IA descubrió sola y nadie sabe explicar](https://www.youtube.com/watch?v=Be-nO6yOOLQ)

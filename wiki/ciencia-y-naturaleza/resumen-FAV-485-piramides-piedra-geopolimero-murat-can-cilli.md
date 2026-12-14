@@ -1,4 +1,5 @@
 # FAV-485 — La mentira de las pirámides: estas piedras nunca fueron transportadas (Murat Can Çilli)
+![Thumbnail](https://i.ytimg.com/vi/SVM6pbiaWdM/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=SVM6pbiaWdM) — Canal **Murat Can Çilli** (arquitecto turco divulgador), publicado 2026-03-11, 19:11, ES (subtítulos manuales; título original turco, pistas de audio dobladas/narración en español).
 - **Raw**: `raw/ciencia-y-naturaleza/2026-11-15-piramides-piedra-geopolimero-murat-can-cilli.md`

@@ -1,4 +1,5 @@
 # Martín Cirio Rompió con Todo | Del Progresismo al Sentido Común
+![Thumbnail](https://i.ytimg.com/vi/xrXEI_AUYic/hqdefault.jpg)
 
 - **Fuente**: `raw/argentina/sociedad/2025-07-31-martin-cirio-rompio-con-todo-del-progresismo-al-sentido-comun.md` ([Vídeo en YouTube](https://www.youtube.com/watch?v=xrXEI_AUYic))
 - **Canal**: Themateoteo

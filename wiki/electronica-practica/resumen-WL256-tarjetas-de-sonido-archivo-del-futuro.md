@@ -1,4 +1,5 @@
 # Por qué dejamos de comprar tarjetas de sonido
+![Thumbnail](https://i.ytimg.com/vi/2wMvLuSbaE0/hqdefault.jpg)
 
 - **Fuente original**: `raw/electronica-practica/2026-10-11-por-que-dejamos-de-comprar-tarjetas-de-sonido.md`
 - **Video**: [Por qué dejamos de comprar tarjetas de sonido](https://www.youtube.com/watch?v=2wMvLuSbaE0)

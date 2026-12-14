@@ -1,4 +1,5 @@
 # Resumen: Stop Wasting Money on Chicken — despiece de pollo entero, caldo y schmaltz
+![Thumbnail](https://i.ytimg.com/vi/Dw9vRSVUZgs/hqdefault.jpg)
 
 - **Fuente original**: [raw/cocina/UNKNOWN-fecha-stop-wasting-money-on-chicken.md](../../raw/cocina/UNKNOWN-fecha-stop-wasting-money-on-chicken.md) ([vídeo](https://www.youtube.com/watch?v=Dw9vRSVUZgs))
 - **Canal**: UNKNOWN (canal de cocina-economía en inglés, tono cómico con skits de «keyboard warriors» intercalados)

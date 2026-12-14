@@ -1,4 +1,5 @@
 # FAV-471 — Curso de Arduino desde cero, Capítulo 12: pines analógicos como digitales (Editronikx)
+![Thumbnail](https://i.ytimg.com/vi/ESoZxL9RTUA/hqdefault.jpg)
 
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=ESoZxL9RTUA) — Canal **Editronikx** (ingeniero Edison Viveros), publicado 2014-11-22, 07:32, ES (subtítulos automáticos).
 - **Raw**: `raw/microcontroladores/2026-11-15-pines-analogicos-como-digitales-editronikx.md`

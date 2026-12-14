@@ -1,4 +1,5 @@
 # Resumen: La IA Local Ahora Corre 6 Veces Más Rápido en Tu PC
+![Thumbnail](https://i.ytimg.com/vi/IsK_O98_rp4/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `ia-local`.

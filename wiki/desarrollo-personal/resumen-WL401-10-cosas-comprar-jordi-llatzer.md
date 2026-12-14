@@ -1,4 +1,5 @@
 # WL-401 — 10 COSAS QUE DEBERÍAS COMPRAR en cuanto TENGAS DINERO
+![Thumbnail](https://i.ytimg.com/vi/gQy3uu2nlY4/hqdefault.jpg)
 
 - **Fuente**: `raw/desarrollo-personal/2026-09-06-10-cosas-que-deberias-comprar-en-cuanto-tengas-dinero.md` (`gQy3uu2nlY4`, https://www.youtube.com/watch?v=gQy3uu2nlY4)
 - **Canal**: JORDI LLÀTZER (1.ª fuente WL)

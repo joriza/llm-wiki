@@ -1,4 +1,5 @@
 # WL-856 — Algo extraño está pasando
+![Thumbnail](https://i.ytimg.com/vi/ejFq8l74VBk/hqdefault.jpg)
 
 - **Fuente original (raw)**: `raw/frontera-industria-ia/2026-11-20-algo-extrano-esta-pasando.md`
 - **Video**: https://www.youtube.com/watch?v=ejFq8l74VBk

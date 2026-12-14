@@ -1,4 +1,5 @@
 # WL-294 — «Qué hace un balanceador de carga en una aplicación real» (Torti Code)
+![Thumbnail](https://i.ytimg.com/vi/OI-shxUoK0U/hqdefault.jpg)
 
 - **Fuente original**: `raw/informatica-teoria/2026-09-24-que-hace-un-balanceador-de-carga-en-una-aplicacion-real.md` (espejo de `.atl/scratch/ver-mas-tarde/`)
 - **Video**: https://www.youtube.com/watch?v=OI-shxUoK0U · Canal Torti Code · Publicado 2026-09-23 · 12:27 · Subtítulos automáticos es

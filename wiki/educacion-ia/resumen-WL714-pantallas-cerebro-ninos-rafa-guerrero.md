@@ -1,4 +1,5 @@
 # WL-714 — Lo que las pantallas hacen con el cerebro de los niños (Rafa Guerrero)
+![Thumbnail](https://i.ytimg.com/vi/6yD8YHpOX5I/hqdefault.jpg)
 
 - **Fuente original**: `raw/educacion-ia/2026-07-26-lo-que-las-pantallas-hacen-con-el-cerebro-de-los-ninos-rafa-guerrero-marimar-veg.md` ([Vídeo](https://www.youtube.com/watch?v=6yD8YHpOX5I))
 - **Dominio definitivo**: `educacion-ia` (consolidación T25, tramo 105)

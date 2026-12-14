@@ -1,4 +1,5 @@
 # WL-743 — How to watch free movies with your own media server suite stack *arr (Jonatan Castro)
+![Thumbnail](https://i.ytimg.com/vi/t1RWOydFWy8/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-106/2025-04-20-como-ver-peliculas-gratis-con-tu-propio-servidor-multimedia-suite-stack-arr.md` ([YouTube](https://www.youtube.com/watch?v=t1RWOydFWy8))
 - **Canal**: Jonatan Castro (1.ª fuente en la wiki)

@@ -1,4 +1,5 @@
 # Resumen: Clawdbot es una PUTA LOCURA: El asistente de IA que lo hace TODO
+![Thumbnail](https://i.ytimg.com/vi/yLKuq6SpMfs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña-guía: agente personal de IA con acceso al ordenador).
 - **Canal**: Inteligencia Artificial (página de entidad pendiente de consolidación).

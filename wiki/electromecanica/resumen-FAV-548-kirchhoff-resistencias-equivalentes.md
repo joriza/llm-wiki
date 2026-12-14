@@ -1,4 +1,5 @@
 # Resumen: Leyes de Kirchhoff y resistencias equivalentes (El Traductor de Ingeniería)
+![Thumbnail](https://i.ytimg.com/vi/btrxWydp4ag/hqdefault.jpg)
 
 - **Fuente**: `raw/electromecanica/2026-11-15-kirchhoff-resistencias-equivalentes.md` ([YouTube](https://www.youtube.com/watch?v=btrxWydp4ag), FAV-548, carpeta Electromecanica)
 - **Canal**: El Traductor de Ingeniería

@@ -1,4 +1,5 @@
 # WL-581 — 🔥 NO PAGUES TRADINGVIEW: Cómo UNIFICAR INDICADORES GRATIS usando CHATGPT
+![Thumbnail](https://i.ytimg.com/vi/KiRsSLllBCE/hqdefault.jpg)
 
 - **Fuente original**: `raw/agentes-de-codigo/2026-08-12-no-pagues-tradingview-como-unificar-indicadores-gratis-usando-chatgpt-bullmornin.md` ([Vídeo](https://www.youtube.com/watch?v=KiRsSLllBCE))
 - **Canal**: Bull Market (directo «BullMorning» con dos conductores)

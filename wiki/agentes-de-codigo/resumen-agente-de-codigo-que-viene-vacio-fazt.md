@@ -1,4 +1,5 @@
 # Resumen: El Agente de Código que Viene Vacío… y Eso Es Su Mayor Fortaleza
+![Thumbnail](https://i.ytimg.com/vi/RRAYtqnGJPs/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente (reseña/tutorial: agente de código minimalista extensible).
 - **Canal**: [[fazt]].

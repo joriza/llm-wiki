@@ -1,4 +1,5 @@
 # WL-495 — What If You Lived the Same Day Forever? (And How to Escape the Loop)
+![Thumbnail](https://i.ytimg.com/vi/___qHU19Xjg/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-16-what-if-you-lived-the-same-day-forever-and-how-to-escape-the-loop.md` ([Vídeo](https://www.youtube.com/watch?v=___qHU19Xjg))
 - **Canal**: Evrika! (1.ª fuente WL)

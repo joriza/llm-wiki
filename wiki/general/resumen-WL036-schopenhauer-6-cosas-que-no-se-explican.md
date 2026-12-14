@@ -1,4 +1,5 @@
 # Resumen: Schopenhauer — las 6 cosas que una persona inteligente nunca explica a nadie
+![Thumbnail](https://i.ytimg.com/vi/NGyUqlsKLF0/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-11-09-schopenhauer-las-6-cosas-que-una-persona-inteligente-nunca-explica-a-nadie.md` (WL-36, tramo 3)
 - **URL**: https://www.youtube.com/watch?v=NGyUqlsKLF0

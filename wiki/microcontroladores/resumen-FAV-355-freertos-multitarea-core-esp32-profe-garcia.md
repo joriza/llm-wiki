@@ -1,4 +1,5 @@
 # FAV-355 — Multitarea en tiempo real y en el CORE 0: FreeRTOS en el ESP32 (El profe García)
+![Thumbnail](https://i.ytimg.com/vi/3yTW1HPU0pM/hqdefault.jpg)
 
 - **Fuente original**: `raw/microcontroladores/2023-08-14-freertos-multitarea-core-esp32-profe-garcia.md` — https://www.youtube.com/watch?v=3yTW1HPU0pM — canal El profe García, 2023-08-14, 15:10, español (subs automáticos).
 - **Dominio**: `electronica-practica/`.

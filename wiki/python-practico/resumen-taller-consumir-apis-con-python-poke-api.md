@@ -1,4 +1,5 @@
 # Resumen: 9. Taller consumir APIs con Python — Poke API
+![Thumbnail](https://i.ytimg.com/vi/oExagoikAZ8/hqdefault.jpg)
 
 - **Tipo**: resumen de fuente.
 - **Dominio**: `python-practico/`.
