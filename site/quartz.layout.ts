@@ -61,18 +61,31 @@ const explorerOpts: Parameters<typeof Component.Explorer>[0] = {
   sortFn: (a, b) => {
     // Orden por tipo: hubs (0) → dominios alfabético (1) → entidades (2) → mapas (3) → resto (4).
     // Para empates se replica el orden por defecto de Quartz: carpetas primero, luego alfabético.
-    const groupSlug = (node: typeof a) => {
-      const slug = node.slug as string
-      if (slug === "hubs/index") return 0
-      if (slug === "entidades/index") return 2
-      if (slug === "mapas/index") return 3
-      // dominios: carpetas raíz "<dominio>/index" (un solo segmento antes de /index)
-      if (node.isFolder && /^[^/]+\/index$/.test(slug)) return 1
-      return 4
-    }
-    const ra = groupSlug(a)
-    const rb = groupSlug(b)
-    if (ra !== rb) return ra - rb
+    // IMPORTANTE: sin funciones internas — explorer.inline.ts serializa con toString() y el
+    // transpilador inyectaría __name(...) en funciones internas, que no existe en el navegador.
+    const slugA = a.slug as string
+    const slugB = b.slug as string
+    const rankA =
+      slugA === "hubs/index"
+        ? 0
+        : slugA === "entidades/index"
+          ? 2
+          : slugA === "mapas/index"
+            ? 3
+            : a.isFolder && /^[^/]+\/index$/.test(slugA)
+              ? 1
+              : 4
+    const rankB =
+      slugB === "hubs/index"
+        ? 0
+        : slugB === "entidades/index"
+          ? 2
+          : slugB === "mapas/index"
+            ? 3
+            : b.isFolder && /^[^/]+\/index$/.test(slugB)
+              ? 1
+              : 4
+    if (rankA !== rankB) return rankA - rankB
     if (a.isFolder !== b.isFolder) return a.isFolder ? -1 : 1
     return a.displayName.localeCompare(b.displayName, undefined, {
       numeric: true,
