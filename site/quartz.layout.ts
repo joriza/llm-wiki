@@ -152,5 +152,10 @@ export const defaultListPageLayout: PageLayout = {
     }),
     Component.Explorer(explorerOpts),
   ],
-  right: [],
+  right: [
+    // Backlinks también en páginas de lista (folder/tag): mismo componente que
+    // defaultContentPageLayout (firma verificada en Backlinks.tsx: opts?: Partial<BacklinksOptions>,
+    // única opción hideWhenEmpty, default true — se oculta solo si no hay enlaces entrantes).
+    Component.Backlinks(),
+  ],
 }
