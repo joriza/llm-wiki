@@ -1,7 +1,7 @@
 # WL-1236 — Argentina no aprende: ¿quién destruyó la educación? | País de boludos (PDB)
 ![Thumbnail](https://i.ytimg.com/vi/tPFLD9aKM0w/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-13-argentina-no-aprende-quien-destruyo-la-educacion-pdb.md (YouTube tPFLD9aKM0w, canal PDB, 2026-09-13, es con subs automáticos, 33:31).
+- **Fuente original**: raw/wl/tramo-114/2026-09-13-argentina-no-aprende-quien-destruyo-la-educacion-pais-de-boludos-pdb.md (YouTube tPFLD9aKM0w, canal PDB, 2026-09-13, es con subs automáticos, 33:31).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/sociedad/** — programa de humor político que en su bloque central hace un análisis en serio del sistema educativo argentino (no es una fuente de IA en educación).
 
 ## Qué es
