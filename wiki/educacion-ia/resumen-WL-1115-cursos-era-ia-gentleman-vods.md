@@ -1,8 +1,8 @@
 # WL-1115 — ¿Vale la pena pagar cursos en la era de la IA? (Gentleman Programming Vods)
 ![Thumbnail](https://i.ytimg.com/vi/xWSSfrnk_eI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-14-vale-la-pena-pagar-cursos-en-la-era-de-la-ia.md (YouTube xWSSfrnk_eI, canal Gentleman Programming Vods, 2026-10-14, ES con subs automáticos, 06:41).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — debate sobre aprendizaje formal vs. IA como sustituto de la formación.
+- **Fuente original**: raw/educacion-ia/2026-10-14-vale-la-pena-pagar-cursos-en-la-era-de-la-ia.md (YouTube xWSSfrnk_eI, canal Gentleman Programming Vods, 2026-10-14, ES con subs automáticos, 06:41).
+- **Dominio**: `educacion-ia/` — debate sobre aprendizaje formal vs. IA como sustituto de la formación.
 
 ## Qué es
 

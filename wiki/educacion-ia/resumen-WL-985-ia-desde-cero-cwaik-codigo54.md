@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/9zP7AIOP6cU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-18-experto-en-inteligencia-artificial-explica-ia-desde-cero-y-desmiente-los-mitos-j.md (YouTube 9zP7AIOP6cU, canal Código 54, 2026-09-18, es con subs automáticos, 120:41).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — divulgación integral de IA para público general (conceptos, industria, empleo, riesgos).
+- **Fuente original**: raw/educacion-ia/2026-09-18-experto-en-inteligencia-artificial-explica-ia-desde-cero-y-desmiente-los-mitos-j.md (YouTube 9zP7AIOP6cU, canal Código 54, 2026-09-18, es con subs automáticos, 120:41).
+- **Dominio**: `educacion-ia/` — divulgación integral de IA para público general (conceptos, industria, empleo, riesgos).
 
 ## Qué es
 

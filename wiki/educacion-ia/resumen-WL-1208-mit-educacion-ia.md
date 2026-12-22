@@ -1,8 +1,8 @@
 # WL-1208 — El MIT quiere cambiar la educación universitaria para siempre por la IA (Profe Sang)
 ![Thumbnail](https://i.ytimg.com/vi/iPWiJr1StJA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-el-mit-quiere-cambiar-la-educacion-universitaria-para-siempre-por-la-ia.md (YouTube iPWiJr1StJA, canal Profe Sang, 2026-11-14, ES con subs automáticos, 21:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — impacto de la IA generativa en la universidad.
+- **Fuente original**: raw/educacion-ia/2026-11-14-el-mit-quiere-cambiar-la-educacion-universitaria-para-siempre-por-la-ia.md (YouTube iPWiJr1StJA, canal Profe Sang, 2026-11-14, ES con subs automáticos, 21:31).
+- **Dominio**: `educacion-ia/` — impacto de la IA generativa en la universidad.
 
 ## Qué es
 

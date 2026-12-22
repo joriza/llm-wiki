@@ -1,8 +1,8 @@
 # WL-964 — ¿Estamos haciendo sobreingeniería con la IA? (BettaTech)
 ![Thumbnail](https://i.ytimg.com/vi/T5E3HiHOBnY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-06-estamos-haciendo-sobreingenieria-con-la-ia.md (YouTube T5E3HiHOBnY, canal BettaTech, 2026-09-06, ES con subs automáticos, 20:05).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — uso de IA en desarrollo de software y crítica de la personalización del arnés (harness engineering).
+- **Fuente original**: raw/educacion-ia/2026-09-06-estamos-haciendo-sobreingenieria-con-la-ia.md (YouTube T5E3HiHOBnY, canal BettaTech, 2026-09-06, ES con subs automáticos, 20:05).
+- **Dominio**: `educacion-ia/` — uso de IA en desarrollo de software y crítica de la personalización del arnés (harness engineering).
 
 ## Qué es
 

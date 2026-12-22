@@ -1,8 +1,8 @@
 # WL-968 — Asimov ya había imaginado el problema que hoy preocupa a la inteligencia artificial (Infobae)
 ![Thumbnail](https://i.ytimg.com/vi/lb1uyeDVI3w/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-10-asimov-ya-habia-imaginado-el-problema-que-hoy-preocupa-a-la-inteligencia-artific.md (YouTube lb1uyeDVI3w, canal Infobae (columna de Tomás Trapé), 2026-09-10, ES con subs automáticos, 15:20).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — el problema del alineamiento via ciencia ficción; incluye crítica económica de la industria.
+- **Fuente original**: raw/educacion-ia/2026-09-10-asimov-ya-habia-imaginado-el-problema-que-hoy-preocupa-a-la-inteligencia-artific.md (YouTube lb1uyeDVI3w, canal Infobae (columna de Tomás Trapé), 2026-09-10, ES con subs automáticos, 15:20).
+- **Dominio**: `educacion-ia/` — el problema del alineamiento via ciencia ficción; incluye crítica económica de la industria.
 
 ## Qué es
 

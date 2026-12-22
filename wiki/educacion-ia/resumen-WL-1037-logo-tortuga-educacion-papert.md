@@ -1,8 +1,8 @@
 # WL-1037 — Logo: la tortuga que quiso cambiar la escuela (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/Sj4LDrhQShU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-01-logo-la-tortuga-que-quiso-cambiar-la-escuela.md (YouTube Sj4LDrhQShU, canal ARCHIVO DEL FUTURO, 2026-11-01, ES con subs automáticos, 22:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — historia de la informática educativa (con fuerte componente de historia-informatica/, decisión en consolidación).
+- **Fuente original**: raw/educacion-ia/2026-11-01-logo-la-tortuga-que-quiso-cambiar-la-escuela.md (YouTube Sj4LDrhQShU, canal ARCHIVO DEL FUTURO, 2026-11-01, ES con subs automáticos, 22:16).
+- **Dominio**: `educacion-ia/` — historia de la informática educativa (con fuerte componente de historia-informatica/, decisión en consolidación).
 
 ## Qué es
 

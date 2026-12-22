@@ -1,8 +1,8 @@
 # WL-1083 — Google lanza el profesor con IA definitivo (y es gratis) (Xavier Mitjana)
 ![Thumbnail](https://i.ytimg.com/vi/4_fM3Nv8BB0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-16-google-lanza-el-profesor-con-ia-definitivo-y-es-gratis.md (YouTube 4_fM3Nv8BB0, canal Xavier Mitjana, 2026-09-16, ES con subs automáticos, 16:35).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — IA multimodal aplicada al aprendizaje: tutor por voz que ve tu pantalla y explica material de estudio.
+- **Fuente original**: raw/educacion-ia/2026-09-16-google-lanza-el-profesor-con-ia-definitivo-y-es-gratis.md (YouTube 4_fM3Nv8BB0, canal Xavier Mitjana, 2026-09-16, ES con subs automáticos, 16:35).
+- **Dominio**: `educacion-ia/` — IA multimodal aplicada al aprendizaje: tutor por voz que ve tu pantalla y explica material de estudio.
 
 ## Qué es
 

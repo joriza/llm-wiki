@@ -1,8 +1,8 @@
 # WL-912 — Mejores herramientas de IA para profesores (Roxana Falasco)
 ![Thumbnail](https://i.ytimg.com/vi/K2Yie8Z5fLc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2024-08-18-mejores-herramientas-de-ia-para-profesores-inteligencia-artificial-para-docentes.md (YouTube K2Yie8Z5fLc, canal Roxana Falasco, 2024-08-18, ES con subs automáticos, 06:12).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — top 5 de herramientas de IA aplicadas a la docencia, repaso breve por herramienta con precios y casos de uso.
+- **Fuente original**: raw/educacion-ia/2024-08-18-mejores-herramientas-de-ia-para-profesores-inteligencia-artificial-para-docentes.md (YouTube K2Yie8Z5fLc, canal Roxana Falasco, 2024-08-18, ES con subs automáticos, 06:12).
+- **Dominio**: `educacion-ia/` — top 5 de herramientas de IA aplicadas a la docencia, repaso breve por herramienta con precios y casos de uso.
 
 ## Qué es
 

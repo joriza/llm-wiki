@@ -1,8 +1,8 @@
 # WL-976 — El fracaso de la educación y las pruebas PISA (Platzi)
 ![Thumbnail](https://i.ytimg.com/vi/fNLBeGyTNf8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-12-el-fracaso-de-la-educacion-y-las-pruebas-pisa.md (YouTube fNLBeGyTNf8, canal Platzi, 2026-09-11, ES con subs automáticos, 23:06).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — resultados PISA 2025, declive de resiliencia cognitiva y uso de IA/pantallas en estudiantes.
+- **Fuente original**: raw/educacion-ia/2026-09-12-el-fracaso-de-la-educacion-y-las-pruebas-pisa.md (YouTube fNLBeGyTNf8, canal Platzi, 2026-09-11, ES con subs automáticos, 23:06).
+- **Dominio**: `educacion-ia/` — resultados PISA 2025, declive de resiliencia cognitiva y uso de IA/pantallas en estudiantes.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1062 — Cómo pensar como analista: la habilidad #1 para el 2030 (Caterina Abanoni)
 ![Thumbnail](https://i.ytimg.com/vi/k1cmk22ILrg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-como-pensar-como-analista-la-habilidad-1-para-el-2030.md (YouTube k1cmk22ILrg, canal Caterina Abanoni, 2026-08-27, ES con subs automáticos, 10:41).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/** — metodología de pensamiento analítico como habilidad profesional transversal (cita el informe del World Economic Forum sobre habilidades 2030).
+- **Fuente original**: raw/educacion-ia/2026-08-27-como-pensar-como-analista-la-habilidad-1-para-el-2030.md (YouTube k1cmk22ILrg, canal Caterina Abanoni, 2026-08-27, ES con subs automáticos, 10:41).
+- **Dominio**: `educacion-ia/` — metodología de pensamiento analítico como habilidad profesional transversal (cita el informe del World Economic Forum sobre habilidades 2030).
 
 ## Qué es
 
