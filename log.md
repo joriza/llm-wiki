@@ -5638,3 +5638,6 @@ Fuente: rPnbf39mDMI (15:13, ES subs automáticos, pub 2026-08-30). Tramo 114, re
 ## [2026-12-19] ingesta | WL-953 — Caruso reveló la verdad tras Messi retirarse de la selección (Fulbito TV)
 Fuente: KFfZxxpolDs (14:35, ES subs automáticos, pub 2026-08-31). Tramo 114, relevo 11 — WL-953, panel deportivo en vivo ante el anuncio del retiro de Messi de la selección: la carta («me vacié»), el cierre simbólico en la final vs. Inglaterra, el factor muerte del padre (7-08) y la acusación de conflicto jugadores-AFA que Caruso viene anticipando. Hito sociocultural argentino más que pieza deportiva. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-954 — El streaming nunca será igual: Minimax H3 en directo (Fazt Code)
+Fuente: woF6a0AdqNg (02:12, ES subs automáticos, pub 2026-08-31). Tramo 114, relevo 11 — WL-954, micro-análisis del primer stream de TV generado íntegramente por IA en tiempo real: latencia sub-segundo-por-clip de H3 vía Fal, economía del stream 24/7 y la pregunta de moderación de contenido infinito generativo. Concepto demostrado, aún sin producto. Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
