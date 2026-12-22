@@ -5752,3 +5752,6 @@ Fuente: 4E7Ma9jGqvM (38:13, es/subs auto, pub 2026-09-21). Tramo 114, relevo 18 
 ## [2026-12-19] ingesta | WL-991 — Hablemos de Hacktivismo 🌐... es Solarpunk? ✴ (Tamychi)
 Fuente: eoYC4gIw_Zs (23:11, es/subs auto, pub 2026-09-21). Tramo 114, relevo 18 — WL-991, ensayo sobre el hacktivismo como respuesta al internet convertido en negocio de datos: tres casos emblemáticos (Sci-Hub, Marta Roots, Scroogle), crítica del tecnofeudalismo (algoritmos que polarizan, IA sin consentimiento, Meta y menores) y cierre en clave solarpunk con el manifiesto hacker de 2001 como mensaje de esperanza. Previsto critica-tecnologica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-992 — Vim: la imitación gratuita que le ganó al original (ARCHIVO DEL FUTURO)
+Fuente: kMn9gZFeuS0 (25:22, es con subs automáticos es, pub 2026-09-21). Tramo 114, relevo 19 — WL-992, historia documental del editor: Thompson→Coulouris→Bill Joy (1977)→Moolenaar (1991); vi vs. Emacs como dos facturas distintas (fibra del MIT vs. modem de casa), reescrituras legales por el candado de AT&T, charityware ugandés, crisis sucesoria de 2023 resuelta con equipo de 7-8 mantenedores. Previsto historia-informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
