@@ -6601,3 +6601,4 @@ Fuente: av7eBcsjAD4 (30:50, es-419 manual, pub 2026-12-10). Tramo 114, relevo 76
 ## [2026-12-19] ingesta | WL-1279 — Experto en IA: estamos creando una generación que no sabe pensar (Código 54)
 Fuente: ReHz58RsdRU (144:31, es auto, pub 2026-12-11). Tramo 114, relevo 76 (último) — WL-1279, la fuente más densa del relevo: Slezak (UBA-CONICET) recorre historia de la IA, impacto cognitivo de la delegación (retención, sedentarismo cognitivo), educación (primaria sin IA, papel y lápiz), sesgos programados con el experimento del chantaje de Claude, economía de la industria (la megaempresa pierde pero el sistema gana), China/DeepSeek, Neuralink y su agenda de regulación; «mi mayor miedo son los humanos». Previsto critica-tecnologica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] cierre | Tramo 114 — backlog WL agotado (WL-906..WL-1279)
