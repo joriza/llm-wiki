@@ -6589,3 +6589,6 @@ Fuente: Poisgx74hoc (09:15, es con subs automáticos es, pub 2026-12-01). Tramo 
 ## [2026-12-19] ingesta | WL-1275 — Así aprende una IA por dentro, explicado desde cero (Variable Oculta)
 Fuente: HGKGbF-Bpgo (22:18, es-419 manual, pub 2026-12-03). Tramo 114, relevo 76 (último) — WL-1275, divulgación de primer nivel sobre cómo aprende una red neuronal: neurona artificial → perceptrón → XOR/first winter → gradiente/backprop/momentum/ReLU → AlexNet, con cierres honestos (por qué funciona tan bien sigue abierto; Nobel de Física 2024 a Hinton/Hopfield). Previsto informatica-teoria/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1276 — Boomers, Gen X, millennials y Gen Z: cada generación explicada (BreakMind)
+Fuente: -sBcbJKLpqE (10:49, es auto, pub 2026-12-03). Tramo 114, relevo 76 (último) — WL-1276, recorrida sociológica de las generaciones: tesis «nadie viene roto de fábrica», cada generación desarrolló las defensas de su época; Haidt y el quiebre 2012 en Gen Z; estudio de Science Advances sobre el sesgo que hace que toda generación desprecie a la siguiente. Previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
