@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/7XhrQCGiL7Y/hqdefault.jpg)
 
 - **Fuente original**: raw/estafas-y-consumidor/2025-09-23-como-te-estafan-las-herramientas-baratas-leccion-practica-con-truper-y-total.md (YouTube 7XhrQCGiL7Y, canal Global Cars, 2025-09-23, es con subs automáticos, 32:56).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/**
+- **Dominio**: `estafas-y-consumidor/`
 
 ## Qué es
 

@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/9tpxlK7dKiI/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2026-10-12-argentina-perdio-us-1-000-m-con-el-oro.md (YouTube 9tpxlK7dKiI, canal Sé diferente, 2026-10-12, ES con subs automáticos, 01:35).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/economia/**
+- **Dominio**: `argentina/` (subtema economia/)
 
 ## Qué es
 

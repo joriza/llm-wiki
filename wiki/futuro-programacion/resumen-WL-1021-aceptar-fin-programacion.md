@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/VW6g4lydpNc/hqdefault.jpg)
 
 - **Fuente original**: raw/futuro-programacion/2026-10-14-asi-acepte-el-fin-de-la-programacion.md (YouTube VW6g4lydpNc, canal Victor Robles WEB, 2026-10-14, ES con subs automáticos, 26:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/**
+- **Dominio**: `futuro-programacion/`
 
 ## Qué es
 

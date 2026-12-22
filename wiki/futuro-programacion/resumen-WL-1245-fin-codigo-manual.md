@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/URVBSQCeU_c/hqdefault.jpg)
 
 - **Fuente original**: raw/futuro-programacion/2026-10-08-el-fin-de-escribir-codigo-manual.md (YouTube URVBSQCeU_c, canal Gentleman Programming Vods, 2026-10-08, ES con subs manuales, 06:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/**
+- **Dominio**: `futuro-programacion/`
 
 ## Qué es
 

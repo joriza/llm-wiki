@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/U5499fCeYZo/hqdefault.jpg)
 
 - **Fuente original**: raw/cocina/2026-11-29-por-que-los-helados-de-hoy-son-una-porqueria.md (YouTube U5499fCeYZo, canal Marcos Di Cesare, 2026-11-29, es con subs automáticos, 13:56).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto cocina/** (tecnología del helado artesanal y crítica de la industria alimentaria argentina; también toca consumo/estafas).
+- **Dominio**: `cocina/` (tecnología del helado artesanal y crítica de la industria alimentaria argentina; también toca consumo/estafas).
 
 ## Qué es
 

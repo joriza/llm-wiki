@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/WbQnT7xKXHA/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2026-11-14-buenos-aires-esconde-algo-que-la-mayoria-de-los-argentinos-no-sabe-que-existe.md (YouTube WbQnT7xKXHA, canal Julian Ortega, 2026-11-14, ES con subs automáticos, 38:56).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/historia/** (con vecindad a argentina/sociedad) — geografía oculta e historia urbana de Buenos Aires en 25 datos.
+- **Dominio**: `argentina/` (subtema historia/) (con vecindad a argentina/sociedad) — geografía oculta e historia urbana de Buenos Aires en 25 datos.
 
 ## Qué es
 

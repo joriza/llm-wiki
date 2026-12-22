@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/F3EmYmJjIoQ/hqdefault.jpg)
 
 - **Fuente original**: raw/frontera-industria-ia/2026-10-24-por-que-el-hackeo-a-php-es-el-fin-del-internet-abierto.md (YouTube F3EmYmJjIoQ, canal Platzi, 2026-10-24, ES con subs automáticos, 21:23).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/**
+- **Dominio**: `frontera-industria-ia/`
 
 ## Qué es
 
@@ -20,5 +20,5 @@ Crónica urgente (estilo newsroom) de la «explosión cambriana» de vulnerabili
 
 ## Relacionado
 
-- Previsto frontera-industria-ia/: el video es crónica de industria (incidentes, laboratorios, geopolítica de modelos) tanto como técnica.
+- En `frontera-industria-ia/`: el video es crónica de industria (incidentes, laboratorios, geopolítica de modelos) tanto como técnica.
 - «Par con» WL-1124 (software factories: la misma automatización agresiva que acelera el desarrollo también industrializa el ataque y amplifica el daño) y con las fuentes del tramo sobre open weights y seguridad.

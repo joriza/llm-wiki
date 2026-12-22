@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/3Oxlzhk3pXA/hqdefault.jpg)
 
 - **Fuente original**: raw/agentes-de-codigo/2026-10-08-lo-de-hoy-es-una-cosa-de-locos-yo-que-vos-entro.md (YouTube 3Oxlzhk3pXA, canal Gentleman Programming Vods, 2026-10-08, ES con subs automáticos, 114:36).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/**
+- **Dominio**: `agentes-de-codigo/`
 
 ## Qué es
 

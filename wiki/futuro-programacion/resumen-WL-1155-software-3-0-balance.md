@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/_djtNO8YvK4/hqdefault.jpg)
 
 - **Fuente original**: raw/futuro-programacion/2026-11-29-software-3-0-ano-y-medio-despues-el-prompt-que-escribe-los-programas.md (YouTube _djtNO8YvK4, canal Chris Tech, 2026-11-29, es-ES con subs manuales, 14:37).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** (balance de la charla de Karpathy y evolución de los agentes de código; también agentes-de-codigo/).
+- **Dominio**: `futuro-programacion/` (balance de la charla de Karpathy y evolución de los agentes de código; también agentes-de-codigo/).
 
 ## Qué es
 

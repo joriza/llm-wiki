@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/lZEBCDJAnKo/hqdefault.jpg)
 
 - **Fuente original**: raw/informatica/2026-11-14-el-poder-de-la-ia-la-ingenieria-inversa-crea-un-gestor-de-descargas-imbatible.md (YouTube lZEBCDJAnKo, canal El Bit Informado, 2026-11-14, ES con subs automáticos, 31:28).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica/** (con vecindad a ia-uso-practico y estafas-y-consumidor) — software de escritorio y la erosión del foso del software de pago por IA.
+- **Dominio**: `informatica/` (con vecindad a ia-uso-practico y estafas-y-consumidor) — software de escritorio y la erosión del foso del software de pago por IA.
 
 ## Qué es
 

@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/dKBqYYXaZB0/hqdefault.jpg)
 
 - **Fuente original**: raw/critica-tecnologica/2026-10-24-la-estupidez-humana-no-reconoce-limites-y-yo-tengo-pruebas.md (YouTube dKBqYYXaZB0, canal Roxana Kreimer, 2026-10-24, ES con subs automáticos, 36:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/**
+- **Dominio**: `critica-tecnologica/`
 
 ## Qué es
 
@@ -22,5 +22,5 @@ Monólogo humorístico-ensayístico de la filósofa argentina Roxana Kreimer sob
 
 ## Relacionado
 
-- Previsto critica-tecnologica/: misma línea que otras fuentes del tramo sobre pensamiento crítico, pseudociencia y calidad del discurso en redes.
+- En `critica-tecnologica/`: misma línea que otras fuentes del tramo sobre pensamiento crítico, pseudociencia y calidad del discurso en redes.
 - «Cruza con» las fuentes de IA del tramo (efectos de la IA en la comunicación humana) y con divulgación científica por su énfasis en método, falsabilidad y carga de la prueba.

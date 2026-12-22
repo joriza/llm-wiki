@@ -21,4 +21,4 @@ Reflexión de Fazt sobre un post viral (~8M de vistas) de un ingeniero de una gr
 ## Relacionado
 
 - Cruza con WL-1105 (mismo canal, misma semana: clones de Adobe y decompilación accesible con agentes).
-- Previsto dominio futuro-programacion/ — dialoga con la línea de «futuro del desarrollo» de la wiki.
+- En `futuro-programacion/`: — dialoga con la línea de «futuro del desarrollo» de la wiki.

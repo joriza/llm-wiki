@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/U4Mq5-xW24g/hqdefault.jpg)
 
 - **Fuente original**: raw/critica-tecnologica/2022-08-26-las-maquinas-no-piensan-open-ai-vs-humanos-analisis-paranoicos.md (YouTube U4Mq5-xW24g, canal Doctrina Conceptual, 2022-08-26, ES con subs automáticos, 15:57).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** (o educacion-ia/) — filosofía de la mente aplicada a la IA; decisión en consolidación.
+- **Dominio**: `critica-tecnologica/` (o educacion-ia/) — filosofía de la mente aplicada a la IA; decisión en consolidación.
 
 ## Qué es
 

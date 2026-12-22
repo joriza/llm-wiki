@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/X2eMvB_qp7c/hqdefault.jpg)
 
 - **Fuente original**: raw/python-practico/2026-09-08-el-cliente-perdio-todos-sus-datos-por-mi-app-de-python-y-como-evite-que-vuelva-a.md (YouTube X2eMvB_qp7c, canal Código Espinoza - Automatiza tu Vida, 2026-09-07, ES con subs automáticos, 08:55).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/**
+- **Dominio**: `python-practico/`
 
 ## Qué es
 

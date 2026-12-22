@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/GlRHi8SmmQ0/hqdefault.jpg)
 
 - **Fuente original**: raw/educacion-ia/2026-09-09-introduccion-a-la-programacion-con-ia-guia-completa-desde-cero.md (YouTube GlRHi8SmmQ0, canal Nichonauta, 2026-09-09, ES con subs automáticos, 12:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/**
+- **Dominio**: `educacion-ia/`
 
 ## Qué es
 

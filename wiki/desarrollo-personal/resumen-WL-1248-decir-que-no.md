@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/rJf4QsL5C_k/hqdefault.jpg)
 
 - **Fuente original**: raw/desarrollo-personal/2026-10-12-aprende-a-decir-que-no-de-una-buena-vez.md (YouTube rJf4QsL5C_k, canal Franco Pisso, 2026-10-12, ES con subs automáticos, 15:56).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/**
+- **Dominio**: `desarrollo-personal/`
 
 ## Qué es
 

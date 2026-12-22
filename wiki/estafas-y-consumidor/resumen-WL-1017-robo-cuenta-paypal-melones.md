@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/eeiarbg6fg0/hqdefault.jpg)
 
 - **Fuente original**: raw/estafas-y-consumidor/2026-10-13-me-robaron-la-cuenta-para-comprar-melones.md (YouTube eeiarbg6fg0, canal hdeleon.net, 2026-10-13, ES sin subs, 01:48).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/**
+- **Dominio**: `estafas-y-consumidor/`
 
 ## Qué es
 

@@ -33,4 +33,4 @@ Frigate detecta (p. ej. persona en el jardín a las 3 AM) → HA enciende focos,
 ## Relacionado
 
 - Cruza con el eje de privacidad y dependencia de nubes del dominio critica-tecnologica/.
-- Previsto self-hosting/ junto al resto de servicios autoalojados de la wiki.
+- En `self-hosting/`: junto al resto de servicios autoalojados de la wiki.

@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/pK5aUp6ZCSY/hqdefault.jpg)
 
 - **Fuente original**: raw/ciencia-y-naturaleza/2026-10-22-que-sucede-cuando-una-avispa-regresa-a-casa-pero-su-nido-ha-desaparecido.md (YouTube pK5aUp6ZCSY, canal ExpPorQué, 2026-10-22, ES con subs automáticos, 16:51).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/**
+- **Dominio**: `ciencia-y-naturaleza/`
 
 ## Qué es
 

@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/ONachuv2f0k/hqdefault.jpg)
 
 - **Fuente original**: raw/educacion-ia/2026-10-18-ia-evaluacion-de-aprendizajes-ana-henriquez-orrego.md (YouTube ONachuv2f0k, canal Ana Henriquez Orrego, 2026-10-18, es con subs automáticos es (auto), 118:18).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/**
+- **Dominio**: `educacion-ia/`
 
 ## Qué es
 

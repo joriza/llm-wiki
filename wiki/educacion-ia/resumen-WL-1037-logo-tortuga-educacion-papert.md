@@ -23,4 +23,4 @@ Historia del lenguaje **Logo** y de su tortuga gráfica: no como curiosidad retr
 ## Relacionado
 
 - Par con la historia del BASIC citada por el propio video (misma época, distinta intención: entretener/explorar vs. ambiente educativo explícito).
-- Previsto educacion-ia/: conecta con la línea «educación y tecnología» de la wiki (PISA, profesores con IA): misma pregunta — ¿la herramienta o la práctica pedagógica?
+- En `educacion-ia/`: conecta con la línea «educación y tecnología» de la wiki (PISA, profesores con IA): misma pregunta — ¿la herramienta o la práctica pedagógica?

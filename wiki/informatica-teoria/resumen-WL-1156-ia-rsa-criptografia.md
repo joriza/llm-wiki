@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/7q5Q2SVGZs0/hqdefault.jpg)
 
 - **Fuente original**: raw/informatica-teoria/2026-11-30-la-ia-rompio-rsa-lo-que-sabemos-y-lo-que-no.md (YouTube 7q5Q2SVGZs0, canal Conciencia Artificial, 2026-11-29, es con subs automáticos, 12:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** (criptografía, P vs NP y complejidad; también critica-tecnologica/ por el análisis del rumor mediático).
+- **Dominio**: `informatica-teoria/` (criptografía, P vs NP y complejidad; también critica-tecnologica/ por el análisis del rumor mediático).
 
 ## Qué es
 

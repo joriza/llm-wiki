@@ -18,4 +18,4 @@ Entrevista a Juan Oña, vecino de Ensenada, creador del audio viral «Perfecto, 
 ## Relacionado
 
 - Complementa el eje estafas-y-consumidor/ de la wiki (modus operandi de estafas telefónicas y de phishing por WhatsApp visto desde la cultura popular).
-- Como caso de viralización de memes en Argentina, cruza con fuentes de argentina/sociedad/ sobre cultura digital y con el tramo 114 (estación de triage).
+- Como caso de viralización de memes en Argentina, cruza con fuentes de argentina/sociedad/ sobre cultura digital.

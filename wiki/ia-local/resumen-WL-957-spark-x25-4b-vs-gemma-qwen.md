@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/7zUD_rh9MLQ/hqdefault.jpg)
 
 - **Fuente original**: raw/ia-local/2026-09-03-spark-x2-5-4b-realmente-es-superior-a-gemma-4-y-qwen.md (YouTube 7zUD_rh9MLQ, canal Nichonauta, 2026-09-03, español con subs automáticos, 06:02).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/**.
+- **Dominio**: `ia-local/`.
 
 ## Qué es
 

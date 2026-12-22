@@ -24,4 +24,4 @@ Reconstrucción narrativa del **experimento Acali** (1973): el antropólogo mexi
 
 - Inversión empírica de la hipótesis de la violencia innata; dialoga con toda la literatura de conducta bajo confinamiento (experimento de la cárcel de Stanford, «Robinsones» de la literatura de naufragios).
 - Tangencial con [[resumen-WL-932-pantallas-cerebro-ninos]]: el entorno y el vínculo humano como variable decisiva del comportamiento.
-- Previsto dominio naufragios-y-exploracion/ (travesía a la deriva); en consolidación podría crearse/actualizarse una página de concepto sobre experimentos sociales extremos.
+- En `naufragios-y-exploracion/`: (travesía a la deriva); en consolidación podría crearse/actualizarse una página de concepto sobre experimentos sociales extremos.

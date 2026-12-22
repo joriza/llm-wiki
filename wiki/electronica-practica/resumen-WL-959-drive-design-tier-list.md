@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/WiQiPFEy-b4/hqdefault.jpg)
 
 - **Fuente original**: raw/electronica-practica/2026-09-04-drive-design-tier-list-ranked-by-testing.md (YouTube WiQiPFEy-b4, canal Torque Test Channel, 2026-09-04, es-US con subs automáticos, 19:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/**.
+- **Dominio**: `electronica-practica/`.
 
 ## Qué es
 

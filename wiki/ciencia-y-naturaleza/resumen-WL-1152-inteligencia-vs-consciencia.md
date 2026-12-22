@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/IO9wige2xgo/hqdefault.jpg)
 
 - **Fuente original**: raw/ciencia-y-naturaleza/2026-11-29-inteligencia-vs-consciencia.md (YouTube IO9wige2xgo, canal NEPTUNIA ACTIVATE, 2026-11-29, es con subs automáticos, 10:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** (neurociencia y filosofía de la mente, con extensión al debate de la sintiencia artificial).
+- **Dominio**: `ciencia-y-naturaleza/` (neurociencia y filosofía de la mente, con extensión al debate de la sintiencia artificial).
 
 ## Qué es
 

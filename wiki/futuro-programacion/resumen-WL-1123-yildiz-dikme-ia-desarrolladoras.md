@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/0wZu8FPRiEs/hqdefault.jpg)
 
 - **Fuente original**: raw/futuro-programacion/2026-10-22-yazlmcym-isten-ayrldm-yapay-zeka-her-seyi-degistirdi.md (YouTube 0wZu8FPRiEs, canal Yıldız Dikme, 2026-10-22, turco con subs manuales es-419, 13:40).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** (video en turco; síntesis normalizada al español).
+- **Dominio**: `futuro-programacion/` (video en turco; síntesis normalizada al español).
 
 ## Qué es
 
@@ -19,5 +19,5 @@ Charla personal de una desarrolladora full-stack turca (~5 años de experiencia,
 
 ## Relacionado
 
-- Previsto futuro-programacion/: cruza con el resto del tramo sobre el cambio de rol del desarrollador con agentes (p. ej. WL-1124, software factories como extremo de esa tendencia).
+- En `futuro-programacion/`: cruza con el resto del tramo sobre el cambio de rol del desarrollador con agentes (p. ej. WL-1124, software factories como extremo de esa tendencia).
 - «Par con» las fuentes de agentes-de-codigo: aquí la vista desde el desarrollador individual y el mercado laboral; allí la automatización del pipeline.

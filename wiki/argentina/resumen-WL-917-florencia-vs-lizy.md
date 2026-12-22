@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/w5DnMsCZ4K4/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2025-03-18-florencia-vs-lizy-la-verdad-incomoda-que-nadie-se-anima-a-decir.md (YouTube w5DnMsCZ4K4, canal Themateoteo, 2025-03-18, es con subs automáticos, 32:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/sociedad/**
+- **Dominio**: `argentina/` (subtema sociedad/)
 
 ## Qué es
 

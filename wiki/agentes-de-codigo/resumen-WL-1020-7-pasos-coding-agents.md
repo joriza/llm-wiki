@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/dhkiC4Iq1eM/hqdefault.jpg)
 
 - **Fuente original**: raw/agentes-de-codigo/2026-10-14-7-pasos-para-programar-mejor-con-coding-agents.md (YouTube dhkiC4Iq1eM, canal return(GiS);, 2026-10-14, ES con subs automáticos, 27:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/**
+- **Dominio**: `agentes-de-codigo/`
 
 ## Qué es
 

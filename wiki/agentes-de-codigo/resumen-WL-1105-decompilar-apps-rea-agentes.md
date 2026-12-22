@@ -20,4 +20,4 @@ Recuento semanal de Fazt cuya estrella es **REA**, un proyecto open source (~56k
 ## Relacionado
 
 - Mismo canal y semana que WL-1102 (vibe coding y mantenimiento) — comparte el tema de los clones de Adobe con IA.
-- Previsto dominio agentes-de-codigo/ (seguridad de agentes, REA, revisiones por IA).
+- En `agentes-de-codigo/`: (seguridad de agentes, REA, revisiones por IA).

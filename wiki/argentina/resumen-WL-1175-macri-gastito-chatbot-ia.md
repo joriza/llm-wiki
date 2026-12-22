@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/tArNhT82h7U/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2026-09-03-el-gastito-de-jorge-macri-mas-de-3-mil-millones-de-pesos-en-un-chatbot-con-ia.md (YouTube tArNhT82h7U, canal Abigail Luna, 2026-09-03, ES con subs automáticos, 01:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/economia/**
+- **Dominio**: `argentina/` (subtema economia/)
 
 ## Qué es
 

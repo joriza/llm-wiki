@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/SmwLVJQ_XZs/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2026-09-05-donde-esta-el-pedazo-que-le-falta-a-la-casa-rosada.md (YouTube SmwLVJQ_XZs, canal Mati en la Ciudad, 2026-09-05, español con subs automáticos, 19:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/sociedad/**.
+- **Dominio**: `argentina/` (subtema sociedad/).
 
 ## Qué es
 

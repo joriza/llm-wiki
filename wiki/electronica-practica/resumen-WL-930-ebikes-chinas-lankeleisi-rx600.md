@@ -37,4 +37,4 @@ El sillín es ancho (lo cambiará); por lo demás, buena construcción y acabado
 ## Relacionado
 
 - Cruza con el eje de especificaciones infladas por marketing del dominio estafas-y-consumidor/ (paralelo con las trampas del mercado de cámaras, WL-927 del mismo tramo).
-- Previsto electronica-practica/ junto a las fuentes de baterías y movilidad eléctrica.
+- En `electronica-practica/`: junto a las fuentes de baterías y movilidad eléctrica.

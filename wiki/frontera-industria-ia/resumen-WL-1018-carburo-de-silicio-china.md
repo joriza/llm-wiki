@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/dwhxNA0KyCc/hqdefault.jpg)
 
 - **Fuente original**: raw/frontera-industria-ia/2026-10-13-olvida-las-tierras-raras-este-es-el-procesador-del-futuro-y-china-lo-esta-acapar.md (YouTube dwhxNA0KyCc, canal NovaGea, 2026-10-13, ES con subs automáticos, 31:39).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/**
+- **Dominio**: `frontera-industria-ia/`
 
 ## Qué es
 

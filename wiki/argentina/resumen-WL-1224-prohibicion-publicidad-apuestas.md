@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/AnL5QAdkjVA/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2026-12-10-se-acabo-el-curro-de-promocionar-casinos.md (YouTube AnL5QAdkjVA, canal Themateoteo, 2026-12-10, ES con subs automáticos, 21:19).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto argentina/sociedad/**
+- **Dominio**: `argentina/` (subtema sociedad/)
 
 ## Qué es
 

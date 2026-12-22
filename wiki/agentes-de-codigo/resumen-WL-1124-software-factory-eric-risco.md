@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/p6nnqerea7w/hqdefault.jpg)
 
 - **Fuente original**: raw/agentes-de-codigo/2026-10-23-programar-con-agentes-ya-no-basta-monta-tu-software-factory.md (YouTube p6nnqerea7w, canal Eric Risco | Inteligencia Artificial, 2026-10-23, ES con subs automáticos, 17:21).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/**
+- **Dominio**: `agentes-de-codigo/`
 
 ## Qué es
 
@@ -20,5 +20,5 @@ Explicación de la arquitectura de «AI Factory» / «Software Factory» del aut
 
 ## Relacionado
 
-- Previsto agentes-de-codigo/: continuación directa de su «arnés de agentes» anterior; mismo eje brain/memoria persistente y TDD por agente.
+- En `agentes-de-codigo/`: continuación directa de su «arnés de agentes» anterior; mismo eje brain/memoria persistente y TDD por agente.
 - «Par con» WL-1123 (la vista del desarrollador individual al que la factory quita el trabajo repetitivo) y con las fuentes del tramo sobre orquestación multiagente y subagentes revisores.

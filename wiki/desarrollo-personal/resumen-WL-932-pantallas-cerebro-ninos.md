@@ -25,4 +25,4 @@ Episodio del podcast «El Rincón de los Errores» (temporada España) entrevist
 
 - Tesis afín a *La generación ansiosa* (Haidt), citada expresamente en el episodio.
 - Cruza con temas de [[resumen-WL-933-experimento-balsa-acali]] solo tangencialmente (conducta humana bajo condiciones externas: la familia/entorno como estímulo, la balsa como entorno reducido).
-- Previsto dominio desarrollo-personal/; en consolidación podría enlazarse con páginas de psicología y crianza de la wiki.
+- En `desarrollo-personal/`: ; en consolidación podría enlazarse con páginas de psicología y crianza de la wiki.

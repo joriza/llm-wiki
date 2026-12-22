@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/rB3ex6b5H4A/hqdefault.jpg)
 
 - **Fuente original**: raw/educacion-ia/2025-08-22-asi-se-invento-la-escuela-obligatoria-el-secreto-mejor-guardado-de-la-educacion-.md (YouTube rB3ex6b5H4A, canal Liberalístico, 2025-08-22, es-ES con subs manuales, 50:20).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/**
+- **Dominio**: `educacion-ia/`
 
 ## Qué es
 

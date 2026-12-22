@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/M9fsioOI5O4/hqdefault.jpg)
 
 - **Fuente original**: raw/ia-media-generativa/2025-03-25-tu-cuento-infantil-animado-en-3-minutos-sin-grabar-blotato.md (YouTube M9fsioOI5O4, canal Javier Amblar: Estrategia · IA · Negocio, 2025-03-25, es con subs automáticos, 16:25).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/**
+- **Dominio**: `ia-media-generativa/`
 
 ## Qué es
 

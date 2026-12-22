@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/qYJmkOWvZ5c/hqdefault.jpg)
 
 - **Fuente original**: raw/desarrollo-personal/2023-05-12-peligros-para-el-cerebro-de-la-adiccion-a-las-pantallas-consecuencias-de-adiccio.md (YouTube qYJmkOWvZ5c, canal Instituto Para Padres, 2023-05-12, es-419 con subs manuales, 16:13).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** (salud digital y crianza); candidata alternativa educacion-ia/ por su base neurocientífica.
+- **Dominio**: `desarrollo-personal/` (salud digital y crianza); candidata alternativa educacion-ia/ por su base neurocientífica.
 
 ## Qué es
 

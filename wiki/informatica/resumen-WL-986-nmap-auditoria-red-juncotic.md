@@ -23,5 +23,5 @@ Clase práctica de Diego (JuncoTIC) sobre cómo auditar la propia red local desd
 ## Relacionado
 
 - Dominio self-hosting de la wiki: esta auditoría es el paso previo natural a exponer cualquier servicio casero (el propio DVR con túnel a internet es el ejemplo del video).
-- **Par con la estación de triage**: material técnico puro frente a los ensayos de este relevo; útil como base para una futura página de concepto de seguridad de red local.
+- **Par dentro del tramo 114**: material técnico puro frente a los ensayos de este relevo; útil como base para una futura página de concepto de seguridad de red local.
 - Nmap queda señalado como «navaja suiza» del port scanning; el video solo cubre «la punta del iceberg» (men de la herramienta para profundizar).

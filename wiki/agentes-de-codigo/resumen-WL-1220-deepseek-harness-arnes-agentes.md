@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/PALCJXC1JRk/hqdefault.jpg)
 
 - **Fuente original**: raw/agentes-de-codigo/2026-12-04-la-ia-china-deepseek-fuera-de-control-cobra-vida-y-hace-algo-mucho-peor.md (YouTube PALCJXC1JRk, canal OJO AL FUTURO, 2026-12-04, ES con subs automáticos, 30:05).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/**
+- **Dominio**: `agentes-de-codigo/`
 
 ## Qué es
 
