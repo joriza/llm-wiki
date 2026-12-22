@@ -5554,3 +5554,6 @@ Fuente: dVM3fzPavMg (33:37, EN con subs automáticos, pub 2026-05-18). Tramo 114
 ## [2026-12-19] ingesta | WL-925 — Arrepentirte te sale más caro (Santiago Bilinkis)
 Fuente: t3J_3U8mOtM (08:51, ES con subs automáticos, pub 2026-05-29). Tramo 114, relevo 5 — WL-925, mini-ensayo de Futuro en Construcción (serie sobre el fútbol, 6 episodios): la irreversibilidad como fuente de significado — abre con el experimento de sincronización cardíaca masiva entre espectadores y cierra en el penal como decisión única. Contraste natural con WL-922 (The Police, decisión irreversible en el pico). Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-926 — Lo que nadie te cuenta sobre tu cuerpo después de los 50 (Somos Mente en Calma)
+Fuente: PV7vWFZDHEU (12:44, ES con subs automáticos, pub 2026-06-17). Tramo 114, relevo 5 — WL-926, divulgación de salud: tesis «el cuerpo no se descompone, se reorganiza» — los 7 cambios convergen en pocas palancas (músculo, sueño profundo, carga, inflamación). Destacan el marco inteligencia fluida vs cristalizada y el término inflameging. Cruza con WL-923 en el género de divulgación basada en evidencia. Previsto salud-fitness/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
