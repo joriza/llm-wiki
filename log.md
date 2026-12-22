@@ -6397,3 +6397,6 @@ Fuente: UP2g330Nj14 (40:51, ES con subs automáticos, pub 2026-11-16). Tramo 114
 ## [2026-12-19] ingesta | WL-1211 — Renuncié a mi identidad como programador (Victor Robles WEB)
 Fuente: WGlr2XyeVcQ (15:38, ES con subs automáticos, pub 2026-11-16). Tramo 114, relevo 63 — WL-1211, pieza opinativa sobre la crisis de identidad del desarrollador ante la IA: desmonta el catastrofismo (precedente Google Glasses) pero acepta que la barrera de entrada del oficio se diluyó; el valor migró a crear productos más rápidos, escalables y de calidad, guiando la IA con objetivos claros y pair programming por ficheros. Previsto futuro-programacion/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1212 — ¿Cómo se distribuyen los datos de GTA 6? (Pelado Nerd)
+Fuente: sOrGL9OzEao (10:12, ES con subs automáticos, pub 2026-11-19). Tramo 114, relevo 63 — WL-1212, divulgación técnica del lanzamiento de GTA VI como excusa para explicar distribución de contenido a escala: DNS geográfico, CDN/POP con caché jerárquica, IXP y los servidores rojos de Netflix; cifras del día del lanzamiento (picos de tráfico a las 00:00 locales). Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
