@@ -5644,3 +5644,6 @@ Fuente: woF6a0AdqNg (02:12, ES subs automáticos, pub 2026-08-31). Tramo 114, re
 ## [2026-12-19] ingesta | WL-955 — La IA que hace tu SERIE de dibujos animados (DomoAI) (Javier Amblar: Estrategia · IA · Negocio)
 Fuente: hhQaeBhTsgo (23:01, ES subs automáticos, pub 2026-08-31). Tramo 114, relevo 11 — WL-955, walkthrough completo de producción de una serie animada (profesor explica las pirámides de Egipto): consistencia de personaje, gestión de costes por créditos, generación de audio con emociones separada del vídeo, y el nicho de negocio de vídeo educativo infantil con IA. Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-956 — Qwen 3.5 0.8B ¿sirve para programar? Prueba de rendimiento y código (Nichonauta)
+Fuente: fGyLXOACW9k (08:05, ES subs automáticos, pub 2026-09-01). Tramo 114, relevo 11 — WL-956, primera entrega de la serie del canal sobre la familia Qwen (de menor a mayor tamaño): demuestra con datos (VRAM, tok/s, 4 pruebas de código + autocorrección) que la calidad de un LLM está acotada por parámetros, no por precisión/cuantización. Útil como referencia de benchmark para ia-local. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
