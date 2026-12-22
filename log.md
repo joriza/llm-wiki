@@ -6319,3 +6319,6 @@ Fuente: wbbt4J8iLGU (28:27, ES con subs automáticos, pub 2026-09-19). Tramo 114
 ## [2026-12-19] ingesta | WL-1185 — Cuantización de modelos de IA: ¿realmente se pierde calidad? (Nichonauta)
 Fuente: SyLPqEO0YUU (10:06, ES con subs automáticos, pub 2026-09-23). Tramo 114, relevo 58 — WL-1185, comparación práctica BF16 vs Q4_K_XL de Qwen 3.6 35B-A3B en RTX 3060 con expertos en CPU: la diferencia real está en tamaño/velocidad, no en exactitud; el modelo completo solo aporta más detalle en la salida. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1186 — Así se arma un agente de código a tu medida con Pi (Fazt)
+Fuente: umfFbfApSAc (49:30, ES con subs automáticos, pub 2026-09-24). Tramo 114, relevo 58 — WL-1186, tutorial completo de personalización del harness Pi: skills, extensiones TypeScript, paquetes, MCPs vía plugin y gestión de sesiones; tesis de que un harness vacío pero extensible da más control que uno todo-en-uno. Notable: la wiki actual se edita con pi. Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
