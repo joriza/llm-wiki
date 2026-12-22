@@ -6454,3 +6454,6 @@ Fuente: RirKlGTe9fE (09:59, ES con subs automáticos, pub 2026-08-27). Tramo 114
 ## [2026-12-19] ingesta | WL-1230 — Llama 3.1 8B: ¿sigue siendo valioso o ya es obsoleto? (Nichonauta)
 Fuente: ZiidlVYPIQ4 (07:33, ES con subs automáticos, pub 2026-09-02). Tramo 114, relevo 67 — WL-1230, prueba en llama.cpp del veterano modelo de Meta: obsoleto como modelo general (pierde contra un 0.8B actual) pero aún usado para fine-tunings de tareas específicas; ilustra la caducidad de ~2 años en ia-local. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1231 — ChatGPT, Claude y Gemini están caídos: miles de usuarios afectados (hdeleon.net)
+Fuente: vb-0C1GdxdU (00:56, ES con subs automáticos, pub 2026-09-03). Tramo 114, relevo 67 — WL-1231, video corto sobre el apagón simultáneo de los tres grandes LLM y la dependencia del dev: IA local y planes B como resiliencia. Par con WL-1233 (Astra aparece en ambos). Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
