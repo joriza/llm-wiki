@@ -1,8 +1,8 @@
 # WL-934 — Ahorra dinero haciendo tus propios bloques de cemento: el método del experto (El Brother)
 ![Thumbnail](https://i.ytimg.com/vi/_8IO3cWO2WQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-09-ahorra-dinero-haciendo-tus-propios-bloques-de-cemento-el-metodo-del-experto.md (YouTube _8IO3cWO2WQ, canal El Brother, 2026-08-08, ES con subs automáticos, 10:41).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto construccion-y-vivienda/** — fabricación artesanal de tabiques/bloques de cemento con economía del proceso.
+- **Fuente original**: raw/construccion-y-vivienda/2026-08-09-ahorra-dinero-haciendo-tus-propios-bloques-de-cemento-el-metodo-del-experto.md (YouTube _8IO3cWO2WQ, canal El Brother, 2026-08-08, ES con subs automáticos, 10:41).
+- **Dominio**: `construccion-y-vivienda/` — fabricación artesanal de tabiques/bloques de cemento con economía del proceso.
 
 ## Qué es
 

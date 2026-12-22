@@ -1,8 +1,8 @@
 # WL-1137 — Por qué las casas nuevas ya no tienen aleros (Detrás de tu Casa)
 ![Thumbnail](https://i.ytimg.com/vi/HKmhn2f6eJQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-por-que-las-casas-nuevas-ya-no-tienen-aleros.md (YouTube HKmhn2f6eJQ, canal Detrás de tu Casa, 2026-11-14, ES con subs automáticos, 12:58).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto construccion-y-vivienda/** — arquitectura constructiva, patologías de fachada y normativa de edificación encajan de lleno en ese dominio.
+- **Fuente original**: raw/construccion-y-vivienda/2026-11-14-por-que-las-casas-nuevas-ya-no-tienen-aleros.md (YouTube HKmhn2f6eJQ, canal Detrás de tu Casa, 2026-11-14, ES con subs automáticos, 12:58).
+- **Dominio**: `construccion-y-vivienda/` — arquitectura constructiva, patologías de fachada y normativa de edificación encajan de lleno en ese dominio.
 
 ## Qué es
 

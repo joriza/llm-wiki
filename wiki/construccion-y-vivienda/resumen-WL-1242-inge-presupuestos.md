@@ -1,8 +1,8 @@
 # WL-1242 — Adiós a las licencias caras: herramienta Open Source para ingenieros (Manuel Cabrera Caballero)
 ![Thumbnail](https://i.ytimg.com/vi/rZZJTF9IRjA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-23-adios-a-las-licencias-caras-herramienta-open-source-para-ingenieros.md (YouTube rZZJTF9IRjA, canal Manuel Cabrera Caballero, 2026-09-23, es/subs automáticos es, 23:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto construccion-y-vivienda/** — software libre para presupuestos de obra (análisis de costos unitarios, metrados, expediente técnico), temática construcción.
+- **Fuente original**: raw/construccion-y-vivienda/2026-09-23-adios-a-las-licencias-caras-herramienta-open-source-para-ingenieros.md (YouTube rZZJTF9IRjA, canal Manuel Cabrera Caballero, 2026-09-23, es/subs automáticos es, 23:32).
+- **Dominio**: `construccion-y-vivienda/` — software libre para presupuestos de obra (análisis de costos unitarios, metrados, expediente técnico), temática construcción.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1080 — Cómo se CONSTRUYERON las Torres Gemelas y por qué nadie lo repitió (CONSTRUCTUM)
 ![Thumbnail](https://i.ytimg.com/vi/DxNnqLEiYco/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-11-como-se-construyeron-las-torres-gemelas-y-por-que-nadie-lo-repitio.md (YouTube DxNnqLEiYco, canal CONSTRUCTUM, 2026-09-11, ES-ES con subs manuales, 28:39).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto construccion-y-vivienda/** — ingeniería y construcción de rascacielos (tubo estructural, cimentación, viento), no historia política.
+- **Fuente original**: raw/construccion-y-vivienda/2026-09-11-como-se-construyeron-las-torres-gemelas-y-por-que-nadie-lo-repitio.md (YouTube DxNnqLEiYco, canal CONSTRUCTUM, 2026-09-11, ES-ES con subs manuales, 28:39).
+- **Dominio**: `construccion-y-vivienda/` — ingeniería y construcción de rascacielos (tubo estructural, cimentación, viento), no historia política.
 
 ## Qué es
 
