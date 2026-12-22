@@ -6045,3 +6045,6 @@ Fuente: V9vXL8S2yLc (11:38, es con subs automáticos, pub 2026-09-22). Tramo 114
 ## [2026-12-19] ingesta | WL-1092 — Experto en comunicación revela cómo hacerte respetar al instante (Adrián Sáenz)
 Fuente: b5VTu29RTIk (97:50, es con subs automáticos, pub 2026-09-24). Tramo 114, relevo 39 — WL-1092, entrevista larga con el oratore Fernando Miralles: hablar menos/escuchar más, potestas vs. auctoritas, estrategia previa a la comunicación, persuadir≈manipular (diferencia solo por resultado), manual comunicativo de dictadores, religión como top comunicación, redes y repetición. Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1093 — Hay algo que hacés al hablar y hace que te pierdan el respeto (Franco Pisso)
+Fuente: pM5VPKYp2Zk (12:31, es con subs automáticos, pub 2026-09-24). Tramo 114, relevo 39 — WL-1093, clase didáctica del magíster en oratoria Franco Pisso: concepto «yo sociedad anónima», postura/manos/mirada como tríada de la seguridad, autoconocimiento como pilar (con colada de autopromoción excluida del resumen). Par con WL-1092 (Miralles, entrevista larga) — mismo eje en formato opuesto. Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
