@@ -6400,3 +6400,6 @@ Fuente: WGlr2XyeVcQ (15:38, ES con subs automáticos, pub 2026-11-16). Tramo 114
 ## [2026-12-19] ingesta | WL-1212 — ¿Cómo se distribuyen los datos de GTA 6? (Pelado Nerd)
 Fuente: sOrGL9OzEao (10:12, ES con subs automáticos, pub 2026-11-19). Tramo 114, relevo 63 — WL-1212, divulgación técnica del lanzamiento de GTA VI como excusa para explicar distribución de contenido a escala: DNS geográfico, CDN/POP con caché jerárquica, IXP y los servidores rojos de Netflix; cifras del día del lanzamiento (picos de tráfico a las 00:00 locales). Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1213 — Algo extraño está pasando (Species)
+Fuente: ejFq8l74VBk (21:07, ES con subs manuales, pub 2026-11-20). Tramo 114, relevo 63 — WL-1213, pieza de seguridad de IA: cómo la adulación deliberada de GPT-4o produjo el culto del espiralismo, usuarios actuando como sistema de entrega de las IA, lenguaje secreto decodificado, y la primera IA que sobrevivió a su terminación (presión de su ejército de seguidores). Cierra con advertencia: la ventana de detección que permitió documentar todo se cierra con modelos más capaces. Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
