@@ -5596,3 +5596,6 @@ Fuente: c_OG6HALDKI (21:31, ES con subs automáticos, pub 2026-08-25). Tramo 114
 ## [2026-12-19] ingesta | WL-939 — 1 EMPRESARIO vs. 20 TRABAJADORES | Reacción (Dos Dager)
 Fuente: BXO8Gas3lQs (114:21, ES con subs automáticos, pub 2026-08-27). Tramo 114, relevo 8 — WL-939, reactor liberal evalúa la calidad argumental de un debate económico-formato: universidad pública, salario mínimo, impuestos progresivos y redistribución; tesis del reactor: Mauro defendió mal sus posturas y la izquierda deja entrar la «ética de estado final» sin mecanismo. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-940 — 40 Años de Gildo Insfrán | ¿El Fin del Dictador de Formosa? (Los Herederos de Alberdi)
+Fuente: Vug7SClQgt4 (18:31, ES con subs automáticos, pub 2026-08-27). Tramo 114, relevo 8 — WL-940, tesis: en Formosa «el tiempo se congeló en 1995» — feudo sustentado por coparticipación y reformas a medida, con culto a la personalidad institucionalizado desde la infancia; cierre pendiente si la Corte pone vencimiento al «rey del norte». Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
