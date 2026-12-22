@@ -5599,3 +5599,6 @@ Fuente: BXO8Gas3lQs (114:21, ES con subs automáticos, pub 2026-08-27). Tramo 11
 ## [2026-12-19] ingesta | WL-940 — 40 Años de Gildo Insfrán | ¿El Fin del Dictador de Formosa? (Los Herederos de Alberdi)
 Fuente: Vug7SClQgt4 (18:31, ES con subs automáticos, pub 2026-08-27). Tramo 114, relevo 8 — WL-940, tesis: en Formosa «el tiempo se congeló en 1995» — feudo sustentado por coparticipación y reformas a medida, con culto a la personalidad institucionalizado desde la infancia; cierre pendiente si la Corte pone vencimiento al «rey del norte». Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-941 — AMD dejó a TODOS LOS YOUTUBERS EN RIDÍCULO (Incluyéndome) y a los Fanboys. NADIE esperaba esto. (Guille Ghemi)
+Fuente: VSICnkVttQo (24:30, ES con subs automáticos, pub 2026-08-27). Tramo 114, relevo 8 — WL-941, análisis de precios reales de GPU tras el video de Hardware Unboxed: el mercado ya no respeta los MSRPs y la relación precio/rendimiento cambió silenciosamente a favor de AMD en la gama media-alta; metodología de comparar por presupuesto y contexto de crisis de RAM/subas en EE.UU. vs. Sudamérica. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
