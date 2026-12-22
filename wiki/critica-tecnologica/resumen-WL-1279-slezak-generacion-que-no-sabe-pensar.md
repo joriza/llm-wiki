@@ -26,3 +26,5 @@ Entrevista de ~2 h 24 min del podcast Código 54 a **Diego Slezak** (profesor de
 - Cruza con WL-1276 (BreakMind): ambos apelan a Haidt y al quiebre de 2010-2012 con smartphones; Slezak extiende la crítica al presente conversacional con IA.
 - Cruza con WL-1278 (Gilada): la retroalimentación algoritmo-contenido y la economía de la atención como causa estructural.
 - Par con WL-1277 (Dalto): coinciden en que los fundamentos y el criterio humano son lo no reemplazable; Slezak aporta la evidencia científica que Dalto aplica a la práctica.
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[impacto-cognitivo-ia]].

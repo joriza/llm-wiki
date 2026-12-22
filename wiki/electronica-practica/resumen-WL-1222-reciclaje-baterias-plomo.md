@@ -24,3 +24,5 @@ Recorrido por la cadena industrial del reciclaje de baterías de plomo-ácido de
 
 - Enlaza con `electronica-y-energia/` (química de baterías, mantenimiento) y tangencialmente con `ciencia-y-naturaleza/` (contaminación por metales pesados).
 - La lógica commodity/externalización de costos conecta con WL-1221 (cuando algo es barato de producir, alguien paga el costo oculto).
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[earth-tech-plus]].

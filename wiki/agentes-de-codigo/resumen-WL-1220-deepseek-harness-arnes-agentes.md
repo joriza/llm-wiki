@@ -25,3 +25,5 @@ Divulgación sobre la estrategia de DeepSeek en 2026: en lugar de competir solo 
 - Cruza con el dominio `frontera-industria-ia/` (dinámica de mercado de agentes) y `ia-local/` (arneses y modelos abiertos).
 - Enlaza con fuentes sobre agentes de código en `agentes-de-codigo/`: el arnés como categoría de ingeniería separada del modelo.
 - Tesis «la atención humana como cuello de botella» conecta con WL-1221 (Bilinkis: qué valor queda cuando la IA produce lo estándar).
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[arneses-de-agentes]].

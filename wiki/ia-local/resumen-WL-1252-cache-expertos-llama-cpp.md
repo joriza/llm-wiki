@@ -21,3 +21,5 @@ Explicación del **caché de expertos calientes** (hot expert cache) integrado e
 
 - WL-1254: Qwen 3.8 Flash Next y su tabla de engramas fuera de la VRAM — misma filosofía desde el diseño del modelo.
 - Jerarquía de memoria en la wiki de informática; streaming de expertos desde SSD (Strata, SlotStream).
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[memoria-jerarquica-inferencia]].

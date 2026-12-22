@@ -22,3 +22,5 @@ Video de 7 minutos sobre una nueva categoría de modelo de IA: los que **no escr
 
 - Cruza con las fuentes de costos de inferencia y modelos locales del tramo: misma tesis "lo barato/específico gana al generalista cuando la tarea es estrecha".
 - Consolidación aplazada: concepto "modelos de clasificación vs generativos", entidad del sector (nombres a verificar por el garbiñeo del ASR).
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[modelos-de-decision-system-1]].

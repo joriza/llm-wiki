@@ -24,3 +24,5 @@ Ensayo divulgativo sobre la **comoditización de la creatividad**: la IA genera 
 - «Par con» WL-1220 (OJO AL FUTURO): ambos tratan qué valor queda alrededor del modelo — ahí el arnés/entorno, aquí la impronta humana como techo.
 - Enlaza con `critica-tecnologica/` (avalancha de contenido sintético, economía de la atención) y con `futuro-programacion/` (comoditización del trabajo cognitivo estándar).
 - Tema de autoría y concepción vs ejecución conecta con fuentes sobre agentes que programan (WL-1220) y con el impacto laboral de WL-1223.
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[comoditizacion-creativa]].

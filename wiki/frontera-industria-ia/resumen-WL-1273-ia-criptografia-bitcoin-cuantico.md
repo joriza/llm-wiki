@@ -24,3 +24,5 @@ Desmontaje con datos del rumor «la IA rompió Bitcoin»: Anthropic publicó 4 a
 - Dominio frontera-industria-ia/ (capacidad emergente de los modelos en matemáticas; protocolo de divulgación responsable de Anthropic).
 - Cruza con [[resumen-WL-1270-bilinkis-ia-que-viene]]: la IA como potencia que supera a los especialistas humanos.
 - Eje criptografía/informatica-teoria/ si se crea el dominio.
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[criptografia-postcuantica]].

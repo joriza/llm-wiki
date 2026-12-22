@@ -20,3 +20,5 @@ OpenAI declara haber resuelto el **problema de existencia y suavidad de Navier-S
 
 - Par directo con WL-1232 (Math Rocks: Claude y Riemann, 2-sep) — la misma semana con dos titulares de IA en matemática profunda.
 - El video menciona la apuesta de 12CV: más de un problema del Milenio resuelto por IA en menos de 3 años.
+
+**Cruces (consolidación tramo 114, 2026-12-22)**: [[ia-matematica-hitos]].
