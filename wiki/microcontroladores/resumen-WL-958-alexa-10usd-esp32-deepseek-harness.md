@@ -1,7 +1,7 @@
 # WL-958 — Crea tu Alexa por $10 USD con ESP32 y DeepSeek Harness (Programador Novato)
 ![Thumbnail](https://i.ytimg.com/vi/r6S6w5H6FSE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-04-crea-tu-alexa-por-10-usd-con-esp32-y-deepseek-harness.md (YouTube r6S6w5H6FSE, canal Programador Novato, 2026-09-03, español con subs automáticos, 23:19).
+- **Fuente original**: raw/microcontroladores/2026-09-04-crea-tu-alexa-por-10-usd-con-esp32-y-deepseek-harness.md (YouTube r6S6w5H6FSE, canal Programador Novato, 2026-09-03, español con subs automáticos, 23:19).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto microcontroladores/**.
 
 ## Qué es
