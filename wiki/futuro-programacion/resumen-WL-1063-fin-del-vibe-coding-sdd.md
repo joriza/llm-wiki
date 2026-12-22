@@ -1,8 +1,8 @@
 # WL-1063 — El fin del Vibe Coding: crea software robusto con Spec Driven Development (MoureDev)
 ![Thumbnail](https://i.ytimg.com/vi/5HaOxAAA5qI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-el-fin-del-vibe-coding-crea-software-robusto-con-este-metodo.md (YouTube 5HaOxAAA5qI, canal MoureDev by Brais Moure, 2026-08-27, ES con subs automáticos, 2:03:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — curso completo de Spec Driven Development (SDD) como paradigma de desarrollo profesional con IA.
+- **Fuente original**: raw/futuro-programacion/2026-08-27-el-fin-del-vibe-coding-crea-software-robusto-con-este-metodo.md (YouTube 5HaOxAAA5qI, canal MoureDev by Brais Moure, 2026-08-27, ES con subs automáticos, 2:03:16).
+- **Dominio**: `futuro-programacion/` — curso completo de Spec Driven Development (SDD) como paradigma de desarrollo profesional con IA.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1045 — Ser AI Engineer NO va a salvar tu carrera como programador (Tati Sorroche | PensarCoding Academy)
 ![Thumbnail](https://i.ytimg.com/vi/F5-SU5Ot4OA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-03-ser-ai-engineer-no-va-a-salvar-tu-carrera-como-programador.md (YouTube F5-SU5Ot4OA, canal Tati Sorroche | PensarCoding Academy, 2026-11-03, ES con subs automáticos, 37:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — estrategia de carrera ante la automatización de la ejecución.
+- **Fuente original**: raw/futuro-programacion/2026-11-03-ser-ai-engineer-no-va-a-salvar-tu-carrera-como-programador.md (YouTube F5-SU5Ot4OA, canal Tati Sorroche | PensarCoding Academy, 2026-11-03, ES con subs automáticos, 37:16).
+- **Dominio**: `futuro-programacion/` — estrategia de carrera ante la automatización de la ejecución.
 
 ## Qué es
 

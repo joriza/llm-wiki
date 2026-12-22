@@ -1,7 +1,7 @@
 # WL-1123 — Yazılımcıyım, İşten Ayrıldım: Yapay Zeka Her Şeyi Değiştirdi (Yıldız Dikme)
 ![Thumbnail](https://i.ytimg.com/vi/0wZu8FPRiEs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-22-yazlmcym-isten-ayrldm-yapay-zeka-her-seyi-degistirdi.md (YouTube 0wZu8FPRiEs, canal Yıldız Dikme, 2026-10-22, turco con subs manuales es-419, 13:40).
+- **Fuente original**: raw/futuro-programacion/2026-10-22-yazlmcym-isten-ayrldm-yapay-zeka-her-seyi-degistirdi.md (YouTube 0wZu8FPRiEs, canal Yıldız Dikme, 2026-10-22, turco con subs manuales es-419, 13:40).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** (video en turco; síntesis normalizada al español).
 
 ## Qué es

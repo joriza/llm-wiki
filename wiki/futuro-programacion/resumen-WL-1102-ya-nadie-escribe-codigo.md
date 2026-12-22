@@ -1,8 +1,8 @@
 # WL-1102 — Ya nadie escribe código. El trabajo real es otro (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/QoTuEx4J-DA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-09-ya-nadie-escribe-codigo-el-trabajo-real-es-otro.md (YouTube QoTuEx4J-DA, canal Fazt, 2026-10-09, es con subs automáticos, 22:12).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — ensayo sobre el cambio de la ingeniería de software en la era del vibe coding.
+- **Fuente original**: raw/futuro-programacion/2026-10-09-ya-nadie-escribe-codigo-el-trabajo-real-es-otro.md (YouTube QoTuEx4J-DA, canal Fazt, 2026-10-09, es con subs automáticos, 22:12).
+- **Dominio**: `futuro-programacion/` — ensayo sobre el cambio de la ingeniería de software en la era del vibe coding.
 
 ## Qué es
 

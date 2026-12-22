@@ -1,7 +1,7 @@
 # WL-1021 — Así acepté el fin de la programación (Victor Robles WEB)
 ![Thumbnail](https://i.ytimg.com/vi/VW6g4lydpNc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-14-asi-acepte-el-fin-de-la-programacion.md (YouTube VW6g4lydpNc, canal Victor Robles WEB, 2026-10-14, ES con subs automáticos, 26:44).
+- **Fuente original**: raw/futuro-programacion/2026-10-14-asi-acepte-el-fin-de-la-programacion.md (YouTube VW6g4lydpNc, canal Victor Robles WEB, 2026-10-14, ES con subs automáticos, 26:44).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/**
 
 ## Qué es

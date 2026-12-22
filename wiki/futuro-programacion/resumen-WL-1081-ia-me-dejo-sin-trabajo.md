@@ -1,8 +1,8 @@
 # WL-1081 — La IA me dejó sin trabajo (CodinEric)
 ![Thumbnail](https://i.ytimg.com/vi/OZ9wVTSe8VU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-12-la-ia-me-dejo-sin-trabajo.md (YouTube OZ9wVTSe8VU, canal CodinEric, 2026-09-12, ES con subs automáticos, 10:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — reflexión de un ingeniero de datos argentino sobre qué significa programar en la era de la IA; también toca crítica-tecnologica.
+- **Fuente original**: raw/futuro-programacion/2026-09-12-la-ia-me-dejo-sin-trabajo.md (YouTube OZ9wVTSe8VU, canal CodinEric, 2026-09-12, ES con subs automáticos, 10:50).
+- **Dominio**: `futuro-programacion/` — reflexión de un ingeniero de datos argentino sobre qué significa programar en la era de la IA; también toca crítica-tecnologica.
 
 ## Qué es
 

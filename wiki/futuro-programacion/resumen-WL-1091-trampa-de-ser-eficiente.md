@@ -1,8 +1,8 @@
 # WL-1091 — La trampa de ser eficiente (Serudda)
 ![Thumbnail](https://i.ytimg.com/vi/V9vXL8S2yLc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-22-la-trampa-de-ser-eficiente.md (YouTube V9vXL8S2yLc, canal Serudda, 2026-09-22, es con subs automáticos, 11:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — automatizar el propio trabajo en la era de la IA: política laboral, poder de negociación y estrategia personal.
+- **Fuente original**: raw/futuro-programacion/2026-09-22-la-trampa-de-ser-eficiente.md (YouTube V9vXL8S2yLc, canal Serudda, 2026-09-22, es con subs automáticos, 11:38).
+- **Dominio**: `futuro-programacion/` — automatizar el propio trabajo en la era de la IA: política laboral, poder de negociación y estrategia personal.
 
 ## Qué es
 

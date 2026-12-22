@@ -1,8 +1,8 @@
 # WL-1193 — Stack Overflow 2026: el 33% de los devs es infeliz y cada vez más trabajan solos (Fazt Code)
 ![Thumbnail](https://i.ytimg.com/vi/aYdGJcMGIsw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-stack-overflow-2026-el-33-de-los-devs-es-infeliz-y-cada-vez-mas-trabajan-solos.md (YouTube aYdGJcMGIsw, canal Fazt Code, 2026-10-11, ES con subs automáticos, 24:35).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — encuesta anual sobre el estado del oficio de programar en la era IA.
+- **Fuente original**: raw/futuro-programacion/2026-10-11-stack-overflow-2026-el-33-de-los-devs-es-infeliz-y-cada-vez-mas-trabajan-solos.md (YouTube aYdGJcMGIsw, canal Fazt Code, 2026-10-11, ES con subs automáticos, 24:35).
+- **Dominio**: `futuro-programacion/` — encuesta anual sobre el estado del oficio de programar en la era IA.
 
 ## Qué es
 

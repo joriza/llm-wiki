@@ -1,8 +1,8 @@
 # WL-1250 — El lenguaje latinoamericano que supera a Python: Águila (Tirando Código)
 ![Thumbnail](https://i.ytimg.com/vi/VW9WXSZ7HfE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-13-el-lenguaje-latinoamericano-que-supera-a-python.md (YouTube VW9WXSZ7HfE, canal Tirando Código, 2026-10-13, ES con subs automáticos, 11:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — lenguajes de programación emergentes y creación de uno propio (decisión en consolidación).
+- **Fuente original**: raw/futuro-programacion/2026-10-13-el-lenguaje-latinoamericano-que-supera-a-python.md (YouTube VW9WXSZ7HfE, canal Tirando Código, 2026-10-13, ES con subs automáticos, 11:44).
+- **Dominio**: `futuro-programacion/` — lenguajes de programación emergentes y creación de uno propio (decisión en consolidación).
 
 ## Qué es
 

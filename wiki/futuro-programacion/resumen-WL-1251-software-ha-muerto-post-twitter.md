@@ -1,8 +1,8 @@
 # WL-1251 — "El software ha muerto": la verdad detrás del post que explotó en Twitter (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/pn-lBojduEs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-13-el-software-ha-muerto-la-verdad-detras-del-post-que-exploto-en-twitter.md (YouTube pn-lBojduEs, canal Fazt, 2026-10-13, ES con subs automáticos, 13:29).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — debate sobre el futuro de la profesión con agentes de código (decisión en consolidación).
+- **Fuente original**: raw/futuro-programacion/2026-10-13-el-software-ha-muerto-la-verdad-detras-del-post-que-exploto-en-twitter.md (YouTube pn-lBojduEs, canal Fazt, 2026-10-13, ES con subs automáticos, 13:29).
+- **Dominio**: `futuro-programacion/` — debate sobre el futuro de la profesión con agentes de código (decisión en consolidación).
 
 ## Qué es
 

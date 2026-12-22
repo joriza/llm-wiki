@@ -1,7 +1,7 @@
 # WL-1245 — El fin de escribir código manual (Gentleman Programming Vods)
 ![Thumbnail](https://i.ytimg.com/vi/URVBSQCeU_c/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-08-el-fin-de-escribir-codigo-manual.md (YouTube URVBSQCeU_c, canal Gentleman Programming Vods, 2026-10-08, ES con subs manuales, 06:52).
+- **Fuente original**: raw/futuro-programacion/2026-10-08-el-fin-de-escribir-codigo-manual.md (YouTube URVBSQCeU_c, canal Gentleman Programming Vods, 2026-10-08, ES con subs manuales, 06:52).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/**
 
 ## Qué es

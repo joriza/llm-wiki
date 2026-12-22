@@ -1,8 +1,8 @@
 # WL-1065 — Forward Deploy Engineer: el nuevo trabajo tech que paga una fortuna (hdeleon.net)
 ![Thumbnail](https://i.ytimg.com/vi/euaPTPTd8u0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-el-nuevo-trabajo-tech-que-paga-una-fortuna.md (YouTube euaPTPTd8u0, canal hdeleon.net (Héctor de León), 2026-08-27, ES con subs automáticos, 10:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — análisis del rol Forward Deploy Engineer y la mutación de los roles de programación por la IA.
+- **Fuente original**: raw/futuro-programacion/2026-08-27-el-nuevo-trabajo-tech-que-paga-una-fortuna.md (YouTube euaPTPTd8u0, canal hdeleon.net (Héctor de León), 2026-08-27, ES con subs automáticos, 10:38).
+- **Dominio**: `futuro-programacion/` — análisis del rol Forward Deploy Engineer y la mutación de los roles de programación por la IA.
 
 ## Qué es
 

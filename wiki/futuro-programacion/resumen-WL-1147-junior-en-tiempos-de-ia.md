@@ -1,8 +1,8 @@
 # WL-1147 — Junior en tiempos de IA — episodio completo (Fernando Herrera)
 ![Thumbnail](https://i.ytimg.com/vi/l7xLYdYirRo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-22-281-junior-en-tiempos-de-ia-episodio-completo.md (YouTube l7xLYdYirRo, canal Fernando Herrera, 2026-11-22, ES con subs automáticos, 44:37).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — episodio podcast #281 de «Detalles» sobre el mercado laboral junior en la era de agentes de código.
+- **Fuente original**: raw/futuro-programacion/2026-11-22-281-junior-en-tiempos-de-ia-episodio-completo.md (YouTube l7xLYdYirRo, canal Fernando Herrera, 2026-11-22, ES con subs automáticos, 44:37).
+- **Dominio**: `futuro-programacion/` — episodio podcast #281 de «Detalles» sobre el mercado laboral junior en la era de agentes de código.
 
 ## Qué es
 

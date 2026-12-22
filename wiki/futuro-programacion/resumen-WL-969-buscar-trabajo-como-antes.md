@@ -1,8 +1,8 @@
 # WL-969 — ¿Buscar trabajo volvió a ser como antes? (Dos Dager)
 ![Thumbnail](https://i.ytimg.com/vi/qEvVAyWo3_s/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-10-buscar-trabajo-volvio-a-ser-como-antes.md (YouTube qEvVAyWo3_s, canal Dos Dager, 2026-09-10, ES (Argentina) con subs automáticos, 20:22).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — mercado laboral dev post-burbuja: freelance, nichos y especialización.
+- **Fuente original**: raw/futuro-programacion/2026-09-10-buscar-trabajo-volvio-a-ser-como-antes.md (YouTube qEvVAyWo3_s, canal Dos Dager, 2026-09-10, ES (Argentina) con subs automáticos, 20:22).
+- **Dominio**: `futuro-programacion/` — mercado laboral dev post-burbuja: freelance, nichos y especialización.
 
 ## Qué es
 

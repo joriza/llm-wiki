@@ -1,8 +1,8 @@
 # WL-996 — 💀 La IA está cambiando TODO para los programadores (hdeleon.net)
 ![Thumbnail](https://i.ytimg.com/vi/3q3WqwxVbXY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-22-la-ia-esta-cambiando-todo-para-los-programadores.md (YouTube 3q3WqwxVbXY, canal hdeleon.net, 2026-09-22, es con subs automáticos es, 13:00).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — balance del impacto de la IA generativa en la profesión: empleo, calidad de software y ventajas.
+- **Fuente original**: raw/futuro-programacion/2026-09-22-la-ia-esta-cambiando-todo-para-los-programadores.md (YouTube 3q3WqwxVbXY, canal hdeleon.net, 2026-09-22, es con subs automáticos es, 13:00).
+- **Dominio**: `futuro-programacion/` — balance del impacto de la IA generativa en la profesión: empleo, calidad de software y ventajas.
 
 ## Qué es
 

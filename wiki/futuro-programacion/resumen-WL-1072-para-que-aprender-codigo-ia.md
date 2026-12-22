@@ -1,8 +1,8 @@
 # WL-1072 — ¿Para qué aprender código si la IA lo hace por ti? (hdeleon.net)
 ![Thumbnail](https://i.ytimg.com/vi/SqeJWZ4gRmM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-05-para-que-aprender-codigo-si-la-ia-lo-hace-por-ti-dev.md (YouTube SqeJWZ4gRmM, canal hdeleon.net, 2026-09-05, ES con subs automáticos ES, 01:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — reflexión sobre la vigencia de aprender a programar en la era IA generativa.
+- **Fuente original**: raw/futuro-programacion/2026-09-05-para-que-aprender-codigo-si-la-ia-lo-hace-por-ti-dev.md (YouTube SqeJWZ4gRmM, canal hdeleon.net, 2026-09-05, ES con subs automáticos ES, 01:16).
+- **Dominio**: `futuro-programacion/` — reflexión sobre la vigencia de aprender a programar en la era IA generativa.
 
 ## Qué es
 

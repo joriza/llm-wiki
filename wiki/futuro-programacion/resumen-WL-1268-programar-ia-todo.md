@@ -1,8 +1,8 @@
 # WL-1268 — ¡Programar ya no tiene sentido! La IA lo hace TODO (Programador X)
 ![Thumbnail](https://i.ytimg.com/vi/klWiHxXC1rk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-20-programar-ya-no-tiene-sentido-la-ia-lo-hace-todo.md (YouTube klWiHxXC1rk, canal Programador X, 2026-11-20, es con subs automáticos, 25:14).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — testimonio de un arquitecto de software activo (fin de 2026) sobre cómo cambió su trabajo con IA.
+- **Fuente original**: raw/futuro-programacion/2026-11-20-programar-ya-no-tiene-sentido-la-ia-lo-hace-todo.md (YouTube klWiHxXC1rk, canal Programador X, 2026-11-20, es con subs automáticos, 25:14).
+- **Dominio**: `futuro-programacion/` — testimonio de un arquitecto de software activo (fin de 2026) sobre cómo cambió su trabajo con IA.
 
 ## Qué es
 

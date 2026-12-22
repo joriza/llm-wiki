@@ -1,8 +1,8 @@
 # WL-1211 — Renuncié a mi identidad como programador (Victor Robles WEB)
 ![Thumbnail](https://i.ytimg.com/vi/WGlr2XyeVcQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-16-renuncie-a-mi-identidad-como-programador.md (YouTube WGlr2XyeVcQ, canal Victor Robles WEB, 2026-11-16, ES con subs automáticos, 15:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto futuro-programacion/** — crisis de identidad del desarrollador ante la IA; encaja también en desarrollo-personal/ por la parte de ego e identidad.
+- **Fuente original**: raw/futuro-programacion/2026-11-16-renuncie-a-mi-identidad-como-programador.md (YouTube WGlr2XyeVcQ, canal Victor Robles WEB, 2026-11-16, ES con subs automáticos, 15:38).
+- **Dominio**: `futuro-programacion/` — crisis de identidad del desarrollador ante la IA; encaja también en desarrollo-personal/ por la parte de ego e identidad.
 
 ## Qué es
 
