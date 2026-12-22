@@ -19,3 +19,5 @@ Video de crítica social sobre la tendencia viral de **"farmear aura"**: jóvene
 ## Relacionado
 
 - Par con otras fuentes del tramo sobre cultura viral juvenil y consumo de redes (triage pendiente, relevo 8).
+
+- Cruces reales en la wiki: la línea completa del fenómeno ([[resumen-WL533-farmear-aura-pato-bonato]], [[resumen-WL359-farmeo-de-aura-emmanuel-danann]], [[resumen-WL-984-farmeo-aura-danann]], [[resumen-WL-1064-kakas-terian-farmear-aura]]) y la página de concepto [[farmear-aura-therians]].

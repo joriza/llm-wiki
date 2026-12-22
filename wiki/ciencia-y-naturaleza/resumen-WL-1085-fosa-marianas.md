@@ -19,4 +19,7 @@ Recorrido histórico-científico del **Challenger Deep** (fosa de las Marianas):
 
 ## Relacionado
 
+- Mismo tema: [[resumen-WL479-fosa-marianas-homosapiens]] (ciencias-tierra).
+- Concepto: [[aislamiento-no-protege-alcance-humano]] (el aislamiento como ilusión).
+
 - Par con ciencia-y-naturaleza/ de la wiki (extremófilos, límites de la vida); cruza con críticas de impacto ambiental (el aislamiento como ilusión: la basura llega donde nosotros no).

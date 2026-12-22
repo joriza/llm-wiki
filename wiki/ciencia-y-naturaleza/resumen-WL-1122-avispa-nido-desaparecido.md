@@ -21,5 +21,7 @@ Divulgación científica narrativa en tercera persona: una obrera de avispa amar
 
 ## Relacionado
 
+- Par de comportamiento animal curioso con método: [[resumen-WL049-tarantula-madriguera-tapada]].
+
 - Dominio ciencia-y-naturaleza de la wiki (divulgación de biología y comportamiento animal).
 - Complementario a las fuentes de divulgación con método experimental del tramo (diseño de experimentos con controles y contra-hipótesis).

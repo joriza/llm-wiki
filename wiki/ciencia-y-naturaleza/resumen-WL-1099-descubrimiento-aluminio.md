@@ -21,5 +21,7 @@ Historia divulgativa del **aluminio**: cómo el metal más abundante de la corte
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL212-como-descubrieron-los-humanos-el-aluminio]] (mismo tema, canales distintos).
+
 - Cruza con el eje **energía** de la wiki (electrólisis, coste energético, hidroeléctricas) y con la historia de materiales/industria.
 - Contraste con las historias de descubrimiento científico previas del tramo; el patrón «el valor era la dificultad, no la escasez» conecta con la crítica tecnológica sobre precios y tecnología.

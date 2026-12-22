@@ -19,3 +19,5 @@ Pieza corta (90 s) de crítica política y fiscal sobre una licitación del **Go
 
 - Par temático con fuentes del dominio `argentina/economia/` sobre gasto público y licitaciones; cruza con `critica-tecnologica/` en la pregunta de si el "chatbot de gobierno" es servicio o fachada.
 - Contraste con [[resumen-WL-1176-gemini-4-herramientas-agnosticas]] (mismo mes, visión entusiasta de la IA agéntica corporativa): dos caras de la adopción de IA en 2026.
+
+- Cruces reales en la wiki: [[resumen-WL429-gastito-chatbot-macri-abigail-luna]] (pasada por el mismo caso), el contraste con [[resumen-WL-1176-gemini-4-herramientas-agnosticas]] y el debate político sobre IA en [[resumen-WL-1184-grabois-infobae-ia]].

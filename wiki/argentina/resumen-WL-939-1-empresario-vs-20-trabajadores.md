@@ -20,3 +20,5 @@ Reacción de Dager ( Dos Dager, joven economista liberal) al formato de debate *
 ## Relacionado
 
 - Par con WL-940 (Gildo Insfrán) — ambos del mismo día y del eje política/economía argentina (triage pendiente).
+
+- Cruces reales en la wiki: [[resumen-WL474-1vs20-dager]] (versión anterior del mismo debate), la página de entidad [[dos-dager]] con sus fuentes [[resumen-WL412-buscar-trabajo-dos-dager]] y [[resumen-FAV-486-busque-trabajo-esta-feo-dos-dager]], el par del mismo día [[resumen-WL-940-40-anos-gildo-insfran-formosa]] y el debate libertario en [[resumen-WL660-laje-vs-gloria-alvarez-debate-libertario]].

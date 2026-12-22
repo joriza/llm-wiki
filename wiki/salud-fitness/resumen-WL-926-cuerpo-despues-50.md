@@ -21,5 +21,8 @@ Video de divulgación con estructura didáctica: 7 cambios concretos del cuerpo 
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL164-cuerpo-despues-de-los-50]] (mismo video PV7vWFZDHEU).
+- Género divulgación-evidencia: [[resumen-WL-923-mitos-ciencia]].
+
 - Mensaje central: los 7 cambios no son problemas separados sino «una sola cuerda» — una palanca (cargar el cuerpo) protege músculo, metabolismo, huesos y hormonas a la vez. Quien llega fuerte a los 70 no tiene mejor genética: «entendió qué estaba cambiando y se ajustó a tiempo».
 - Cruza con WL-923 (mitos de ciencia) en el género de divulgación basada en evidencia; posible página de concepto sobre envejecimiento saludable si la wiki acumula más fuentes del tema.

@@ -19,5 +19,7 @@ Documental explicativo que conecta el El Niño récord de 2026 (anomalía de >3 
 
 ## Relacionado
 
+- Conceptos: [[el-nino]] y [[hambruna-global-de-1877]] (ciencias-tierra).
+
 - Historia de catástrofes climáticas con lectura económica-política: mismo patrón que el video sobre la fosa de las Marianas o el lago Peigneur si se incorporan al dominio ciencia-y-naturaleza.
 - Cruza con argentina/economia e historia: los Andes sudamericanos y el nordeste brasileño como tercio olvidado de la primera globalización del hambre.

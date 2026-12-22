@@ -19,3 +19,5 @@ Relato biográfico-memorioso de Chelo Margal sobre **Canal K** (1990–1992), el
 
 - Frontera con la crítica a los medios y la censura encubierta en la TV argentina menemista.
 - Par con la serie de Buenos Aires olvidada: [[resumen-WL-1207-buenos-aires-25-datos-ocultos]] (geografía de la televisión porteña de la época).
+
+- Cruces reales en la wiki: la censura/borrado televisivo en [[resumen-WL143-por-que-la-television-decidio-borrar-por-completo-a-raul-portal]], el patrón medios-poder en [[captura-de-medios-estatales]] y [[comunicacion-en-confrontacion]], la pelea mediática de época en [[resumen-WL107-viale-vs-samid-cronologia-pelea-tv-argentina]] y el par geográfico [[resumen-WL-1207-buenos-aires-25-datos-ocultos]].

@@ -22,6 +22,9 @@ Reconstrucción narrativa del **experimento Acali** (1973): el antropólogo mexi
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL535-balsa-acali-exocology]] (mismo video 4e1dlf-rQi8).
+- Concepto ya existente: [[experimentos-sociales]] (general).
+
 - Inversión empírica de la hipótesis de la violencia innata; dialoga con toda la literatura de conducta bajo confinamiento (experimento de la cárcel de Stanford, «Robinsones» de la literatura de naufragios).
 - Tangencial con [[resumen-WL-932-pantallas-cerebro-ninos]]: el entorno y el vínculo humano como variable decisiva del comportamiento.
 - En `naufragios-y-exploracion/`: (travesía a la deriva); en consolidación podría crearse/actualizarse una página de concepto sobre experimentos sociales extremos.

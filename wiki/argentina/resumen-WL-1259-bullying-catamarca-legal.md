@@ -21,3 +21,5 @@ Análisis del abogado LeanRiccio del caso de Catamarca (octubre 2026): tres comp
 
 - Dominio argentina/sociedad/ de la wiki; análisis de caso con marco jurídico argentino (Código Penal, régimen penal juvenil, CCyC).
 - Cruza temática con WL-1257 (ambos parten de datos y norma para desmontar relatos mediáticos, en economía y sociedad respectivamente).
+
+- Cruces reales en la wiki: [[resumen-WL152-el-acoso-fue-peor-de-lo-que-pensaban-caso-bullyng-catamarca]] (pasada por el mismo caso), el marco de régimen penal juvenil en [[resumen-WL368-el-presto-jueza-marta-pascual-reforma-penal-juvenil]] y la página de entidad [[el-presto]], además del par del relevo [[resumen-WL-1257-argentina-pobreza-schteingart]].

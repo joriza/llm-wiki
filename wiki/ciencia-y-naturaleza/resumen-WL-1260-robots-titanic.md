@@ -22,4 +22,4 @@ Relato documental, cronológico, de las expediciones robóticas al pecio del Tit
 ## Relacionado
 
 - Concepto transversal: **gemelo digital** como forma de conservación cuando el original se degrada — mismo patrón que la digitalización de documentos frágiles en historia-informatica.
-- [[general]] — naufragios, arqueología submarina y microbiología extrema: el barco como ecosistema comido por bacterias quimioautótrofas.
+- general — naufragios, arqueología submarina y microbiología extrema: el barco como ecosistema comido por bacterias quimioautótrofas.

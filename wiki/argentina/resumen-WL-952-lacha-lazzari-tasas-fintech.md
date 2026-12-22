@@ -21,3 +21,5 @@ Segmento de programa económico-liberal donde el empresario Gonzalo Asís («Lac
 
 - Estafas-y-consumidor: la deuda de tarjeta con mora y el crédito por aplicación como producto predatorio sobre desesperados.
 - Cruza con el eje algoritmos-sociedad: el «algoritmo es una computadora que hace estupideces» donde antes había juicio humano.
+
+- Cruces reales en la wiki: [[resumen-WL444-lacha-lazzari-tasa-fintech]] (versión anterior del mismo segmento), el diagnóstico de mora y crédito en [[resumen-WL-947-bombazo-economico-zuchovicki-lacha-lazzari-milei]] y la predación sobre desesperados en [[resumen-WL-1227-cuento-abuelito-estafa]].

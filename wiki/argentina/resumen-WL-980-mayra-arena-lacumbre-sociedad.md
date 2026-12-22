@@ -26,3 +26,5 @@ Entrevista larga a **Mayra Arena** (consultora, analista social, de Villa Blanca
 
 - Par con fuentes de argentina/sociedad/ y argentina/economia/ (estancamiento, endeudamiento con billeteras virtuales — tema que Arena dice haber anticipado años antes).
 - Cruza con estafas-y-consumidor/ (casas de apuestas, esquemas multinivel) y educacion-ia/ solo tangencialmente.
+
+- Cruces reales en la wiki: [[resumen-WL357-esfuerzo-estudio-trabajo-nada-alcanza-mayra-arena]] (versión anterior de la misma entrevista-eje) y [[resumen-WL195-mayra-arena-pobreza-marginalidad]], la entrevista de fondo de la tanda [[resumen-WL-1014-arena-manguel-pobreza-marginalidad]] y las economías de la necesidad (apuestas) en [[resumen-WL-1224-prohibicion-publicidad-apuestas]].

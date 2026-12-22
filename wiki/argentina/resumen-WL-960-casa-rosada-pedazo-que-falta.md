@@ -26,3 +26,5 @@ Historia arquitectónica de la **Casa Rosada** contada desde sus irregularidades
 ## Relacionado
 
 - Historia urbana de Buenos Aires / Plaza de Mayo — línea argentina del tramo (cruce potencial con fuentes de economía y sociedad argentina).
+
+- Cruces reales en la wiki: [[resumen-WL417-casa-rosada-mati-en-la-ciudad]] (versión anterior del mismo edificio), la Aduana de Taylor en [[aduana-portena]], el encuadre [[portenocentrismo]] y los recorridos urbanos vecinos [[resumen-WL-1011-lugares-secretos-buenos-aires]] y [[resumen-WL-1207-buenos-aires-25-datos-ocultos]].

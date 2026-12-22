@@ -28,3 +28,7 @@ Divulgación experimental de calidad: mezcla historia (halita azul, Superfest), 
 ## Ver también
 
 - [[del-plano-al-hierro]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1139-sal-fundida]] (mismo video 7BpAOEqIY18).

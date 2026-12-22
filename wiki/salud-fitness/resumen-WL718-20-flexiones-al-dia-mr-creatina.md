@@ -33,3 +33,7 @@ Parte hermana del video de sentadillas (WL-717, un día anterior): la fórmula �
 ## Veredicto de triage
 
 Divulgación fitness de calidad, pareja simétrica de WL-717. Sin candidatas nuevas a baja. Sin dominios nuevos ni consolidación (aplazada).
+
+## Relacionado
+
+- Par hermano: [[resumen-WL717-20-sentadillas-al-dia-mr-creatina]].

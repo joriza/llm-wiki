@@ -21,5 +21,8 @@ Relato dramatizado (estilo narrativo muy recreado, con adjetivación constante) 
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL489-vikingos-vinland-mundo-horizonte]] (mismo video 7qde1Engmg0).
+- Par declarado en triage: [[resumen-WL-1007-descubrimiento-egipto-guiza-topfacts]] (historia oficial vs evidencia).
+
 - **Cruza con naufragios-y-exploracion** (expediciones árticas, Vinland, L'Anse aux Meadows) y con la línea de crítica al relato histórico oficial (Colón, la Escuela) de historia-y-archivo.
 - Par con WL-1007 (misma estructura de "la historia oficial esconde algo que las evidencias instrumentales/arqueológicas confirman después": Göbekli Tepe allí, L'Anse aux Meadows aquí).

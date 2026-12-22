@@ -21,3 +21,5 @@ Ensayo personal del creador argentino Themateoteo (Mateo) sobre su propio sesgo:
 
 - Par con fuentes de argentina/sociedad sobre grieta política y burbujas de algoritmo; cruza con crítica-tecnológica (dinámicas de atención y monetización de la indignación en YouTube).
 - El rechazo de casas de apuestas conecta con la línea estafas-y-consumidor de la wiki.
+
+- Cruces reales en la wiki: la economía de la atención y la indignación en [[comunicacion-en-confrontacion]], el eje apuestas en [[resumen-WL-1224-prohibicion-publicidad-apuestas]] y el diagnóstico social del mismo eje en [[resumen-WL-980-mayra-arena-lacumbre-sociedad]].

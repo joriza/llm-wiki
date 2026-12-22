@@ -25,3 +25,5 @@ Edición del programa de humor político **País de boludos** (PDB, 9 años) cuy
 - Cruza con [[resumen-WL-1235-ia-sustituye-jefe]] solo por proximidad de tramo (economía del trabajo); aquí el trabajo que se destruye es el docente.
 - Fuente citada en el bloque: resultados PISA/OCDE, estudio ITBA-CABA — puntos de anclaje para la futura consolidación con el dominio educacion-ia en lo que toque a pantallas y aprendizaje.
 - Estilo y canal: humor político argentino independiente autogestionado, par con otras fuentes de opinión argentina del backlog.
+
+- Cruces reales en la wiki: [[resumen-WL-1235-ia-sustituye-jefe]] (par de tramo ya existente), la familia PISA en [[familia-pisa]] y el estado de la escuela argentina en [[resumen-argentina-muy-mal-en-las-pruebas-pisa]], [[resumen-WL375-profesores-geografia-desaprobar]] y [[resumen-WL595-alfabetizacion-fonicos-novaresio]].

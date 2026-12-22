@@ -30,3 +30,7 @@ Regla única del listado: no fama ni poder, sino contrapunto contrafáctico — 
 - [[agentes-de-codigo]]
 - [[historia-de-la-tecnologia]]
 - [[historia-software-corporativa]]
+
+## Relacionado
+
+- Entidad del canal: [[homosapiens]].

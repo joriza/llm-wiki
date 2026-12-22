@@ -27,3 +27,7 @@ Divulgación astronómica sobre la escala del año luz: qué mide realmente, có
 ## Cruces
 
 - Cableado honesto vacío: primera fuente de astronomía de escala en la wiki (los pares previos de física/cosmos, WL-665/666 y WL-636, tratan otros ángulos). Candidata para la consolidación: micro-concepto «escala cósmica a tamaño humano» si aparece una 2.ª fuente.
+
+## Relacionado
+
+- Par de física del cosmos: [[resumen-WL665-velocidad-de-la-luz-fisica-sin-formulas]].

@@ -40,3 +40,7 @@ Docu-ensayo (40 min, narración canalizada con clickbait en el título) que reco
 
 - [[historia-de-la-tecnologia]]
 - [[verificacion-como-valor]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1007-descubrimiento-egipto-guiza-topfacts]] (mismo video DYLNggoAbFU, hoy en historia-informatica).

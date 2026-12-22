@@ -20,3 +20,5 @@ Reacción en vivo al anuncio de Lionel Messi (31-08-2026, a los 39 años) de su 
 
 - Sociología argentina contemporánea: el deporte como identidad colectiva y el rol de los dirigentes deportivos (AFA).
 - Contraste de estilos mediáticos: el panel deportivo como fuente de versiones no oficiales (Caruso «decimos las verdades antes de tiempo»).
+
+- Cruces reales en la wiki: [[resumen-WL445-messi-retiro-seleccion]] (versión anterior del mismo anuncio) y el antecedente Messi/Maradona en [[resumen-WL054-pele-maradona-messi-tiempo-de-juego]].

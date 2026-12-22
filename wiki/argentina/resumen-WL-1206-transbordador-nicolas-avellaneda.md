@@ -20,3 +20,5 @@ Documental largo sobre el **transbordador Nicolás Avellaneda** (La Boca ↔ Isl
 
 - [[resumen-WL-1207-buenos-aires-25-datos-ocultos]] — cubre el mismo puente (dato 9) y la causa Mendoza (dato 3) desde la geografía.
 - Cruza con la historia industrial del Riachuelo: saladeros, frigoríficos Anglo/La Blanca, boteros (Mansilla, 2017: 40 boteros, 10.000 cruces/día heredados de la máquina apagada).
+
+- Cruces reales en la wiki: [[resumen-WL488-transbordador-nicolas-avellaneda]] (versión anterior del mismo documental), el Riachuelo en [[resumen-WL616-matanza-riachuelo-aguas-con-esteban]] y la línea de infraestructura histórica en [[resumen-WL126-tren-urquiza-7-cosas-que-no-sabes-y-el-proyecto-que-no-fue]] y [[resumen-WL105-tren-bala-argentino]].

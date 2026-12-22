@@ -23,3 +23,7 @@ Los hallazgos del Webb (MIRI, infrarrojo medio): (1) **neblina que enfría** —
 
 - Dominio previsto: **general** (divulgación astronómica/ciencia planetaria) o ciencias-tierra. Conexión con el cluster de divulgación factual ligera de los tramos 46-47 (WL-306 naturaleza, WL-310 química). Canal Misterio Celeste: 1.ª fuente (texto plano por umbral <2).
 - Concepto candidato (aplazado por umbral): atmósferas activas de mundos helados — requeriría más fuentes.
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1128-james-webb-pluton]] (mismo tema, canales distintos).

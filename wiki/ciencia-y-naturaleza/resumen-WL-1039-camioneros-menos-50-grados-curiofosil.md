@@ -21,5 +21,9 @@ Narración documental sobre la noche de un camionero en Alberta a −50 °C. La 
 
 ## Relacionado
 
+- Cruza real: [[resumen-WL-1041-bandas-radio-am-fm-sw-tito-lopez]] (tecnología cotidiana explicada a fondo, electronica-practica).
+- Duplicado de ingesta: [[resumen-WL307-camioneros-frio-50-c-curiofosil]] (mismo video 5HemqDqXJDQ).
+- Concepto: [[casa-calefaccion]] (calor eficiente sin red).
+
 - Par con WL-1041 (radio): ambos son historias de tecnología cotidiana explicada a fondo desde la experiencia personal.
 - Cruza con casa-calefaccion/ de la wiki: calefacción autónoma a diésel vs. salamandras/sistemas domésticos — el mismo problema de calor eficiente sin red.

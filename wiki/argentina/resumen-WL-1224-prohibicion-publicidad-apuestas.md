@@ -23,3 +23,5 @@ Video argentino de opinión sobre la ley sancionada el 26 de noviembre (72 votos
 - Enlaza con `argentina/sociedad/` (ludopatía, regulación) y `estafas-y-consumidor/` (influencers y publicidad engañosa).
 - Conector con la wiki de IA: menciona la recreación con IA del Diego del 86 en pausas de hidratación del Mundial vendiendo apuestas (cruza con `ia-media-generativa/`).
 - «Par con» WL-1221/WL-1223: economía de la atención — la audiencia del creador es el activo que monetiza, y la pregunta de qué se hace con ella.
+
+- Cruces reales en la wiki: el par de economía de la atención del mismo relevo [[resumen-WL-1221-todo-hecho-con-ia-comoditizacion]] y [[resumen-WL-1223-ia-desplaza-traductores-china]], las apuestas como economía de la necesidad en [[resumen-WL-980-mayra-arena-lacumbre-sociedad]] y la indignación monetizada en [[resumen-WL-1217-franco-pisso]].

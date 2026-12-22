@@ -17,5 +17,7 @@ Comentario socio-cultural de Emmanuel Danann sobre el fenómeno del **farmeo de 
 
 ## Relacionado
 
-- **Par con** [[WL-1065]]: contraste accidental de la misma fecha — hdeleon abre su vídeo técnico mencionando el «farmeo de aura» como meme del momento; dos reacciones generacionales opuestas al mismo fenómeno.
+- **Par con** [[resumen-WL-1065-forward-deploy-engineer]]: contraste accidental de la misma fecha — hdeleon abre su vídeo técnico mencionando el «farmeo de aura» como meme del momento; dos reacciones generacionales opuestas al mismo fenómeno.
 - Encaja con las fuentes de crítica cultural y sociedad argentina del dominio `argentina/sociedad/` (observación de costumbres juveniles, humor de denuncia).
+
+- Cruces reales en la wiki: las otras piezas del fenómeno ([[resumen-WL-937-farmear-aura]], [[resumen-WL-984-farmeo-aura-danann]], [[resumen-WL465-el-kakas-farmear-aura]], [[resumen-WL533-farmear-aura-pato-bonato]], [[resumen-WL359-farmeo-de-aura-emmanuel-danann]]) y la página de concepto [[farmear-aura-therians]].

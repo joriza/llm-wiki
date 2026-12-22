@@ -20,5 +20,8 @@ Ensayo audiovisual de filosofía de la ciencia sobre la afirmación de la OMS (�
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL215-peligros-de-tomar-un-poco-de-alcohol]] (mismo video u6921bn9vf0).
+- Concepto: [[sesgos-de-decision]] (desarrollo-personal).
+
 - «Cruza» con crtica-tecnologica/educacion-ia en método: aplicación de falacias y epistemología de la ciencia a un dominio cotidiano (mismo espíritu que el canal: analizar la grieta conceptual, no dar recetas).
 - Par con fuentes de salud-fitness sobre desmontaje de mitos nutricionales con metaanálisis.

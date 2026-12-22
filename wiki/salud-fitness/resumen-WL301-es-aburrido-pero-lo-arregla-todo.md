@@ -30,3 +30,8 @@ Divulgación de fitness coherente con el consenso general (descompresión lumbar
 ## Ver también
 
 - [[fitness-senior]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1120-colgar-barra-beneficios]] (mismo video ohq0aleAXlg).
+- Mismo tema: [[resumen-WL691-colgarse-1-minuto-diario-la-mascara-fitness]].

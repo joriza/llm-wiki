@@ -31,3 +31,7 @@ Episodio sobre el costo invisible del mal sueño: la imposibilidad de autoevalua
 ## Ver también
 
 - [[santiago-bilinkis]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1026-dormir-bien-salud]] (mismo video GEqNOpLOn6I).

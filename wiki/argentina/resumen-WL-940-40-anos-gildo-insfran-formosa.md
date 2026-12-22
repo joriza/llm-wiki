@@ -20,3 +20,5 @@ Recorrido biográfico-crítico de los casi **40 años de Gildo Insfrán** al fre
 ## Relacionado
 
 - Par con WL-939 (debate empresario/trabajadores, mismo día) — ambos sobre política y economía argentina (triage pendiente).
+
+- Cruces reales en la wiki: [[resumen-WL470-insfran-formosa]] (versión anterior del mismo repaso) y el par del mismo día [[resumen-WL-939-1-empresario-vs-20-trabajadores]].

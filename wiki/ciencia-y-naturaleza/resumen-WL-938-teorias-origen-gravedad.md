@@ -23,4 +23,6 @@ Lista ordenada (de la más antigua a la más reciente) de diez marcos teóricos 
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL441-teorias-origen-gravedad]] (mismo video c_OG6HALDKI).
+
 - Par con divulgación científica previa de la wiki (ciencia-y-naturaleza/, triage pendiente).

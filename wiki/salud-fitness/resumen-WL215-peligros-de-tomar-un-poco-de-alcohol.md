@@ -37,3 +37,7 @@ Análisis de la afirmación de la OMS («no existe un nivel seguro de consumo de
 
 - [[sesgos-de-decision]]
 - [[verificacion-como-valor]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1028-peligros-alcohol-moderado]] (mismo video u6921bn9vf0).

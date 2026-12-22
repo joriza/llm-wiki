@@ -21,3 +21,5 @@ Santiago Magnin (divulgador inmobiliario, fundador de deinmobiliarios.com) recor
 
 - Continúa la línea de análisis económico argentino del dominio argentina/economia (déficit habitacional, crédito, ANSES/FGS como fuente de financiación).
 - Cruza con argentina/sociedad: pobreza (~50% de la población) como variable que distorsiona cualquier promedio nacional; y con construccion-y-vivienda por el déficit y la oferta de metros construidos.
+
+- Cruces reales en la wiki: [[resumen-WL208-y-si-te-mintieron-vivienda-argentina]] (versión anterior del mismo video), el déficit habitacional y el suelo en [[resumen-WL-1114-nordelta-mansiones-inundacion-mercado-los-autos]], y la pobreza como variable de fondo en [[resumen-WL-1257-argentina-pobreza-schteingart]] y [[resumen-WL163-argentina-pais-mas-pobre-latinoamerica-schteingart]].

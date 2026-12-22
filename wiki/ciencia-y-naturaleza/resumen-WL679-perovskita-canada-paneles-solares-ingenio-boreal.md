@@ -24,3 +24,7 @@ Divulgación técnica sólida para el género: la física es correcta (Shockley�
 - [[historia-de-la-tecnologia]]: patrón «material viejo + arquitectura nueva» (tándem) en lugar de sustitución — mismo esquema de las mejoras incrementales contra un muro físico que WL-665 (límite de velocidad) describe en óptica.
 - WL-664 (finales de la IA, Tegmark): energía y límites físicos como restricción del despliegue tecnológico; [[paradoja-jevons-software]] análogo: eficiencia porcentual que habilita nuevos usos (sensores sin pilas) en vez de solo menos consumo.
 - Hilo autoconsumo/casero (WL-572 y vecinos del tramo 99): aquí la frontera es industrial, no DIY — contraste útil.
+
+## Relacionado
+
+- Eje energía: [[resumen-WL-1099-descubrimiento-aluminio]] (coste energético/electrólisis).

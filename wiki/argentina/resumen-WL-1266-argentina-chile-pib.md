@@ -20,3 +20,5 @@ Historia económica comparada de Argentina y Chile en PIB per cápita (Banco Mun
 
 - Complementario del mismo canal: «Cómo Argentina pasó de rica a pobre» (referenciado en el propio video).
 - Par con otras fuentes del tramo sobre historia económica argentina (a consolidar en argentina/economia/).
+
+- Cruces reales en la wiki: [[resumen-WL483-argentina-vs-chile-mapa-dinero]] (pasada por el mismo canal), el marco regional en [[resumen-WL-1033-latam-vs-estados-unidos]] y [[resumen-WL077-latam-nunca-alcanzo-eeuu]], la página de concepto [[desarrollo-latinoamericano]] y el diagnóstico de [[resumen-WL-1257-argentina-pobreza-schteingart]].

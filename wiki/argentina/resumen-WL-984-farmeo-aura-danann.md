@@ -20,3 +20,5 @@ Comentario de Emmanuel Danann sobre el fenómeno viral del **«farmeo de aura»*
 
 - **Par con WL-983**: dos lecturas críticas del sujeto consumidor de la era del scroll — Thiel/Preguntas Incómodas denuncia el scroll como anestesia política que conviene a la élite; Danann lo diagnostica como vacuidad cultural. Ambos comparten el tono apocalíptico generacional (cada uno con su ideología).
 - Toca tangencialmente temas de desarrollo-personal (crítica a la gratificación instantánea) y educacion-ia (el «sedentarismo cognitivo» de WL-985 como marco más sereno del mismo fenómeno).
+
+- Cruces reales en la wiki: [[resumen-WL-983-peter-thiel-palantir-preguntas-incomodas]] (par ya existente), el marco sereno del mismo fenómeno en [[resumen-WL-985-ia-desde-cero-cwaik-codigo54]], la línea completa del farmeo de aura ([[resumen-WL359-farmeo-de-aura-emmanuel-danann]], [[resumen-WL-937-farmear-aura]], [[resumen-WL-1064-kakas-terian-farmear-aura]]) y la página de concepto [[farmear-aura-therians]], con el contrapunto del scroll en [[resumen-WL225-como-nos-robaron-el-tiempo-libre]].

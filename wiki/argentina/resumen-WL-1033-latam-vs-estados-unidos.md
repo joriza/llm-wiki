@@ -21,3 +21,5 @@ Ensayo de ~80 min que usa un solo indicador — «el marcador»: la renta media 
 
 - Crucial para argentina/economia/: los ciclos agroexportador → ISI → convertibilidad → post-2001 con cifras (1913, 1989, 2001,defaults) sirven de contexto histórico a fuentes argentinas económicas del tramo.
 - Dialoga con el eje futuro-programacion/ en un sentido inverso: el contraste Corea/España es el argumento clásico sobre instituciones, educación y productividad como base del desarrollo tecnológico.
+
+- Cruces reales en la wiki: [[resumen-WL077-latam-nunca-alcanzo-eeuu]] (versión anterior del mismo argumento), la página de concepto [[desarrollo-latinoamericano]], la comparación argentina-chile de [[resumen-WL-1266-argentina-chile-pib]], el diagnóstico de [[resumen-WL163-argentina-pais-mas-pobre-latinoamerica-schteingart]] y la panorámica regional de [[resumen-WL314-argentina-30-datos-extremos-latinoamerica-con-esteban]].

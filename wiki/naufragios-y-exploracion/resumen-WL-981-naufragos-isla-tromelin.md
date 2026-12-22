@@ -29,5 +29,8 @@ Relato documental del naufragio de **L'Utile** (1761) en la isla Tromelin — un
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL480-tromelin-naufragos-secretos-vida-cosmica]] (mismo video WTGC0Tysflk).
+- Concepto: [[aislamiento-no-protege-alcance-humano]] (ciencias-tierra).
+
 - Par con fuentes de naufragios-y-exploracion/ (supervivencia extrema, islas remotas).
 - Cruza con historia-informatica/ solo tangencialmente; vínculo temático con crónica colonial y abolicionismo.

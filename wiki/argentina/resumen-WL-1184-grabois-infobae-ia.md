@@ -23,3 +23,5 @@ Comentario del canal CASA 13 (que llega a 100.000 suscriptores en el cierre) sob
 
 - Par directo con WL-1180 (Dot CSV Lab): la misma semana de la industria vista desde la política argentina; Grabois coincide en rechazar la hipótesis del marketing de acciones y en la centralidad de China.
 - Tema data centers/energía conecta con el dominio electronica-y-energia; el eje juvenil/educación conecta con educacion-ia.
+
+- Cruces reales en la wiki: el par de industria del mismo relevo [[resumen-WL-1180-ahora-todos-quieren-frenar-la-ia]] y el eje «IA y poder político» argentino en [[resumen-WL-1175-macri-gastito-chatbot-ia]].

@@ -24,3 +24,5 @@ Edición del resumen semanal satírico de RAJATABLA sobre una semana de octubre 
 - Par directo con WL-1014 (entrevista Mayra Arena del mismo día): el sentido común antitestatista y la apatía social que el resumen documenta en clave satírica.
 - Línea de política argentina: crisis del financiamiento universitario, venta de tierras, operatoria del oro, rumbo 2027.
 - Cruza con argentina/economia para las cifras económicas mencionadas (plan extranjeros, oro, recesión).
+
+- Cruces reales en la wiki: la línea del oro del Banco Central ([[resumen-WL-1027-escandalo-oro-milei-caputo]], [[resumen-WL-1249-oro-banco-central-derivados]], [[resumen-WL193-escandalo-oro-caputo-call]], [[resumen-WL236-argentina-perdio-mil-millones-oro-sediferente]]), el resumen semanal previo del mismo canal [[resumen-WL251-resumen-semanal-rajatabla]] y el par del mismo día [[resumen-WL-1014-arena-manguel-pobreza-marginalidad]].

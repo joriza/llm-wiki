@@ -20,5 +20,7 @@ Experimentario químico sobre **sales fundidas**: de dónde sale el color azul d
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL310-sal-fundida-thoisoi-es]] (mismo video 7BpAOEqIY18).
+
 - Cruza con electronica-y-energia/ (almacén térmico de sales en centrales solares, reactores de sales fundidas) y taller-y-materiales/ (tratamientos de acero, temple).
 - Concepto transversal: eutécticos como truco general para bajar puntos de fusión (sales y metales).

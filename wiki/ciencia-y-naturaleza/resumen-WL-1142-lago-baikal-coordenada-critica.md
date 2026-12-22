@@ -18,5 +18,8 @@ Divulgación de riesgos naturales sobre el **lago Baikal** (Siberia): el más pr
 
 ## Relacionado
 
+- Concepto: [[coordenada-critica]] (ciencias-tierra).
+- Par tectónico/rifting: [[resumen-WL-1050-ruptura-pangea-supercontinente]].
+
 - Par temático con otras fuentes de ciencia-y-naturaleza del tramo 114 (triage pendiente de consolidación).
 - El «océano en formación» es un buen ejemplo de verdad a medias viralizada — cruza con el eje crítico de la wiki (crítica-tecnológica, tratamiento de afirmaciones).

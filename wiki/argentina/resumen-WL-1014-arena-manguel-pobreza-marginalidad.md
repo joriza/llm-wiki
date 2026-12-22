@@ -25,3 +25,5 @@ Entrevista larga de Romina Manguel a **Mayra Arena** (analista social surgida de
 - Par natural con el dominio argentina/sociedad (pobreza, marginalidad, vínculo social).
 - Cruza con argentina/politica: sentido común libertario, situación del peronismo (par con WL-1015 del mismo relevo, resumen semanal político).
 - Posible concepto transversal: «sentido común libertario» como categoría explicativa de la política argentina 2023-2026.
+
+- Cruces reales en la wiki: las otras fuentes de Mayra Arena [[resumen-WL195-mayra-arena-pobreza-marginalidad]] y [[resumen-WL-980-mayra-arena-lacumbre-sociedad]], el par del mismo relevo [[resumen-WL-1015-rajatabla-resumen-semanal-caputo-oro]], la crisis del peronismo en [[resumen-WL184-el-peronismo-en-su-crisis-terminal]] y el giro antitestatista documentado en [[resumen-WL125-los-taxistas-se-arrepienten-de-votar-a-milei-no-hay-un-mango]].

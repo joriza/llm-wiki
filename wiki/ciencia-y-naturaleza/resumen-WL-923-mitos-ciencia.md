@@ -24,5 +24,7 @@ Divulgación escéptica argentina en formato divulgativo-entretenido: 10 mitos c
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL382-10-mitos-ciencia-mentira]] (mismo género mito-vs-ciencia).
+
 - Tesis transversal: los mitos persisten por tradición, malas traducciones y autoridad (Pauling), no por falta de evidencia; la ciencia los jubila «una por una».
 - Cruza con la vertiente de pensamiento crítico y desmentido de creencias populares (posible página de concepto sobre escepticismo aplicado).

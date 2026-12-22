@@ -29,3 +29,8 @@
 - **Cruce cultural**: Diluvio/Enki/Inanna ↔ el marco mítico del Cercano Oriente; «El descenso de Inanna» como texto fuente del motivo del descenso a los infiernos.
 - La ironía de Dumuzi («la mirada de la muerte» repetida) y el bosque-canción de Humbaba: tema-candidato «la literatura cuneiforme que desmonta sus propios héroes».
 - **Páginas de concepto**: [[ia-como-reconstruccion]] (fuente principal, con WL-70) y [[ambiguedad-rellenada-por-el-sistema]] (el contraste del dominio cerrado) — creadas 2026-11-14.
+
+## Relacionado
+
+- Mismo tema (IA + tablillas cuneiformes): [[resumen-WL-1053-ia-cuneiforme-tablillas]] (ia-uso-practico).
+- Divulgación de textos antiguos: [[resumen-WL705-tablilla-babilonica-guerra-dioses]].

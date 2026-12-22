@@ -18,5 +18,7 @@ Divulgación geográfica en formato «20 datos» sobre Cuba: la mayor isla del C
 
 ## Relacionado
 
+- Cruza real: [[resumen-WL-1033-latam-vs-estados-unidos]] (Cuba/dependencia externa, dominio argentina).
+
 - Encaja en ciencia-y-naturaleza/ junto a las fuentes de geografía y fauna del tramo; la fosa de Caimán y la tectónica de placas conectan con contenido de geología y sismología.
 - La sección de huracanes y la posición estratégica de la isla complementan la perspectiva económica-política de WL-1033 (Cuba como caso de dependencia externa).

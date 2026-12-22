@@ -36,3 +36,7 @@ Divulgación escéptica-humorística (22:54, formato listicle «datazo inútil»
 ## ASR (normalizado solo aquí)
 
 Häning→D. P. Hänig, «Julipé» (ruido de ASR), sinapta/sinovial, dicromatismo (2 conos vs 3), umami, MyHeritage, Donald Unger, Roy Sullivan, Linus Pauling.
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-923-mitos-ciencia]] (mismo género mito-vs-ciencia).

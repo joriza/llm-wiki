@@ -27,3 +27,7 @@ Explicación lingüística de por qué la Biblia acumula errores de traducción,
 ## Cruces
 
 - Tema único en la wiki: lingüística/traducción (×1). Par conceptual con WL-779/780 (formatos cerrados = «diseñado para que sea difícil salir» — el PST como barrera vs la traducción como cadena de pérdidas) y tangencial con [[historia-de-la-tecnologia]] (la Vulgata como «software» copiado a mano miles de veces — espejo del hilo copias/core rope WL-765). Candidata para consolidación: «la traducción como cadena de pérdidas» (×1).
+
+## Relacionado
+
+- Textos antiguos y traducción: [[resumen-WL705-tablilla-babilonica-guerra-dioses]].

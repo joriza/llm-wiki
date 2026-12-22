@@ -20,3 +20,5 @@ Entrevista del programa #TodoPasa (Urbana Play) a **Alejandro Gardinetti**, humo
 
 - Dominio argentina/sociedad: figura del humor criollo y su linaje (Verdaguer, Olmedo, Tangalanga, La Andrisina, Blanca García en el programa).
 - Consolidación aplazada: entidad Alejandro Gardinetti; posible página de concepto "tradición del chiste corto argentino".
+
+- Cruces reales en la wiki: [[resumen-WL167-alejandro-gardinetti-chiste-corto]] (perfil previo del mismo humorista).

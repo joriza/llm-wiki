@@ -19,3 +19,5 @@ Clip corto (58 s) de Danann criticando el reemplazo del término **«villa»** p
 
 - Par con otras fuentes de Danann y de debate socioeconómico argentino en la wiki (Mayra Arena, discursos sobre pobreza y villas).
 - Tema transversal: lenguaje político como herramienta de percepción (cruza con crítica de narrativa mediática en la wiki).
+
+- Cruces reales en la wiki: [[resumen-WL452-danann-barrio-popular]] (clip anterior del mismo debate), las fuentes de pobreza y villas [[resumen-WL-1014-arena-manguel-pobreza-marginalidad]] y [[resumen-WL163-argentina-pais-mas-pobre-latinoamerica-schteingart]], y el descargo socioeconómico de Danann con El Presto en [[resumen-WL123-llegar-a-fin-de-mes-danann-y-presto-destrozan-a-milei]].

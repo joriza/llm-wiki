@@ -22,3 +22,5 @@ Monólogo de una docente universitaria y ex-asesora de Javier Milei (Natalia, «
 
 - Tesis afín al eje crítico de la wiki sobre gestión económica argentina: contrasta con fuentes de `argentina/economia/` sobre política monetaria y deuda.
 - «Par con» fuentes de estafas-y-consumidor por la estructura de la operación: el que vende un «seguro del seguro» a la parte que ignora el riesgo real.
+
+- Cruces reales en la wiki: las otras fuentes sobre la operatoria del oro ([[resumen-WL-1249-oro-banco-central-derivados]], [[resumen-WL193-escandalo-oro-caputo-call]], [[resumen-WL236-argentina-perdio-mil-millones-oro-sediferente]], [[resumen-WL-1015-rajatabla-resumen-semanal-caputo-oro]]) y el eje institucional-monetario del BCRA en [[resumen-WL460-szewach-carta-organica-bcra]].

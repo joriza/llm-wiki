@@ -21,5 +21,8 @@ Episodio de «Futuro en Construcción» (Santiago Bilinkis) sobre la **deuda de 
 
 ## Relacionado
 
-- Completa la dimensión biomédica del dominio [[salud-fitness]] con base en estudios citados (Pennsylvania, Berkeley, Chicago, Michigan, Harvard, MIT).
+- Duplicado de ingesta: [[resumen-WL213-dormir-bien-te-salva-la-vida]] (mismo video GEqNOpLOn6I).
+- Entidad del canal: [[santiago-bilinkis]].
+
+- Completa la dimensión biomédica del dominio salud-fitness con base en estudios citados (Pennsylvania, Berkeley, Chicago, Michigan, Harvard, MIT).
 - Contrasta con la cultura del rendimiento tratada en fuentes de desarrollo-personal: dormir como inversión, no como pérdida.

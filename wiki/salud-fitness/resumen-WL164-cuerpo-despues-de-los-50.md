@@ -33,3 +33,7 @@ Los sistemas no están separados: una sola palanca (cargar el cuerpo) protege m�
 ## Ver también
 
 - [[reguladores-carga-solar]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-926-cuerpo-despues-50]] (mismo video PV7vWFZDHEU).

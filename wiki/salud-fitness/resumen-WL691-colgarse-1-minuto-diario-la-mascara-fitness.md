@@ -29,3 +29,7 @@ ASR breve y bien estructurado: receta concreta con progresión, test medible y b
 - WL-692 (Milei/Zuchovicki): nada temático — contraste de géneros del relevo (divulgación aplicada vs. tertulia política).
 - Hilo salud/fitness del tramo: única fuente del dominio `salud-fitness/` en este relevo al consolidar (T19); el biomarcador de agarre conecta con las fuentes de fuerza 40+/60+ del dominio.
 - WL-690 (hombre-niño): el consejo «aburrido y diario» como antítesis práctica de la fantasía del potencial — construcción silenciosa vs. promesa mágica.
+
+## Relacionado
+
+- Mismo tema (deadhang y agarre): [[resumen-WL-1120-colgar-barra-beneficios]] y [[resumen-WL301-es-aburrido-pero-lo-arregla-todo]] (duplicados entre sí).

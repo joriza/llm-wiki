@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/pm0JZFhpLcw/hqdefault.jpg)
 
 - **Fuente original**: raw/ciencia-y-naturaleza/2026-10-13-la-quimica-de-breaking-bad-es-real-o-una-mentira-de-hollywood-mythbusters-cazado.md (YouTube pm0JZFhpLcw, canal MythBusters: Cazadores de Mitos, 2026-10-13, ES con subs automáticos, 32:41).
-- **Dominio**: `ciencia-y-naturaleza/` — divulgación de química aplicada (ácidos, explosivos) con método experimental riguroso; candidata a cruzarse con [[ia-media-generativa]] solo por la franquicia televisiva.
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación de química aplicada (ácidos, explosivos) con método experimental riguroso; candidata a cruzarse con ia-media-generativa solo por la franquicia televisiva.
 
 ## Qué es
 
@@ -18,5 +18,5 @@ Especial de MythBusters con Vince Gilligan y Aaron Paul que pone a prueba dos es
 
 ## Relacionado
 
-- Patrón de divulgación escéptica: comprobar afirmaciones de la ficción contra experimentos controlados, similar al enfoque de [[resumen-WL-1053]] si existiera (canales de mitos/ciencia).
+- Patrón de divulgación escéptica: comprobar afirmaciones de la ficción contra experimentos controlados, similar al enfoque de canales de mitos/ciencia existentes en la wiki (canales de mitos/ciencia).
 - Concepto transversal potencial: «sustitutos de ensayo» (cerdo como proxy de cuerpo humano), análogo a los maniquíes de pruebas de crashtest.

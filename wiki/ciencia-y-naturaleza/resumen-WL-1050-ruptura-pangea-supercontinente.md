@@ -22,4 +22,6 @@ Documental largo sobre la desintegración de Pangea, narrada como una investigac
 
 ## Relacionado
 
+- Mismo tema (Pangea/tectónica): [[resumen-WL482-ruptura-pangea-geocronia]] (ciencias-tierra).
+
 - Dominio ciencia-y-naturaleza de la wiki; pareja natural del WL-1049 (mismo formato documental de investigación con varios sospechosos y cierre con hipótesis dominante).

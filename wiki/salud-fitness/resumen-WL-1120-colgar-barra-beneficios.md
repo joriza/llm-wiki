@@ -19,4 +19,7 @@ Divulgación de fitness sobre **colgarse de la barra** (hang / dead hang): un ej
 
 ## Relacionado
 
+- Duplicado de ingesta: [[resumen-WL301-es-aburrido-pero-lo-arregla-todo]] (mismo video ohq0aleAXlg).
+- Mismo tema (colgarse/deadhang): [[resumen-WL691-colgarse-1-minuto-diario-la-mascara-fitness]].
+
 - Encaja en el dominio salud-fitness de la wiki; posible concepto transversal «fuerza de agarre y salud de hombro» con otras fuentes de entrenamiento.

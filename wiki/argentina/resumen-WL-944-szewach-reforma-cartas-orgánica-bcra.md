@@ -22,5 +22,7 @@ Entrevista al economista **Enrique Szewach** (ex director del BCRA) sobre la med
 
 ## Relacionado
 
-- Dominio [[argentina/economia]]: eje institucional-monetario de la wiki (BCRA, inflación, régimen fiscal).
+- Dominio argentina/economia/: eje institucional-monetario de la wiki (BCRA, inflación, régimen fiscal).
 - Par con WL-946 (Danann/mileísmo): ambos documentan la polarización política argentina de 2026 desde ángulos distintos — técnico-económico vs cultural-mediático.
+
+- Cruces reales en la wiki: [[resumen-WL460-szewach-carta-organica-bcra]] (versión anterior del mismo análisis), la Carta Orgánica vista por el streaming liberal en [[resumen-WL-947-bombazo-economico-zuchovicki-lacha-lazzari-milei]], la gestión de reservas en [[resumen-WL-1027-escandalo-oro-milei-caputo]] y el par cultural del mismo día [[resumen-WL-946-danann-responde-youtuber-mileista]].

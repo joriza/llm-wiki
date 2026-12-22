@@ -25,3 +25,5 @@ Recorrido en cuenta atrás por diez lugares reales y verificables de Buenos Aire
 
 - **Dominio argentina/sociedad** de la wiki: historia urbana, patrimonio y memoria porteña; par con otras fuentes de historia argentina ya en la wiki.
 - Cruza con la temática de exploración urbana/subterráneos de naufragios-y-exploracion (Maldonado, Manzana de las Luces) y con la línea de atribución artística reivindicable (Itala Fulvia Villa) propia de historia-y-archivo.
+
+- Cruces reales en la wiki: el primer repaso porteño del mismo canal [[resumen-WL267-10-lugares-secretos-de-buenos-aires-latam-abandonada]], el concepto transversal [[secretos-geograficos-argentina]], los recorridos provinciales [[resumen-WL201-lo-que-argentina-oculta-en-sus-provincias]] y [[resumen-WL202-argentina-20-secretos-geograficos]], y los túneles/la Aduana Nueva de la Casa Rosada vistos en [[resumen-WL417-casa-rosada-mati-en-la-ciudad]] y [[resumen-WL-960-casa-rosada-pedazo-que-falta]].

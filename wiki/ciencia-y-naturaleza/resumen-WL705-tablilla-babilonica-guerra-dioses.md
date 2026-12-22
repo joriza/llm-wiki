@@ -24,3 +24,8 @@ Divulgación larga (47 min) y notablemente cuidadosa para el formato: distingue 
 
 - [[ia-como-reconstruccion]] — WL-075 ya cubrió el cuneiforme real (Fragmentarium, traductor acadio que alucina) y citó la mitología Anunnaki como su paralelo pseudocientífico; este video desarrolla el lado filológico-mítico (Enuma Elish, Sitchin desmontado).
 - Tema-candidato para consolidación: mitos de creación como política (Akitu, reescritura asiria) vs. cosmología; cruza con [[historia-de-la-tecnologia]] solo tangencialmente (astronomía/astrométrica antigua).
+
+## Relacionado
+
+- Textos antiguos y traducción: [[resumen-WL837-biblia-mal-traducida-linguriosa]].
+- Tablillas mesopotámicas + IA: [[resumen-WL075-ia-tablillas-cuneiformes]].

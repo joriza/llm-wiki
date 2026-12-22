@@ -26,5 +26,5 @@ Ante la imposibilidad de medir la conciencia, la ética exige precaución: cuand
 
 ## Relacionado
 
-- Cruza con el debate de sintiencia de [[resumen-WL-1152-]] (fuente única en tramo para el tema; consolidación lo enlazará con material de crítica tecnológica y frontera de IA).
+- Cruza con el debate de sintiencia de [[resumen-WL868-inteligencia-vs-consciencia-neptunia]] (fuente única en tramo para el tema; consolidación lo enlazará con material de crítica tecnológica y frontera de IA).
 - Tema transversal candidato a página de concepto: «problema difícil de la conciencia» / «sintiencia artificial».

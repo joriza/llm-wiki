@@ -37,3 +37,7 @@ Buena divulgación narrativa con tesis clara y estructura de ironía trágica; s
 ## Consolidación (T90)
 
 Dominio definitivo: `general/` (historia de la ciencia/psicología social). Página actualizada: [[experimentos-sociales]] (+1 — la página ya cubría la Acali vía *The Raft*; esta fuente es el relato divulgativo del experimento base). Cruces en texto: [[castigo-altruista-venganza]], WL-190/198/135. Canal Exocology: 1.ª fuente, texto plano. Sin contradicciones: el relato coincide con el hecho base registrado; detalles sin citas mantienen la reserva.
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-933-experimento-balsa-acali]] (mismo video 4e1dlf-rQi8).

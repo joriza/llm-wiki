@@ -22,3 +22,5 @@ Entrevista de **Viviana Canosa** a **Santiago Cúneo** (periodista/empresario, a
 
 - Documenta el **discurso anti-Milei de la oposición mediática** fin 2026; útil como pieza de encuadre para consolidación de política argentina, con la precaución metodológica: toda acusación proviene de un declarante interesado.
 - **Cruza con fuentes de la wiki sobre Milei y su gobierno** (dominio argentina/, relevo anterior: finanzas/libra, discapacidad) — señalar en consolidación la contradicción declarativa típica: Cúneo acusa sin evidencia; otros raws del tramo documentan acusaciones con archivo.
+
+- Cruces reales en la wiki: [[resumen-WL119-cuneo-revela-secretos-que-nunca-conto-de-milei]] (entrevista anterior del mismo declarante), la línea de Karina Milei ([[resumen-WL124-karina-es-mas-despiadada-que-javier-victoria-de-masi-revela-los-secretos-de-karina-milei]], [[resumen-WL061-karina-milei-menem-carpa-vip]]), la fuga de Bolsonaro en [[resumen-WL112-milei-trump-y-la-fuga-de-bolsonaro-el-papelon-internacional]] y la conductora del video en [[resumen-WL161-se-le-acabo-el-show-a-viviana-canosa]].

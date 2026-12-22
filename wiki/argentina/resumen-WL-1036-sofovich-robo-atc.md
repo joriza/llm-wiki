@@ -20,3 +20,5 @@ Documental sobre la intervención de Gerardo Sofovich en ATC (Argentina Televiso
 
 - Encaja en argentina/historia/ como caso concreto del menemismo y las privatizaciones; cruza con WL-1033 (crisis del Estado argentino y sus ciclos económicos) y con fuentes de argentina/sociedad/ sobre medios y poder.
 - Complementa el eje critica-tecnologica/ visto desde el contraste: aquí la captura del Estado por intereses privados es analógica y previa a la lógica corporativa descrita en WL-1035.
+
+- Cruces reales en la wiki: el resumen previo del mismo caso [[resumen-WL073-sofovich-robo-atc]], el par económico del relevo [[resumen-WL-1033-latam-vs-estados-unidos]], el contraste teórico mencionado en [[resumen-WL-1035-neorreaccion-silicon-valley]] y el patrón medios-poder de [[captura-de-medios-estatales]].

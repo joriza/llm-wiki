@@ -33,3 +33,7 @@ Excelente divulgación histórica con arqueología verificable y reportaje propi
 
 - Migrado a dominio definitivo y cableado:
 - - Par naufragios: [[resumen-WL478-titanic-robots-archivo-perdido]] · concepto [[aislamiento-no-protege-alcance-humano]] («en contaminación, el aislamiento es una ilusión») · tema esclavitud/colonial 1.ª fuente
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-981-naufragos-isla-tromelin]] (mismo video WTGC0Tysflk).

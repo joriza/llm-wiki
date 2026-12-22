@@ -23,3 +23,5 @@ Entrevista del canal Ciudadano news a **Daniel Schteingart** (sociólogo, Fundar
 
 - Dominio argentina/economia/ de la wiki; primera fuente del tramo en análisis socioeconómico argentino.
 - Cruza temática con WL-1259 (bullying Catamarca): ambos abordan problemas sociales argentinos desde el dato y la norma, aunque en dominios distintos.
+
+- Cruces reales en la wiki: [[resumen-WL163-argentina-pais-mas-pobre-latinoamerica-schteingart]] (versión anterior del mismo análisis), el contraste estructural en [[resumen-WL-1266-argentina-chile-pib]] y [[resumen-WL-1033-latam-vs-estados-unidos]], el par del relevo [[resumen-WL-1259-bullying-catamarca-legal]] y la mirada social de Mayra Arena en [[resumen-WL195-mayra-arena-pobreza-marginalidad]] y [[resumen-WL-1014-arena-manguel-pobreza-marginalidad]].

@@ -43,3 +43,7 @@ Resumen ordenado y honesto sobre el estado de la física; útil como mapa concep
 ## Ver también
 
 - [[naturaleza-insolita]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-938-teorias-origen-gravedad]] (mismo video c_OG6HALDKI).

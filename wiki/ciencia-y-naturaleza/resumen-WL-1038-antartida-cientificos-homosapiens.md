@@ -22,5 +22,7 @@ Divulgación sobre lo que realmente se esconde bajo el hielo antártico, estruct
 
 ## Relacionado
 
+- Mismo canal y tema: [[resumen-WL477-antartida-homosapiens]] (ciencias-tierra) y entidad [[homosapiens]].
+
 - Par con otras fuentes de mito-vs-ciencia de la wiki (p. ej. «10 cosas que crees saber de ciencia»): mismo patrón de verificar antes de creer.
 - Cruza con historia-informatica/ en el uso de instrumentación (radar, satélites, gravimetría) para «ver» sin ver.

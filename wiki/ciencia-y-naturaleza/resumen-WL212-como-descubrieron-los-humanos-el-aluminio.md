@@ -32,3 +32,7 @@ Historia del aluminio: por qué el metal más abundante de la corteza terrestre 
 
 - [[historia-de-la-tecnologia]]
 - [[meritocracia-y-moral-del-esfuerzo]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1099-descubrimiento-aluminio]] (mismo tema, canales distintos).

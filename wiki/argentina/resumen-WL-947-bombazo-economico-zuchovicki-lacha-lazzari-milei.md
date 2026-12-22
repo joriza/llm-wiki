@@ -22,3 +22,5 @@ Programa de análisis económico argentino con Damián Di Pace (Mariana), Pablo 
 
 - Línea con el bloque económico argentino de la wiki (dominio argentina/economia en consolidación).
 - El tema mora/deuda conecta con la discusión histórica sobre tasa de interés y crisis financiera argentina.
+
+- Cruces reales en la wiki: [[resumen-WL443-zuchovicki-lazzari-milei]] (versión anterior del mismo programa), la mora y el crédito fintech en [[resumen-WL-952-lacha-lazzari-tasas-fintech]], las otras fuentes de Zuchovicki ([[resumen-WL552-zuchovicki-promedios-jevons-ia]], [[resumen-WL692-zuchovicki-charla-directorio-fijap-liberal]]) y la Carta Orgánica del BCRA en [[resumen-WL460-szewach-carta-organica-bcra]].

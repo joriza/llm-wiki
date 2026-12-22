@@ -19,3 +19,5 @@ Segmento del programa de A24 (periodismo de denuncia con material de cámaras de
 
 - Cruza con temática de inseguridad y gestión municipal argentina (dominio argentina/).
 - El bloque de Báez conecta con causas de corrupción kirchnerista tratadas en otras fuentes de actualidad política del tramo.
+
+- Cruces reales en la wiki: [[resumen-WL311-escandalo-avellaneda-camaras-vecinales-a24com]] (pasada por el mismo video), la videovigilancia como panacea en [[resumen-WL-1225-chip-obligatorio-danann]] y [[resumen-WL451-chip-obligatorio-danann]], y la seguridad/inseguridad en [[resumen-WL547-tres-delincuentes-muertos-rafael-castillo-tn]] y [[resumen-WL757-infierno-carcel-maxima-seguridad-ciudadano-news]].

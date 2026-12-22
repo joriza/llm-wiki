@@ -20,3 +20,5 @@ Editorial satírico (tono peronista, humor ácido) sobre la **gira de Milei en E
 
 - Par con las fuentes de crítica económica/social argentina ya ingeridas del tramo (análisis de Szewach, Mayra Arena, "Argentina de los países más pobres de Latinoamérica").
 - Contraste retórico con la serie de Milei-haters/fans (Danann): mismo eje político argentino desde la vereda opuesta.
+
+- Cruces reales en la wiki: [[resumen-WL168-fenomeno-panal-milei-peroncho-delivery]] (versión anterior del fenómeno), el par político del relevo [[resumen-WL-1014-arena-manguel-pobreza-marginalidad]], la crisis peronista en [[resumen-WL184-el-peronismo-en-su-crisis-terminal]] y el contraste Danann en [[resumen-WL-1061-danann-villas-barrios-populares]] y [[resumen-WL-946-danann-responde-youtuber-mileista]].

@@ -30,3 +30,7 @@ La historia del fracaso del rescate del telescopio Swift y las 4 rutas para el H
 ## Veredicto de triage
 
 Cierre de calidad del tramo: divulgación espacial con física contraintuitiva bien explicada, cada dato fechado y el drama dosificado. Sin consolidación (aplazada).
+
+## Relacionado
+
+- Par de observatorios espaciales: [[resumen-WL-1128-james-webb-pluton]].

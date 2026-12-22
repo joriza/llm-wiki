@@ -34,3 +34,8 @@ Excelente divulgación narrativa con caso bien documentado; conservar.
 
 - Migrado a dominio definitivo y cableado:
 - - Par naufragios: [[resumen-WL480-tromelin-naufragos-secretos-vida-cosmica]] (arqueología de pecios, mismo tramo) · `archivo-del-futuro` (informatica-teoria) afín en temática divulgativa
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1260-robots-titanic]] (mismo tema Titanic/robots, ciencia-y-naturaleza).
+- Par profundidades: [[resumen-WL479-fosa-marianas-homosapiens]] (mencionado en triage).

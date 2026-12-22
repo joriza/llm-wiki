@@ -23,3 +23,7 @@ El video alega que en 2007 un petrógrafo (que llama «Jean») analizó una mues
 ## Cruces
 
 Sin páginas afines en la wiki aún; primera fuente de egiptología/arqueología. Canal Murat Can Çilli: 1 fuente (umbral no alcanzado).
+
+## Relacionado
+
+- Par de pirámides/Guiza: [[resumen-WL263-subsuelo-guiza-topfacts]].

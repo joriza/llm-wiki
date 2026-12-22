@@ -20,3 +20,5 @@ Documental-ensayo sobre por qué las mansiones de ~5 millones de dólares de **N
 
 - Dominio argentina/economia: mercado inmobiliario, seguros, riesgo hídrico en el norte del conurbano.
 - Cruza con argentina/sociedad (barrios cerrados, expensas, desigualdad territorial) y con construccion-y-vivienda si se consolida el eje «urbanizar humedales».
+
+- Cruces reales en la wiki: [[resumen-WL224-mansiones-nordelta-se-deslizan]] (versión anterior del mismo dato), el eje vivienda en [[resumen-WL-1199-y-si-te-mintieron-vivienda]] y el riesgo hídrico en [[resumen-WL616-matanza-riachuelo-aguas-con-esteban]].

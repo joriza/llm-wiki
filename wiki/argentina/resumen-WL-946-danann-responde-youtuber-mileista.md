@@ -20,4 +20,6 @@ Respuesta pública del streamer **Danann** a acusaciones divulgadas por el youtu
 ## Relacionado
 
 - Par con WL-944 (Szewach/BCRA): ambos retratan la Argentina de 2026 bajo Milei desde frentes distintos — la disputa técnica-institucional de la economía y la disputa cultural-mediática de sus bases de apoyo.
-- Dominio [[argentina/sociedad]]: eje de polarización, ecosistema streaming y figuras mediáticas próximas al mileísmo.
+- Dominio argentina/sociedad/: eje de polarización, ecosistema streaming y figuras mediáticas próximas al mileísmo.
+
+- Cruces reales en la wiki: [[resumen-WL461-danann-descargo-tipito]] (versión anterior del mismo descargo), el eje socioeconómico-mediático de Danann en [[resumen-WL123-llegar-a-fin-de-mes-danann-y-presto-destrozan-a-milei]], [[resumen-WL-1061-danann-villas-barrios-populares]] y [[resumen-WL-1225-chip-obligatorio-danann]], y el par técnico del mismo día [[resumen-WL-944-szewach-reforma-cartas-orgánica-bcra]].

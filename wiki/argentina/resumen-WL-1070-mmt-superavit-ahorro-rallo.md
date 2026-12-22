@@ -21,3 +21,5 @@ Refutación detallada del argumento estrella de la Teoría Monetaria Moderna (MM
 
 - Par con las fuentes argentina/economia de la wiki sobre el programa fiscal de Milei y las críticas keynesianas/MMT; complementa cualquier fuente sobre Lousteau o sobre datos INDEC.
 - Transversal con critica-tecnologica en el método: identificar cuándo un argumento «científico-matemático» encubre una interpretación no derivada de las ecuaciones (análogo a las falacias de métricas en tecnología).
+
+- Cruces reales en la wiki: [[resumen-WL437-mmt-superavit-ahorro-rallo]] (pasada por el mismo video) y el programa fiscal en discusión en [[resumen-WL-944-szewach-reforma-cartas-orgánica-bcra]] y [[resumen-WL324-presupuesto-2027-canal-ey]].

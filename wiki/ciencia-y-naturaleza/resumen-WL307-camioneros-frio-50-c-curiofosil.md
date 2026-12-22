@@ -27,3 +27,8 @@ Narrativa divulgativa eficaz que convierte un hábito aparentemente irracional (
 
 - Cruces: ingeniería cotidiana/frío extremo — sin página de concepto aún; dominio destino sugerido: general (divulgación técnica), a migrar en consolidación.
 - Canal CurioFosil sin presencia previa en la wiki (1.ª fuente — umbral <2, texto plano). Nota: nombre del canal similar a Fosil Metal (WL-306) pero distinto — no confundir en la consolidación.
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1039-camioneros-menos-50-grados-curiofosil]] (mismo video 5HemqDqXJDQ).
+- Concepto: [[casa-calefaccion]] (calor eficiente sin red).

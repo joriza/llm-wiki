@@ -20,3 +20,5 @@ Clip breve (un minuto, formato video-respuesta/reactivo del canal) que recoge el
 - Triage a `argentina/sociedad/`: crimen, inseguridad y soluciones «tecnológicas» panaceas en el debate argentino.
 - Cruza con estafas-y-consumidor (vigilancia y confianza digital) y con críticas a la vigilancia como solución política en la wiki si existen páginas de seguridad/Estado al consolidar.
 - **Nota**: transcripción muy corta (video de 1:02, esencialmente monólogo reacción); no se dispone de más contexto del crimen que motiva el debate.
+
+- Cruces reales en la wiki: [[resumen-WL451-chip-obligatorio-danann]] (versión anterior del mismo clip) y el eje inseguridad en [[resumen-WL-1132-escandalo-avellaneda-camaras-vecinales]], [[resumen-WL547-tres-delincuentes-muertos-rafael-castillo-tn]] y [[resumen-WL757-infierno-carcel-maxima-seguridad-ciudadano-news]].

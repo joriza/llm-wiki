@@ -18,5 +18,7 @@ Vulgarización evolutiva en formato ensayo: desconstruye «para qué sirve el gl
 
 ## Relacionado
 
+- Par declarado en triage: [[resumen-WL-1056-5-comportamientos-atrevidos]] (atractivo y percepción corporal, desarrollo-personal).
+
 - «Par con» WL-1056 (misma jornada de ingesta): dos videos de atractivo y percepción corporal, uno evolutivo-riguroso y otro de coaching conductual.
 - Concepto transversal de pensamiento evolutivo y de «historias apiladas» vs explicación única.

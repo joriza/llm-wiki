@@ -22,3 +22,5 @@ Ensayo comentado (formato documental de opinión del canal Themateoteo) que comp
 - Se inscribe en el debate argentino post-2023 sobre activismo, progresismo cultural y figuras mediáticas — materia de `argentina/sociedad/`.
 - Cruza con cualquier fuente de la wiki sobre Ley de Identidad de Género (Argentina, 2012) y su aplicación cultural.
 - Contrapunto mediático comparable a otras fuentes de prensa de espectáculo que la wiki pueda incorporar en consolidación.
+
+- Cruces reales en la wiki: [[resumen-WL156-florencia-vs-lizy-la-verdad-incomoda]] (versión anterior del mismo video), las figuras mediáticas del mismo eje en [[resumen-WL158-martin-cirio-rompio-con-todo]] y [[resumen-WL161-se-le-acabo-el-show-a-viviana-canosa]], y el encuadre de medios en [[comunicacion-en-confrontacion]].

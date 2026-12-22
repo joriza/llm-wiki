@@ -19,4 +19,6 @@ Documental sobre el gigantismo antártico: bajo el hielo marino, animales diminu
 
 ## Relacionado
 
+- Mismo eje antártico: [[resumen-WL477-antartida-homosapiens]] y [[resumen-WL-1038-antartida-cientificos-homosapiens]].
+
 - Dominio ciencia-y-naturaleza de la wiki; conecta con otros documentales de biología marina/ecología del canal si los hay en el tramo.

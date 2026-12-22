@@ -21,3 +21,5 @@ Divulgación geográfica en formato "25 datos" por un docente de geografía (35 
 
 - [[resumen-WL-1206-transbordador-nicolas-avellaneda]] — dato 9 dedicado al transbordador; dato 3 a la causa Mendoza (fallo 8-7-2008, ACUMAR), común con aquel documental.
 - Cruza con la línea de crítica urbana/ambiental del Riachuelo y con subte (línea A, 1913, primera de América Latina; estaciones fantasma Pasco Sur/Alberti Norte cerradas en 1953).
+
+- Cruces reales en la wiki: el concepto [[secretos-geograficos-argentina]], el repaso porteño de [[resumen-WL267-10-lugares-secretos-de-buenos-aires-latam-abandonada]], la serie provincial ([[resumen-WL202-argentina-20-secretos-geograficos]], [[resumen-WL033-mendoza-secretos-geograficos]]) y el Riachuelo en [[resumen-WL616-matanza-riachuelo-aguas-con-esteban]].

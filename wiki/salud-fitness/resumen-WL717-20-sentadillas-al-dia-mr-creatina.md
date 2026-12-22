@@ -34,3 +34,7 @@ Divulgación fitness con estructura de «cronología interna» (día 1 → 10 a�
 ## Veredicto de triage
 
 Excelente divulgación fitness: honesta, con fuentes y matices (correlación ≠ causalidad declarada). Sin candidatas nuevas a baja. Sin dominios nuevos ni consolidación (aplazada).
+
+## Relacionado
+
+- Par hermano: [[resumen-WL718-20-flexiones-al-dia-mr-creatina]].

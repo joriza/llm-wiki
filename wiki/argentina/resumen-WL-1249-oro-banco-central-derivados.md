@@ -19,3 +19,5 @@ Video corto que **refuta el titular** «Argentina perdió 1.000 millones de dól
 
 - Línea argentina/economia/ de la wiki (reservas BCRA, gestión de riesgo).
 - Par conceptual con fuentes de crítica de sesgos en titulares mediáticos: el ejemplo ilustra razonamiento contrafáctico aplicado a cobertura financiera.
+
+- Cruces reales en la wiki: la línea del oro del BCRA en [[resumen-WL193-escandalo-oro-caputo-call]], [[resumen-WL236-argentina-perdio-mil-millones-oro-sediferente]], [[resumen-WL-1027-escandalo-oro-milei-caputo]] y [[resumen-WL-1015-rajatabla-resumen-semanal-caputo-oro]].

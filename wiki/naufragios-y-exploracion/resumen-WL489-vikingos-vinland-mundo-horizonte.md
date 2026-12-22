@@ -46,3 +46,7 @@ Divulgación-historieta con base real en las sagas y datos correctos en el esque
 
 - [[historia-de-la-tecnologia]]
 - [[secretos-geograficos-argentina]]
+
+## Relacionado
+
+- Duplicado de ingesta: [[resumen-WL-1010-vikingos-perdieron-america-vinland]] (mismo video 7qde1Engmg0).
