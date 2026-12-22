@@ -1,8 +1,8 @@
 # WL-1182 — DeepSeek V4.1 Flash vs. el resto: ¿el fin de los LLM tradicionales? (CodeSimple)
 ![Thumbnail](https://i.ytimg.com/vi/ai0bifuwDOQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-19-deepseek-v4-1-flash-vs-el-resto-el-fin-de-los-llm-tradicionales.md (YouTube ai0bifuwDOQ, canal CodeSimple, 2026-09-19, ES con subs automáticos, 25:18).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — disección técnica de arquitectura de transformer (memoria engram, codificador causal, CSA2, KHC de una pasada).
+- **Fuente original**: raw/informatica-teoria/2026-09-19-deepseek-v4-1-flash-vs-el-resto-el-fin-de-los-llm-tradicionales.md (YouTube ai0bifuwDOQ, canal CodeSimple, 2026-09-19, ES con subs automáticos, 25:18).
+- **Dominio**: `informatica-teoria/` — disección técnica de arquitectura de transformer (memoria engram, codificador causal, CSA2, KHC de una pasada).
 
 ## Qué es
 

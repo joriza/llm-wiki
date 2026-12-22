@@ -1,8 +1,8 @@
 # WL-1194 — Transacciones SQL desde cero: lo que necesitas para usarlas (Torti Code)
 ![Thumbnail](https://i.ytimg.com/vi/9N-ndDvIzWo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-transacciones-sql-desde-cero-lo-que-necesitas-para-usarlas.md (YouTube 9N-ndDvIzWo, canal Torti Code, 2026-10-11, ES con subs automáticos, 12:18).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — fundamentos de bases de datos: transacciones, aislamiento y concurrencia.
+- **Fuente original**: raw/informatica-teoria/2026-10-11-transacciones-sql-desde-cero-lo-que-necesitas-para-usarlas.md (YouTube 9N-ndDvIzWo, canal Torti Code, 2026-10-11, ES con subs automáticos, 12:18).
+- **Dominio**: `informatica-teoria/` — fundamentos de bases de datos: transacciones, aislamiento y concurrencia.
 
 ## Qué es
 

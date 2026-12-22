@@ -1,8 +1,8 @@
 # WL-1214 — Cómo funciona un LLM por dentro: de tu pregunta a su respuesta (Chris Tech)
 ![Thumbnail](https://i.ytimg.com/vi/4J05_MfqiH0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-20-como-funciona-un-llm-por-dentro-de-tu-pregunta-a-su-respuesta.md (YouTube 4J05_MfqiH0, canal Chris Tech, 2026-11-20, ES-ES con subs manuales, 15:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — explicación técnica rigurosa del pipeline de un LLM; encaja también en ia-uso-practica/ como base conceptual.
+- **Fuente original**: raw/informatica-teoria/2026-11-20-como-funciona-un-llm-por-dentro-de-tu-pregunta-a-su-respuesta.md (YouTube 4J05_MfqiH0, canal Chris Tech, 2026-11-20, ES-ES con subs manuales, 15:50).
+- **Dominio**: `informatica-teoria/` — explicación técnica rigurosa del pipeline de un LLM; encaja también en ia-uso-practica/ como base conceptual.
 
 ## Qué es
 

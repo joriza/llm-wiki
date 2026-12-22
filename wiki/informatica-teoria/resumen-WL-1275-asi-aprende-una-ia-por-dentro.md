@@ -1,8 +1,8 @@
 # WL-1275 — Así aprende una IA por dentro, explicado desde cero (Variable Oculta)
 ![Thumbnail](https://i.ytimg.com/vi/HGKGbF-Bpgo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-03-asi-aprende-una-ia-por-dentro-explicado-desde-cero.md (YouTube HGKGbF-Bpgo, canal Variable Oculta, 2026-12-03, es-419 con subs manuales, 22:18).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — historia y mecánica del aprendizaje de redes neuronales (neurona artificial, backpropagation, descenso del gradiente).
+- **Fuente original**: raw/informatica-teoria/2026-12-03-asi-aprende-una-ia-por-dentro-explicado-desde-cero.md (YouTube HGKGbF-Bpgo, canal Variable Oculta, 2026-12-03, es-419 con subs manuales, 22:18).
+- **Dominio**: `informatica-teoria/` — historia y mecánica del aprendizaje de redes neuronales (neurona artificial, backpropagation, descenso del gradiente).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-988 — ¿Qué es la arquitectura hexagonal y qué gano con ella? (Torti Code)
 ![Thumbnail](https://i.ytimg.com/vi/lsSe7kOkVjE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-20-que-es-la-arquitectura-hexagonal-y-que-gano-con-ella.md (YouTube lsSe7kOkVjE, canal Torti Code, 2026-09-20, es (subs automáticos), 13:24).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — patrón de arquitectura de software (puertos y adaptadores).
+- **Fuente original**: raw/informatica-teoria/2026-09-20-que-es-la-arquitectura-hexagonal-y-que-gano-con-ella.md (YouTube lsSe7kOkVjE, canal Torti Code, 2026-09-20, es (subs automáticos), 13:24).
+- **Dominio**: `informatica-teoria/` — patrón de arquitectura de software (puertos y adaptadores).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-972 — La Base de Datos que Está Dentro de Casi Todo: SQLite (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/oUPpYo0thFg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-11-la-base-de-datos-que-esta-dentro-de-casi-todo-sqlite.md (YouTube oUPpYo0thFg, canal ARCHIVO DEL FUTURO, 2026-09-11, ES con subs automáticos, 25:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — historia y arquitectura de SQLite, el motor relacional embebido más desplegado del mundo.
+- **Fuente original**: raw/informatica-teoria/2026-09-11-la-base-de-datos-que-esta-dentro-de-casi-todo-sqlite.md (YouTube oUPpYo0thFg, canal ARCHIVO DEL FUTURO, 2026-09-11, ES con subs automáticos, 25:50).
+- **Dominio**: `informatica-teoria/` — historia y arquitectura de SQLite, el motor relacional embebido más desplegado del mundo.
 
 ## Qué es
 

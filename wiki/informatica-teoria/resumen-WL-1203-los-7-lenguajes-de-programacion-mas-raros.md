@@ -1,8 +1,8 @@
 # WL-1203 — Los 7 lenguajes de programación más raros (LinuxChad)
 ![Thumbnail](https://i.ytimg.com/vi/ZlfY3tF3qBY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-25-los-7-lenguajes-de-programacion-mas-raros.md (YouTube ZlfY3tF3qBY, canal LinuxChad, 2026-10-25, es con subs automáticos, 16:00).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto informatica-teoria/** — lenguajes esotéricos, Turing-completitud y filosofía del código como expresión; par con fuentes de historia de la informática de la wiki.
+- **Fuente original**: raw/informatica-teoria/2026-10-25-los-7-lenguajes-de-programacion-mas-raros.md (YouTube ZlfY3tF3qBY, canal LinuxChad, 2026-10-25, es con subs automáticos, 16:00).
+- **Dominio**: `informatica-teoria/` — lenguajes esotéricos, Turing-completitud y filosofía del código como expresión; par con fuentes de historia de la informática de la wiki.
 
 ## Qué es
 
