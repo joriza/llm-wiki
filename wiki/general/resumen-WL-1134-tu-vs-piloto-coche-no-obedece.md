@@ -1,8 +1,8 @@
 # WL-1134 — Tú vs un piloto: qué hace cada uno cuando el coche no obedece (boxboxlabs)
 ![Thumbnail](https://i.ytimg.com/vi/PD4McdUXXVo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-12-tu-vs-un-piloto-que-hace-cada-uno-cuando-el-coche-no-obedece.md (YouTube PD4McdUXXVo, canal boxboxlabs, 2026-11-12, es con subs automáticos, 12:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — divulgación de dinámica vehicular y física aplicada, sin encajar en dominios técnicos existentes.
+- **Fuente original**: raw/general/2026-11-12-tu-vs-un-piloto-que-hace-cada-uno-cuando-el-coche-no-obedece.md (YouTube PD4McdUXXVo, canal boxboxlabs, 2026-11-12, es con subs automáticos, 12:16).
+- **Dominio**: `general/` — divulgación de dinámica vehicular y física aplicada, sin encajar en dominios técnicos existentes.
 
 ## Qué es
 

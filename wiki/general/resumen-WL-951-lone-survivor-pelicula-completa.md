@@ -1,8 +1,8 @@
 # WL-951 — Lone Survivor | Mark Wahlberg | Película Completa en Español Latino | Acción (Diamond Films Plus)
 ![Thumbnail](https://i.ytimg.com/vi/vbBVhmhQkBw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-28-lone-survivor-mark-wahlberg-pelicula-completa-en-espanol-latino-accion.md (YouTube vbBVhmhQkBw, canal Diamond Films Plus, 2026-08-27, es con subs automáticos, 121:23).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — es una **película completa subida a YouTube** (contenido de archivo/pirateado por un canal distribuidor), no material de análisis propio; anotado según criterio del tramo para decisión en consolidación.
+- **Fuente original**: raw/general/2026-08-28-lone-survivor-mark-wahlberg-pelicula-completa-en-espanol-latino-accion.md (YouTube vbBVhmhQkBw, canal Diamond Films Plus, 2026-08-27, es con subs automáticos, 121:23).
+- **Dominio**: `general/` — es una **película completa subida a YouTube** (contenido de archivo/pirateado por un canal distribuidor), no material de análisis propio; anotado según criterio del tramo para decisión en consolidación.
 
 ## Qué es
 

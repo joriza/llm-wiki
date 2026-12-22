@@ -1,8 +1,8 @@
 # WL-1149 — Este es el verdadero negocio del GTA (Javier Ledesma)
 ![Thumbnail](https://i.ytimg.com/vi/8FJ9y99PiUY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-23-este-es-el-verdadero-negocio-del-gta-bizelaneas-314.md (YouTube 8FJ9y99PiUY, canal Javier Ledesma, 2026-11-23, ES con subs automáticos, 12:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — análisis de negocio de la industria del videojuego (Take-Two/Rockstar), sin encaje en dominios técnicos de la wiki.
+- **Fuente original**: raw/general/2026-11-23-este-es-el-verdadero-negocio-del-gta-bizelaneas-314.md (YouTube 8FJ9y99PiUY, canal Javier Ledesma, 2026-11-23, ES con subs automáticos, 12:50).
+- **Dominio**: `general/` — análisis de negocio de la industria del videojuego (Take-Two/Rockstar), sin encaje en dominios técnicos de la wiki.
 
 ## Qué es
 

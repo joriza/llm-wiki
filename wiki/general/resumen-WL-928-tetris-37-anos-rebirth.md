@@ -1,8 +1,8 @@
 # WL-928 — Después de 37 años la humanidad le ganó al Tetris (Darkan)
 ![Thumbnail](https://i.ytimg.com/vi/5Yc3w4sEzps/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-06-30-despues-de-37-anos-la-humanidad-le-gano-al-tetris.md (YouTube 5Yc3w4sEzps, canal Darkan, 2026-06-30, es con subs manuales es, 51:46).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — historia de la escena competitiva de Tetris NES como crónica de logro colectivo (candidato alternativo a historia-informatica/ por el eje retrocomputación NES).
+- **Fuente original**: raw/general/2026-06-30-despues-de-37-anos-la-humanidad-le-gano-al-tetris.md (YouTube 5Yc3w4sEzps, canal Darkan, 2026-06-30, es con subs manuales es, 51:46).
+- **Dominio**: `general/` — historia de la escena competitiva de Tetris NES como crónica de logro colectivo (candidato alternativo a historia-informatica/ por el eje retrocomputación NES).
 
 ## Qué es
 

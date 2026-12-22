@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/tKIbuYrBGkI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-02-el-cruel-destino-de-los-150-mil-millones-de-warren-buffett-la-verdad-que-dejo-si.md (YouTube tKIbuYrBGkI, canal Historias Tras el Telón, 2026-12-02, es con subs automáticos, 23:26).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — biografía y filantropía de Warren Buffett; economía/finanzas fuera del eje argentino de la wiki.
+- **Fuente original**: raw/general/2026-12-02-el-cruel-destino-de-los-150-mil-millones-de-warren-buffett-la-verdad-que-dejo-si.md (YouTube tKIbuYrBGkI, canal Historias Tras el Telón, 2026-12-02, es con subs automáticos, 23:26).
+- **Dominio**: `general/` — biografía y filantropía de Warren Buffett; economía/finanzas fuera del eje argentino de la wiki.
 
 ## Qué es
 

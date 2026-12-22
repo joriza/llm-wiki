@@ -1,8 +1,8 @@
 # WL-949 — El MUNDO está ENFERMO: Lindsay Clancy mató a sus HIJOS y un grupo de MONSTRUOS la quiere LIBRE (Los Liberales 🗽 por Nicolás Morás)
 ![Thumbnail](https://i.ytimg.com/vi/W_ik4simHBk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-28-el-mundo-esta-enfermo-lindsay-clancy-mato-a-sus-hijos-y-un-grupo-de-monstruos-la.md (YouTube W_ik4simHBk, canal Los Liberales 🗽por Nicolás Morás, 2026-08-27, es con subs automáticos, 52:35).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — contenido opinativo de guerra cultural (caso judicial estadounidense + tesis antinatalista global), sin encaje técnico ni económico claro; decisión definitiva en consolidación.
+- **Fuente original**: raw/general/2026-08-28-el-mundo-esta-enfermo-lindsay-clancy-mato-a-sus-hijos-y-un-grupo-de-monstruos-la.md (YouTube W_ik4simHBk, canal Los Liberales 🗽por Nicolás Morás, 2026-08-27, es con subs automáticos, 52:35).
+- **Dominio**: `general/` — contenido opinativo de guerra cultural (caso judicial estadounidense + tesis antinatalista global), sin encaje técnico ni económico claro; decisión definitiva en consolidación.
 
 ## Qué es
 

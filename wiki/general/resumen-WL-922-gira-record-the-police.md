@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/Gl7-4k15Ku4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-01-19-como-la-gira-record-de-the-police-destruyo-a-la-banda.md (YouTube Gl7-4k15Ku4, canal Rock Eterno, 2026-01-19, ES con subs automáticos, 17:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — historia musical, sin dominio propio en la wiki.
+- **Fuente original**: raw/general/2026-01-19-como-la-gira-record-de-the-police-destruyo-a-la-banda.md (YouTube Gl7-4k15Ku4, canal Rock Eterno, 2026-01-19, ES con subs automáticos, 17:30).
+- **Dominio**: `general/` — historia musical, sin dominio propio en la wiki.
 
 ## Qué es
 

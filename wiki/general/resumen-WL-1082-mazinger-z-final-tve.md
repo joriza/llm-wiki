@@ -1,8 +1,8 @@
 # WL-1082 — El final de Mazinger Z (1978) que nadie recuerda (Misterios Retro)
 ![Thumbnail](https://i.ytimg.com/vi/VR7rCjFX660/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-15-el-final-de-mazinger-z-1978-que-nadie-recuerda.md (YouTube VR7rCjFX660, canal Misterios Retro, 2026-09-15, ES con subs automáticos, 09:37).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — historia televisiva y cultural (anime en España), sin dominio propio para historia de los medios; encaja como general con cruce a historia-informatica por el patrón «cadenas que compran incompleto».
+- **Fuente original**: raw/general/2026-09-15-el-final-de-mazinger-z-1978-que-nadie-recuerda.md (YouTube VR7rCjFX660, canal Misterios Retro, 2026-09-15, ES con subs automáticos, 09:37).
+- **Dominio**: `general/` — historia televisiva y cultural (anime en España), sin dominio propio para historia de los medios; encaja como general con cruce a historia-informatica por el patrón «cadenas que compran incompleto».
 
 ## Qué es
 

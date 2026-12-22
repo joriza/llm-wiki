@@ -1,8 +1,8 @@
 # WL-1264 — IQ 70 vs IQ 160: la diferencia entre una mente promedio y una genial (Psicopulso)
 ![Thumbnail](https://i.ytimg.com/vi/mxWx-xm5uao/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-iq-70-vs-iq-160-la-diferencia-entre-una-mente-promedio-y-una-genial.md (YouTube mxWx-xm5uao, canal Psicopulso, 2026-11-14, ES con subs automáticos, 17:03).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — psicología cognitiva y divulgación sobre diferencias individuales; conecta con educacion-ia/ en la parte de instrucción y traducción entre niveles.
+- **Fuente original**: raw/general/2026-11-14-iq-70-vs-iq-160-la-diferencia-entre-una-mente-promedio-y-una-genial.md (YouTube mxWx-xm5uao, canal Psicopulso, 2026-11-14, ES con subs automáticos, 17:03).
+- **Dominio**: `general/` — psicología cognitiva y divulgación sobre diferencias individuales; conecta con educacion-ia/ en la parte de instrucción y traducción entre niveles.
 
 ## Qué es
 

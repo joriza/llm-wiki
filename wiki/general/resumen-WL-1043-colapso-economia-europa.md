@@ -1,8 +1,8 @@
 # WL-1043 — Así fue como destruyeron la economía de Europa: el colapso que nadie vio venir (TOP DE IMPACTO)
 ![Thumbnail](https://i.ytimg.com/vi/e1JMd3Kinpk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-03-asi-fue-como-destruyeron-la-economia-de-europa-el-colapso-que-nadie-vio-venir-do.md (YouTube e1JMd3Kinpk, canal TOP DE IMPACTO, 2026-11-03, ES con subs automáticos, 32:49).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — documental geopolítico-económico sobre el declive industrial europeo; no encaja en economía argentina.
+- **Fuente original**: raw/general/2026-11-03-asi-fue-como-destruyeron-la-economia-de-europa-el-colapso-que-nadie-vio-venir-do.md (YouTube e1JMd3Kinpk, canal TOP DE IMPACTO, 2026-11-03, ES con subs automáticos, 32:49).
+- **Dominio**: `general/` — documental geopolítico-económico sobre el declive industrial europeo; no encaja en economía argentina.
 
 ## Qué es
 

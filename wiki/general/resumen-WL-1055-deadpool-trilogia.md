@@ -1,8 +1,8 @@
 # WL-1055 — Ni siquiera Disney lo pudo frenar (elestark)
 ![Thumbnail](https://i.ytimg.com/vi/1XOI1rd5h_s/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-08-ni-siquiera-disney-lo-pudo-frenar.md (YouTube 1XOI1rd5h_s, canal elestark, 2026-11-08, ES con subs automáticos, 37:06).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — recap de cine (trilogía de Deadpool y su camino hasta Disney); sin encaje técnico ni temático en el resto de dominios de la wiki.
+- **Fuente original**: raw/general/2026-11-08-ni-siquiera-disney-lo-pudo-frenar.md (YouTube 1XOI1rd5h_s, canal elestark, 2026-11-08, ES con subs automáticos, 37:06).
+- **Dominio**: `general/` — recap de cine (trilogía de Deadpool y su camino hasta Disney); sin encaje técnico ni temático en el resto de dominios de la wiki.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1171 — Carla Galeote ya no sabe cómo justificar su hipocresía con las mujeres de Ceuta (La entropía de Valen)
 ![Thumbnail](https://i.ytimg.com/vi/HAKspWe323A/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-26-carla-galeote-ya-no-sabe-como-justificar-su-hipocresia-con-las-mujeres-de-ceuta.md (YouTube HAKspWe323A, canal La entropía de Valen, 2026-08-26, es con subs automáticos, 24:34).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — debate social-político español (feminismo, inmigración, prostitución) sin dominio propio en la wiki; candidata a un futuro dominio de sociedad si el tema se repite.
+- **Fuente original**: raw/general/2026-08-26-carla-galeote-ya-no-sabe-como-justificar-su-hipocresia-con-las-mujeres-de-ceuta.md (YouTube HAKspWe323A, canal La entropía de Valen, 2026-08-26, es con subs automáticos, 24:34).
+- **Dominio**: `general/` — debate social-político español (feminismo, inmigración, prostitución) sin dominio propio en la wiki; candidata a un futuro dominio de sociedad si el tema se repite.
 
 ## Qué es
 

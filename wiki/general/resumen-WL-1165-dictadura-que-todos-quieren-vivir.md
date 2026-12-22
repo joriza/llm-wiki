@@ -1,8 +1,8 @@
 # WL-1165 — La DICTADURA en la que todos quieren vivir (Liberalístico)
 ![Thumbnail](https://i.ytimg.com/vi/76OKoCghKSM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-06-la-dictadura-en-la-que-todos-quieren-vivir.md (YouTube 76OKoCghKSM, canal Liberalístico (Cristina Soto, neuropsicóloga), 2026-12-06, es-US con subs manuales, 42:08).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — ensayo de filosofía política sobre *Un mundo feliz* de Huxley y la «tiranía del bienestar»; no encaja en los dominios técnicos ni en argentina/.
+- **Fuente original**: raw/general/2026-12-06-la-dictadura-en-la-que-todos-quieren-vivir.md (YouTube 76OKoCghKSM, canal Liberalístico (Cristina Soto, neuropsicóloga), 2026-12-06, es-US con subs manuales, 42:08).
+- **Dominio**: `general/` — ensayo de filosofía política sobre *Un mundo feliz* de Huxley y la «tiranía del bienestar»; no encaja en los dominios técnicos ni en argentina/.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1057 — Las dos últimas letras de tu apellido revelan de dónde proviene tu familia (Todo donde todo comenzó)
 ![Thumbnail](https://i.ytimg.com/vi/LBBwdvDVfb0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-22-las-dos-ultimas-letras-de-tu-apellidos-revelan-exactamente-de-donde-proviene-tu-.md (YouTube LBBwdvDVfb0, canal Todo donde todo comenzó, 2026-08-22, es con subs automáticos, 20:20).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — lingüística histórica y onomástica española, sin dominio propio en la wiki.
+- **Fuente original**: raw/general/2026-08-22-las-dos-ultimas-letras-de-tu-apellidos-revelan-exactamente-de-donde-proviene-tu-.md (YouTube LBBwdvDVfb0, canal Todo donde todo comenzó, 2026-08-22, es con subs automáticos, 20:20).
+- **Dominio**: `general/` — lingüística histórica y onomástica española, sin dominio propio en la wiki.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1269 — Por qué las civilizaciones siempre terminan en la decadencia (Mareas de la Historia)
 ![Thumbnail](https://i.ytimg.com/vi/piziEg6JpLM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-21-por-que-las-civilizaciones-siempre-terminan-en-la-decadencia.md (YouTube piziEg6JpLM, canal Mareas de la Historia, 2026-11-21, es con subs manuales, 19:04).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — ensayo divulgativo de macrohistoria (ciclo de Glubb aplicado a Roma, EE. UU., Venecia, Bagdad, Esparta), sin encaje en los dominios temáticos existentes.
+- **Fuente original**: raw/general/2026-11-21-por-que-las-civilizaciones-siempre-terminan-en-la-decadencia.md (YouTube piziEg6JpLM, canal Mareas de la Historia, 2026-11-21, es con subs manuales, 19:04).
+- **Dominio**: `general/` — ensayo divulgativo de macrohistoria (ciclo de Glubb aplicado a Roma, EE. UU., Venecia, Bagdad, Esparta), sin encaje en los dominios temáticos existentes.
 
 ## Qué es
 

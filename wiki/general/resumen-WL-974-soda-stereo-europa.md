@@ -1,8 +1,8 @@
 # WL-974 — Soda Stereo: La verdad sobre el intento de conquistar Europa… ¿Qué salió mal? (La Biblioteca de Lucas Risso)
 ![Thumbnail](https://i.ytimg.com/vi/sx2S2FS6ooc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-11-soda-stereo-la-verdad-sobre-el-intento-de-conquistar-europa-que-salio-mal.md (YouTube sx2S2FS6ooc, canal La Biblioteca de Lucas Risso, 2026-09-11, ES con subs automáticos, 20:14).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — historia cultural (rock argentino); sin dominio musical en la taxonomía actual, candidata a futuro dominio cultura/.
+- **Fuente original**: raw/general/2026-09-11-soda-stereo-la-verdad-sobre-el-intento-de-conquistar-europa-que-salio-mal.md (YouTube sx2S2FS6ooc, canal La Biblioteca de Lucas Risso, 2026-09-11, ES con subs automáticos, 20:14).
+- **Dominio**: `general/` — historia cultural (rock argentino); sin dominio musical en la taxonomía actual, candidata a futuro dominio cultura/.
 
 ## Qué es
 

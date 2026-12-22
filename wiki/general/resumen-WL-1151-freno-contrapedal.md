@@ -1,8 +1,8 @@
 # WL-1151 — ¿Por qué desapareció el freno de contrapedal de tu bici de niño? (Mecánica Olvidada)
 ![Thumbnail](https://i.ytimg.com/vi/32fSTgGlqCE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-24-por-que-desaparecio-el-freno-de-contrapedal-de-tu-bici-de-nino.md (YouTube 32fSTgGlqCE, canal Mecánica Olvidada, 2026-11-24, ES con subs automáticos, 15:34).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — historia de la mecánica cotidiana (bicicletas), sin dominio técnico específico en la wiki.
+- **Fuente original**: raw/general/2026-11-24-por-que-desaparecio-el-freno-de-contrapedal-de-tu-bici-de-nino.md (YouTube 32fSTgGlqCE, canal Mecánica Olvidada, 2026-11-24, ES con subs automáticos, 15:34).
+- **Dominio**: `general/` — historia de la mecánica cotidiana (bicicletas), sin dominio técnico específico en la wiki.
 
 ## Qué es
 

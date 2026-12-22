@@ -1,8 +1,8 @@
 # WL-1276 — Boomers, Gen X, millennials y Gen Z: cada generación explicada (BreakMind)
 ![Thumbnail](https://i.ytimg.com/vi/-sBcbJKLpqE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-03-boomers-gen-x-millennials-y-gen-z-cada-generacion-explicada.md (YouTube -sBcbJKLpqE, canal BreakMind, 2026-12-03, es con subs automáticos, 10:49).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — sociología/psicología de las generaciones vivas; toca tecnología y redes solo como contexto (candidata a critica-tecnologica/ por el tramo Gen Z/Haidt).
+- **Fuente original**: raw/general/2026-12-03-boomers-gen-x-millennials-y-gen-z-cada-generacion-explicada.md (YouTube -sBcbJKLpqE, canal BreakMind, 2026-12-03, es con subs automáticos, 10:49).
+- **Dominio**: `general/` — sociología/psicología de las generaciones vivas; toca tecnología y redes solo como contexto (candidata a critica-tecnologica/ por el tramo Gen Z/Haidt).
 
 ## Qué es
 

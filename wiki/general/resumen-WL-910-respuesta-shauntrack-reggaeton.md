@@ -1,8 +1,8 @@
 # WL-910 — Mi respuesta a ShaunTrack: ¿es el reggaetón realmente una basura? (Tus Clases De Guitarra)
 ![Thumbnail](https://i.ytimg.com/vi/9L2vFoZV4g4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2023-10-31-mi-respuesta-a-shauntrack-es-el-reggaeton-realmente-una-basura.md (YouTube 9L2vFoZV4g4, canal Tus Clases De Guitarra, 2023-10-30, ES con subs manuales, 13:15).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — crítica musical/cultural; posible cruce con critica-tecnologica/ por la crítica a la industria.
+- **Fuente original**: raw/general/2023-10-31-mi-respuesta-a-shauntrack-es-el-reggaeton-realmente-una-basura.md (YouTube 9L2vFoZV4g4, canal Tus Clases De Guitarra, 2023-10-30, ES con subs manuales, 13:15).
+- **Dominio**: `general/` — crítica musical/cultural; posible cruce con critica-tecnologica/ por la crítica a la industria.
 
 ## Qué es
 

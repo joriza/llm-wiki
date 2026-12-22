@@ -1,8 +1,8 @@
 # WL-1044 — Cayó "Galaxy", el primer jefe de banda en Haití desde que llegó Bukele… y los demás ya piden paz (Operativo 503)
 ![Thumbnail](https://i.ytimg.com/vi/D7EMSKQqqLA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-03-cayo-galaxy-el-primer-jefe-de-banda-en-haiti-desde-que-llego-bukele-y-los-demas-.md (YouTube D7EMSKQqqLA, canal Operativo 503, 2026-11-03, ES con subs automáticos, 28:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — seguridad, geopolítica de Haití/El Salvador; sin dominio específico en la wiki.
+- **Fuente original**: raw/general/2026-11-03-cayo-galaxy-el-primer-jefe-de-banda-en-haiti-desde-que-llego-bukele-y-los-demas-.md (YouTube D7EMSKQqqLA, canal Operativo 503, 2026-11-03, ES con subs automáticos, 28:42).
+- **Dominio**: `general/` — seguridad, geopolítica de Haití/El Salvador; sin dominio específico en la wiki.
 
 ## Qué es
 

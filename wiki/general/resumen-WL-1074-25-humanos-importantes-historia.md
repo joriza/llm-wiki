@@ -1,8 +1,8 @@
 # WL-1074 — ¿Quiénes son los 25 humanos más importantes de la historia? (Homosapiens)
 ![Thumbnail](https://i.ytimg.com/vi/mh48xOkLhgU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-05-quienes-son-los-25-humanos-mas-importantes-de-la-historia.md (YouTube mh48xOkLhgU, canal Homosapiens, 2026-09-05, ES con subs automáticos ES, 19:21).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — divulgación histórica sin eje técnico; candidato a fusionar en una página de concepto si hay más fuentes de ranking histórico.
+- **Fuente original**: raw/general/2026-09-05-quienes-son-los-25-humanos-mas-importantes-de-la-historia.md (YouTube mh48xOkLhgU, canal Homosapiens, 2026-09-05, ES con subs automáticos ES, 19:21).
+- **Dominio**: `general/` — divulgación histórica sin eje técnico; candidato a fusionar en una página de concepto si hay más fuentes de ranking histórico.
 
 ## Qué es
 

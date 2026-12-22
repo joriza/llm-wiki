@@ -1,8 +1,8 @@
 # WL-1141 — ¿Es Un cuento chino una historia real? Análisis y resumen (Es Cine)
 ![Thumbnail](https://i.ytimg.com/vi/GFzgfXPQFZE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-15-es-un-cuento-chino-una-historia-real-analisis-y-resumen.md (YouTube GFzgfXPQFZE, canal Es Cine, 2026-11-15, ES con subs automáticos, 37:43).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto general/** — análisis cinematográfico sin hogar claro en los dominios existentes; toca Argentina (Malvinas, viveza criolla) pero desde el cine, no desde sociedad/economía/historia.
+- **Fuente original**: raw/general/2026-11-15-es-un-cuento-chino-una-historia-real-analisis-y-resumen.md (YouTube GFzgfXPQFZE, canal Es Cine, 2026-11-15, ES con subs automáticos, 37:43).
+- **Dominio**: `general/` — análisis cinematográfico sin hogar claro en los dominios existentes; toca Argentina (Malvinas, viveza criolla) pero desde el cine, no desde sociedad/economía/historia.
 
 ## Qué es
 
