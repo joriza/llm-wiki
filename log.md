@@ -5701,3 +5701,6 @@ Fuente: exCVbTQjIy0 (27:13, es/subs automáticos es, pub 2026-09-11). Tramo 114,
 ## [2026-12-19] ingesta | WL-974 — Soda Stereo: La verdad sobre el intento de conquistar Europa… ¿Qué salió mal? (La Biblioteca de Lucas Risso)
 Fuente: sx2S2FS6ooc (20:14, es/subs automáticos es, pub 2026-09-11). Tramo 114, relevo 15 — WL-974, tesis: el fracaso europeo fue de timing e industria (filiales que solo editaban éxitos probados afuera, traducciones apresuradas sobre pistas ya grabadas), no de calidad; la conquista real vino décadas después por YouTube. Contexto argentino de los 80 (dictadura, Malvinas, rock nacional) enlazable con argentina/sociedad. Previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-975 — ¡Así saqué al Hacker que entró a mi Sistema! (hdeleon.net)
+Fuente: ATycm0kKRh8 (01:27, es/subs automáticos es, pub 2026-09-12). Tramo 114, relevo 15 — WL-975, tesis: la debilidad estructural del JWT es la irreversibilidad de un token robado; el patrón de sesión-revocable-en-BD (identificador único, no el token completo) cierra esa brecha. Breve pero accionable; útil como pieza de concepto transversal de gestión de sesiones para self-hosting. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
