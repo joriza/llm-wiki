@@ -6529,3 +6529,6 @@ Fuente: dOodDUDYd0U (30:59, es con subs automáticos, pub 2026-10-17). Tramo 114
 ## [2026-12-19] ingesta | WL-1255 — Cómo se COMPORTAN las mujeres ante el hombre que de verdad quieren (MINDVEIL)
 Fuente: sFkgND4ngnw (08:51, es con subs automáticos, pub 2026-10-20). Tramo 114, relevo 72 — WL-1255, tesis central: distinguir atracción real (pruebas de deseo) de interés instrumental (manipulación por beneficios); la pregunta final «¿te prueba o te trabaja?». Primera fuente de dinámicas de pareja en el tramo. Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1256 — Crear un agente IA es FÁCIL (Pelado Nerd)
+Fuente: -lMmAzo5YAY (19:27, es con subs automáticos, pub 2026-10-20). Tramo 114, relevo 72 — WL-1256, tutorial de Strands SDK: anatomía agente (LLM+tools+loop), Ollama local gratis, script determinista para datos duros vs. búsqueda probabilística, guardas en system prompt. Cruza con la línea de harnesses/agentes de la wiki (Gentle Shell WL-1258) desde el ángulo «construir el mínimo». Previsto ia-uso-practico/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
