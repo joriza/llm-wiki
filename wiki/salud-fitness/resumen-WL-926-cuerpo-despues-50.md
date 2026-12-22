@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/PV7vWFZDHEU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-06-17-lo-que-nadie-te-cuenta-sobre-tu-cuerpo-despues-de-los-50.md (YouTube PV7vWFZDHEU, canal Somos Mente en Calma, 2026-06-17, ES con subs automáticos, 12:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto salud-fitness/** — divulgación de salud y envejecimiento.
+- **Fuente original**: raw/salud-fitness/2026-06-17-lo-que-nadie-te-cuenta-sobre-tu-cuerpo-despues-de-los-50.md (YouTube PV7vWFZDHEU, canal Somos Mente en Calma, 2026-06-17, ES con subs automáticos, 12:44).
+- **Dominio**: `salud-fitness/` — divulgación de salud y envejecimiento.
 
 ## Qué es
 

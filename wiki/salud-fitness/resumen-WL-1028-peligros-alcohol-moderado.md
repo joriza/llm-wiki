@@ -1,8 +1,8 @@
 # WL-1028 — Los peligros de tomar UN POCO de ALCOHOL (Roxana Kreimer)
 ![Thumbnail](https://i.ytimg.com/vi/u6921bn9vf0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-17-los-peligros-de-tomar-un-poco-de-alcohol.md (YouTube u6921bn9vf0, canal Roxana Kreimer, 2026-10-17, ES con subs automáticos, 23:09).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto salud-fitness/** — análisis epidemiológico y filosófico del riesgo del consumo leve de alcohol (epistemología del riesgo, teoría de la decisión).
+- **Fuente original**: raw/salud-fitness/2026-10-17-los-peligros-de-tomar-un-poco-de-alcohol.md (YouTube u6921bn9vf0, canal Roxana Kreimer, 2026-10-17, ES con subs automáticos, 23:09).
+- **Dominio**: `salud-fitness/` — análisis epidemiológico y filosófico del riesgo del consumo leve de alcohol (epistemología del riesgo, teoría de la decisión).
 
 ## Qué es
 

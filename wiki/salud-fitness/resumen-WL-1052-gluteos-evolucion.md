@@ -1,8 +1,8 @@
 # WL-1052 — ¿Por qué las mujeres tienen glúteos tan grandes? La evolución se volvió loca (¿Cómo Así)
 ![Thumbnail](https://i.ytimg.com/vi/mc-R71_MSP8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-06-por-que-las-mujeres-tienen-gluteos-tan-grandes-la-evolucion-se-volvio-loca.md (YouTube mc-R71_MSP8, canal ¿Cómo Así, 2026-11-05, ES con subs automáticos, 28:36).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto salud-fitness/** — ensayo de antropología evolutiva sobre anatomía humana (glúteo, grasa, pelvis); el dominio de salud/cuerpo es el más cercano de la lista.
+- **Fuente original**: raw/salud-fitness/2026-11-06-por-que-las-mujeres-tienen-gluteos-tan-grandes-la-evolucion-se-volvio-loca.md (YouTube mc-R71_MSP8, canal ¿Cómo Así, 2026-11-05, ES con subs automáticos, 28:36).
+- **Dominio**: `salud-fitness/` — ensayo de antropología evolutiva sobre anatomía humana (glúteo, grasa, pelvis); el dominio de salud/cuerpo es el más cercano de la lista.
 
 ## Qué es
 

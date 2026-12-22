@@ -1,7 +1,7 @@
 # WL-1120 — Es aburrido pero lo Arregla Todo (BlueGym Animation)
 ![Thumbnail](https://i.ytimg.com/vi/ohq0aleAXlg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-18-es-aburrido-pero-lo-arregla-todo.md (YouTube ohq0aleAXlg, canal BlueGym Animation, 2026-10-18, es con subs automáticos es (auto), 05:55).
+- **Fuente original**: raw/salud-fitness/2026-10-18-es-aburrido-pero-lo-arregla-todo.md (YouTube ohq0aleAXlg, canal BlueGym Animation, 2026-10-18, es con subs automáticos es (auto), 05:55).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto salud-fitness/**
 
 ## Qué es

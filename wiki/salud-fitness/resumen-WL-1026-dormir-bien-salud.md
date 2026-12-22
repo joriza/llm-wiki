@@ -1,8 +1,8 @@
 # WL-1026 — Dormir bien te salva la vida (Santiago Bilinkis)
 ![Thumbnail](https://i.ytimg.com/vi/GEqNOpLOn6I/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-16-dormir-bien-te-salva-la-vida.md (YouTube GEqNOpLOn6I, canal Santiago Bilinkis, 2026-10-16, es con subs automáticos, 22:10).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto salud-fitness/** — ciencia del sueño: rendimiento, salud y mitos del descanso.
+- **Fuente original**: raw/salud-fitness/2026-10-16-dormir-bien-te-salva-la-vida.md (YouTube GEqNOpLOn6I, canal Santiago Bilinkis, 2026-10-16, es con subs automáticos, 22:10).
+- **Dominio**: `salud-fitness/` — ciencia del sueño: rendimiento, salud y mitos del descanso.
 
 ## Qué es
 
