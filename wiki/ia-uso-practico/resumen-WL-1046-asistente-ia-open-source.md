@@ -1,8 +1,8 @@
 # WL-1046 — Me hice mi propio asistente de IA (open source). Por qué y cómo (Gentleman Programming)
 ![Thumbnail](https://i.ytimg.com/vi/mXQEpPqhOqU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-04-me-hice-mi-propio-asistente-de-ia-open-source-por-que-y-como.md (YouTube mXQEpPqhOqU, canal Gentleman Programming, 2026-11-04, ES con subs manuales, 12:55).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — construcción de un asistente personal open source sobre un agente CLI existente (con eje self-hosting/).
+- **Fuente original**: raw/ia-uso-practico/2026-11-04-me-hice-mi-propio-asistente-de-ia-open-source-por-que-y-como.md (YouTube mXQEpPqhOqU, canal Gentleman Programming, 2026-11-04, ES con subs manuales, 12:55).
+- **Dominio**: `ia-uso-practico/` — construcción de un asistente personal open source sobre un agente CLI existente (con eje self-hosting/).
 
 ## Qué es
 

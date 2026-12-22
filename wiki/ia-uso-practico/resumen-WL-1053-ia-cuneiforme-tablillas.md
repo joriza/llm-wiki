@@ -1,8 +1,8 @@
 # WL-1053 — Una IA leyó tablillas que nadie había leído en 2.000 años (Ecos de Sumer)
 ![Thumbnail](https://i.ytimg.com/vi/meFIFl8XNvY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-06-una-ia-leyo-tablillas-que-nadie-habia-leido-en-2-000-anos-esto-es-lo-que-encontr.md (YouTube meFIFl8XNvY, canal Ecos de Sumer, 2026-11-06, ES con subs automáticos, 30:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — IA aplicada a un dominio real (asiriología): matching de fragmentos, traducción automática del acadio y límites de la máquina frente al especialista.
+- **Fuente original**: raw/ia-uso-practico/2026-11-06-una-ia-leyo-tablillas-que-nadie-habia-leido-en-2-000-anos-esto-es-lo-que-encontr.md (YouTube meFIFl8XNvY, canal Ecos de Sumer, 2026-11-06, ES con subs automáticos, 30:31).
+- **Dominio**: `ia-uso-practico/` — IA aplicada a un dominio real (asiriología): matching de fragmentos, traducción automática del acadio y límites de la máquina frente al especialista.
 
 ## Qué es
 

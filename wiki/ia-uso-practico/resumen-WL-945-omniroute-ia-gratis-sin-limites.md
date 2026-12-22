@@ -1,8 +1,8 @@
 # WL-945 — ¡Lo consiguió! Omniroute Regala la Mejor IA GRATIS y SIN Límites (Alejavi Rivera)
 ![Thumbnail](https://i.ytimg.com/vi/q1hFEja170A/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-lo-consiguio-omniroute-regala-la-mejor-ia-gratis-y-sin-limites.md (YouTube q1hFEja170A, canal Alejavi Rivera, 2026-08-27, es-ES con subs manuales, 36:04).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — router local open-source de modelos gratuitos para deslimitar herramientas (decisión final en consolidación).
+- **Fuente original**: raw/ia-uso-practico/2026-08-27-lo-consiguio-omniroute-regala-la-mejor-ia-gratis-y-sin-limites.md (YouTube q1hFEja170A, canal Alejavi Rivera, 2026-08-27, es-ES con subs manuales, 36:04).
+- **Dominio**: `ia-uso-practico/` — router local open-source de modelos gratuitos para deslimitar herramientas (decisión final en consolidación).
 
 ## Qué es
 

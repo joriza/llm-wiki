@@ -1,8 +1,8 @@
 # WL-973 — La IA Ya RECOMIENDA Negocios… ¿Sale el Tuyo? (Javier Amblar: Estrategia · IA · Negocio)
 ![Thumbnail](https://i.ytimg.com/vi/exCVbTQjIy0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-11-la-ia-ya-recomienda-negocios-sale-el-tuyo.md (YouTube exCVbTQjIy0, canal Javier Amblar: Estrategia · IA · Negocio, 2026-09-11, ES con subs automáticos, 27:13).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — GEO (Generative Engine Optimization): visibilidad de negocios y personas ante los motores generativos.
+- **Fuente original**: raw/ia-uso-practico/2026-09-11-la-ia-ya-recomienda-negocios-sale-el-tuyo.md (YouTube exCVbTQjIy0, canal Javier Amblar: Estrategia · IA · Negocio, 2026-09-11, ES con subs automáticos, 27:13).
+- **Dominio**: `ia-uso-practico/` — GEO (Generative Engine Optimization): visibilidad de negocios y personas ante los motores generativos.
 
 ## Qué es
 

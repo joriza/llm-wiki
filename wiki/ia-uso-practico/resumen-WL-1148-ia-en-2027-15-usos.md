@@ -1,8 +1,8 @@
 # WL-1148 — Así se usa la IA en 2027: 15 usos alucinantes que casi nadie conoce (Xavier Mitjana)
 ![Thumbnail](https://i.ytimg.com/vi/q9IM1MEG6hk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-22-asi-se-usa-la-ia-en-2027-15-usos-alucinantes-que-casi-nadie-conoce.md (YouTube q9IM1MEG6hk, canal Xavier Mitjana, 2026-11-22, ES con subs automáticos, 18:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — recopilación de casos reales de uso de IA en tres niveles: imaginar, entender, construir.
+- **Fuente original**: raw/ia-uso-practico/2026-11-22-asi-se-usa-la-ia-en-2027-15-usos-alucinantes-que-casi-nadie-conoce.md (YouTube q9IM1MEG6hk, canal Xavier Mitjana, 2026-11-22, ES con subs automáticos, 18:32).
+- **Dominio**: `ia-uso-practico/` — recopilación de casos reales de uso de IA en tres niveles: imaginar, entender, construir.
 
 ## Qué es
 

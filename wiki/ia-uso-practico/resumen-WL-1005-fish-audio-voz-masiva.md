@@ -1,8 +1,8 @@
 # WL-1005 — 700 mensajes con tu voz sin grabar ni uno: Fish Audio (Javier Amblar)
 ![Thumbnail](https://i.ytimg.com/vi/ZVs7kE-TOmg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-26-700-mensajes-con-tu-voz-sin-grabar-ni-uno-fish-audio.md (YouTube ZVs7kE-TOmg, canal Javier Amblar: Estrategia · IA · Negocio, 2026-09-26, ES con subs automáticos, 19:34).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — flujo de trabajo con IA generativa de voz aplicado a negocio (mensajes personalizados masivos + asistente web).
+- **Fuente original**: raw/ia-uso-practico/2026-09-26-700-mensajes-con-tu-voz-sin-grabar-ni-uno-fish-audio.md (YouTube ZVs7kE-TOmg, canal Javier Amblar: Estrategia · IA · Negocio, 2026-09-26, ES con subs automáticos, 19:34).
+- **Dominio**: `ia-uso-practico/` — flujo de trabajo con IA generativa de voz aplicado a negocio (mensajes personalizados masivos + asistente web).
 
 ## Qué es
 

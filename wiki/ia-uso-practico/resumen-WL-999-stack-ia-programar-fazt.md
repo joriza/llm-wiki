@@ -1,8 +1,8 @@
 # WL-999 — Mi stack real de IA para programar: agentes, imágenes, cloud y más (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/tR632IiOxaY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-23-mi-stack-real-de-ia-para-programar-agentes-imagenes-cloud-y-mas.md (YouTube tR632IiOxaY, canal Fazt, 2026-09-23, ES con subs automáticos, 26:34).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — inventario de herramientas reales de un desarrollador que trabaja con agentes de IA a diario.
+- **Fuente original**: raw/ia-uso-practico/2026-09-23-mi-stack-real-de-ia-para-programar-agentes-imagenes-cloud-y-mas.md (YouTube tR632IiOxaY, canal Fazt, 2026-09-23, ES con subs automáticos, 26:34).
+- **Dominio**: `ia-uso-practico/` — inventario de herramientas reales de un desarrollador que trabaja con agentes de IA a diario.
 
 ## Qué es
 

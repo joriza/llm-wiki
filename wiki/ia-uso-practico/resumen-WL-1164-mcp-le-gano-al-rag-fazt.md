@@ -1,8 +1,8 @@
 # WL-1164 — Las empresas pequeñas no quieren pagar API: por qué el MCP le ganó al RAG (Fazt Code)
 ![Thumbnail](https://i.ytimg.com/vi/mX1DJ2g3pL4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-05-las-empresas-pequenas-no-quieren-pagar-api-por-que-el-mcp-le-gano-al-rag.md (YouTube mX1DJ2g3pL4, canal Fazt Code, 2026-12-05, es con subs automáticos, 17:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — integración de IA en empresas pequeñas vía MCP; candidata también a frontera-industria-ia/ por la adopción del estándar.
+- **Fuente original**: raw/ia-uso-practico/2026-12-05-las-empresas-pequenas-no-quieren-pagar-api-por-que-el-mcp-le-gano-al-rag.md (YouTube mX1DJ2g3pL4, canal Fazt Code, 2026-12-05, es con subs automáticos, 17:42).
+- **Dominio**: `ia-uso-practico/` — integración de IA en empresas pequeñas vía MCP; candidata también a frontera-industria-ia/ por la adopción del estándar.
 
 ## Qué es
 

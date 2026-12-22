@@ -1,8 +1,8 @@
 # WL-1237 — Si la IA fuese una persona real (Maxi Fontán)
 ![Thumbnail](https://i.ytimg.com/vi/Me4PCYNZZ-Y/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-13-si-la-ia-fuese-una-persona-real.md (YouTube Me4PCYNZZ-Y, canal Maxi Fontán, 2026-09-13, es con subs automáticos, 00:27).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — sketch de humor sobre la experiencia cotidiana de usar un chatbot.
+- **Fuente original**: raw/ia-uso-practico/2026-09-13-si-la-ia-fuese-una-persona-real.md (YouTube Me4PCYNZZ-Y, canal Maxi Fontán, 2026-09-13, es con subs automáticos, 00:27).
+- **Dominio**: `ia-uso-practico/` — sketch de humor sobre la experiencia cotidiana de usar un chatbot.
 - ⚠️ **PENDIENTE DE RE-DESCARGA**: captura defectuosa — la transcripción dura 27 segundos (precedente WL-1060).
 
 ## Qué es
@@ -21,4 +21,4 @@ Sketch de humor de **Maxi Fontán** (27 segundos) que personifica a un asistente
 
 ## Estado
 
-**Pendiente de re-descarga**: el raw de `raw/wl/tramo-114/` llegó con la transcripción prácticamente vacía (solo 00:27; posible corte de descarga de subtítulos). Consolidación y cruce deberían esperar a una re-captura del video completo (precedente WL-1060).
+**Pendiente de re-descarga**: el raw de `raw/ia-uso-practico/` llegó con la transcripción prácticamente vacía (solo 00:27; posible corte de descarga de subtítulos). Consolidación y cruce deberían esperar a una re-captura del video completo (precedente WL-1060).

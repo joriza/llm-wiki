@@ -1,7 +1,7 @@
 # WL-1176 — Google Gemini ya no es solo un Chatbot: 4 herramientas que lo cambian todo (Patricia Palazón | IA)
 ![Thumbnail](https://i.ytimg.com/vi/ds6DUWA9DDM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-05-google-gemini-ya-no-es-solo-un-chatbot-4-herramientas-que-lo-cambian-todo.md (YouTube ds6DUWA9DDM, canal Patricia Palazón | IA, 2026-09-05, ES con subs automáticos, 15:22).
+- **Fuente original**: raw/ia-uso-practico/2026-09-05-google-gemini-ya-no-es-solo-un-chatbot-4-herramientas-que-lo-cambian-todo.md (YouTube ds6DUWA9DDM, canal Patricia Palazón | IA, 2026-09-05, ES con subs automáticos, 15:22).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/**
 
 ## Qué es

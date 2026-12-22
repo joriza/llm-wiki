@@ -1,8 +1,8 @@
 # WL-1256 — Crear un agente IA es FÁCIL (Pelado Nerd)
 ![Thumbnail](https://i.ytimg.com/vi/-lMmAzo5YAY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-20-crear-un-agente-ia-es-facil.md (YouTube -lMmAzo5YAY, canal Pelado Nerd, 2026-10-20, ES con subs automáticos, 19:27).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — tutorial de construcción de un agente de IA genérico en Python (Strands SDK + Ollama), no un agente de código.
+- **Fuente original**: raw/ia-uso-practico/2026-10-20-crear-un-agente-ia-es-facil.md (YouTube -lMmAzo5YAY, canal Pelado Nerd, 2026-10-20, ES con subs automáticos, 19:27).
+- **Dominio**: `ia-uso-practico/` — tutorial de construcción de un agente de IA genérico en Python (Strands SDK + Ollama), no un agente de código.
 
 ## Qué es
 

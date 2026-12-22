@@ -1,8 +1,8 @@
 # WL-1100 — ¡Por fin! Conecta Odoo a la IA con Claude MCP (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/Wznzbz4rbtA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-07-por-fin-conecta-odoo-a-la-ia-con-claude-mcp.md (YouTube Wznzbz4rbtA, canal Fazt, 2026-10-07, ES con subs automáticos, 16:48).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-uso-practico/** — integración de un ERP real con IA vía MCP; candidata alternativa agentes-de-codigo/.
+- **Fuente original**: raw/ia-uso-practico/2026-10-07-por-fin-conecta-odoo-a-la-ia-con-claude-mcp.md (YouTube Wznzbz4rbtA, canal Fazt, 2026-10-07, ES con subs automáticos, 16:48).
+- **Dominio**: `ia-uso-practico/` — integración de un ERP real con IA vía MCP; candidata alternativa agentes-de-codigo/.
 
 ## Qué es
 
