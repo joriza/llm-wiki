@@ -1,8 +1,8 @@
 # WL-1131 — DEJA de hervir los HUEVOS así: el truco japonés para que se pelen SOLOS y la yema quede perfecta (Hiroshi Tanabe)
 ![Thumbnail](https://i.ytimg.com/vi/lE5o1fxwhcE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-09-deja-de-hervir-los-huevos-asi-el-truco-japones-para-que-se-pelen-solos-y-la-yema.md (YouTube lE5o1fxwhcE, canal Hiroshi Tanabe, 2026-11-08, ES con subs automáticos, 17:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto cocina/** — técnica de cocina japonesa aplicada, con recetas.
+- **Fuente original**: raw/cocina/2026-11-09-deja-de-hervir-los-huevos-asi-el-truco-japones-para-que-se-pelen-solos-y-la-yema.md (YouTube lE5o1fxwhcE, canal Hiroshi Tanabe, 2026-11-08, ES con subs automáticos, 17:44).
+- **Dominio**: `cocina/` — técnica de cocina japonesa aplicada, con recetas.
 
 ## Qué es
 

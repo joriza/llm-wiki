@@ -1,8 +1,8 @@
 # WL-965 — Por qué el pan de hoy es una porquería (Marcos Di Cesare)
 ![Thumbnail](https://i.ytimg.com/vi/xuSKrgDWOEE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-06-por-que-el-pan-de-hoy-es-una-porqueria.md (YouTube xuSKrgDWOEE, canal Marcos Di Cesare, 2026-09-06, ES con subs automáticos, 13:37).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto cocina/** — panadería, fermentación y crítica del pan industrial.
+- **Fuente original**: raw/cocina/2026-09-06-por-que-el-pan-de-hoy-es-una-porqueria.md (YouTube xuSKrgDWOEE, canal Marcos Di Cesare, 2026-09-06, ES con subs automáticos, 13:37).
+- **Dominio**: `cocina/` — panadería, fermentación y crítica del pan industrial.
 
 ## Qué es
 

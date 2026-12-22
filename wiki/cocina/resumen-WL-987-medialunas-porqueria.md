@@ -1,8 +1,8 @@
 # WL-987 — Por qué las medialunas de hoy son una porquería (Marcos Di Cesare)
 ![Thumbnail](https://i.ytimg.com/vi/go62rrp8rEE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-20-por-que-las-medialunas-de-hoy-son-una-porqueria.md (YouTube go62rrp8rEE, canal Marcos Di Cesare, 2026-09-20, es (subs automáticos), 17:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto cocina/** — panadería/laminados, historia de la medialuna argentina y crítica a la industria.
+- **Fuente original**: raw/cocina/2026-09-20-por-que-las-medialunas-de-hoy-son-una-porqueria.md (YouTube go62rrp8rEE, canal Marcos Di Cesare, 2026-09-20, es (subs automáticos), 17:44).
+- **Dominio**: `cocina/` — panadería/laminados, historia de la medialuna argentina y crítica a la industria.
 
 ## Qué es
 
