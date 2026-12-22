@@ -6322,3 +6322,6 @@ Fuente: SyLPqEO0YUU (10:06, ES con subs automáticos, pub 2026-09-23). Tramo 114
 ## [2026-12-19] ingesta | WL-1186 — Así se arma un agente de código a tu medida con Pi (Fazt)
 Fuente: umfFbfApSAc (49:30, ES con subs automáticos, pub 2026-09-24). Tramo 114, relevo 58 — WL-1186, tutorial completo de personalización del harness Pi: skills, extensiones TypeScript, paquetes, MCPs vía plugin y gestión de sesiones; tesis de que un harness vacío pero extensible da más control que uno todo-en-uno. Notable: la wiki actual se edita con pi. Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1187 — Este ERROR con fechas está matando tus consultas (hdeleon.net)
+Fuente: LoCT067AuLc (09:24, ES con subs automáticos, pub 2026-09-28). Tramo 114, relevo 58 — WL-1187, lección de SQL sin IA: índice B-tree sobre fechas de creación (inmutables, secuenciales), el anti-patrón de funciones DAY/MONTH/YEAR que ignora el índice, e índices compuestos para búsquedas fecha+campo. Autor abiertamente harto del contenido-IA. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
