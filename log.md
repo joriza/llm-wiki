@@ -6361,3 +6361,6 @@ Fuente: Be-nO6yOOLQ (13:33, ES subs automáticos, pub 2026-10-16). Tramo 114, re
 ## [2026-12-19] ingesta | WL-1199 — ¿Y si te mintieron? (Santiago Magnin)
 Fuente: sb4cZOGxb7w (21:28, ES-419 subs manuales, pub 2026-10-16). Tramo 114, relevo 60 — WL-1199, divulgador inmobiliario que recorre slide por slide el informe de IVAVA desmontando la narrativa inquilino pobre/propietario rico; incluye análisis inédito de participación bancaria en créditos hipotecarios y consejos prácticos (a quién pedir el crédito, perfiles excluidos). Continúa la línea de economía argentina del dominio argentina/economia. Previsto argentina/economia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1200 — Google Harness 2: Cómo crear agentes de IA que aprenden solos (InzideTech)
+Fuente: Rrwnak3RRIw (14:49, es/subs auto, pub 2026-10-21). Tramo 114, relevo 61 — WL-1200. Análisis de Harness²: el agente optimiza su armadura en caliente (8 piezas modulares, bucle propose-probe-compose, recursión a nivel de harnessing con biblioteca de experiencia) sin reentrenar pesos; benchmarks profesionales y advertencias de costo y seguridad (sin sandbox). Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
