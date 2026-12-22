@@ -5533,3 +5533,6 @@ Fuente: w5DnMsCZ4K4 (32:32, es subs automáticos, pub 2025-03-18). Tramo 114, re
 ## [2026-12-19] ingesta | WL-918 — Tu cuento infantil animado en 3 minutos sin grabar (Blotato) (Javier Amblar)
 Fuente: M9fsioOI5O4 (16:25, es subs automáticos, pub 2025-03-25). Tramo 114, relevo 4 — WL-918, Plataforma SaaS de contenido faceless que integra generación de guion, imágenes (4 modelos), vídeo, voz ElevenLabs y publicación programada en un solo pipeline — par del stack DIY de la wiki (FAV-419). Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-919 — La salamandra más barata del mercado: review completa ECO 7000 Tromen (FASE)
+Fuente: bKZK65NdNWE (14:03, es subs automáticos, pub 2025-08-18). Tramo 114, relevo 4 — WL-919, Review técnica de la salamandra económica Tromen Eco 7000 con temperaturas medidas: tesis de que el bajo precio viene de quitar vidrio y refractarios sin tocar rendimiento; incluye práctica de encendido (régimen térmico, tapón de aire frío en el caño), apertura anti-sopapa, funcionamiento por convección y curado de pintura. Previsto casa-calefaccion/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
