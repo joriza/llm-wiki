@@ -5590,3 +5590,6 @@ Fuente: 8-WT6e736OE (20:05, ES con subs automáticos, pub 2026-08-26). Tramo 114
 ## [2026-12-19] ingesta | WL-937 — La nueva moda de FARMEAR AURA (Pato Bonato)
 Fuente: 6Ueagbb_aOA (12:12, ES con subs automáticos, pub 2026-08-26). Tramo 114, relevo 8 — WL-937, crónica social de la moda viral juvenil "farmear aura" (poses de internet en plazas de Argentina y España); tesis del autor: síntoma de declive generacional («malos tiempos crean hombres débiles») y posible tendencia empujada por intereses de redes. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-938 — Todas las teorías sobre el origen real de la gravedad (Bitacora del Cosmos)
+Fuente: c_OG6HALDKI (21:31, ES con subs automáticos, pub 2026-08-25). Tramo 114, relevo 8 — WL-938, divulgación de física fundamental: describimos con precisión cómo caemos pero no qué es la gravedad; 10 marcos ordenados cronológicamente con su evidencia y sus agujeros, el mayor problema abierto de la física como hilo conductor. Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
