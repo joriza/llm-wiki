@@ -6592,3 +6592,6 @@ Fuente: HGKGbF-Bpgo (22:18, es-419 manual, pub 2026-12-03). Tramo 114, relevo 76
 ## [2026-12-19] ingesta | WL-1276 — Boomers, Gen X, millennials y Gen Z: cada generación explicada (BreakMind)
 Fuente: -sBcbJKLpqE (10:49, es auto, pub 2026-12-03). Tramo 114, relevo 76 (último) — WL-1276, recorrida sociológica de las generaciones: tesis «nadie viene roto de fábrica», cada generación desarrolló las defensas de su época; Haidt y el quiebre 2012 en Gen Z; estudio de Science Advances sobre el sesgo que hace que toda generación desprecie a la siguiente. Previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1277 — La IA te va a reemplazar pero aún podés hacer ESTO (Soy Dalto)
+Fuente: kCGV1yt-54o (14:35, es auto, pub 2026-12-03). Tramo 114, relevo 76 (último) — WL-1277, continuación del video previo de Dalto: asume el reemplazo y propone el sistema de trabajo «tres agentes y una fuente de la verdad» (wiki inmutable + index para ahorrar tokens, agente programador, centinela, verificador) que atribuye a gente del evento de Anthropic; énfasis en fundamentos y lógica de negocio como lo no delegable. Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
