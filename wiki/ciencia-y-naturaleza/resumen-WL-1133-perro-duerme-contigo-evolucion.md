@@ -1,8 +1,8 @@
 # WL-1133 — La extraña razón evolutiva por la que tu perro duerme contigo (Fosil Metal)
 ![Thumbnail](https://i.ytimg.com/vi/r2jqrLGXv5U/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-12-la-extrana-razon-evolutiva-por-la-que-tu-perro-duerme-contigo-no-es-comodidad.md (YouTube r2jqrLGXv5U, canal Fosil Metal, 2026-11-12, es con subs automáticos, 12:25).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — divulgación de evolución, domesticación del perro y biología del sueño.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-12-la-extrana-razon-evolutiva-por-la-que-tu-perro-duerme-contigo-no-es-comodidad.md (YouTube r2jqrLGXv5U, canal Fosil Metal, 2026-11-12, es con subs automáticos, 12:25).
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación de evolución, domesticación del perro y biología del sueño.
 
 ## Qué es
 

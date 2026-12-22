@@ -1,8 +1,8 @@
 # WL-1260 — Entraron al Titanic y no encontraron ni un hueso: los robots del Titanic (ARCHIVO PERDIDO)
 ![Thumbnail](https://i.ytimg.com/vi/WD3e4ZQClmc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-09-entraron-al-titanic-y-no-encontraron-ni-un-hueso-los-robots-del-titanic.md (YouTube WD3e4ZQClmc, canal ARCHIVO PERDIDO, 2026-11-08, ES con subs manuales, 19:33).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — exploración oceánica profunda, biología de fondos marinos y arqueología submarina.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-09-entraron-al-titanic-y-no-encontraron-ni-un-hueso-los-robots-del-titanic.md (YouTube WD3e4ZQClmc, canal ARCHIVO PERDIDO, 2026-11-08, ES con subs manuales, 19:33).
+- **Dominio**: `ciencia-y-naturaleza/` — exploración oceánica profunda, biología de fondos marinos y arqueología submarina.
 
 ## Qué es
 

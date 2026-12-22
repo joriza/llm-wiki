@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/MEFTRfVATTk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-05-03-10-cosas-que-crees-saber-de-ciencia-y-son-mentira.md (YouTube MEFTRfVATTk, canal Pablo Molinari, 2026-05-03, ES con subs automáticos, 22:54).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — divulgación científica de mitos populares.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-05-03-10-cosas-que-crees-saber-de-ciencia-y-son-mentira.md (YouTube MEFTRfVATTk, canal Pablo Molinari, 2026-05-03, ES con subs automáticos, 22:54).
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación científica de mitos populares.
 
 ## Qué es
 

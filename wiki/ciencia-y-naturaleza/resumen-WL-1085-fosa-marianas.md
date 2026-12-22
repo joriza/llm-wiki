@@ -1,8 +1,8 @@
 # WL-1085 — Por qué la Fosa de las Marianas sigue aterrorizando a los científicos (Homosapiens)
 ![Thumbnail](https://i.ytimg.com/vi/Aarn1kRt0ig/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-16-por-que-la-fosa-de-las-marianas-sigue-aterrorizando-a-los-cientificos.md (YouTube Aarn1kRt0ig, canal Homosapiens, 2026-09-16, ES con subs automáticos, 25:53).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — oceanografía y exploración de grandes profundidades, biología extremófila y antropización del punto más profundo del planeta.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-09-16-por-que-la-fosa-de-las-marianas-sigue-aterrorizando-a-los-cientificos.md (YouTube Aarn1kRt0ig, canal Homosapiens, 2026-09-16, ES con subs automáticos, 25:53).
+- **Dominio**: `ciencia-y-naturaleza/` — oceanografía y exploración de grandes profundidades, biología extremófila y antropización del punto más profundo del planeta.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1050 — La Ruptura de Pangea: cómo se partió el supercontinente | Documental Completo (Geocronia)
 ![Thumbnail](https://i.ytimg.com/vi/381Z-cRDvtQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-06-la-ruptura-de-pangea-como-se-partio-el-supercontinente-documental-completo.md (YouTube 381Z-cRDvtQ, canal Geocronia, 2026-11-06, es con subs automáticos, 46:55).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — documental de geología/tectónica de placas; encaja en ciencia y naturaleza (con ramalazo de historia de la ciencia: Wegener, Tharp).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-06-la-ruptura-de-pangea-como-se-partio-el-supercontinente-documental-completo.md (YouTube 381Z-cRDvtQ, canal Geocronia, 2026-11-06, es con subs automáticos, 46:55).
+- **Dominio**: `ciencia-y-naturaleza/` — documental de geología/tectónica de placas; encaja en ciencia y naturaleza (con ramalazo de historia de la ciencia: Wegener, Tharp).
 
 ## Qué es
 

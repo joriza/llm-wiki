@@ -1,7 +1,7 @@
 # WL-1122 — ¿Qué sucede cuando una avispa regresa a casa pero su nido ha desaparecido? (ExpPorQué)
 ![Thumbnail](https://i.ytimg.com/vi/pK5aUp6ZCSY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-22-que-sucede-cuando-una-avispa-regresa-a-casa-pero-su-nido-ha-desaparecido.md (YouTube pK5aUp6ZCSY, canal ExpPorQué, 2026-10-22, ES con subs automáticos, 16:51).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-22-que-sucede-cuando-una-avispa-regresa-a-casa-pero-su-nido-ha-desaparecido.md (YouTube pK5aUp6ZCSY, canal ExpPorQué, 2026-10-22, ES con subs automáticos, 16:51).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/**
 
 ## Qué es

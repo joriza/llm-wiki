@@ -1,8 +1,8 @@
 # WL-1054 — Argentina esconde algo que la mayoría de los argentinos no sabe que existe (Latinoamérica con Esteban)
 ![Thumbnail](https://i.ytimg.com/vi/nQW0F1cRoTU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-08-argentina-esconde-algo-que-la-mayoria-de-los-argentinos-no-sabe-que-existe.md (YouTube nQW0F1cRoTU, canal Latinoamérica con Esteban, 2026-11-08, ES con subs automáticos, 35:10).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — video de geografía, geología y naturaleza argentina en formato cuenta-de-30-datos; no encaja en sociedad/economía/historia argentina, es historia natural y geografía física.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-08-argentina-esconde-algo-que-la-mayoria-de-los-argentinos-no-sabe-que-existe.md (YouTube nQW0F1cRoTU, canal Latinoamérica con Esteban, 2026-11-08, ES con subs automáticos, 35:10).
+- **Dominio**: `ciencia-y-naturaleza/` — video de geografía, geología y naturaleza argentina en formato cuenta-de-30-datos; no encaja en sociedad/economía/historia argentina, es historia natural y geografía física.
 
 ## Qué es
 

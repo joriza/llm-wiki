@@ -1,8 +1,8 @@
 # WL-938 — Todas las teorías sobre el origen real de la gravedad (Bitacora del Cosmos)
 ![Thumbnail](https://i.ytimg.com/vi/c_OG6HALDKI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-26-todas-las-teorias-sobre-el-origen-real-de-la-gravedad.md (YouTube c_OG6HALDKI, canal Bitacora del Cosmos, 2026-08-25, ES con subs automáticos, 21:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — divulgación de física fundamental: recorrido cronológico de 10 teorías de la gravedad, de Newton (1687) a la propuesta informacional de Vopson (2025).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-08-26-todas-las-teorias-sobre-el-origen-real-de-la-gravedad.md (YouTube c_OG6HALDKI, canal Bitacora del Cosmos, 2026-08-25, ES con subs automáticos, 21:31).
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación de física fundamental: recorrido cronológico de 10 teorías de la gravedad, de Newton (1687) a la propuesta informacional de Vopson (2025).
 
 ## Qué es
 

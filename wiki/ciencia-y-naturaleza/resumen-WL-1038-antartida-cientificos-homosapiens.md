@@ -1,8 +1,8 @@
 # WL-1038 — ¿Por qué la Antártida sigue aterrorizando a los científicos? (Homosapiens)
 ![Thumbnail](https://i.ytimg.com/vi/9x3TDT3Gyc4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-01-por-que-la-antartida-sigue-aterrorizando-a-los-cientificos.md (YouTube 9x3TDT3Gyc4, canal Homosapiens, 2026-11-01, ES con subs automáticos, 18:22).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — divulgación científica con desmontaje de teorías conspirativas.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-01-por-que-la-antartida-sigue-aterrorizando-a-los-cientificos.md (YouTube 9x3TDT3Gyc4, canal Homosapiens, 2026-11-01, ES con subs automáticos, 18:22).
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación científica con desmontaje de teorías conspirativas.
 
 ## Qué es
 

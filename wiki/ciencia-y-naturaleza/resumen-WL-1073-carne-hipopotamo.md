@@ -1,8 +1,8 @@
 # WL-1073 — ¿Por qué no comemos carne de hipopótamo? (VerdeSecreto)
 ![Thumbnail](https://i.ytimg.com/vi/GeVX2kwD98Y/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-05-por-que-no-comemos-carne-de-hipopotamo.md (YouTube GeVX2kwD98Y, canal VerdeSecreto, 2026-09-05, ES con subs automáticos ES, 16:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — biología, domesticación y anécdota histórica (Estados Unidos 1910).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-09-05-por-que-no-comemos-carne-de-hipopotamo.md (YouTube GeVX2kwD98Y, canal VerdeSecreto, 2026-09-05, ES con subs automáticos ES, 16:30).
+- **Dominio**: `ciencia-y-naturaleza/` — biología, domesticación y anécdota histórica (Estados Unidos 1910).
 
 ## Qué es
 

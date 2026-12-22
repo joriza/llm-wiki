@@ -1,8 +1,8 @@
 # WL-931 — ¿Y si la venganza fuera algo bueno? Lo que la ciencia descubrió (Roxana Kreimer)
 ![Thumbnail](https://i.ytimg.com/vi/t5NBtNx06TY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-07-25-y-si-la-venganza-fuera-algo-bueno-lo-que-la-ciencia-descubrio.md (YouTube t5NBtNx06TY, canal Roxana Kreimer, 2026-07-25, es con subs automáticos es, 40:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — ciencia cognitiva y filosofía moral del impulso de venganza (candidato alternativo: general/ por su mitad filosófico-jurídica).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-07-25-y-si-la-venganza-fuera-algo-bueno-lo-que-la-ciencia-descubrio.md (YouTube t5NBtNx06TY, canal Roxana Kreimer, 2026-07-25, es con subs automáticos es, 40:30).
+- **Dominio**: `ciencia-y-naturaleza/` — ciencia cognitiva y filosofía moral del impulso de venganza (candidato alternativo: general/ por su mitad filosófico-jurídica).
 
 ## Qué es
 

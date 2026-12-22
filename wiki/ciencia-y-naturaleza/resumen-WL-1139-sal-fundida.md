@@ -1,8 +1,8 @@
 # WL-1139 — Sal fundida: el líquido más peligroso (Thoisoi ES)
 ![Thumbnail](https://i.ytimg.com/vi/7BpAOEqIY18/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-sal-fundida-el-liquido-mas-peligroso.md (YouTube 7BpAOEqIY18, canal Thoisoi ES, 2026-11-14, ES con subs automáticos, 21:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — química experimental (eutécticos, oxidación, cristales) con aplicaciones industriales; la parte energética tocaría electronica-y-energia/.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-14-sal-fundida-el-liquido-mas-peligroso.md (YouTube 7BpAOEqIY18, canal Thoisoi ES, 2026-11-14, ES con subs automáticos, 21:50).
+- **Dominio**: `ciencia-y-naturaleza/` — química experimental (eutécticos, oxidación, cristales) con aplicaciones industriales; la parte energética tocaría electronica-y-energia/.
 
 ## Qué es
 

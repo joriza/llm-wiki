@@ -1,8 +1,8 @@
 # WL-1167 — Por qué no se puede hundir un portaaviones con un solo misil (Inside The Giants)
 ![Thumbnail](https://i.ytimg.com/vi/YxKaECzQ4-4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-12-.md (YouTube YxKaECzQ4-4, canal Inside The Giants, 2026-12-12, EN con subs automáticos, 30:58).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — ingeniería naval, física de explosiones e historia militar; ningún dominio militar propio, es la categoría de ciencia/tecnología aplicada más cercana.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-12-12-.md (YouTube YxKaECzQ4-4, canal Inside The Giants, 2026-12-12, EN con subs automáticos, 30:58).
+- **Dominio**: `ciencia-y-naturaleza/` — ingeniería naval, física de explosiones e historia militar; ningún dominio militar propio, es la categoría de ciencia/tecnología aplicada más cercana.
 
 ## Qué es
 

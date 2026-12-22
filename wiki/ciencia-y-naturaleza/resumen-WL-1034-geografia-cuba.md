@@ -1,8 +1,8 @@
 # WL-1034 — ¿Por qué la geografía de Cuba es única en el mundo? (Planeta al Descubierto)
 ![Thumbnail](https://i.ytimg.com/vi/DI6gvqENrLo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-30-por-que-la-geografia-de-cuba-es-unica-en-el-mundo.md (YouTube DI6gvqENrLo, canal Planeta al Descubierto, 2026-10-30, ES con subs automáticos, 21:26).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — geografía, geología, biodiversidad y clima en formato divulgativo.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-30-por-que-la-geografia-de-cuba-es-unica-en-el-mundo.md (YouTube DI6gvqENrLo, canal Planeta al Descubierto, 2026-10-30, ES con subs automáticos, 21:26).
+- **Dominio**: `ciencia-y-naturaleza/` — geografía, geología, biodiversidad y clima en formato divulgativo.
 
 ## Qué es
 

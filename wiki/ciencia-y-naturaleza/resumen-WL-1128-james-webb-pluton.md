@@ -1,8 +1,8 @@
 # WL-1128 — James Webb acaba de observar Plutón por primera vez y es impactante (Misterio Celeste)
 ![Thumbnail](https://i.ytimg.com/vi/ahNg1-lLkvQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-28-james-webb-acaba-de-observar-pluton-por-primera-vez-y-es-impactante.md (YouTube ahNg1-lLkvQ, canal Misterio Celeste, 2026-10-28, ES con subs automáticos, 30:00).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — divulgación astronómica sobre las observaciones de Webb a Plutón y Caronte.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-28-james-webb-acaba-de-observar-pluton-por-primera-vez-y-es-impactante.md (YouTube ahNg1-lLkvQ, canal Misterio Celeste, 2026-10-28, ES con subs automáticos, 30:00).
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación astronómica sobre las observaciones de Webb a Plutón y Caronte.
 
 ## Qué es
 

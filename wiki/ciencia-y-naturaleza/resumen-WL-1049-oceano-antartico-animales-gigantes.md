@@ -1,8 +1,8 @@
 # WL-1049 — ¿Por Qué El Océano Antártico Convierte A Los Animales En Gigantes? (La Teoría de lo Profundo)
 ![Thumbnail](https://i.ytimg.com/vi/mqKrz3IS8Xs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-05-por-que-el-oceano-antartico-convierte-a-los-animales-en-gigantes.md (YouTube mqKrz3IS8Xs, canal La Teoría de lo Profundo, 2026-11-05, es con subs automáticos, 26:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — documental de biología marina y ecología polar; encaja directamente en el dominio de ciencia y naturaleza.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-05-por-que-el-oceano-antartico-convierte-a-los-animales-en-gigantes.md (YouTube mqKrz3IS8Xs, canal La Teoría de lo Profundo, 2026-11-05, es con subs automáticos, 26:31).
+- **Dominio**: `ciencia-y-naturaleza/` — documental de biología marina y ecología polar; encaja directamente en el dominio de ciencia y naturaleza.
 
 ## Qué es
 

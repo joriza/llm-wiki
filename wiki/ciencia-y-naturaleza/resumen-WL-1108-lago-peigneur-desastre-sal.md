@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/kDFUOIxxWvc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-12-el-lago-que-se-trago-todo-desaparecio-en-solo-3-horas-lago-peigneur.md (YouTube kDFUOIxxWvc, canal Global Archive, 2026-10-12, ES-419 con subs manuales, 52:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — desastre industrial documentado: geología de domos salinos, hidrogeología y gestión de riesgo.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-12-el-lago-que-se-trago-todo-desaparecio-en-solo-3-horas-lago-peigneur.md (YouTube kDFUOIxxWvc, canal Global Archive, 2026-10-12, ES-419 con subs manuales, 52:52).
+- **Dominio**: `ciencia-y-naturaleza/` — desastre industrial documentado: geología de domos salinos, hidrogeología y gestión de riesgo.
 
 ## Qué es
 

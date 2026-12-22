@@ -1,8 +1,8 @@
 # WL-1196 — Este El Niño acaba de igualar al de 1877. Esto fue lo que pasó entonces (Astrovía)
 ![Thumbnail](https://i.ytimg.com/vi/I0U59agWSxo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-14-este-el-nino-acaba-de-igualar-al-de-1877-esto-fue-lo-que-paso-entonces.md (YouTube I0U59agWSxo, canal Astrovía, 2026-10-14, ES con subs automáticos, 22:14).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — climatología histórica (El Niño, hambruna de 1877); cruza con argentina/historia por el rol de Sudamérica (secas de Fortaleza/Ceará).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-14-este-el-nino-acaba-de-igualar-al-de-1877-esto-fue-lo-que-paso-entonces.md (YouTube I0U59agWSxo, canal Astrovía, 2026-10-14, ES con subs automáticos, 22:14).
+- **Dominio**: `ciencia-y-naturaleza/` — climatología histórica (El Niño, hambruna de 1877); cruza con argentina/historia por el rol de Sudamérica (secas de Fortaleza/Ceará).
 
 ## Qué es
 

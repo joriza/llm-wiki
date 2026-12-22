@@ -1,8 +1,8 @@
 # WL-990 — El experimento prohibido: la historia que la medicina no quiere contar (La Traumatóloga Geek)
 ![Thumbnail](https://i.ytimg.com/vi/4E7Ma9jGqvM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-el-experimento-prohibido-la-historia-que-la-medicina-no-quiere-contar.md (YouTube 4E7Ma9jGqvM, canal La Traumatóloga Geek, 2026-09-21, es (subs automáticos), 38:13).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — historia de la medicina y microbiología (tifus exantemático, vacunas); toca también historia política (Polonia ocupada, España posguerra).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-09-21-el-experimento-prohibido-la-historia-que-la-medicina-no-quiere-contar.md (YouTube 4E7Ma9jGqvM, canal La Traumatóloga Geek, 2026-09-21, es (subs automáticos), 38:13).
+- **Dominio**: `ciencia-y-naturaleza/` — historia de la medicina y microbiología (tifus exantemático, vacunas); toca también historia política (Polonia ocupada, España posguerra).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1195 — ¿La química de Breaking Bad es real o una mentira de Hollywood? (MythBusters: Cazadores de Mitos)
 ![Thumbnail](https://i.ytimg.com/vi/pm0JZFhpLcw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-13-la-quimica-de-breaking-bad-es-real-o-una-mentira-de-hollywood-mythbusters-cazado.md (YouTube pm0JZFhpLcw, canal MythBusters: Cazadores de Mitos, 2026-10-13, ES con subs automáticos, 32:41).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — divulgación de química aplicada (ácidos, explosivos) con método experimental riguroso; candidata a cruzarse con [[ia-media-generativa]] solo por la franquicia televisiva.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-13-la-quimica-de-breaking-bad-es-real-o-una-mentira-de-hollywood-mythbusters-cazado.md (YouTube pm0JZFhpLcw, canal MythBusters: Cazadores de Mitos, 2026-10-13, ES con subs automáticos, 32:41).
+- **Dominio**: `ciencia-y-naturaleza/` — divulgación de química aplicada (ácidos, explosivos) con método experimental riguroso; candidata a cruzarse con [[ia-media-generativa]] solo por la franquicia televisiva.
 
 ## Qué es
 

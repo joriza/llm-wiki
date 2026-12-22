@@ -1,8 +1,8 @@
 # WL-1142 — Todo lo que sabemos del lago Baikal y por qué se está abriendo (Coordenada Crítica)
 ![Thumbnail](https://i.ytimg.com/vi/O-x6b7KBv_M/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-16-todo-lo-que-sabemos-del-lago-baikal-y-por-que-se-esta-abriendo.md (YouTube O-x6b7KBv_M, canal Coordenada Crítica, 2026-11-16, ES con subtítulos manuales, 13:48).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — geología de rifts, limnología y cambio climático en lagos.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-16-todo-lo-que-sabemos-del-lago-baikal-y-por-que-se-esta-abriendo.md (YouTube O-x6b7KBv_M, canal Coordenada Crítica, 2026-11-16, ES con subtítulos manuales, 13:48).
+- **Dominio**: `ciencia-y-naturaleza/` — geología de rifts, limnología y cambio climático en lagos.
 
 ## Qué es
 

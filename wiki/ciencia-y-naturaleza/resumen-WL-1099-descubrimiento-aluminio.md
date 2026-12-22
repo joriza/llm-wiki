@@ -1,8 +1,8 @@
 # WL-1099 — ¿Cómo descubrieron los humanos el aluminio? (Fosil Metal)
 ![Thumbnail](https://i.ytimg.com/vi/Mn0BNi9mqDI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-07-como-descubrieron-los-humanos-el-aluminio.md (YouTube Mn0BNi9mqDI, canal Fosil Metal, 2026-10-07, ES con subs automáticos, 18:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — historia del descubrimiento de un metal (química, electrólisis, energía); candidata alternativa electronica-y-energia/ por el eje energía-electrólisis.
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-10-07-como-descubrieron-los-humanos-el-aluminio.md (YouTube Mn0BNi9mqDI, canal Fosil Metal, 2026-10-07, ES con subs automáticos, 18:42).
+- **Dominio**: `ciencia-y-naturaleza/` — historia del descubrimiento de un metal (química, electrólisis, energía); candidata alternativa electronica-y-energia/ por el eje energía-electrólisis.
 
 ## Qué es
 

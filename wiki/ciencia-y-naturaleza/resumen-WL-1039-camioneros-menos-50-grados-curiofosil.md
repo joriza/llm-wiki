@@ -1,8 +1,8 @@
 # WL-1039 — ¿Cómo duermen los camioneros a −50 °C sin que el motor se averíe? (CurioFosil)
 ![Thumbnail](https://i.ytimg.com/vi/5HemqDqXJDQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-02-como-duermen-los-camioneros-a-50-c-cuando-el-motor-podria-averiarse-durante-la-n.md (YouTube 5HemqDqXJDQ, canal CurioFosil, 2026-11-02, ES con subs automáticos, 20:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ciencia-y-naturaleza/** — ingeniería de supervivencia y física aplicada (frío extremo, combustibles, termodinámica).
+- **Fuente original**: raw/ciencia-y-naturaleza/2026-11-02-como-duermen-los-camioneros-a-50-c-cuando-el-motor-podria-averiarse-durante-la-n.md (YouTube 5HemqDqXJDQ, canal CurioFosil, 2026-11-02, ES con subs automáticos, 20:52).
+- **Dominio**: `ciencia-y-naturaleza/` — ingeniería de supervivencia y física aplicada (frío extremo, combustibles, termodinámica).
 
 ## Qué es
 
