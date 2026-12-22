@@ -6171,3 +6171,6 @@ Fuente: r2jqrLGXv5U (12:25, es con subs automáticos, pub 2026-11-12). Tramo 114
 ## [2026-12-19] ingesta | WL-1134 — Tú vs un piloto: qué hace cada uno cuando el coche no obedece (boxboxlabs)
 Fuente: PD4McdUXXVo (12:16, es con subs automáticos, pub 2026-11-12). Tramo 114, relevo 47 — WL-1134, dinámica vehicular divulgativa: cada caso se resuelve gestionando la transferencia de peso y el límite del neumático; el simulador aparece como laboratorio seguro (jugar solo con el acelerador, comparar frenadas seco/mojado). Sin dominio técnico propio en la wiki — previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1135 — 15 sitios web brutales que deberías guardar en favoritos (El Androide Feliz)
+Fuente: vy587lRWmv0 (08:20, es con subs automáticos, pub 2026-11-13). Tramo 114, relevo 47 — WL-1135, listado de utilidades web sin instalación; las más valiosas para la wiki son las de seguridad/privacidad (VirusTotal, Blacklight) y el detector de imágenes IA (ZeroGPT), que cruzan con estafas-y-consumidor/ e ia-media-generativa/. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
