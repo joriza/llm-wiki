@@ -10,7 +10,7 @@ Consolidación aplazada por diseño en el cierre del tramo (log 2026-12-19): pá
 - S5: propuestas de división de dominios SOLO como propuesta al usuario, sin ejecutar.
 
 ## Tasks
-- T1 (S2): revisar los 9 pares duplicados; decidir mismo-video vs videos-distintos; fusionar/cruzar según evidencia; registrar en log.md.
+- T1 (S2) ✅ commit 122f627a6: revisar los 9 pares duplicados; decidir mismo-video vs videos-distintos; fusionar/cruzar según evidencia; registrar en log.md.
 - T2 (S3): páginas de concepto transversales emergentes del tramo 114 (temas repetidos en ≥3 fuentes de dominios distintos).
 - T3 (S3): páginas de entidad para canales/personas con ≥3 fuentes nuevas del tramo sin página.
 - T4 (S1): cruces [[...]] desde resúmenes del tramo hacia las páginas nuevas.
@@ -19,3 +19,4 @@ Consolidación aplazada por diseño en el cierre del tramo (log 2026-12-19): pá
 
 ## Log
 - L1: "realice el lint" → lint ejecutado (log.md 2026-12-22, commit 975711555); usuario aprobó consolidación con "si".
+- L2: T1 completo (worker mxytjdyl-1-2df0 + integración): 9 pares = mismo video; WL-748/WL-1172 distintos. 9 descartados retirados (git rm), filas de index limpias, log.md registrado. Commit 122f627a6.
