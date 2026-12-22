@@ -1,8 +1,8 @@
 # WL-1069 — Atomic AI Tutorial Completo: potencia tus modelos de IA con subtareas (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/iCokaxKK8_I/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-30-atomic-ai-tutorial-completo-potencia-tus-modelos-de-ia-con-subtareas.md (YouTube iCokaxKK8_I, canal Nichonauta, 2026-08-30, ES con subs automáticos, 12:03).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — proxy local que compensa modelos pequeños con descomposición de tareas; encaja con la línea de la wiki sobre llama.cpp, modelos 2B–4B cuantizados y Open Code.
+- **Fuente original**: raw/ia-local/2026-08-30-atomic-ai-tutorial-completo-potencia-tus-modelos-de-ia-con-subtareas.md (YouTube iCokaxKK8_I, canal Nichonauta, 2026-08-30, ES con subs automáticos, 12:03).
+- **Dominio**: `ia-local/` — proxy local que compensa modelos pequeños con descomposición de tareas; encaja con la línea de la wiki sobre llama.cpp, modelos 2B–4B cuantizados y Open Code.
 
 ## Qué es
 

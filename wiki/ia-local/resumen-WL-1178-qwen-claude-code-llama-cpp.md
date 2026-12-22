@@ -1,7 +1,7 @@
 # WL-1178 — Qwen en Claude Code: programación LOCAL con IA y llama.cpp (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/DRcknO84EZk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-08-qwen-en-claude-code-programacion-local-con-ia-y-llama-cpp.md (YouTube DRcknO84EZk, canal Nichonauta, 2026-09-08, ES con subs automáticos, 15:52).
+- **Fuente original**: raw/ia-local/2026-09-08-qwen-en-claude-code-programacion-local-con-ia-y-llama-cpp.md (YouTube DRcknO84EZk, canal Nichonauta, 2026-09-08, ES con subs automáticos, 15:52).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/**
 
 ## Qué es

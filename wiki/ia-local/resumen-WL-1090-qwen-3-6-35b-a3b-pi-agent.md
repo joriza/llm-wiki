@@ -1,8 +1,8 @@
 # WL-1090 — Qwen 3.6 35B A3B en Pi Agent: más inteligente y rápido con MoE (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/MFf8WPXHESw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-qwen-3-6-35b-a3b-en-pi-agent-mas-inteligente-y-rapido-con-moe.md (YouTube MFf8WPXHESw, canal Nichonauta, 2026-09-21, es con subs automáticos, 13:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — prueba de un MoE de 35B (3B activos) en llama.cpp + Pi Agent con GPU modesta de 12 GB.
+- **Fuente original**: raw/ia-local/2026-09-21-qwen-3-6-35b-a3b-en-pi-agent-mas-inteligente-y-rapido-con-moe.md (YouTube MFf8WPXHESw, canal Nichonauta, 2026-09-21, es con subs automáticos, 13:50).
+- **Dominio**: `ia-local/` — prueba de un MoE de 35B (3B activos) en llama.cpp + Pi Agent con GPU modesta de 12 GB.
 
 ## Qué es
 

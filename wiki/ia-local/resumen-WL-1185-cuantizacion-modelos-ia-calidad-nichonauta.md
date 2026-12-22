@@ -1,8 +1,8 @@
 # WL-1185 — Cuantización de modelos de IA: ¿realmente se pierde calidad? (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/SyLPqEO0YUU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-23-cuantizacion-de-modelos-de-ia-realmente-se-pierde-calidad.md (YouTube SyLPqEO0YUU, canal Nichonauta, 2026-09-23, ES con subs automáticos, 10:06).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — prueba comparativa de inferencia local (GGUF Q4 + KV cache cuantizada) en hardware de consumo.
+- **Fuente original**: raw/ia-local/2026-09-23-cuantizacion-de-modelos-de-ia-realmente-se-pierde-calidad.md (YouTube SyLPqEO0YUU, canal Nichonauta, 2026-09-23, ES con subs automáticos, 10:06).
+- **Dominio**: `ia-local/` — prueba comparativa de inferencia local (GGUF Q4 + KV cache cuantizada) en hardware de consumo.
 
 ## Qué es
 

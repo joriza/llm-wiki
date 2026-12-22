@@ -1,8 +1,8 @@
 # WL-1210 — Primer vistazo a Qwen 4: qué es real y qué es rumor (Jorge Marfil)
 ![Thumbnail](https://i.ytimg.com/vi/UP2g330Nj14/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-16-primer-vistazo-a-qwen-4-que-es-real-y-que-es-rumor.md (YouTube UP2g330Nj14, canal Jorge Marfil, 2026-11-16, ES con subs automáticos, 40:51).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — análisis del ecosistema Qwen para correr modelos en hardware propio (VRAM, RAM, cuantización, MoE); encaja en ia-local/ o en frontera-industria-ia/.
+- **Fuente original**: raw/ia-local/2026-11-16-primer-vistazo-a-qwen-4-que-es-real-y-que-es-rumor.md (YouTube UP2g330Nj14, canal Jorge Marfil, 2026-11-16, ES con subs automáticos, 40:51).
+- **Dominio**: `ia-local/` — análisis del ecosistema Qwen para correr modelos en hardware propio (VRAM, RAM, cuantización, MoE); encaja en ia-local/ o en frontera-industria-ia/.
 
 ## Qué es
 

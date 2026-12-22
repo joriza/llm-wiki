@@ -1,7 +1,7 @@
 # WL-961 — Gemma 4 E4B: ¿es realmente más inteligente que el E2B? (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/NYcH2wHmzNQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-05-gemma-4-e4b-es-realmente-mas-inteligente-que-el-e2b.md (YouTube NYcH2wHmzNQ, canal Nichonauta, 2026-09-04, español con subs automáticos, 07:27).
+- **Fuente original**: raw/ia-local/2026-09-05-gemma-4-e4b-es-realmente-mas-inteligente-que-el-e2b.md (YouTube NYcH2wHmzNQ, canal Nichonauta, 2026-09-04, español con subs automáticos, 07:27).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/**.
 
 ## Qué es

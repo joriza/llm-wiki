@@ -1,8 +1,8 @@
 # WL-1252 — Esta nueva caché hace que la IA local sea 2 veces más rápida (Cognix)
 ![Thumbnail](https://i.ytimg.com/vi/Ac_imYXldYo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-13-esta-nueva-cache-hace-que-la-ia-local-sea-2-veces-mas-rapida.md (YouTube Ac_imYXldYo, canal Cognix, 2026-10-13, ES con subs automáticos, 11:12).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — inferencia local de MoE en hardware de consumo (decisión en consolidación).
+- **Fuente original**: raw/ia-local/2026-10-13-esta-nueva-cache-hace-que-la-ia-local-sea-2-veces-mas-rapida.md (YouTube Ac_imYXldYo, canal Cognix, 2026-10-13, ES con subs automáticos, 11:12).
+- **Dominio**: `ia-local/` — inferencia local de MoE en hardware de consumo (decisión en consolidación).
 
 ## Qué es
 

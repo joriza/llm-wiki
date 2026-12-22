@@ -1,8 +1,8 @@
 # WL-1096 — Compilar llama.cpp [Comparativa] ¿Vale la pena frente al precompilado? (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/R94y_vpg_UM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-28-compilar-llama-cpp-comparativa-vale-la-pena-frente-al-precompilado.md (YouTube R94y_vpg_UM, canal Nichonauta, 2026-09-27, ES con subs automáticos, 08:53).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — motor local (llama.cpp) con compilación CUDA: según la regla del tramo, motor/hardware local → ia-local/.
+- **Fuente original**: raw/ia-local/2026-09-28-compilar-llama-cpp-comparativa-vale-la-pena-frente-al-precompilado.md (YouTube R94y_vpg_UM, canal Nichonauta, 2026-09-27, ES con subs automáticos, 08:53).
+- **Dominio**: `ia-local/` — motor local (llama.cpp) con compilación CUDA: según la regla del tramo, motor/hardware local → ia-local/.
 
 ## Qué es
 

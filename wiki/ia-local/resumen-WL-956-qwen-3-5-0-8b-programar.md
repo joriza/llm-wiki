@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/fGyLXOACW9k/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-01-qwen-3-5-0-8b-sirve-para-programar-prueba-de-rendimiento-y-codigo.md (YouTube fGyLXOACW9k, canal Nichonauta, 2026-09-01, ES con subs automáticos, 08:05).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — benchmark de un modelo LLM pequeño sin cuantizar para generación de código.
+- **Fuente original**: raw/ia-local/2026-09-01-qwen-3-5-0-8b-sirve-para-programar-prueba-de-rendimiento-y-codigo.md (YouTube fGyLXOACW9k, canal Nichonauta, 2026-09-01, ES con subs automáticos, 08:05).
+- **Dominio**: `ia-local/` — benchmark de un modelo LLM pequeño sin cuantizar para generación de código.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1106 — Qwen 3.8B de 177B a TODA VELOCIDAD con solo 12 GB de VRAM (Cognix)
 ![Thumbnail](https://i.ytimg.com/vi/Iy7kst7JbVs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-qwen-3-8b-de-177b-a-toda-velocidad-con-solo-12-gb-de-vram.md (YouTube Iy7kst7JbVs, canal Cognix, 2026-10-11, es (rioplatense) con subs automáticos, 20:58).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — motor de inferencia Strata, MoE fuera de la GPU y prefill como métrica decisiva.
+- **Fuente original**: raw/ia-local/2026-10-11-qwen-3-8b-de-177b-a-toda-velocidad-con-solo-12-gb-de-vram.md (YouTube Iy7kst7JbVs, canal Cognix, 2026-10-11, es (rioplatense) con subs automáticos, 20:58).
+- **Dominio**: `ia-local/` — motor de inferencia Strata, MoE fuera de la GPU y prefill como métrica decisiva.
 
 ## Qué es
 

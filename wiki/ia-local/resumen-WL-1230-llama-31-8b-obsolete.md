@@ -1,8 +1,8 @@
 # WL-1230 — Llama 3.1 8B: ¿sigue siendo valioso o ya es obsoleto? (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/ZiidlVYPIQ4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-02-llama-3-1-8b-sigue-siendo-valioso-o-ya-es-obsoleto.md (YouTube ZiidlVYPIQ4, canal Nichonauta, 2026-09-02, ES con subs automáticos, 07:33).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — review de un modelo local histórico y comparación con alternativas actuales, eje central del dominio.
+- **Fuente original**: raw/ia-local/2026-09-02-llama-3-1-8b-sigue-siendo-valioso-o-ya-es-obsoleto.md (YouTube ZiidlVYPIQ4, canal Nichonauta, 2026-09-02, ES con subs automáticos, 07:33).
+- **Dominio**: `ia-local/` — review de un modelo local histórico y comparación con alternativas actuales, eje central del dominio.
 
 ## Qué es
 

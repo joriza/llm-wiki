@@ -1,8 +1,8 @@
 # WL-943 — FreeToken me Decepcionó: ¿Realmente es más RÁPIDO que llama.cpp? (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/T1o7X2Uz4oo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-freetoken-me-decepciono-realmente-es-mas-rapido-que-llama-cpp.md (YouTube T1o7X2Uz4oo, canal Nichonauta, 2026-08-27, ES con subs automáticos, 07:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — benchmark de inferencia local de MoE (decisión final en consolidación).
+- **Fuente original**: raw/ia-local/2026-08-27-freetoken-me-decepciono-realmente-es-mas-rapido-que-llama-cpp.md (YouTube T1o7X2Uz4oo, canal Nichonauta, 2026-08-27, ES con subs automáticos, 07:30).
+- **Dominio**: `ia-local/` — benchmark de inferencia local de MoE (decisión final en consolidación).
 
 ## Qué es
 

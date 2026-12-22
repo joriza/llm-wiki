@@ -1,8 +1,8 @@
 # WL-1204 — Espié a mi IA local… y descubrí algo inesperado (Cognix)
 ![Thumbnail](https://i.ytimg.com/vi/WdOLEwGuEN8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-26-espie-a-mi-ia-local-y-descubri-algo-inesperado.md (YouTube WdOLEwGuEN8, canal Cognix, 2026-10-26, es (rioplatense) con subs automáticos, 15:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — auditoría empírica de privacidad de Ollama/LM Studio/Jan/llama.cpp; central en el dominio de IA local de la wiki.
+- **Fuente original**: raw/ia-local/2026-10-26-espie-a-mi-ia-local-y-descubri-algo-inesperado.md (YouTube WdOLEwGuEN8, canal Cognix, 2026-10-26, es (rioplatense) con subs automáticos, 15:52).
+- **Dominio**: `ia-local/` — auditoría empírica de privacidad de Ollama/LM Studio/Jan/llama.cpp; central en el dominio de IA local de la wiki.
 
 ## Qué es
 

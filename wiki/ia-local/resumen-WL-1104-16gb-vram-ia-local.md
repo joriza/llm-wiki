@@ -1,8 +1,8 @@
 # WL-1104 — ¿16 GB de VRAM alcanzan para un máster en Derecho con IA LOCAL? (Cognix)
 ![Thumbnail](https://i.ytimg.com/vi/OFO-Uo-O6Mk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-16-gb-de-vram-alcanzan-para-un-master-en-derecho-con-ia-local.md (YouTube OFO-Uo-O6Mk, canal Cognix, 2026-10-11, es (rioplatense) con subs automáticos, 20:37).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — análisis técnico-honesto del hardware mínimo para IA local y la economía de la placa.
+- **Fuente original**: raw/ia-local/2026-10-11-16-gb-de-vram-alcanzan-para-un-master-en-derecho-con-ia-local.md (YouTube OFO-Uo-O6Mk, canal Cognix, 2026-10-11, es (rioplatense) con subs automáticos, 20:37).
+- **Dominio**: `ia-local/` — análisis técnico-honesto del hardware mínimo para IA local y la economía de la placa.
 
 ## Qué es
 

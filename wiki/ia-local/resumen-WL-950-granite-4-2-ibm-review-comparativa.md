@@ -1,8 +1,8 @@
 # WL-950 — Granite 4.2: ¿Vale la pena este Nuevo Modelo de IBM? Review y COMPARATIVA (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/CuvIvOnhUjc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-28-granite-4-2-vale-la-pena-este-nuevo-modelo-de-ibm-review-y-comparativa.md (YouTube CuvIvOnhUjc, canal Nichonauta, 2026-08-28, es con subs automáticos, 10:13).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — review de un LLM abierto ejecutado en local (llama.cpp/GGUF) con comparativa de benchmarks prácticos y consumo de memoria.
+- **Fuente original**: raw/ia-local/2026-08-28-granite-4-2-vale-la-pena-este-nuevo-modelo-de-ibm-review-y-comparativa.md (YouTube CuvIvOnhUjc, canal Nichonauta, 2026-08-28, es con subs automáticos, 10:13).
+- **Dominio**: `ia-local/` — review de un LLM abierto ejecutado en local (llama.cpp/GGUF) con comparativa de benchmarks prácticos y consumo de memoria.
 
 ## Qué es
 

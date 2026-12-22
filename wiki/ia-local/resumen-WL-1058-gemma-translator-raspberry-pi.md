@@ -1,8 +1,8 @@
 # WL-1058 — Build the Gemma Translator: No Internet Required (DroneBot Workshop)
 ![Thumbnail](https://i.ytimg.com/vi/tyELRiuEG40/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-23-build-the-gemma-translator-no-internet-required.md (YouTube tyELRiuEG40, canal DroneBot Workshop, 2026-08-23, es-US con subs automáticos, 27:02).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — traductor de voz autónomo con modelos locales en Raspberry Pi.
+- **Fuente original**: raw/ia-local/2026-08-23-build-the-gemma-translator-no-internet-required.md (YouTube tyELRiuEG40, canal DroneBot Workshop, 2026-08-23, es-US con subs automáticos, 27:02).
+- **Dominio**: `ia-local/` — traductor de voz autónomo con modelos locales en Raspberry Pi.
 
 ## Qué es
 

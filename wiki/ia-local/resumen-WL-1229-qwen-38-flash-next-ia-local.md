@@ -1,8 +1,8 @@
 # WL-1229 — Mejor que DeepSeek V4 Pro en mi PC: Qwen 3.8 Flash Next es increíble (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/RirKlGTe9fE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-28-mejor-que-deepseek-v4-pro-en-mi-pc-qwen-3-8-flash-next-es-increible.md (YouTube RirKlGTe9fE, canal Nichonauta, 2026-08-27, ES con subs automáticos, 09:59).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — prueba de un MoE de pesos abiertos recién salido, corriendo en hardware de consumo con llama.cpp.
+- **Fuente original**: raw/ia-local/2026-08-28-mejor-que-deepseek-v4-pro-en-mi-pc-qwen-3-8-flash-next-es-increible.md (YouTube RirKlGTe9fE, canal Nichonauta, 2026-08-27, ES con subs automáticos, 09:59).
+- **Dominio**: `ia-local/` — prueba de un MoE de pesos abiertos recién salido, corriendo en hardware de consumo con llama.cpp.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1254 — Ya no necesitas una GPU enorme (Qwen 3.8 Flash Next) (Jorge Marfil)
 ![Thumbnail](https://i.ytimg.com/vi/dOodDUDYd0U/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-17-ya-no-necesitas-una-gpu-enorme-qwen-3-8-flash-next.md (YouTube dOodDUDYd0U, canal Jorge Marfil, 2026-10-17, ES con subs automáticos, 30:59).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — arquitectura de LLM abiertos para hardware de consumo (decisión en consolidación).
+- **Fuente original**: raw/ia-local/2026-10-17-ya-no-necesitas-una-gpu-enorme-qwen-3-8-flash-next.md (YouTube dOodDUDYd0U, canal Jorge Marfil, 2026-10-17, ES con subs automáticos, 30:59).
+- **Dominio**: `ia-local/` — arquitectura de LLM abiertos para hardware de consumo (decisión en consolidación).
 
 ## Qué es
 

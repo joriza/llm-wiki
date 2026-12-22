@@ -1,8 +1,8 @@
 # WL-1215 — Ejecuta modelos LLM enormes en tu portátil patata (AirLLM) (Jorge Marfil)
 ![Thumbnail](https://i.ytimg.com/vi/oX0cSAEUQU4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-28-ejecuta-modelos-llm-enormes-en-tu-portatil-patata-airllm.md (YouTube oX0cSAEUQU4, canal Jorge Marfil, 2026-11-28, ES con subs automáticos, 41:08).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — análisis riguroso de AirLLM y motores de inferencia local con VRAM mínima.
+- **Fuente original**: raw/ia-local/2026-11-28-ejecuta-modelos-llm-enormes-en-tu-portatil-patata-airllm.md (YouTube oX0cSAEUQU4, canal Jorge Marfil, 2026-11-28, ES con subs automáticos, 41:08).
+- **Dominio**: `ia-local/` — análisis riguroso de AirLLM y motores de inferencia local con VRAM mínima.
 
 ## Qué es
 

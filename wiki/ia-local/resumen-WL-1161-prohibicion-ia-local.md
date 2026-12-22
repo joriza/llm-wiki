@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/bRJ93kpbgOA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-03-acaban-de-prohibir-la-ia-local-en-tu-casa-sin-que-te-des-cuenta.md (YouTube bRJ93kpbgOA, canal Teo Tokens, 2026-12-03, es con subs automáticos, 35:07).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — hardware y modelos para IA en casa, precios de memoria/GPU, cierre gradual del ecosistema abierto.
+- **Fuente original**: raw/ia-local/2026-12-03-acaban-de-prohibir-la-ia-local-en-tu-casa-sin-que-te-des-cuenta.md (YouTube bRJ93kpbgOA, canal Teo Tokens, 2026-12-03, es con subs automáticos, 35:07).
+- **Dominio**: `ia-local/` — hardware y modelos para IA en casa, precios de memoria/GPU, cierre gradual del ecosistema abierto.
 
 ## Qué es
 

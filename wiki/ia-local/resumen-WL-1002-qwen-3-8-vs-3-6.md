@@ -1,8 +1,8 @@
 # WL-1002 — Qwen 3.8 me decepcionó: la verdad tras la comparación con Qwen 3.6 (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/Zx9hXpCemZQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-24-qwen-3-8-me-decepciono-la-verdad-tras-la-comparacion-con-qwen-3-6.md (YouTube Zx9hXpCemZQ, canal Nichonauta, 2026-09-24, ES con subs automáticos, 09:03).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-local/** — comparación empírica de dos modelos Qwen en hardware propio (VRAM/RAM, tokens/s, cuantización).
+- **Fuente original**: raw/ia-local/2026-09-24-qwen-3-8-me-decepciono-la-verdad-tras-la-comparacion-con-qwen-3-6.md (YouTube Zx9hXpCemZQ, canal Nichonauta, 2026-09-24, ES con subs automáticos, 09:03).
+- **Dominio**: `ia-local/` — comparación empírica de dos modelos Qwen en hardware propio (VRAM/RAM, tokens/s, cuantización).
 
 ## Qué es
 
