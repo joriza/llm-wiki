@@ -6198,3 +6198,6 @@ Fuente: O-x6b7KBv_M (13:48, es-ES manual subs, pub 2026-11-16). Tramo 114, relev
 ## [2026-12-19] ingesta | WL-1143 — ¿Y si vivieras el mismo día para siempre? (Evrika!)
 Fuente: ___qHU19Xjg (09:49, es auto subs, pub 2026-11-16). Tramo 114, relevo 49 — WL-1143. Narrativa ficción con ciencia real interpolada (Gödel 1949, experimento del botón de descargas, espeleólogo sin reloj): rutina que la memoria agrupa y olvida, aprendizaje como único capital acumulable, y sueño como mecanismo de consolidación/cierre del día. Cruza desarrollo-personal y salud (sueño-memoria). Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1144 — Así se fabrican las bicicletas eléctricas y por qué son tan baratas (Earth Tech +)
+Fuente: dd4IXNn00Uc (15:30, es auto subs, pub 2026-11-17). Tramo 114, relevo 49 — WL-1144. Tesis de doble cara: escala industrial real (imanes/pilas/proveedores locales, $450 de exportación media) y recortes de seguridad que no se ven (UL omitido, fuga térmica en dominó, regulación china y CDMX 2025-2026). Útil como guía de compra: sello de seguridad, litio vs plomo, velocidad legal (25 km/h / 250 W). Previsto electronica-y-energia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
