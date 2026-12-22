@@ -5512,3 +5512,6 @@ Fuente: 9L2vFoZV4g4 (13:15, es con subs manuales, pub 2023-10-30). Tramo 114, re
 ## [2026-12-19] ingesta | WL-911 — I Discovered This Hidden Wiring Trick In An Old Forum! (LRN2DIY)
 Fuente: nMZ7KgRjVqM (09:23, es-MX con subs manuales, pub 2024-05-04). Tramo 114, relevo 2 — WL-911, técnica práctica de instalación eléctrica: pre-cableado en banco de trabajo con Wago 221 para instalar en caja en segundos, con variantes para obra nueva y reforma y trucos de velocidad/seguridad. Única fuente técnica del relevo; Previsto electronica-practica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-912 — Mejores herramientas de IA para profesores (Roxana Falasco)
+Fuente: K2Yie8Z5fLc (06:12, ES con subs automáticos, pub 2024-08-18). Tramo 114, relevo 3 — WL-912, recorrido de 5 herramientas de IA para docentes con precios de 2024: Prezi, Twinkl, Hostinger (cupón de la autora, excluido del resumen), Perplexity (PDF→cuestionarios de comprensión lectora) y DALL·E. Tesis: integrar IA en el flujo docente como productividad. Nivel divulgativo-comercial; complementa la línea educacion-ia de la wiki. Previsto educacion-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
