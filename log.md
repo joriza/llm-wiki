@@ -5888,3 +5888,6 @@ Fuente: Sj4LDrhQShU (22:16, ES con subs automáticos, pub 2026-11-01). Tramo 114
 ## [2026-12-19] ingesta | WL-1038 — ¿Por qué la Antártida sigue aterrorizando a los científicos? (Homosapiens)
 Fuente: 9x3TDT3Gyc4 (18:22, ES con subs automáticos, pub 2026-11-01). Tramo 114, relevo 28 — WL-1038, divulgación que alterna mitos antárticos (bases nazis, OVNIs, pirámides) con ciencia verificada: paisaje enterrado por Bedmap 3, lagos subglaciales activos, vida quimiosintética en Whillans con implicación astrobiológica (Europa/Encélado). Cierre: la diferencia entre «aparece en un mapa» y conocerlo. Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1039 — ¿Cómo duermen los camioneros a −50 °C sin que el motor se averíe? (CurioFosil)
+Fuente: 5HemqDqXJDQ (20:52, ES con subs automáticos, pub 2026-11-02). Tramo 114, relevo 28 — WL-1039, ingeniería de supervivencia cotidiana: el enemigo no es el frío sino el silencio (motor apagado = cuenta regresiva). Datos duros: diésel gelifica hacia −30 °C, cuerpo en reposo ~100 W, 10-15 L de combustible nocturno como seguro. Cruza con la línea de calefacción autónoma a diésel de la wiki. Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
