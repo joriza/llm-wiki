@@ -1,0 +1,25 @@
+# WL-920 — Así se inventó la escuela obligatoria: el secreto mejor guardado de la educación (Liberalístico)
+![Thumbnail](https://i.ytimg.com/vi/rB3ex6b5H4A/hqdefault.jpg)
+
+- **Fuente original**: raw/wl/tramo-114/2025-08-22-asi-se-invento-la-escuela-obligatoria-el-secreto-mejor-guardado-de-la-educacion-.md (YouTube rB3ex6b5H4A, canal Liberalístico, 2025-08-22, es-ES con subs manuales, 50:20).
+- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto educacion-ia/**
+
+## Qué es
+
+Documental ensayístico libertario (50 min) sobre el **origen de la escuela pública obligatoria**: tesis central — el modelo escolar estatal moderno no nace de Atenas ni de Esparta, sino de **Lutero y Melanchton en el Sacro Imperio del siglo XVI**, como instrumento de control ideológico, y Prusia lo perfecciona como antesala del ejército. El relato culmina con una advertencia: al ceder a los padres el derecho a educar, ¿qué pasa cuando el Estado no educa?
+
+## Conceptos clave
+
+- **Prehistoria**: dos modelos griegos — Atenas (enseñanza pública **voluntaria**, decisión familiar) vs. Esparta (niños propiedad del Estado desde los 7 años, barracón, programa uniforme). Platón en *La República* y *Las Leyes* envidia el modelo espartano: Estado perfecto sin propiedad privada, familia disuelta y **«mentiras nobles»** (γενναῖον ψεῦδος) como método educativo legítimo. El modelo libre sobrevivió dos mil años; el obligatorio no.
+- **Edad Media como mercado libre de educación**: escuelas de Iglesia y maestros privados sin permiso estatal ni títulos; grupos de vecinos contratando un maestro, aprendizajes gremiales, caridad parroquial para pobres. La educación era voluntaria, no garantizada: para el medievo el problema no era la falta de escolaridad sino la **escasez** — la alfabetización valía según utilidad (religión, guerra, oficios). Cifras citadas: hacia 1500, ~15 % de hombres urbanos y 5 % de mujeres alfabetizados; ~30 %/10 % en ciudades prósperas (Florencia, Venecia, Brujas); ~2 % rural. La brecha de género era de necesidad, no de capacidad — las élites mostraban formación femenina equiparada (Hildegarda de Bingen, Christine de Pizan, Leonor de Aquitania).
+- **El giro luterano (1517–1528)**: las 95 tesis (1517) contra un negocio de indulgencias que según el propio documental llegó a suponer 40–50 % de ingresos eclesiásticos en 1515–1517 (campaña de León X para San Pedro, con Fugger, Welser y Medici como banqueros). Lutero —que venció al Papado con pensamiento crítico— teme precisamente ese arma y propone el antídoto: carta a los gobernantes (1524) pidiendo **escolarización obligatoria** «como se obliga a empuñar armas». Pacto con los príncipes: recursos, inspectores, impuestos nuevos y súbditos leales. Primeras escuelas públicas luteranas en Gotha (1524); **Plan Escolar Sajón** de Lutero y Melanchton (1528): primer currículum sistemático por asignaturas y edades para toda la población por igual; primera ley de escolaridad obligatoria (Wurtemberg, 1529), con multas, inspectores y cárcel para padres remisos.
+- **Prusia como fábrica de obediencia**: Federico el Grande extiende la obligatoriedad a las niñas (1763); tras 1806 (derrota ante Napoleón), vom Stein elimina las escuelas privadas bajo el Ministerio del Interior (1807), examen estatal para maestros (1810), prueba de graduación obligatoria (1812), **Krümpersystem** (1814, reservistas instruidos 12 meses dentro del límite de 42.000 del Congreso de Viena) y prohibición de contratar profesionales sin título estatal (1834). «El aula era el primer cuartel»: soldado instruido **obedece mejor**, plus recaudatorio y burocracia creciente en bucle (más Estado → más funcionarios titulados → más impuestos).
+- **Difusión mundial**: Calvino en Ginebra (1536) replica el sistema; vía Knox (Escocia), hugonotes (Francia), Juana de Albret (Navarra), Holanda (1609) y los puritanos de Nueva Inglaterra hacia América; Japón lo importa en la restauración Meiji, luego China. Las «pedagogías activas» (Rousseau, Pestalozzi, s. XVIII) son anteriores a las vendidas como novedad.
+- **Efectos y crítica final**: la alfabetización alemana sí despegó (2 % → ~35 % rural en un siglo; ciudades 25 % → 60 % en el XVIII) — el sistema «funcionó», al precio de disciplinar: educar (enseñar por qué existe la norma) vs. **adoctrinar** («no cruces porque está rojo»), dogmas incuestionables generación tras generación. Citas de Lord Acton y Federico el Grande («un pueblo instruido puede ser gobernado con mayor facilidad») sostienen la lectura instrumental.
+- **Tesis del canal**: la escuela obligatoria es una extensión del servicio militar y un monopolio estatal del «espacio moral»; la pregunta abierta es el riesgo de la palanca única en manos del Estado.
+
+## Relacionado
+
+- Núcleo de `educacion-ia/` para todo lo relativo a homeschooling, crítica del sistema escolar y pedagogías alternativas.
+- Cruza con fuentes de historia política de la wiki: la venta de indulgencias como operación financiera conecta con cualquier material sobre Iglesia/banca medieval (Fugger, Medici).
+- Contraste posible con la educación en Atenas vs. Esparta si la wiki incorpora fuentes clásicas.
