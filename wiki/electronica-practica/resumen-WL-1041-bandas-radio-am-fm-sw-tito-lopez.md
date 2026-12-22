@@ -1,8 +1,8 @@
 # WL-1041 — ¿Por qué los radios tenían tantas bandas? AM, FM, SW, LW, VHF y UHF (Tito López)
 ![Thumbnail](https://i.ytimg.com/vi/zjlTDnhGl-8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-02-por-que-los-radios-tenian-tantas-bandas-am-fm-sw-lw-vhf-y-uhf.md (YouTube zjlTDnhGl-8, canal Tito López, 2026-11-02, ES con subs automáticos, 19:07).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — ondas de radio, propagación y espectro (con fuerte componente nostálgico-divulgativo).
+- **Fuente original**: raw/electronica-practica/2026-11-02-por-que-los-radios-tenian-tantas-bandas-am-fm-sw-lw-vhf-y-uhf.md (YouTube zjlTDnhGl-8, canal Tito López, 2026-11-02, ES con subs automáticos, 19:07).
+- **Dominio**: `electronica-practica/` — ondas de radio, propagación y espectro (con fuerte componente nostálgico-divulgativo).
 
 ## Qué es
 

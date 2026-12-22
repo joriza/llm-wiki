@@ -1,8 +1,8 @@
 # WL-1060 — Cómo medir componentes en una placa electrónica (TR3BOL ARGENTINA)
 ![Thumbnail](https://i.ytimg.com/vi/xTpWXWoR2FI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-24-como-medir-componentes-en-una-placa-electronica-lo-que-ningun-tutorial-te-explic.md (YouTube xTpWXWoR2FI, canal TR3BOL ARGENTINA, 2026-08-24, es-419 con subs manuales, 30:22).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — medición de componentes en placas con multímetro.
+- **Fuente original**: raw/electronica-practica/2026-08-24-como-medir-componentes-en-una-placa-electronica-lo-que-ningun-tutorial-te-explic.md (YouTube xTpWXWoR2FI, canal TR3BOL ARGENTINA, 2026-08-24, es-419 con subs manuales, 30:22).
+- **Dominio**: `electronica-practica/` — medición de componentes en placas con multímetro.
 
 ## Qué es
 

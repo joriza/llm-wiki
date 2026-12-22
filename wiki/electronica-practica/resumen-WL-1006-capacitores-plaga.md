@@ -1,8 +1,8 @@
 # WL-1006 — Capacitores: el robo de la fórmula que nadie pudo probar (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/rDw8rz60U1w/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-28-capacitores-el-robo-de-la-formula-que-nadie-pudo-probar.md (YouTube rDw8rz60U1w, canal ARCHIVO DEL FUTURO, 2026-09-28, ES con subs automáticos, 25:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — falla masiva de componentes electrónicos (capacitores electrolíticos), diagnóstico físico y su historia de industria.
+- **Fuente original**: raw/electronica-practica/2026-09-28-capacitores-el-robo-de-la-formula-que-nadie-pudo-probar.md (YouTube rDw8rz60U1w, canal ARCHIVO DEL FUTURO, 2026-09-28, ES con subs automáticos, 25:31).
+- **Dominio**: `electronica-practica/` — falla masiva de componentes electrónicos (capacitores electrolíticos), diagnóstico físico y su historia de industria.
 
 ## Qué es
 

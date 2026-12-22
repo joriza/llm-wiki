@@ -1,7 +1,7 @@
 # WL-1222 — Así se recicla la batería de tu carro: cómo el ácido termina en tu detergente (Earth Tech +)
 ![Thumbnail](https://i.ytimg.com/vi/hFdHx2zgn9g/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-09-asi-se-recicla-la-bateria-de-tu-carro-como-el-acido-termina-en-tu-detergente.md (YouTube hFdHx2zgn9g, canal Earth Tech +, 2026-12-09, ES con subs automáticos, 12:38).
+- **Fuente original**: raw/electronica-practica/2026-12-09-asi-se-recicla-la-bateria-de-tu-carro-como-el-acido-termina-en-tu-detergente.md (YouTube hFdHx2zgn9g, canal Earth Tech +, 2026-12-09, ES con subs automáticos, 12:38).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-y-energia/**
 
 ## Qué es

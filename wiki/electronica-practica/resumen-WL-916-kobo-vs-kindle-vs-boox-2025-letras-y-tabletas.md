@@ -1,8 +1,8 @@
 # WL-916 — Kobo vs Kindle vs Onyx Boox ¿cuál comprar en el 2025? (Letras y Tabletas)
 ![Thumbnail](https://i.ytimg.com/vi/JYOYT_Pths8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2025-03-07-kobo-vs-kindle-vs-onyx-boox-cual-comprar-en-el-2025.md (YouTube JYOYT_Pths8, canal Letras y Tabletas, 2025-03-07, ES con subs automáticos, 17:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — guía de compra de hardware de tinta electrónica (pantallas e-ink, precios 2025, ecosistemas); alternativa: general/.
+- **Fuente original**: raw/electronica-practica/2025-03-07-kobo-vs-kindle-vs-onyx-boox-cual-comprar-en-el-2025.md (YouTube JYOYT_Pths8, canal Letras y Tabletas, 2025-03-07, ES con subs automáticos, 17:44).
+- **Dominio**: `electronica-practica/` — guía de compra de hardware de tinta electrónica (pantallas e-ink, precios 2025, ecosistemas); alternativa: general/.
 
 ## Qué es
 

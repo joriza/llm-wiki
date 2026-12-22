@@ -1,8 +1,8 @@
 # WL-930 — La verdad sobre las eBikes chinas: Lankeleisi RX600 Pro (Jesus Terreros)
 ![Thumbnail](https://i.ytimg.com/vi/RJAwmoOvVwk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-07-16-la-verdad-sobre-las-ebikes-chinas-lankeleisi-rx600-pro.md (YouTube RJAwmoOvVwk, canal Jesus Terreros, 2026-07-16, es con subs automáticos es, 11:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — análisis técnico + legalidad de eBikes económicas online (candidato alternativo: estafas-y-consumidor/ por el eje de compra segura).
+- **Fuente original**: raw/electronica-practica/2026-07-16-la-verdad-sobre-las-ebikes-chinas-lankeleisi-rx600-pro.md (YouTube RJAwmoOvVwk, canal Jesus Terreros, 2026-07-16, es con subs automáticos es, 11:42).
+- **Dominio**: `electronica-practica/` — análisis técnico + legalidad de eBikes económicas online (candidato alternativo: estafas-y-consumidor/ por el eje de compra segura).
 
 ## Qué es
 

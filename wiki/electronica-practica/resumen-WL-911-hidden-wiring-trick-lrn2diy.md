@@ -1,8 +1,8 @@
 # WL-911 — I Discovered This Hidden Wiring Trick In An Old Forum! (LRN2DIY)
 ![Thumbnail](https://i.ytimg.com/vi/nMZ7KgRjVqM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2024-05-04-i-discovered-this-hidden-wiring-trick-in-an-old-forum.md (YouTube nMZ7KgRjVqM, canal LRN2DIY, 2024-05-04, es-MX con subs manuales (doblaje), 09:23).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — técnica práctica de instalación eléctrica residencial; encaja directamente en el dominio de práctica electrónica/eléctrica.
+- **Fuente original**: raw/electronica-practica/2024-05-04-i-discovered-this-hidden-wiring-trick-in-an-old-forum.md (YouTube nMZ7KgRjVqM, canal LRN2DIY, 2024-05-04, es-MX con subs manuales (doblaje), 09:23).
+- **Dominio**: `electronica-practica/` — técnica práctica de instalación eléctrica residencial; encaja directamente en el dominio de práctica electrónica/eléctrica.
 
 ## Qué es
 

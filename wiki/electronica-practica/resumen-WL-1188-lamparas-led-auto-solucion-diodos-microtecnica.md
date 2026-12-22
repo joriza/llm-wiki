@@ -1,8 +1,8 @@
 # WL-1188 — La solución de $0,50 para que duren 4 veces más (MICROTECNICA)
 ![Thumbnail](https://i.ytimg.com/vi/Hibdwr8SOLI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-29-la-solucion-de-0-50-para-que-duren-4-veces-mas.md (YouTube Hibdwr8SOLI, canal MICROTECNICA, 2026-09-29, ES con subs automáticos, 21:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — análisis instrumental de lámparas LED automotrices y reforma térmica de $0,50.
+- **Fuente original**: raw/electronica-practica/2026-09-29-la-solucion-de-0-50-para-que-duren-4-veces-mas.md (YouTube Hibdwr8SOLI, canal MICROTECNICA, 2026-09-29, ES con subs automáticos, 21:38).
+- **Dominio**: `electronica-practica/` — análisis instrumental de lámparas LED automotrices y reforma térmica de $0,50.
 
 ## Qué es
 

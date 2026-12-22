@@ -1,8 +1,8 @@
 # WL-1144 — Así se fabrican las bicicletas eléctricas y por qué son tan baratas (Earth Tech +)
 ![Thumbnail](https://i.ytimg.com/vi/dd4IXNn00Uc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-17-asi-se-fabrican-las-bicicletas-electricas-por-que-son-tan-baratas.md (YouTube dd4IXNn00Uc, canal Earth Tech +, 2026-11-17, ES con subtítulos automáticos, 15:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-y-energia/** — baterías de litio, motores e industria; toca también consumo/seguridad (cruce con estafas-y-consumidor).
+- **Fuente original**: raw/electronica-practica/2026-11-17-asi-se-fabrican-las-bicicletas-electricas-por-que-son-tan-baratas.md (YouTube dd4IXNn00Uc, canal Earth Tech +, 2026-11-17, ES con subtítulos automáticos, 15:30).
+- **Dominio**: `electronica-practica/` — baterías de litio, motores e industria; toca también consumo/seguridad (cruce con estafas-y-consumidor).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1067 — Por qué dejamos las STEP DOWN y STEP UP (TR3BOL ARGENTINA)
 ![Thumbnail](https://i.ytimg.com/vi/7A3c34Nn_Ic/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-28-por-que-dejamos-las-step-down-y-step-up.md (YouTube 7A3c34Nn_Ic, canal TR3BOL ARGENTINA, 2026-08-27, ES con subs automáticos, 15:17).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — diseño de etapas de alimentación conmutadas (buck/boost), defectos de módulos comerciales vs diseño PCB a medida.
+- **Fuente original**: raw/electronica-practica/2026-08-28-por-que-dejamos-las-step-down-y-step-up.md (YouTube 7A3c34Nn_Ic, canal TR3BOL ARGENTINA, 2026-08-27, ES con subs automáticos, 15:17).
+- **Dominio**: `electronica-practica/` — diseño de etapas de alimentación conmutadas (buck/boost), defectos de módulos comerciales vs diseño PCB a medida.
 
 ## Qué es
 

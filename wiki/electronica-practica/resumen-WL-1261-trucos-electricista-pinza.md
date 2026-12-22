@@ -1,8 +1,8 @@
 # WL-1261 — Los 30 mejores trucos de electricista que funcionan de verdad (La Pinza de Claudio)
 ![Thumbnail](https://i.ytimg.com/vi/v024agBBF1c/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-09-los-30-mejores-trucos-de-electricista-que-funcionan-de-verdad-30-anos-con-la-pin.md (YouTube v024agBBF1c, canal La Pinza de Claudio, 2026-11-09, ES con subs automáticos, 26:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — instalación eléctrica domiciliaria, seguridad y medición con instrumentos.
+- **Fuente original**: raw/electronica-practica/2026-11-09-los-30-mejores-trucos-de-electricista-que-funcionan-de-verdad-30-anos-con-la-pin.md (YouTube v024agBBF1c, canal La Pinza de Claudio, 2026-11-09, ES con subs automáticos, 26:42).
+- **Dominio**: `electronica-practica/` — instalación eléctrica domiciliaria, seguridad y medición con instrumentos.
 
 ## Qué es
 

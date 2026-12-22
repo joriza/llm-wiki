@@ -1,8 +1,8 @@
 # WL-1068 — ¿3 Circuitos en un Caño? ¿Mezclar Luces con Tomas? (CapacitaPro)
 ![Thumbnail](https://i.ytimg.com/vi/p1i8EeWZUqk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-29-3-circuitos-en-un-cano-mezclar-luces-con-tomas-rompemos-la-norma.md (YouTube p1i8EeWZUqk, canal CapacitaPro, 2026-08-29, ES con subs automáticos, 23:18).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-y-energia/** — instalaciones eléctricas según familia de normas IEC 60364 (región IEC/AEA: Argentina, Uruguay, Paraguay, Ecuador, Perú).
+- **Fuente original**: raw/electronica-practica/2026-08-29-3-circuitos-en-un-cano-mezclar-luces-con-tomas-rompemos-la-norma.md (YouTube p1i8EeWZUqk, canal CapacitaPro, 2026-08-29, ES con subs automáticos, 23:18).
+- **Dominio**: `electronica-practica/` — instalaciones eléctricas según familia de normas IEC 60364 (región IEC/AEA: Argentina, Uruguay, Paraguay, Ecuador, Perú).
 
 ## Qué es
 

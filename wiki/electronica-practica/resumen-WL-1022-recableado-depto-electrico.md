@@ -1,8 +1,8 @@
 # WL-1022 — Cómo recablear bien un depto, completo y paso a paso (Electricista y Gasista Matriculado GB)
 ![Thumbnail](https://i.ytimg.com/vi/nVPV-5aKfTY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-15-como-re-cablear-bien-un-depto-completo-paso-a-paso.md (YouTube nVPV-5aKfTY, canal Electricista y Gasista Matriculado GB, 2026-10-15, es con subs automáticos, 29:28).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practica/** — recableado eléctrico domiciliario completo (norma AEA argentina, tablero, circuitos, puesta a tierra).
+- **Fuente original**: raw/electronica-practica/2026-10-15-como-re-cablear-bien-un-depto-completo-paso-a-paso.md (YouTube nVPV-5aKfTY, canal Electricista y Gasista Matriculado GB, 2026-10-15, es con subs automáticos, 29:28).
+- **Dominio**: `electronica-practica/` — recableado eléctrico domiciliario completo (norma AEA argentina, tablero, circuitos, puesta a tierra).
 
 ## Qué es
 

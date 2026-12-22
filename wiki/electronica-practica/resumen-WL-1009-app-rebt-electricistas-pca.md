@@ -1,8 +1,8 @@
 # WL-1009 — APP del REBT para Electricistas (Carlos | PCA Electricidad)
 ![Thumbnail](https://i.ytimg.com/vi/HpE2RWpMxxA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-04-app-del-rebt-para-electricistas.md (YouTube HpE2RWpMxxA, canal Carlos | PCA Electricidad, 2026-10-04, ES con subs automáticos, 08:33).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto electronica-practico/** — herramienta práctica sobre el Reglamento Electrotécnico de Baja Tensión (REBT) español.
+- **Fuente original**: raw/electronica-practica/2026-10-04-app-del-rebt-para-electricistas.md (YouTube HpE2RWpMxxA, canal Carlos | PCA Electricidad, 2026-10-04, ES con subs automáticos, 08:33).
+- **Dominio**: `electronica-practica/` — herramienta práctica sobre el Reglamento Electrotécnico de Baja Tensión (REBT) español.
 
 ## Qué es
 
