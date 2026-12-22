@@ -6298,3 +6298,6 @@ Fuente: X2eMvB_qp7c (08:55, ES con subs automáticos, pub 2026-09-07). Tramo 114
 ## [2026-12-19] ingesta | WL-1178 — Qwen en Claude Code: programación LOCAL con IA y llama.cpp (Nichonauta)
 Fuente: DRcknO84EZk (15:52, ES con subs automáticos, pub 2026-09-08). Tramo 114, relevo 56 — WL-1178, tutorial agéntico 100% local: Qwen 3.5 4B cuantizado en llama-server + Claude Code CLI en Windows (vars de entorno, no trucos); pruebas de herramientas, MCPs, visión y navegación de archivos con 0 fallos; tesis: el arnés y los MCPs potencian al modelo. Núcleo de ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1179 — Introducción a la programación con IA: guía completa desde cero (Nichonauta)
+Fuente: GlRHi8SmmQ0 (12:52, ES con subs automáticos, pub 2026-09-09). Tramo 114, relevo 56 — WL-1179, primer episodio del libro-curso de programación con IA de Nichonauta: enfoque dual herramientas+ingeniería, mapa de la IA (los LLM no son toda la IA) e historia de Turing al PLN; base conceptual de la serie que alimenta ia-local/. Previsto educacion-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
