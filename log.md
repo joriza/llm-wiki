@@ -5635,3 +5635,6 @@ Fuente: vbBVhmhQkBw (121:23, es con subs automáticos, pub 2026-08-27). Tramo 11
 ## [2026-12-19] ingesta | WL-952 — Lacha Lazzari educó a periodista anti-Milei: "¡No es su culpa!" (Fijap Liberal)
 Fuente: rPnbf39mDMI (15:13, ES subs automáticos, pub 2026-08-30). Tramo 114, relevo 11 — WL-952, clase magistral de economía liberal aplicada: anatomía de la tasa de interés (interés natural, riesgo, riesgo país vía bono de EE.UU.), crédito algorítmico sin freno humano, inclusión financiera «asequible» como estándar del propio Ministerio, y appel al empresario de sostener el mercado. Previsto argentina/economia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-953 — Caruso reveló la verdad tras Messi retirarse de la selección (Fulbito TV)
+Fuente: KFfZxxpolDs (14:35, ES subs automáticos, pub 2026-08-31). Tramo 114, relevo 11 — WL-953, panel deportivo en vivo ante el anuncio del retiro de Messi de la selección: la carta («me vacié»), el cierre simbólico en la final vs. Inglaterra, el factor muerte del padre (7-08) y la acusación de conflicto jugadores-AFA que Caruso viene anticipando. Hito sociocultural argentino más que pieza deportiva. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
