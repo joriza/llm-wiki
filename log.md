@@ -6015,3 +6015,6 @@ Fuente: OZ9wVTSe8VU (10:50, ES subs automáticos, pub 2026-09-12). Tramo 114, re
 ## [2026-12-19] ingesta | WL-1082 — El final de Mazinger Z (1978) que nadie recuerda (Misterios Retro)
 Fuente: VR7rCjFX660 (09:37, ES con subs automáticos, pub 2026-09-15). Tramo 114, relevo 37 — WL-1082, historia del final real de Mazinger Z: origen de Go Nagai, imperio micénico, doctor Infierno, caída de Mazinger ante Pilanias/Gratonio y relevo a Gran Mazinger; TVE solo compró ~30 capítulos y los retiró sin despedida el 16-09-1978. Relato de memoria generacional y licencias televisivas incompletas. Previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1083 — Google lanza el profesor con IA definitivo (y es gratis) (Xavier Mitjana)
+Fuente: 4_fM3Nv8BB0 (16:35, ES con subs automáticos, pub 2026-09-16). Tramo 114, relevo 37 — WL-1083, demo de Gemini 3.8 Live: razona y habla a la vez mientras ve la pantalla; tutor de deberes, app de estudio con artefactos laterales (infografías/miniapps) y soporte guiado dentro de Premiere. Tesis: el salto es la simultaneidad, no solo responder. Previsto educacion-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
