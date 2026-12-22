@@ -6457,3 +6457,6 @@ Fuente: ZiidlVYPIQ4 (07:33, ES con subs automáticos, pub 2026-09-02). Tramo 114
 ## [2026-12-19] ingesta | WL-1231 — ChatGPT, Claude y Gemini están caídos: miles de usuarios afectados (hdeleon.net)
 Fuente: vb-0C1GdxdU (00:56, ES con subs automáticos, pub 2026-09-03). Tramo 114, relevo 67 — WL-1231, video corto sobre el apagón simultáneo de los tres grandes LLM y la dependencia del dev: IA local y planes B como resiliencia. Par con WL-1233 (Astra aparece en ambos). Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1232 — Claude rompe la Hipótesis de Riemann (Math Rocks)
+Fuente: myRrOq1G_fg (21:49, ES con subs automáticos, pub 2026-09-03). Tramo 114, relevo 67 — WL-1232, divulgación del salto histórico de la IA en matemática profunda: Claude descubre la prueba que rompe la barrera del 40%, humanos la verifican y simplifican, Lean la certifica; separación de roles descubrimiento/verificación/simplificación/certificación. Par con WL-1233 (Navier-Stokes, 6 días después). Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
