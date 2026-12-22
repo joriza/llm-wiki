@@ -6325,3 +6325,6 @@ Fuente: umfFbfApSAc (49:30, ES con subs automáticos, pub 2026-09-24). Tramo 114
 ## [2026-12-19] ingesta | WL-1187 — Este ERROR con fechas está matando tus consultas (hdeleon.net)
 Fuente: LoCT067AuLc (09:24, ES con subs automáticos, pub 2026-09-28). Tramo 114, relevo 58 — WL-1187, lección de SQL sin IA: índice B-tree sobre fechas de creación (inmutables, secuenciales), el anti-patrón de funciones DAY/MONTH/YEAR que ignora el índice, e índices compuestos para búsquedas fecha+campo. Autor abiertamente harto del contenido-IA. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1188 — La solución de $0,50 para que duren 4 veces más (MICROTECNICA)
+Fuente: Hibdwr8SOLI (21:38, ES con subs automáticos, pub 2026-09-29). Tramo 114, relevo 58 — WL-1188, análisis instrumental de lámparas LED automotrices: potencia y lúmenes inflados por marketing, chip COB vendido como "DOB", termografía que muestra 150 °C contra los 120-130 recomendados, y la reforma de dos diodos 1N5408 que baja la temperatura a ~120 °C. Cruza con estafas-y-consumidor y leds-y-pantallas. Previsto electronica-practica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
