@@ -6595,3 +6595,6 @@ Fuente: -sBcbJKLpqE (10:49, es auto, pub 2026-12-03). Tramo 114, relevo 76 (últ
 ## [2026-12-19] ingesta | WL-1277 — La IA te va a reemplazar pero aún podés hacer ESTO (Soy Dalto)
 Fuente: kCGV1yt-54o (14:35, es auto, pub 2026-12-03). Tramo 114, relevo 76 (último) — WL-1277, continuación del video previo de Dalto: asume el reemplazo y propone el sistema de trabajo «tres agentes y una fuente de la verdad» (wiki inmutable + index para ahorrar tokens, agente programador, centinela, verificador) que atribuye a gente del evento de Anthropic; énfasis en fundamentos y lógica de negocio como lo no delegable. Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1278 — Vivimos en la mejor época para ser idiota (Gilada)
+Fuente: av7eBcsjAD4 (30:50, es-419 manual, pub 2026-12-10). Tramo 114, relevo 76 (último) — WL-1278, rant-ensayo sobre la idiotez como estrategia económica en plataformas: taxonomía de idiotas rentables y su mecánica psicológica, datos citados (105k titulares/370M impresiones; auditoría Twitter 2025; 12,7M tuits 2021), y la parte honesta del creador sobre sus propios videos virales. Previsto critica-tecnologica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
