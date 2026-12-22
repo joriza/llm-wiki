@@ -249,3 +249,13 @@ El tramo 113 (WL-877..903, cache de 29 agotado en 5 relevos) se consolidó en 1 
 - **Lint T68/T68-bis**: completado — 6+2+7 enlaces reparados/anotados, 5 filas PENDIENTE anotadas, duplicado Hilo 35 resuelto, alta de WL-698/758 en [[santiago-bilinkis]], huérfano WL-760 migrado, 2 raws sin resumen procesados (WL-904/905).
 - **Próxima ronda WL**: lista vacía — requiere refresh del orquestador antes de nueva ingesta.
 - **Push**: ejecutado en E4 (orquestador) — el protocolo L38 está completo.
+
+## Tramo 114 (WL-906..WL-1279) — hilos consolidados 2026-12-22
+
+- **IA y matemática dura**: la semana de los hitos declarados — Navier-Stokes «resuelto» por 10.000 agentes en 88 h y el récord de Riemann (67,25%) con verificación humana y certificados Lean; el patrón «la máquina entrega el resultado sin la regla» [[ia-matematica-hitos]].
+- **Criptografía bajo presión de IA**: el susto RSA/post-cuántica de nov-dic 2026 desmontado por partes (retículos con estructura, sin impacto práctico en Bitcoin), con el trasfondo de harvest-now-decrypt-later [[criptografia-postcuantica]].
+- **El arnés importa más que el modelo**: el mismo modelo puntúa distinto según el harness; DeepSeek Harness, sandboxes masivas y el patrón System 1 para decisiones cerradas [[arneses-de-agentes]], [[modelos-de-decision-system-1]].
+- **Memoria jerárquica de inferencia**: SSD→RAM→VRAM como paradigma (caché de expertos, engramas de Qwen) que reemplaza al «todo en VRAM» [[memoria-jerarquica-inferencia]].
+- **Comoditización creativa**: el «sesgo del 7» como piso y la impronta personal como techo; la traductora china como contracara laboral [[comoditizacion-creativa]].
+- **Impacto cognitivo de la IA**: ilusión de aprendizaje, sedentarismo cognitivo y la generación que no sabe pensar — el hilo educativo con evidencia PISA 2025 [[impacto-cognitivo-ia]].
+- **Gemelo digital como patrón transversal**: del Titanic escaneado a los mundos 3D generados [[gemelo-digital]].
