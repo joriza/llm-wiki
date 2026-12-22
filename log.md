@@ -6051,3 +6051,6 @@ Fuente: pM5VPKYp2Zk (12:31, es con subs automáticos, pub 2026-09-24). Tramo 114
 ## [2026-12-19] ingesta | WL-1094 — Por qué crear Gentle AI casi me destruye (Gentleman Programming Vods)
 Fuente: 0FXJWS6Dens (14:30, es con subs automáticos, pub 2026-09-24). Tramo 114, relevo 39 — WL-1094, confesión de burnout del dev de gentle-ai: métricas de la comunidad (Foncat: 180→91 prompts, +112% autonomía, −32% coste, 91.4% cache; Rafa: 97.4% cache hit), pacing de releases cada horas, pausa por salud y formalización de la empresa. Fuente sobre el propio ecosistema citado en el flujo de esta wiki. Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1095 — Qué hace un balanceador de carga en una aplicación real (Torti Code)
+Fuente: OI-shxUoK0U (12:27, es con subs automáticos, pub 2026-09-23). Tramo 114, relevo 39 — WL-1095, didáctica de infraestructura web: balanceador como proxy inverso (HAProxy vs NGINX vs ALB administrado), viaje de una solicitud, health checks con ventana de fallo, límites (503, punto único de fallo, estado no replicado por arte de magia). Cruza con self-hosting e informatica de la wiki. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
