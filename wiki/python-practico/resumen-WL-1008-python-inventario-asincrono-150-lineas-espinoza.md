@@ -1,8 +1,8 @@
 # WL-1008 — Gestor de inventario profesional en Python asíncrono en 150 líneas (Código Espinoza - Automatiza tu Vida)
 ![Thumbnail](https://i.ytimg.com/vi/XC97Ck0c0fs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-03-crea-un-gestor-de-inventario-profesional-en-python-asincrono-en-150-lineas.md (YouTube XC97Ck0c0fs, canal Código Espinoza - Automatiza tu Vida, 2026-10-03, ES con subs automáticos, 10:02).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/** — asyncio aplicado a un caso real de inventario con SQLite.
+- **Fuente original**: raw/python-practico/2026-10-03-crea-un-gestor-de-inventario-profesional-en-python-asincrono-en-150-lineas.md (YouTube XC97Ck0c0fs, canal Código Espinoza - Automatiza tu Vida, 2026-10-03, ES con subs automáticos, 10:02).
+- **Dominio**: `python-practico/` — asyncio aplicado a un caso real de inventario con SQLite.
 
 ## Qué es
 

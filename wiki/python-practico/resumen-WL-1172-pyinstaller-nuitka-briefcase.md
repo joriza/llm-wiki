@@ -1,8 +1,8 @@
 # WL-1172 — PyInstaller, Nuitka y Briefcase: empaqueté la misma app tres veces y una tardó 40 minutos (Código Espinoza - Automatiza tu Vida)
 ![Thumbnail](https://i.ytimg.com/vi/jY6IS53ESP8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-pyinstaller-nuitka-y-briefcase-empaquete-la-misma-app-tres-veces-y-una-tardo-40-.md (YouTube jY6IS53ESP8, canal Código Espinoza - Automatiza tu Vida, 2026-08-27, es con subs automáticos, 05:59).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/** — comparativa práctica de herramientas de empaquetado de aplicaciones Python.
+- **Fuente original**: raw/python-practico/2026-08-27-pyinstaller-nuitka-y-briefcase-empaquete-la-misma-app-tres-veces-y-una-tardo-40-.md (YouTube jY6IS53ESP8, canal Código Espinoza - Automatiza tu Vida, 2026-08-27, es con subs automáticos, 05:59).
+- **Dominio**: `python-practico/` — comparativa práctica de herramientas de empaquetado de aplicaciones Python.
 
 ## Qué es
 

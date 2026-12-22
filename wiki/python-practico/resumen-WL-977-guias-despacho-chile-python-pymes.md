@@ -1,8 +1,8 @@
 # WL-977 — Chile cambia las guías de despacho en noviembre: la app de Python que las PYMEs van a pagar (Código Espinoza - Automatiza tu Vida)
 ![Thumbnail](https://i.ytimg.com/vi/ePp-OJJOQfI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-14-chile-cambia-las-guias-de-despacho-en-noviembre-la-app-de-python-que-las-pymes-v.md (YouTube ePp-OJJOQfI, canal Código Espinoza - Automatiza tu Vida, 2026-09-14, ES con subs automáticos, 05:26).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/** — app Python para nicho regulatorio (validación de datos tributarios), venta a pymes.
+- **Fuente original**: raw/python-practico/2026-09-14-chile-cambia-las-guias-de-despacho-en-noviembre-la-app-de-python-que-las-pymes-v.md (YouTube ePp-OJJOQfI, canal Código Espinoza - Automatiza tu Vida, 2026-09-14, ES con subs automáticos, 05:26).
+- **Dominio**: `python-practico/` — app Python para nicho regulatorio (validación de datos tributarios), venta a pymes.
 
 ## Qué es
 

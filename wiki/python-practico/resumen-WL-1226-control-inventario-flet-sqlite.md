@@ -1,8 +1,8 @@
 # WL-1226 — Construí un control de inventario en Flet + SQLite y lo entregué en 4 días (Código Espinoza - Automatiza tu Vida)
 ![Thumbnail](https://i.ytimg.com/vi/jw1IOxgbd3s/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-25-construi-un-control-de-inventario-en-flet-sqlite-y-lo-entregue-en-4-dias.md (YouTube jw1IOxgbd3s, canal Código Espinoza - Automatiza tu Vida, 2026-08-25, ES con subs automáticos, 08:28).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/** — CRUD de escritorio en Python (Flet + SQLite) para un cliente real.
+- **Fuente original**: raw/python-practico/2026-08-25-construi-un-control-de-inventario-en-flet-sqlite-y-lo-entregue-en-4-dias.md (YouTube jw1IOxgbd3s, canal Código Espinoza - Automatiza tu Vida, 2026-08-25, ES con subs automáticos, 08:28).
+- **Dominio**: `python-practico/` — CRUD de escritorio en Python (Flet + SQLite) para un cliente real.
 
 ## Qué es
 

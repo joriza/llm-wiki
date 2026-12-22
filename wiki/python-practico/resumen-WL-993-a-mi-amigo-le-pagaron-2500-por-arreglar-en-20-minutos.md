@@ -1,8 +1,8 @@
 # WL-993 — A mi amigo le pagaron $2,500 por arreglar en 20 minutos lo que otro hizo en 3 meses (Código Espinoza - Automatiza tu Vida)
 ![Thumbnail](https://i.ytimg.com/vi/x9Du54J0EaE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-22-a-mi-amigo-le-pagaron-2-500-por-arreglar-en-20-minutos-lo-que-otro-hizo-en-3-mes.md (YouTube x9Du54J0EaE, canal Código Espinoza - Automatiza tu Vida, 2026-09-22, es con subs automáticos es, 07:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/** — caso práctico de diagnóstico y optimización de código heredado en Python (N+1, medición) + cómo cobrar por problema resuelto.
+- **Fuente original**: raw/python-practico/2026-09-22-a-mi-amigo-le-pagaron-2-500-por-arreglar-en-20-minutos-lo-que-otro-hizo-en-3-mes.md (YouTube x9Du54J0EaE, canal Código Espinoza - Automatiza tu Vida, 2026-09-22, es con subs automáticos es, 07:32).
+- **Dominio**: `python-practico/` — caso práctico de diagnóstico y optimización de código heredado en Python (N+1, medición) + cómo cobrar por problema resuelto.
 
 ## Qué es
 

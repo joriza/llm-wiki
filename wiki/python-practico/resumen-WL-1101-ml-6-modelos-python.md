@@ -1,8 +1,8 @@
 # WL-1101 — Todo el machine learning en un solo video: los 6 modelos que usa tu empresa, escritos en Python (Código Espinoza - IA y Machine Learning)
 ![Thumbnail](https://i.ytimg.com/vi/n_lfGiKs3qQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-07-todo-el-machine-learning-en-un-solo-video-los-6-modelos-que-usa-tu-empresa-escri.md (YouTube n_lfGiKs3qQ, canal Código Espinoza - IA y Machine Learning, 2026-10-07, ES con subs automáticos, 16:47).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto python-practico/** — 6 scripts de ML clásico con pandas/scikit-learn/statsmodels; candidata alternativa informatica/.
+- **Fuente original**: raw/python-practico/2026-10-07-todo-el-machine-learning-en-un-solo-video-los-6-modelos-que-usa-tu-empresa-escri.md (YouTube n_lfGiKs3qQ, canal Código Espinoza - IA y Machine Learning, 2026-10-07, ES con subs automáticos, 16:47).
+- **Dominio**: `python-practico/` — 6 scripts de ML clásico con pandas/scikit-learn/statsmodels; candidata alternativa informatica/.
 
 ## Qué es
 
