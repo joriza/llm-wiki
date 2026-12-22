@@ -1,8 +1,8 @@
 # WL-929 — ¿Vale la pena estar en pareja? (Santiago Bilinkis)
 ![Thumbnail](https://i.ytimg.com/vi/Zm70uYmPZpo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-07-08-vale-la-pena-estar-en-pareja.md (YouTube Zm70uYmPZpo, canal Santiago Bilinkis, 2026-07-08, es con subs automáticos es, 22:06).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — episodio de «Futuro en Construcción» sobre la pareja como elección, no mandato (patrocinios BBVA/EY/Personal excluidos).
+- **Fuente original**: raw/desarrollo-personal/2026-07-08-vale-la-pena-estar-en-pareja.md (YouTube Zm70uYmPZpo, canal Santiago Bilinkis, 2026-07-08, es con subs automáticos es, 22:06).
+- **Dominio**: `desarrollo-personal/` — episodio de «Futuro en Construcción» sobre la pareja como elección, no mandato (patrocinios BBVA/EY/Personal excluidos).
 
 ## Qué es
 

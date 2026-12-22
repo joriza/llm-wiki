@@ -1,8 +1,8 @@
 # WL-1143 — ¿Y si vivieras el mismo día para siempre? (Evrika!)
 ![Thumbnail](https://i.ytimg.com/vi/___qHU19Xjg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-16-what-if-you-lived-the-same-day-forever-and-how-to-escape-the-loop.md (YouTube ___qHU19Xjg, canal Evrika!, 2026-11-16, ES con subtítulos automáticos, 09:49).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — narrativa sobre rutina, aprendizaje deliberado, memoria y sueño (con ciencia real citada).
+- **Fuente original**: raw/desarrollo-personal/2026-11-16-what-if-you-lived-the-same-day-forever-and-how-to-escape-the-loop.md (YouTube ___qHU19Xjg, canal Evrika!, 2026-11-16, ES con subtítulos automáticos, 09:49).
+- **Dominio**: `desarrollo-personal/` — narrativa sobre rutina, aprendizaje deliberado, memoria y sueño (con ciencia real citada).
 
 ## Qué es
 

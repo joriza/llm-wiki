@@ -1,8 +1,8 @@
 # WL-1162 — Graba tu primer vídeo con el móvil: prueba de 1 minuto (Youtube Monetiz)
 ![Thumbnail](https://i.ytimg.com/vi/KmgMvbqxKe4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-05-graba-tu-primer-video-con-el-movil-prueba-de-1-minuto.md (YouTube KmgMvbqxKe4, canal Youtube Monetiz, 2026-12-05, es con subs automáticos, 09:27).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — método de práctica para empezar a grabar vídeo sin comprar equipo; encaja con hábitos de aprendizaje y creación de contenido.
+- **Fuente original**: raw/desarrollo-personal/2026-12-05-graba-tu-primer-video-con-el-movil-prueba-de-1-minuto.md (YouTube KmgMvbqxKe4, canal Youtube Monetiz, 2026-12-05, es con subs automáticos, 09:27).
+- **Dominio**: `desarrollo-personal/` — método de práctica para empezar a grabar vídeo sin comprar equipo; encaja con hábitos de aprendizaje y creación de contenido.
 
 ## Qué es
 

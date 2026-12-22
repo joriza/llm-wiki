@@ -1,8 +1,8 @@
 # WL-1056 — 5 comportamientos «atrevidos» que excitan inconscientemente a las mujeres (MINDVEIL)
 ![Thumbnail](https://i.ytimg.com/vi/9c1PE6hK-kI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-09-5-comportamientos-atrevidos-que-excitan-inconscientemente-a-las-mujeres.md (YouTube 9c1PE6hK-kI, canal MINDVEIL, 2026-11-09, ES con subs automáticos, 09:56).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — coaching de interacción social y asertividad; se guarda con la salvedad de género/auditoría de estilo que es propia del canal.
+- **Fuente original**: raw/desarrollo-personal/2026-11-09-5-comportamientos-atrevidos-que-excitan-inconscientemente-a-las-mujeres.md (YouTube 9c1PE6hK-kI, canal MINDVEIL, 2026-11-09, ES con subs automáticos, 09:56).
+- **Dominio**: `desarrollo-personal/` — coaching de interacción social y asertividad; se guarda con la salvedad de género/auditoría de estilo que es propia del canal.
 
 ## Qué es
 

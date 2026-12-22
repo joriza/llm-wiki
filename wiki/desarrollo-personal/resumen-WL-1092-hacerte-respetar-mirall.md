@@ -1,8 +1,8 @@
 # WL-1092 — Experto en comunicación revela cómo hacerte respetar al instante (Adrián Sáenz)
 ![Thumbnail](https://i.ytimg.com/vi/b5VTu29RTIk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-24-experto-en-comunicacion-revela-como-hacerte-respetar-al-instante-fernando-mirall.md (YouTube b5VTu29RTIk, canal Adrián Sáenz, 2026-09-24, ES con subs automáticos, 97:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — entrevista larga de oratoria y comunicación con Fernando Miralles, campeón de oratoria; contenido de habilidades sociales y estrategia comunicativa.
+- **Fuente original**: raw/desarrollo-personal/2026-09-24-experto-en-comunicacion-revela-como-hacerte-respetar-al-instante-fernando-mirall.md (YouTube b5VTu29RTIk, canal Adrián Sáenz, 2026-09-24, ES con subs automáticos, 97:50).
+- **Dominio**: `desarrollo-personal/` — entrevista larga de oratoria y comunicación con Fernando Miralles, campeón de oratoria; contenido de habilidades sociales y estrategia comunicativa.
 
 ## Qué es
 

@@ -1,7 +1,7 @@
 # WL-1154 — Si Tienes Múltiples Intereses, aprovecha los próximos 2 años (InvernovAH - Álvaro H. Jarque)
 ![Thumbnail](https://i.ytimg.com/vi/u04c3yWZNSU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-29-si-tienes-multiples-intereses-por-favor-aprovecha-los-proximos-2-anos.md (YouTube u04c3yWZNSU, canal InvernovAH - Álvaro H. Jarque, 2026-11-29, es con subs automáticos, 27:03).
+- **Fuente original**: raw/desarrollo-personal/2026-11-29-si-tienes-multiples-intereses-por-favor-aprovecha-los-proximos-2-anos.md (YouTube u04c3yWZNSU, canal InvernovAH - Álvaro H. Jarque, 2026-11-29, es con subs automáticos, 27:03).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** (carrera multidisciplinar en la era de la IA; toca también educacion-ia/).
 
 ## Qué es

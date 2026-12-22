@@ -1,7 +1,7 @@
 # WL-1248 — Aprendé a decir que NO de una buena vez (Franco Pisso)
 ![Thumbnail](https://i.ytimg.com/vi/rJf4QsL5C_k/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-12-aprende-a-decir-que-no-de-una-buena-vez.md (YouTube rJf4QsL5C_k, canal Franco Pisso, 2026-10-12, ES con subs automáticos, 15:56).
+- **Fuente original**: raw/desarrollo-personal/2026-10-12-aprende-a-decir-que-no-de-una-buena-vez.md (YouTube rJf4QsL5C_k, canal Franco Pisso, 2026-10-12, ES con subs automáticos, 15:56).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/**
 
 ## Qué es

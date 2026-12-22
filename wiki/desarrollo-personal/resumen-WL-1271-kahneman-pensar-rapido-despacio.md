@@ -1,8 +1,8 @@
 # WL-1271 — Por qué tomamos malas decisiones creyendo tener razón (Más allá del libro)
 ![Thumbnail](https://i.ytimg.com/vi/kGbgKVH5Utg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-27-por-que-tomamos-malas-decisiones-creyendo-tener-razon-pensar-rapido-pensar-despa.md (YouTube kGbgKVH5Utg, canal Más allá del libro, 2026-11-26, es con subs automáticos es, 22:53).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — psicología de la decisión y sesgos cognitivos aplicados a la vida diaria.
+- **Fuente original**: raw/desarrollo-personal/2026-11-27-por-que-tomamos-malas-decisiones-creyendo-tener-razon-pensar-rapido-pensar-despa.md (YouTube kGbgKVH5Utg, canal Más allá del libro, 2026-11-26, es con subs automáticos es, 22:53).
+- **Dominio**: `desarrollo-personal/` — psicología de la decisión y sesgos cognitivos aplicados a la vida diaria.
 
 ## Qué es
 

@@ -1,7 +1,7 @@
 # WL-1117 — 15 Sistemas de Organización Que te Elevan del Caos al Top 1% Mundial (InvernovAH - Álvaro H. Jarque)
 ![Thumbnail](https://i.ytimg.com/vi/uTlJlozyoNw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-18-15-sistemas-de-organizacion-que-te-elevan-del-caos-al-top-1-mundial.md (YouTube uTlJlozyoNw, canal InvernovAH - Álvaro H. Jarque, 2026-10-18, es con subs automáticos es (auto), 29:34).
+- **Fuente original**: raw/desarrollo-personal/2026-10-18-15-sistemas-de-organizacion-que-te-elevan-del-caos-al-top-1-mundial.md (YouTube uTlJlozyoNw, canal InvernovAH - Álvaro H. Jarque, 2026-10-18, es con subs automáticos es (auto), 29:34).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/**
 
 ## Qué es

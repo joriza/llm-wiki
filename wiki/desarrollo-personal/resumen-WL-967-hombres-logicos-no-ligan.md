@@ -1,8 +1,8 @@
 # WL-967 — Por qué los hombres lógicos no ligan (aunque le caigan bien) (Shelma, psicología y dating)
 ![Thumbnail](https://i.ytimg.com/vi/YzREe2UfU0k/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-09-por-que-los-hombres-logicos-no-ligan-aunque-le-caigan-bien.md (YouTube YzREe2UfU0k, canal Shelma, psicología y dating, 2026-09-09, ES con subs automáticos, 06:53).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — habilidades sociales y autoestima aplicadas al dating de perfiles técnicos.
+- **Fuente original**: raw/desarrollo-personal/2026-09-09-por-que-los-hombres-logicos-no-ligan-aunque-le-caigan-bien.md (YouTube YzREe2UfU0k, canal Shelma, psicología y dating, 2026-09-09, ES con subs automáticos, 06:53).
+- **Dominio**: `desarrollo-personal/` — habilidades sociales y autoestima aplicadas al dating de perfiles técnicos.
 
 ## Qué es
 

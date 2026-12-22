@@ -1,8 +1,8 @@
 # WL-1093 — Hay algo que hacés al hablar y hace que te pierdan el respeto (Franco Pisso)
 ![Thumbnail](https://i.ytimg.com/vi/pM5VPKYp2Zk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-24-hay-algo-que-haces-al-hablar-y-hace-que-te-pierdan-el-respeto.md (YouTube pM5VPKYp2Zk, canal Franco Pisso, 2026-09-24, ES con subs automáticos, 12:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — clase corta de oratoria y seguridad social (con colada de autopromoción de su formación, excluida del contenido).
+- **Fuente original**: raw/desarrollo-personal/2026-09-24-hay-algo-que-haces-al-hablar-y-hace-que-te-pierdan-el-respeto.md (YouTube pM5VPKYp2Zk, canal Franco Pisso, 2026-09-24, ES con subs automáticos, 12:31).
+- **Dominio**: `desarrollo-personal/` — clase corta de oratoria y seguridad social (con colada de autopromoción de su formación, excluida del contenido).
 
 ## Qué es
 

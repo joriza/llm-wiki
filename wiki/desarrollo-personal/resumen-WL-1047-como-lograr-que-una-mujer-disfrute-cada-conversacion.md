@@ -1,8 +1,8 @@
 # WL-1047 — Cómo lograr que una mujer DISFRUTE cada conversación contigo (MINDVEIL)
 ![Thumbnail](https://i.ytimg.com/vi/VC0bAanxHQE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-05-como-lograr-que-una-mujer-disfrute-cada-conversacion-contigo.md (YouTube VC0bAanxHQE, canal MINDVEIL, 2026-11-05, es con subs automáticos, 09:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — monólogo de conversación y presencia, sin técnica de seducción explícita; encaja en el dominio de desarrollo personal.
+- **Fuente original**: raw/desarrollo-personal/2026-11-05-como-lograr-que-una-mujer-disfrute-cada-conversacion-contigo.md (YouTube VC0bAanxHQE, canal MINDVEIL, 2026-11-05, es con subs automáticos, 09:44).
+- **Dominio**: `desarrollo-personal/` — monólogo de conversación y presencia, sin técnica de seducción explícita; encaja en el dominio de desarrollo personal.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-932 — Lo que las pantallas hacen con el cerebro de los niños (El Rincón De Los Errores)
 ![Thumbnail](https://i.ytimg.com/vi/6yD8YHpOX5I/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-07-26-lo-que-las-pantallas-hacen-con-el-cerebro-de-los-ninos-rafa-guerrero-marimar-veg.md (YouTube 6yD8YHpOX5I, canal El Rincón De Los Errores, 2026-07-26, ES con subs automáticos, 51:59).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — entrevista al psicólogo Rafa Guerrero sobre pantallas, crianza y salud mental infantil.
+- **Fuente original**: raw/desarrollo-personal/2026-07-26-lo-que-las-pantallas-hacen-con-el-cerebro-de-los-ninos-rafa-guerrero-marimar-veg.md (YouTube 6yD8YHpOX5I, canal El Rincón De Los Errores, 2026-07-26, ES con subs automáticos, 51:59).
+- **Dominio**: `desarrollo-personal/` — entrevista al psicólogo Rafa Guerrero sobre pantallas, crianza y salud mental infantil.
 
 ## Qué es
 

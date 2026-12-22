@@ -1,8 +1,8 @@
 # WL-1255 — Cómo se COMPORTAN las mujeres ante el hombre que de verdad quieren (MINDVEIL)
 ![Thumbnail](https://i.ytimg.com/vi/sFkgND4ngnw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-20-como-se-comportan-las-mujeres-ante-el-hombre-que-de-verdad-quieren.md (YouTube sFkgND4ngnw, canal MINDVEIL, 2026-10-20, ES con subs automáticos, 08:51).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — contenido de dinámicas de pareja/atracción, sin componente técnico.
+- **Fuente original**: raw/desarrollo-personal/2026-10-20-como-se-comportan-las-mujeres-ante-el-hombre-que-de-verdad-quieren.md (YouTube sFkgND4ngnw, canal MINDVEIL, 2026-10-20, ES con subs automáticos, 08:51).
+- **Dominio**: `desarrollo-personal/` — contenido de dinámicas de pareja/atracción, sin componente técnico.
 
 ## Qué es
 

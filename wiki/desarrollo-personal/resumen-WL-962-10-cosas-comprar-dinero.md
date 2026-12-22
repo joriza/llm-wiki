@@ -1,8 +1,8 @@
 # WL-962 — 10 cosas que deberías comprar en cuanto tengas dinero (Jordi Llàtzer)
 ![Thumbnail](https://i.ytimg.com/vi/gQy3uu2nlY4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-06-10-cosas-que-deberias-comprar-en-cuanto-tengas-dinero.md (YouTube gQy3uu2nlY4, canal JORDI LLÀTZER, 2026-09-06, ES con subs automáticos, 18:54).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — finanzas personales y jerarquía de inversión en uno mismo.
+- **Fuente original**: raw/desarrollo-personal/2026-09-06-10-cosas-que-deberias-comprar-en-cuanto-tengas-dinero.md (YouTube gQy3uu2nlY4, canal JORDI LLÀTZER, 2026-09-06, ES con subs automáticos, 18:54).
+- **Dominio**: `desarrollo-personal/` — finanzas personales y jerarquía de inversión en uno mismo.
 
 ## Qué es
 

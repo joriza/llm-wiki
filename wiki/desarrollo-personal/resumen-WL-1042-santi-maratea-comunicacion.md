@@ -1,8 +1,8 @@
 # WL-1042 — Santi Maratea vs la "China" Ansa: una clase de comunicación 5 estrellas (Dani Zazzini Comunicación y Lenguaje Corporal)
 ![Thumbnail](https://i.ytimg.com/vi/9Ritj0x6fO4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-02-santi-maratea-vs-la-china-ansa-una-clase-de-comunicacion-5-estrellas.md (YouTube 9Ritj0x6fO4, canal Dani Zazzini Comunicación y Lenguaje Corporal, 2026-11-01, ES con subs manuales, 12:35).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — análisis de técnicas de comunicación y manejo de conflictos.
+- **Fuente original**: raw/desarrollo-personal/2026-11-02-santi-maratea-vs-la-china-ansa-una-clase-de-comunicacion-5-estrellas.md (YouTube 9Ritj0x6fO4, canal Dani Zazzini Comunicación y Lenguaje Corporal, 2026-11-01, ES con subs manuales, 12:35).
+- **Dominio**: `desarrollo-personal/` — análisis de técnicas de comunicación y manejo de conflictos.
 
 ## Qué es
 

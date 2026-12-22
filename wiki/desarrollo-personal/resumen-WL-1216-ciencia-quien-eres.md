@@ -1,8 +1,8 @@
 # WL-1216 — ¿Qué dice la ciencia sobre quién eres? (Psicología para todos)
 ![Thumbnail](https://i.ytimg.com/vi/R6nadleU7fQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-28-que-dice-la-ciencia-sobre-quien-eres.md (YouTube R6nadleU7fQ, canal Psicología para todos, 2026-11-28, ES con subs automáticos, 05:44).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — psicología de la personalidad, MBTI y Big Five.
+- **Fuente original**: raw/desarrollo-personal/2026-11-28-que-dice-la-ciencia-sobre-quien-eres.md (YouTube R6nadleU7fQ, canal Psicología para todos, 2026-11-28, ES con subs automáticos, 05:44).
+- **Dominio**: `desarrollo-personal/` — psicología de la personalidad, MBTI y Big Five.
 
 ## Qué es
 

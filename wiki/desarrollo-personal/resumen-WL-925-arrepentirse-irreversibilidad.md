@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/t3J_3U8mOtM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-05-29-arrepentirte-te-sale-mas-caro.md (YouTube t3J_3U8mOtM, canal Santiago Bilinkis (Futuro en Construcción), 2026-05-29, ES con subs automáticos, 08:51).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — psicología de la decisión y la irreversibilidad.
+- **Fuente original**: raw/desarrollo-personal/2026-05-29-arrepentirte-te-sale-mas-caro.md (YouTube t3J_3U8mOtM, canal Santiago Bilinkis (Futuro en Construcción), 2026-05-29, ES con subs automáticos, 08:51).
+- **Dominio**: `desarrollo-personal/` — psicología de la decisión y la irreversibilidad.
 
 ## Qué es
 

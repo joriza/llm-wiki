@@ -1,8 +1,8 @@
 # WL-1218 — Por qué ya nadie puede concentrarse (Platzi)
 ![Thumbnail](https://i.ytimg.com/vi/V3ZWRsyEzFA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-30-por-que-ya-nadie-puede-concentrarse.md (YouTube V3ZWRsyEzFA, canal Platzi, 2026-11-30, ES con subs automáticos, 21:29).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto desarrollo-personal/** — crisis de atención, deep work y gestión del foco.
+- **Fuente original**: raw/desarrollo-personal/2026-11-30-por-que-ya-nadie-puede-concentrarse.md (YouTube V3ZWRsyEzFA, canal Platzi, 2026-11-30, ES con subs automáticos, 21:29).
+- **Dominio**: `desarrollo-personal/` — crisis de atención, deep work y gestión del foco.
 
 ## Qué es
 
