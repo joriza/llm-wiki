@@ -6168,3 +6168,6 @@ Fuente: AmmmNOYGOR8 (10:32, es con subs automáticos, pub 2026-11-12). Tramo 114
 ## [2026-12-19] ingesta | WL-1133 — La extraña razón evolutiva por la que tu perro duerme contigo (Fosil Metal)
 Fuente: r2jqrLGXv5U (12:25, es con subs automáticos, pub 2026-11-12). Tramo 114, relevo 47 — WL-1133, tesis: el contacto nocturno no es comodidad sino el residuo del pacto de domesticación (carne magra sobrante + alarma viva + calor + vigilancia pasiva por los 20 microdespertares caninos); datos duros: Samson/Nunn (sueño primate), Lahtinen 2021, vonHoldt 2017, Axelsson (amilasa ×30), tumba de Oberkassel, Nagasawa (oxitocina). Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1134 — Tú vs un piloto: qué hace cada uno cuando el coche no obedece (boxboxlabs)
+Fuente: PD4McdUXXVo (12:16, es con subs automáticos, pub 2026-11-12). Tramo 114, relevo 47 — WL-1134, dinámica vehicular divulgativa: cada caso se resuelve gestionando la transferencia de peso y el límite del neumático; el simulador aparece como laboratorio seguro (jugar solo con el acelerador, comparar frenadas seco/mojado). Sin dominio técnico propio en la wiki — previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
