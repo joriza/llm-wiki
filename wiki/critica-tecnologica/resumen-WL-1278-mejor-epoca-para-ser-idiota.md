@@ -1,8 +1,8 @@
 # WL-1278 — Vivimos en la mejor época para ser idiota (Gilada)
 ![Thumbnail](https://i.ytimg.com/vi/av7eBcsjAD4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-10-vivimos-en-la-mejor-epoca-para-ser-idiota.md (YouTube av7eBcsjAD4, canal Gilada, 2026-12-10, es-419 con subs manuales, 30:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — ensayo sobre la «estupidez digital», ragebait y economía de la atención en plataformas.
+- **Fuente original**: raw/critica-tecnologica/2026-12-10-vivimos-en-la-mejor-epoca-para-ser-idiota.md (YouTube av7eBcsjAD4, canal Gilada, 2026-12-10, es-419 con subs manuales, 30:50).
+- **Dominio**: `critica-tecnologica/` — ensayo sobre la «estupidez digital», ragebait y economía de la atención en plataformas.
 
 ## Qué es
 

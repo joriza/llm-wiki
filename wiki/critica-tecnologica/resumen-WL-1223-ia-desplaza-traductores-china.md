@@ -1,7 +1,7 @@
 # WL-1223 — La IA destruyó mi futuro en China, y la de muchos jóvenes (Emily Hong)
 ![Thumbnail](https://i.ytimg.com/vi/l6BXssmS9p0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-09-la-ia-destruyo-mi-futuro-en-china-y-la-de-muchos-jovenes.md (YouTube l6BXssmS9p0, canal Emily Hong, 2026-12-09, ES con subs automáticos, 10:53).
+- **Fuente original**: raw/critica-tecnologica/2026-12-09-la-ia-destruyo-mi-futuro-en-china-y-la-de-muchos-jovenes.md (YouTube l6BXssmS9p0, canal Emily Hong, 2026-12-09, ES con subs automáticos, 10:53).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/**
 
 ## Qué es

@@ -1,7 +1,7 @@
 # WL-1125 — La estupidez humana no reconoce límites (y yo tengo pruebas) (Roxana Kreimer)
 ![Thumbnail](https://i.ytimg.com/vi/dKBqYYXaZB0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-24-la-estupidez-humana-no-reconoce-limites-y-yo-tengo-pruebas.md (YouTube dKBqYYXaZB0, canal Roxana Kreimer, 2026-10-24, ES con subs automáticos, 36:16).
+- **Fuente original**: raw/critica-tecnologica/2026-10-24-la-estupidez-humana-no-reconoce-limites-y-yo-tengo-pruebas.md (YouTube dKBqYYXaZB0, canal Roxana Kreimer, 2026-10-24, ES con subs automáticos, 36:16).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/**
 
 ## Qué es

@@ -1,8 +1,8 @@
 # WL-1170 — Telefónica multada por no subtitular (DotTech-ES)
 ![Thumbnail](https://i.ytimg.com/vi/JIQAkm9TSxc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-25-telefonica-multada-por-no-subtitular.md (YouTube JIQAkm9TSxc, canal DotTech-ES, 2026-08-25, es con subs automáticos, 00:17).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — noticia breve de regulación y accesibilidad de plataformas; encaja con el eje de crítica/regulación tecnológica.
+- **Fuente original**: raw/critica-tecnologica/2026-08-25-telefonica-multada-por-no-subtitular.md (YouTube JIQAkm9TSxc, canal DotTech-ES, 2026-08-25, es con subs automáticos, 00:17).
+- **Dominio**: `critica-tecnologica/` — noticia breve de regulación y accesibilidad de plataformas; encaja con el eje de crítica/regulación tecnológica.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1174 — Vídeo viral en YouTube: por qué puede hundir tu canal y lo que nadie cuenta a los creadores (Javier Amblar: Estrategia · IA · Negocio)
 ![Thumbnail](https://i.ytimg.com/vi/kX6t3GnSmUk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-video-viral-en-youtube-por-que-puede-hundir-tu-canal-y-lo-que-nadie-cuenta-a-los.md (YouTube kX6t3GnSmUk, canal Javier Amblar: Estrategia · IA · Negocio, 2026-08-27, es con subs automáticos, 01:47).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — dinámica del algoritmo de recomendación de YouTube y estrategia de creadores; sin dominio propio de creación de contenido, es el ajuste más cercano.
+- **Fuente original**: raw/critica-tecnologica/2026-08-27-video-viral-en-youtube-por-que-puede-hundir-tu-canal-y-lo-que-nadie-cuenta-a-los.md (YouTube kX6t3GnSmUk, canal Javier Amblar: Estrategia · IA · Negocio, 2026-08-27, es con subs automáticos, 01:47).
+- **Dominio**: `critica-tecnologica/` — dinámica del algoritmo de recomendación de YouTube y estrategia de creadores; sin dominio propio de creación de contenido, es el ajuste más cercano.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1270 — La IA que viene: lo bueno, lo malo y lo que podemos hacer (La Fórmula Podcast)
 ![Thumbnail](https://i.ytimg.com/vi/UP87Dblvcqg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-27-la-ia-que-viene-lo-bueno-lo-malo-y-lo-que-podemos-hacer-con-santiago-bilinkis-la.md (YouTube UP87Dblvcqg, canal La Fórmula Podcast por Mili Hadad, 2026-11-27, es con subs automáticos es, 52:01).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — conversación societal sobre IA: riesgos, incentivos, salud mental y regulación.
+- **Fuente original**: raw/critica-tecnologica/2026-11-27-la-ia-que-viene-lo-bueno-lo-malo-y-lo-que-podemos-hacer-con-santiago-bilinkis-la.md (YouTube UP87Dblvcqg, canal La Fórmula Podcast por Mili Hadad, 2026-11-27, es con subs automáticos es, 52:01).
+- **Dominio**: `critica-tecnologica/` — conversación societal sobre IA: riesgos, incentivos, salud mental y regulación.
 
 ## Qué es
 

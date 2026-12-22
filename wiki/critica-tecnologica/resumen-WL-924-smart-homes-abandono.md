@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/dVM3fzPavMg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-05-18-why-we-all-gave-up-on-smart-homes.md (YouTube dVM3fzPavMg, canal Slidebean, 2026-05-18, EN con subs automáticos, 33:37).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — análisis del fracaso del IoT doméstico; toca self-hosting (Home Assistant) como salida.
+- **Fuente original**: raw/critica-tecnologica/2026-05-18-why-we-all-gave-up-on-smart-homes.md (YouTube dVM3fzPavMg, canal Slidebean, 2026-05-18, EN con subs automáticos, 33:37).
+- **Dominio**: `critica-tecnologica/` — análisis del fracaso del IoT doméstico; toca self-hosting (Home Assistant) como salida.
 
 ## Qué es
 

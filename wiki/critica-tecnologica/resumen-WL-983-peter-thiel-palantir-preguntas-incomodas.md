@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/3PhA7RW_ZVo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-17-peter-thiel-el-mago-oscuro-detras-de-la-ia-ft-escupamoslahistoria.md (YouTube 3PhA7RW_ZVo, canal Preguntas Incómodas, 2026-09-17, es con subs automáticos, 26:23).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — crítica del poder político-ideológico detrás de la industria de la IA (con capítulo argentino).
+- **Fuente original**: raw/critica-tecnologica/2026-09-17-peter-thiel-el-mago-oscuro-detras-de-la-ia-ft-escupamoslahistoria.md (YouTube 3PhA7RW_ZVo, canal Preguntas Incómodas, 2026-09-17, es con subs automáticos, 26:23).
+- **Dominio**: `critica-tecnologica/` — crítica del poder político-ideológico detrás de la industria de la IA (con capítulo argentino).
 
 ## Qué es
 

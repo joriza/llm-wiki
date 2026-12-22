@@ -1,8 +1,8 @@
 # WL-963 — Cómo el nuevo invento de China va a reemplazar tu impresora para siempre (NovaMente X)
 ![Thumbnail](https://i.ytimg.com/vi/TmeGjF9GwBI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-06-como-el-nuevo-invento-de-china-va-a-reemplazar-tu-impresora-para-siempre.md (YouTube TmeGjF9GwBI, canal NovaMente X, 2026-09-06, ES con subs automáticos, 10:45).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — crítica del modelo de negocio razor-and-blades de la industria de impresoras y una disrupción física emergente.
+- **Fuente original**: raw/critica-tecnologica/2026-09-06-como-el-nuevo-invento-de-china-va-a-reemplazar-tu-impresora-para-siempre.md (YouTube TmeGjF9GwBI, canal NovaMente X, 2026-09-06, ES con subs automáticos, 10:45).
+- **Dominio**: `critica-tecnologica/` — crítica del modelo de negocio razor-and-blades de la industria de impresoras y una disrupción física emergente.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1279 — Experto en IA: estamos creando una generación que no sabe pensar (Código 54)
 ![Thumbnail](https://i.ytimg.com/vi/ReHz58RsdRU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-11-experto-en-ia-estamos-creando-una-generacion-que-no-sabe-pensar-diego-slezak.md (YouTube ReHz58RsdRU, canal Código 54, 2026-12-11, es con subs automáticos, 144:31).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — entrevista larga sobre impacto cognitivo y social de la IA; bloques de educación (retención, primaria sin IA) podrían cruzar con educacion-ia/.
+- **Fuente original**: raw/critica-tecnologica/2026-12-11-experto-en-ia-estamos-creando-una-generacion-que-no-sabe-pensar-diego-slezak.md (YouTube ReHz58RsdRU, canal Código 54, 2026-12-11, es con subs automáticos, 144:31).
+- **Dominio**: `critica-tecnologica/` — entrevista larga sobre impacto cognitivo y social de la IA; bloques de educación (retención, primaria sin IA) podrían cruzar con educacion-ia/.
 
 ## Qué es
 

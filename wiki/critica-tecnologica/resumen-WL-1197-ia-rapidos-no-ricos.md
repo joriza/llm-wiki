@@ -1,8 +1,8 @@
 # WL-1197 — La IA nos hace más rápidos, pero no más ricos (Arnau Ramió | Learning Heroes)
 ![Thumbnail](https://i.ytimg.com/vi/W2kN5MvOi0g/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-16-la-ia-nos-hace-mas-rapidos-pero-no-mas-ricos.md (YouTube W2kN5MvOi0g, canal Arnau Ramió | Learning Heroes, 2026-10-16, ES con subs automáticos, 17:54).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — análisis económico del gap tecnología-productividad; cruza con frontera-industria-ia y futuro-programacion.
+- **Fuente original**: raw/critica-tecnologica/2026-10-16-la-ia-nos-hace-mas-rapidos-pero-no-mas-ricos.md (YouTube W2kN5MvOi0g, canal Arnau Ramió | Learning Heroes, 2026-10-16, ES con subs automáticos, 17:54).
+- **Dominio**: `critica-tecnologica/` — análisis económico del gap tecnología-productividad; cruza con frontera-industria-ia y futuro-programacion.
 
 ## Qué es
 

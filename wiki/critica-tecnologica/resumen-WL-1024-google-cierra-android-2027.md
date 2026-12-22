@@ -1,8 +1,8 @@
 # WL-1024 — Google cierra Android en 2027 (y nadie lo va a parar) (PepoTech)
 ![Thumbnail](https://i.ytimg.com/vi/NLxyj4uwksA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-15-google-cierra-android-en-2027-y-nadie-lo-va-a-parar.md (YouTube NLxyj4uwksA, canal PepoTech, 2026-10-15, es con subs automáticos, 18:26).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — crítica al cierre de Android, control de instalaciones (portero/desarrollador) y poder de plataforma.
+- **Fuente original**: raw/critica-tecnologica/2026-10-15-google-cierra-android-en-2027-y-nadie-lo-va-a-parar.md (YouTube NLxyj4uwksA, canal PepoTech, 2026-10-15, es con subs automáticos, 18:26).
+- **Dominio**: `critica-tecnologica/` — crítica al cierre de Android, control de instalaciones (portero/desarrollador) y poder de plataforma.
 
 ## Qué es
 

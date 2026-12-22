@@ -1,8 +1,8 @@
 # WL-991 — Hablemos de hacktivismo… ¿es Solarpunk? (Tamychi)
 ![Thumbnail](https://i.ytimg.com/vi/eoYC4gIw_Zs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-hablemos-de-hacktivismo-es-solarpunk.md (YouTube eoYC4gIw_Zs, canal Tamychi, 2026-09-21, es (subs automáticos), 23:11).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — hacktivismo, vigilancia capitalista de datos, tecnofeudalismo y esperanza solarpunk.
+- **Fuente original**: raw/critica-tecnologica/2026-09-21-hablemos-de-hacktivismo-es-solarpunk.md (YouTube eoYC4gIw_Zs, canal Tamychi, 2026-09-21, es (subs automáticos), 23:11).
+- **Dominio**: `critica-tecnologica/` — hacktivismo, vigilancia capitalista de datos, tecnofeudalismo y esperanza solarpunk.
 
 ## Qué es
 

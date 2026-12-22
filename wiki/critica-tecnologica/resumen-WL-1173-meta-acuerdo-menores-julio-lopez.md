@@ -1,8 +1,8 @@
 # WL-1173 — «Si desconecto Meta, hoy no hay fraude en el país»: el duro análisis de Julio López (La Voz)
 ![Thumbnail](https://i.ytimg.com/vi/TWkPVlM8cxQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-si-desconecto-meta-hoy-no-hay-fraude-en-el-pais-el-duro-analisis-de-julio-lopez.md (YouTube TWkPVlM8cxQ, canal La Voz, 2026-08-27, es con subs automáticos, 21:46).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — análisis del acuerdo judicial de Meta, adicción de menores y responsabilidad de las plataformas.
+- **Fuente original**: raw/critica-tecnologica/2026-08-27-si-desconecto-meta-hoy-no-hay-fraude-en-el-pais-el-duro-analisis-de-julio-lopez.md (YouTube TWkPVlM8cxQ, canal La Voz, 2026-08-27, es con subs automáticos, 21:46).
+- **Dominio**: `critica-tecnologica/` — análisis del acuerdo judicial de Meta, adicción de menores y responsabilidad de las plataformas.
 
 ## Qué es
 

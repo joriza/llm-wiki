@@ -1,8 +1,8 @@
 # WL-913 — Cuidado con el uso de pantallas en niños (Jairo Gomez - Tu Pediatra)
 ![Thumbnail](https://i.ytimg.com/vi/ZTDKIRcTDHs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2024-11-12-cuidado-con-el-uso-de-pantallas-en-ninos-jairo-gomez-tu-pediatra.md (YouTube ZTDKIRcTDHs, canal Jairo Gomez - Tu Pediatra, 2024-11-12, ES con subs automáticos, 09:27).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — impacto del uso temprano de pantallas en el desarrollo infantil, con datos de exposición y recomendaciones por edad; bien en desarrollo-personal (crianza), decisión en consolidación.
+- **Fuente original**: raw/critica-tecnologica/2024-11-12-cuidado-con-el-uso-de-pantallas-en-ninos-jairo-gomez-tu-pediatra.md (YouTube ZTDKIRcTDHs, canal Jairo Gomez - Tu Pediatra, 2024-11-12, ES con subs automáticos, 09:27).
+- **Dominio**: `critica-tecnologica/` — impacto del uso temprano de pantallas en el desarrollo infantil, con datos de exposición y recomendaciones por edad; bien en desarrollo-personal (crianza), decisión en consolidación.
 
 ## Qué es
 

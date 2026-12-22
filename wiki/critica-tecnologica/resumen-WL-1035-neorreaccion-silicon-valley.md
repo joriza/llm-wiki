@@ -1,8 +1,8 @@
 # WL-1035 — Los multimillonarios de Silicon Valley que quieren gobernar el mundo (Roxana Kreimer)
 ![Thumbnail](https://i.ytimg.com/vi/Kg7TQr1lXYE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-31-los-multimillonarios-de-silicon-valley-que-quieren-gobernar-el-mundo.md (YouTube Kg7TQr1lXYE, canal Roxana Kreimer, 2026-10-31, ES con subs automáticos, 57:23).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — análisis filosófico-político crítico de la ideología tecnológica (neorreacción, Dark Enlightenment, tech oligarchs); conecta con frontera-industria-ia/.
+- **Fuente original**: raw/critica-tecnologica/2026-10-31-los-multimillonarios-de-silicon-valley-que-quieren-gobernar-el-mundo.md (YouTube Kg7TQr1lXYE, canal Roxana Kreimer, 2026-10-31, ES con subs automáticos, 57:23).
+- **Dominio**: `critica-tecnologica/` — análisis filosófico-político crítico de la ideología tecnológica (neorreacción, Dark Enlightenment, tech oligarchs); conecta con frontera-industria-ia/.
 
 ## Qué es
 

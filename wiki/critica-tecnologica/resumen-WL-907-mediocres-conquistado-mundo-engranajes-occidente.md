@@ -1,8 +1,8 @@
 # WL-907 — Cómo los mediocres hemos conquistado el mundo (Fabián C. Barrio)
 ![Thumbnail](https://i.ytimg.com/vi/FjCkTBtz5iQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2022-06-19-como-los-mediocres-hemos-conquistado-el-mundo-los-engranajes-de-occidente-2.md (YouTube FjCkTBtz5iQ, canal Fabián C. Barrio, 2022-06-19, ES con subs automáticos, 24:17).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — crítica sociocultural de plataformas, medios e instituciones (segunda entrega de la serie «Los engranajes de Occidente»).
+- **Fuente original**: raw/critica-tecnologica/2022-06-19-como-los-mediocres-hemos-conquistado-el-mundo-los-engranajes-de-occidente-2.md (YouTube FjCkTBtz5iQ, canal Fabián C. Barrio, 2022-06-19, ES con subs automáticos, 24:17).
+- **Dominio**: `critica-tecnologica/` — crítica sociocultural de plataformas, medios e instituciones (segunda entrega de la serie «Los engranajes de Occidente»).
 
 ## Qué es
 

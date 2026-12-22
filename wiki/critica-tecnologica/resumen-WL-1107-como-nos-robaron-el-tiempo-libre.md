@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/Pb0RzrlfkMI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-12-como-nos-robaron-el-tiempo-libre.md (YouTube Pb0RzrlfkMI, canal Puchito Cine, 2026-10-12, ES con subs automáticos, 36:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — ensayo sobre la promesa tecnológica de ahorrar tiempo, la cultura de la productividad y la autoexplotación.
+- **Fuente original**: raw/critica-tecnologica/2026-10-12-como-nos-robaron-el-tiempo-libre.md (YouTube Pb0RzrlfkMI, canal Puchito Cine, 2026-10-12, ES con subs automáticos, 36:16).
+- **Dominio**: `critica-tecnologica/` — ensayo sobre la promesa tecnológica de ahorrar tiempo, la cultura de la productividad y la autoexplotación.
 
 ## Tesis
 

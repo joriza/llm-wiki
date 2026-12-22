@@ -1,8 +1,8 @@
 # WL-1127 — El AVE iba directo hacia un tren parado. Y en Atocha lo sabían (NOTYX)
 ![Thumbnail](https://i.ytimg.com/vi/qshiBxuVbg0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-28-el-ave-iba-directo-hacia-un-tren-parado-y-en-atocha-lo-sabian.md (YouTube qshiBxuVbg0, canal NOTYX, 2026-10-28, ES con subs automáticos, 21:05).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto critica-tecnologica/** — análisis de fallo sistémico: el sistema automático de seguridad funcionó y fue la decisión humana posterior la que falló.
+- **Fuente original**: raw/critica-tecnologica/2026-10-28-el-ave-iba-directo-hacia-un-tren-parado-y-en-atocha-lo-sabian.md (YouTube qshiBxuVbg0, canal NOTYX, 2026-10-28, ES con subs automáticos, 21:05).
+- **Dominio**: `critica-tecnologica/` — análisis de fallo sistémico: el sistema automático de seguridad funcionó y fue la decisión humana posterior la que falló.
 
 ## Qué es
 
