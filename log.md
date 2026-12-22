@@ -6328,3 +6328,6 @@ Fuente: LoCT067AuLc (09:24, ES con subs automáticos, pub 2026-09-28). Tramo 114
 ## [2026-12-19] ingesta | WL-1188 — La solución de $0,50 para que duren 4 veces más (MICROTECNICA)
 Fuente: Hibdwr8SOLI (21:38, ES con subs automáticos, pub 2026-09-29). Tramo 114, relevo 58 — WL-1188, análisis instrumental de lámparas LED automotrices: potencia y lúmenes inflados por marketing, chip COB vendido como "DOB", termografía que muestra 150 °C contra los 120-130 recomendados, y la reforma de dos diodos 1N5408 que baja la temperatura a ~120 °C. Cruza con estafas-y-consumidor y leds-y-pantallas. Previsto electronica-practica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1189 — Vibecoding con Kimi: usando Kimi, GLM y MiniMax (Pelado Nerd)
+Fuente: f2laroE5zgE (21:09, ES con subs automáticos, pub 2026-09-29). Tramo 114, relevo 58 — WL-1189, demo de vibe coding con modelos open source de frontera: harness con planificación previa, memoria externa por proyecto, delegación completa del flujo git/PR y code review externo; cierra con la lección de probar antes de mergear (el botón de idioma falló en vivo). Par con WL-1186 sobre harness de código. Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
