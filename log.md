@@ -5593,3 +5593,6 @@ Fuente: 6Ueagbb_aOA (12:12, ES con subs automáticos, pub 2026-08-26). Tramo 114
 ## [2026-12-19] ingesta | WL-938 — Todas las teorías sobre el origen real de la gravedad (Bitacora del Cosmos)
 Fuente: c_OG6HALDKI (21:31, ES con subs automáticos, pub 2026-08-25). Tramo 114, relevo 8 — WL-938, divulgación de física fundamental: describimos con precisión cómo caemos pero no qué es la gravedad; 10 marcos ordenados cronológicamente con su evidencia y sus agujeros, el mayor problema abierto de la física como hilo conductor. Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-939 — 1 EMPRESARIO vs. 20 TRABAJADORES | Reacción (Dos Dager)
+Fuente: BXO8Gas3lQs (114:21, ES con subs automáticos, pub 2026-08-27). Tramo 114, relevo 8 — WL-939, reactor liberal evalúa la calidad argumental de un debate económico-formato: universidad pública, salario mínimo, impuestos progresivos y redistribución; tesis del reactor: Mauro defendió mal sus posturas y la izquierda deja entrar la «ética de estado final» sin mecanismo. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
