@@ -6006,3 +6006,6 @@ Fuente: UGh6q6rKVM4 (96:15, ES subs automáticos, pub 2026-09-10). Tramo 114, re
 ## [2026-12-19] ingesta | WL-1079 — Así compruebo que la IA leyó mis instrucciones (hdeleon.net)
 Fuente: qRCNuOG9bh8 (01:10, ES subs automáticos, pub 2026-09-11). Tramo 114, relevo 36 — WL-1079. Tip mínimo pero útil: canario en el archivo de instrucciones del agente para verificar su carga en cada solicitud, probando con modelo económico. Transcripción íntegra (Short, no captura defectuosa). Cruza con WL-1078 (skills/reglas como arnés del agente). Previsto agentes-de-codigo/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1080 — Cómo se CONSTRUYERON las Torres Gemelas y por qué nadie lo repitió (CONSTRUCTUM)
+Fuente: DxNnqLEiYco (28:39, ES-ES subs manuales, pub 2026-09-11). Tramo 114, relevo 36 — WL-1080. Documental de construcción: tubo estructural, cimentación sobre relleno del Hudson, montaje con paneles de 22 t y grúas canguro, ironworkers mohawk (hasta 60 muertos sin registro oficial), fracaso comercial inicial («gótico General Motors», récord perdido ante Sears en <3 años) y moraleja de ingeniería: el diseño optimizado al límite sacrifica redundancia. Previsto construccion-y-vivienda/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
