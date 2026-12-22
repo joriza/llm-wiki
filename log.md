@@ -5761,3 +5761,6 @@ Fuente: x9Du54J0EaE (07:32, es con subs automáticos es, pub 2026-09-22). Tramo 
 ## [2026-12-19] ingesta | WL-994 — Despliega tu propio Bitly - GRATIS y OPEN SOURCE (Pelado Nerd)
 Fuente: rGwNTdniad0 (10:02, es con subs automáticos es, pub 2026-09-22). Tramo 114, relevo 19 — WL-994, demo real de instalación: Docker→.env con secrets (openssl rand -base64)→docker compose up→usuario admin; dashboard con recent clicks y geolocalización del video anterior del canal. En producción en go.peladonerd.com para afiliados. Patrocinio HostGator y Nerdearla excluidos del resumen. Previsto self-hosting/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-995 — GPT 6 Sol es más tonto 📉 COMPARATIVA con el 5.6 SOL para ver si EMPEORÓ (Nichonauta)
+Fuente: EjpkHj0m0NQ (04:01, es con subs automáticos es, pub 2026-09-22). Tramo 114, relevo 19 — WL-995, comparativa empírica corta: metodología controlada (mismas consultas, mismo effort), fallo del navegador propio del 6 Sol como dato más grave, «mitad de precio, quizás mitad de inteligencia». Evidencia de regresión entre versiones — útil para consolidación con el video previo de Luna y fuentes de evaluación de modelos. Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
