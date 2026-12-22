@@ -6286,3 +6286,6 @@ Fuente: TWkPVlM8cxQ (21:46, es con subs automáticos, pub 2026-08-27). Tramo 114
 ## [2026-12-19] ingesta | WL-1174 — Vídeo viral en YouTube: por qué puede hundir tu canal y lo que nadie cuenta a los creadores (Javier Amblar: Estrategia · IA · Negocio)
 Fuente: kX6t3GnSmUk (01:47, es con subs automáticos, pub 2026-08-27). Tramo 114, relevo 55 — WL-1174, consejo contraintuitivo en formato corto: la viralidad incidental degrada la señal de la audiencia y el algoritmo castiga al canal en los vídeos siguientes; alternativa = coincidencia de nicho sobre volumen. Útil como contrapunto de creador frente al eje usuario/algoritmo de WL-1173. Previsto critica-tecnologica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1175 — El gastito de Jorge Macri: más de 3 mil millones de pesos en un chatbot con IA (Abigail Luna)
+Fuente: tArNhT82h7U (01:30, ES con subs automáticos, pub 2026-09-03). Tramo 114, relevo 56 — WL-1175, pieza corta de crítica fiscal: licitación porteña por ~USD 2M para IA en oficinas de salud/ayuda social (Solar Insight S.A., 12 meses); tesis: el chatbot de gobierno sustituye atención humana sensible y el costo lo paga el contribuyente. Previsto argentina/economia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
