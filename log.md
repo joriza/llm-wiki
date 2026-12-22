@@ -6415,3 +6415,6 @@ Fuente: R6nadleU7fQ (05:44, ES subs automáticos, pub 2026-11-28). Tramo 114, re
 ## [2026-12-19] ingesta | WL-1217 — No le creía nada a Franco Pisso (Themateoteo)
 Fuente: NeuCbRDkfWE (28:33, ES subs automáticos, pub 2026-11-30). Tramo 114, relevo 64 — WL-1217, ensayo personal sobre sesgo de confirmación y grieta política en la esfera de creadores argentinos: cómo se construye una acusación sin pruebas y qué tipo de evidencia la rompe. Encaja con la línea grieta/burbujas del dominio argentina. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1218 — Por qué ya nadie puede concentrarse (Platzi)
+Fuente: V3ZWRsyEzFA (21:29, ES subs automáticos, pub 2026-11-30). Tramo 114, relevo 64 — WL-1218, charla con datos sobre deterioro de atención post-pandemia y plan de recuperación vía deep work; incluye uso de Claude para auditar el calendario propio (cruce con IA-uso-practico). Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
