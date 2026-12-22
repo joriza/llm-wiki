@@ -1,8 +1,8 @@
 # WL-935 — El problema de los coches eléctricos que descubrí demasiado tarde (Anastasia)
 ![Thumbnail](https://i.ytimg.com/vi/qjy0s3hoiKg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-09-el-problema-de-los-coches-electricos-que-descubri-demasiado-tarde.md (YouTube qjy0s3hoiKg, canal Anastasia, 2026-08-09, ES con subs automáticos, 34:47).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/** — decisión de consumo (compra/reventa de vehículo eléctrico); no es una crítica al coche eléctrico.
+- **Fuente original**: raw/estafas-y-consumidor/2026-08-09-el-problema-de-los-coches-electricos-que-descubri-demasiado-tarde.md (YouTube qjy0s3hoiKg, canal Anastasia, 2026-08-09, ES con subs automáticos, 34:47).
+- **Dominio**: `estafas-y-consumidor/` — decisión de consumo (compra/reventa de vehículo eléctrico); no es una crítica al coche eléctrico.
 
 ## Qué es
 

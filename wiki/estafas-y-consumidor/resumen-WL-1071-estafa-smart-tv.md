@@ -1,8 +1,8 @@
 # WL-1071 — La ESTAFA de los Smart TV que NADIE te cuenta (tecnotrailer)
 ![Thumbnail](https://i.ytimg.com/vi/O1jtbL0FpXM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-02-la-estafa-de-los-smart-tv-que-nadie-te-cuenta.md (YouTube O1jtbL0FpXM, canal tecnotrailer, 2026-09-01, ES con subs automáticos, 23:43).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/** — durabilidad planificada por reducción de costes en televisores modernos; técnicamente roza electronica-practica.
+- **Fuente original**: raw/estafas-y-consumidor/2026-09-02-la-estafa-de-los-smart-tv-que-nadie-te-cuenta.md (YouTube O1jtbL0FpXM, canal tecnotrailer, 2026-09-01, ES con subs automáticos, 23:43).
+- **Dominio**: `estafas-y-consumidor/` — durabilidad planificada por reducción de costes en televisores modernos; técnicamente roza electronica-practica.
 
 ## Qué es
 

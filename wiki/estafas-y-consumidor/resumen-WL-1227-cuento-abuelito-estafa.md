@@ -1,8 +1,8 @@
 # WL-1227 — El CUENTO DEL ABUELITO: la nueva modalidad de ESTAFA VIRTUAL (Telefe Noticias)
 ![Thumbnail](https://i.ytimg.com/vi/K5u5l2T5lJk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-25-el-cuento-del-abuelito-la-nueva-modalidad-de-estafa-virtual-telefenoticias.md (YouTube K5u5l2T5lJk, canal Telefe Noticias, 2026-08-25, ES con subs automáticos, 06:52).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/** — modalidad de estafa por WhatsApp con falsa transferencia, caso argentino documentado por la noticia.
+- **Fuente original**: raw/estafas-y-consumidor/2026-08-25-el-cuento-del-abuelito-la-nueva-modalidad-de-estafa-virtual-telefenoticias.md (YouTube K5u5l2T5lJk, canal Telefe Noticias, 2026-08-25, ES con subs automáticos, 06:52).
+- **Dominio**: `estafas-y-consumidor/` — modalidad de estafa por WhatsApp con falsa transferencia, caso argentino documentado por la noticia.
 
 ## Qué es
 

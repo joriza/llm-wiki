@@ -1,7 +1,7 @@
 # WL-921 — Cómo te estafan las herramientas «baratas»: lección práctica con Truper y Total (Global Cars)
 ![Thumbnail](https://i.ytimg.com/vi/7XhrQCGiL7Y/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2025-09-23-como-te-estafan-las-herramientas-baratas-leccion-practica-con-truper-y-total.md (YouTube 7XhrQCGiL7Y, canal Global Cars, 2025-09-23, es con subs automáticos, 32:56).
+- **Fuente original**: raw/estafas-y-consumidor/2025-09-23-como-te-estafan-las-herramientas-baratas-leccion-practica-con-truper-y-total.md (YouTube 7XhrQCGiL7Y, canal Global Cars, 2025-09-23, es con subs automáticos, 32:56).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/**
 
 ## Qué es

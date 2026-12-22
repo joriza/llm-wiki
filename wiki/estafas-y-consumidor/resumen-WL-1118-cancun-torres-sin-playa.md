@@ -1,7 +1,7 @@
 # WL-1118 — Cancún: torres de $50 millones se quedan sin playa — y México no va a salvarlas (Cimientos de Lujo)
 ![Thumbnail](https://i.ytimg.com/vi/XtZJxqdDBjU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-18-cancun-torres-de-50-millones-se-quedan-sin-playa-y-mexico-no-va-a-salvarlas.md (YouTube XtZJxqdDBjU, canal Cimientos de Lujo, 2026-10-18, es con subs automáticos es (auto), 18:04).
+- **Fuente original**: raw/estafas-y-consumidor/2026-10-18-cancun-torres-de-50-millones-se-quedan-sin-playa-y-mexico-no-va-a-salvarlas.md (YouTube XtZJxqdDBjU, canal Cimientos de Lujo, 2026-10-18, es con subs automáticos es (auto), 18:04).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/**
 
 ## Qué es

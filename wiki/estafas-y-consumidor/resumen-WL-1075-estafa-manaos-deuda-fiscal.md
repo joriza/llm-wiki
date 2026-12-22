@@ -1,8 +1,8 @@
 # WL-1075 — Un engaño planificado y Manaos: el drama de una joven que le debe mil millones de pesos al fisco (Semanario Actualidad)
 ![Thumbnail](https://i.ytimg.com/vi/pFc4N3bj4Bo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-05-un-engano-planificado-y-manaos-el-drama-de-una-joven-que-le-debe-mil-millones-de.md (YouTube pFc4N3bj4Bo, canal Semanario Actualidad, 2026-09-05, ES con subs automáticos ES, 18:54).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/** — testimonio de estafa laboral/fiscal argentina (AFIP/ARBA, Comodoro Py, causa Manaos).
+- **Fuente original**: raw/estafas-y-consumidor/2026-09-05-un-engano-planificado-y-manaos-el-drama-de-una-joven-que-le-debe-mil-millones-de.md (YouTube pFc4N3bj4Bo, canal Semanario Actualidad, 2026-09-05, ES con subs automáticos ES, 18:54).
+- **Dominio**: `estafas-y-consumidor/` — testimonio de estafa laboral/fiscal argentina (AFIP/ARBA, Comodoro Py, causa Manaos).
 
 ## Qué es
 

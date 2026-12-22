@@ -1,8 +1,8 @@
 # WL-1267 — Cómo funciona realmente el lavado de dinero y por qué nos afecta (En pocas palabras)
 ![Thumbnail](https://i.ytimg.com/vi/NRYDWnxIlTc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-16-como-funciona-realmente-el-lavado-de-dinero-y-por-que-nos-afecta-explicacion-fac.md (YouTube NRYDWnxIlTc, canal En pocas palabras, 2026-11-16, es con subs automáticos, 12:08).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/** — divulgación sobre delito financiero y sus efectos sobre consumidores y negocios honestos.
+- **Fuente original**: raw/estafas-y-consumidor/2026-11-16-como-funciona-realmente-el-lavado-de-dinero-y-por-que-nos-afecta-explicacion-fac.md (YouTube NRYDWnxIlTc, canal En pocas palabras, 2026-11-16, es con subs automáticos, 12:08).
+- **Dominio**: `estafas-y-consumidor/` — divulgación sobre delito financiero y sus efectos sobre consumidores y negocios honestos.
 
 ## Qué es
 

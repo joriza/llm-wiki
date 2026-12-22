@@ -1,8 +1,8 @@
 # WL-1272 — Se llevó todos los premios de 1.000.000 $ de McDonald's durante 12 años (El Crimen Perfecto)
 ![Thumbnail](https://i.ytimg.com/vi/GgLdu2BPjGQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-27-se-llevo-todos-los-premios-de-1-000-000-de-mcdonald-s-durante-12-anos-en-el-bano.md (YouTube GgLdu2BPjGQ, canal El Crimen Perfecto, 2026-11-26, es con subs automáticos es, 21:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto estafas-y-consumidor/** — fraude al consumidor masivo, seguridad de promociones y responsabilidad corporativa.
+- **Fuente original**: raw/estafas-y-consumidor/2026-11-27-se-llevo-todos-los-premios-de-1-000-000-de-mcdonald-s-durante-12-anos-en-el-bano.md (YouTube GgLdu2BPjGQ, canal El Crimen Perfecto, 2026-11-26, es con subs automáticos es, 21:30).
+- **Dominio**: `estafas-y-consumidor/` — fraude al consumidor masivo, seguridad de promociones y responsabilidad corporativa.
 
 ## Qué es
 
