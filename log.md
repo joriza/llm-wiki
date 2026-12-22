@@ -6463,3 +6463,6 @@ Fuente: myRrOq1G_fg (21:49, ES con subs automáticos, pub 2026-09-03). Tramo 114
 ## [2026-12-19] ingesta | WL-1233 — La IA resuelve un problema del Milenio: OpenAI y Navier-Stokes (Dot CSV Lab)
 Fuente: VKp60PuOzvI (27:42, ES con subs automáticos, pub 2026-09-09). Tramo 114, relevo 67 — WL-1233, cobertura completa del hito (método, salto de capacidades del modelo interno, polémica de plagio con el matemático de Anthropic) por Dot CSV; lo histórico no es el resultado sino el método: cómputo masivo + agentes en paralelo. Par con WL-1232 (Riemann) y menciona la apuesta de 12CV. Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1234 — ¡Sucedió! Broadcom confisca VMware: ¿Nutanix, Proxmox, Hyper-V o XCP-ng? (Profe Carlos Leal)
+Fuente: pU_-j8XMqa0 (25:04, ES con subs automáticos, pub 2026-09-10). Tramo 114, relevo 67 — WL-1234, clase sobre la extorsión de licencias de Broadcom/VMware y el mapa completo de alternativas (conceptos: hipervisor tipo 1, KVM, hiperconvergencia, VDI); tesis del lock-in y la dignidad comercial como motor de migración. Encaja con la línea self-hosting/soberanía de la wiki. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
