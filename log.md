@@ -6054,3 +6054,6 @@ Fuente: 0FXJWS6Dens (14:30, es con subs automáticos, pub 2026-09-24). Tramo 114
 ## [2026-12-19] ingesta | WL-1095 — Qué hace un balanceador de carga en una aplicación real (Torti Code)
 Fuente: OI-shxUoK0U (12:27, es con subs automáticos, pub 2026-09-23). Tramo 114, relevo 39 — WL-1095, didáctica de infraestructura web: balanceador como proxy inverso (HAProxy vs NGINX vs ALB administrado), viaje de una solicitud, health checks con ventana de fallo, límites (503, punto único de fallo, estado no replicado por arte de magia). Cruza con self-hosting e informatica de la wiki. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1096 — Compilar llama.cpp [Comparativa] ¿Vale la pena frente al precompilado? (Nichonauta)
+Fuente: R94y_vpg_UM (08:53, es con subs automáticos, pub 2026-09-27). Tramo 114, relevo 39 — WL-1096, benchmark pareado de llama.cpp compilado vs precompilado en RTX 3060 (Qwen 3.8 flash, mismos parámetros): diferencia real pero marginal (~9.5 vs 9.2 tok/s, artefacto inicial de 14 tok/s aclarado); el agente Codex ejecuta toda la compilación bajo supervisión. Regla del tramo: motor/hardware local → ia-local. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
