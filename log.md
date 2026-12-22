@@ -5509,3 +5509,6 @@ Fuente: qYJmkOWvZ5c (16:13, es-419 con subs manuales, pub 2023-05-12). Tramo 114
 ## [2026-12-19] ingesta | WL-910 — Mi respuesta a ShaunTrack: ¿es el reggaetón realmente una basura? (Tus Clases De Guitarra)
 Fuente: 9L2vFoZV4g4 (13:15, es con subs manuales, pub 2023-10-30). Tramo 114, relevo 1 — WL-910. Crítica del reggaetón desde la teoría musical: repetición uniforme de ritmo y armonía sin tensión/distensión, letras directas sin metáfora ni doble sentido, y marco socioeconómico (industria que impone en vez de vender, ostentación en América Latina empobrecida). Test del arte por capas (Simpson, Breaking Bad, Queen). Cruza directamente con WL-907 del mismo tramo. Previsto general/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-911 — I Discovered This Hidden Wiring Trick In An Old Forum! (LRN2DIY)
+Fuente: nMZ7KgRjVqM (09:23, es-MX con subs manuales, pub 2024-05-04). Tramo 114, relevo 2 — WL-911, técnica práctica de instalación eléctrica: pre-cableado en banco de trabajo con Wago 221 para instalar en caja en segundos, con variantes para obra nueva y reforma y trucos de velocidad/seguridad. Única fuente técnica del relevo; Previsto electronica-practica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
