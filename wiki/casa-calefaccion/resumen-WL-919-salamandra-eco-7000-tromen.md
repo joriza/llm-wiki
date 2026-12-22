@@ -1,7 +1,7 @@
 # WL-919 — La salamandra más barata del mercado: review completa ECO 7000 Tromen (FASE)
 ![Thumbnail](https://i.ytimg.com/vi/bKZK65NdNWE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2025-08-18-la-salamandra-mas-barata-del-mercado-review-completa-eco-7000-tromen.md (YouTube bKZK65NdNWE, canal FASE, 2025-08-18, es con subs automáticos, 14:03).
+- **Fuente original**: raw/casa-calefaccion/2025-08-18-la-salamandra-mas-barata-del-mercado-review-completa-eco-7000-tromen.md (YouTube bKZK65NdNWE, canal FASE, 2025-08-18, es con subs automáticos, 14:03).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto casa-calefaccion/**
 
 ## Qué es

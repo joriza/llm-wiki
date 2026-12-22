@@ -1,8 +1,8 @@
 # WL-966 — Cómo hacer una ducha caliente sin usar gas ni electricidad (El Profeturo)
 ![Thumbnail](https://i.ytimg.com/vi/Jq2ghiA6ncI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-07-como-hacer-una-ducha-caliente-sin-usar-gas-ni-electricidad.md (YouTube Jq2ghiA6ncI, canal El Profeturo, 2026-09-06 (archivo 2026-09-07), ES con subs automáticos, 37:20).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto casa-calefaccion/** — ACS (agua caliente sanitaria) improvisada sin energía convencional.
+- **Fuente original**: raw/casa-calefaccion/2026-09-07-como-hacer-una-ducha-caliente-sin-usar-gas-ni-electricidad.md (YouTube Jq2ghiA6ncI, canal El Profeturo, 2026-09-06 (archivo 2026-09-07), ES con subs automáticos, 37:20).
+- **Dominio**: `casa-calefaccion/` — ACS (agua caliente sanitaria) improvisada sin energía convencional.
 
 ## Qué es
 

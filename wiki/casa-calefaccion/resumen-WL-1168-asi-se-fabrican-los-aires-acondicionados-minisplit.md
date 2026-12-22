@@ -1,8 +1,8 @@
 # WL-1168 — ASÍ se FABRICAN los aires acondicionados: por qué tu minisplit tira agua y deja de enfriar (Earth Tech +)
 ![Thumbnail](https://i.ytimg.com/vi/GJvp3EAkZFg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-12-asi-se-fabrican-los-aires-acondicionados-por-que-tu-minisplit-tira-agua-y-deja-d.md (YouTube GJvp3EAkZFg, canal Earth Tech +, 2026-12-12, ES con subs automáticos, 13:17).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto casa-calefaccion/** — clima del hogar (aquí refrigeración); cruza con estafas-y-consumidor/ por el mito de la «recarga de gas».
+- **Fuente original**: raw/casa-calefaccion/2026-12-12-asi-se-fabrican-los-aires-acondicionados-por-que-tu-minisplit-tira-agua-y-deja-d.md (YouTube GJvp3EAkZFg, canal Earth Tech +, 2026-12-12, ES con subs automáticos, 13:17).
+- **Dominio**: `casa-calefaccion/` — clima del hogar (aquí refrigeración); cruza con estafas-y-consumidor/ por el mito de la «recarga de gas».
 
 ## Qué es
 

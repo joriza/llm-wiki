@@ -1,8 +1,8 @@
 # WL-914 — El invento simple que saca todo el calor de tu casa (Permacultura Holistica)
 ![Thumbnail](https://i.ytimg.com/vi/ib0Fzc1mOcw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2025-02-08-el-invento-simple-que-saca-todo-el-calor-de-tu-casa.md (YouTube ib0Fzc1mOcw, canal Permacultura Holistica, 2025-02-08, ES con subs automáticos, 08:21).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto casa-calefaccion/** — extractores solares pasivos y climatización bioclimática complementada con pozo provenzal; aunque es ventilación/refrescamiento, es el dominio bioclimático existente.
+- **Fuente original**: raw/casa-calefaccion/2025-02-08-el-invento-simple-que-saca-todo-el-calor-de-tu-casa.md (YouTube ib0Fzc1mOcw, canal Permacultura Holistica, 2025-02-08, ES con subs automáticos, 08:21).
+- **Dominio**: `casa-calefaccion/` — extractores solares pasivos y climatización bioclimática complementada con pozo provenzal; aunque es ventilación/refrescamiento, es el dominio bioclimático existente.
 
 ## Qué es
 
