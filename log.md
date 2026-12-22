@@ -6460,3 +6460,6 @@ Fuente: vb-0C1GdxdU (00:56, ES con subs automáticos, pub 2026-09-03). Tramo 114
 ## [2026-12-19] ingesta | WL-1232 — Claude rompe la Hipótesis de Riemann (Math Rocks)
 Fuente: myRrOq1G_fg (21:49, ES con subs automáticos, pub 2026-09-03). Tramo 114, relevo 67 — WL-1232, divulgación del salto histórico de la IA en matemática profunda: Claude descubre la prueba que rompe la barrera del 40%, humanos la verifican y simplifican, Lean la certifica; separación de roles descubrimiento/verificación/simplificación/certificación. Par con WL-1233 (Navier-Stokes, 6 días después). Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1233 — La IA resuelve un problema del Milenio: OpenAI y Navier-Stokes (Dot CSV Lab)
+Fuente: VKp60PuOzvI (27:42, ES con subs automáticos, pub 2026-09-09). Tramo 114, relevo 67 — WL-1233, cobertura completa del hito (método, salto de capacidades del modelo interno, polémica de plagio con el matemático de Anthropic) por Dot CSV; lo histórico no es el resultado sino el método: cómputo masivo + agentes en paralelo. Par con WL-1232 (Riemann) y menciona la apuesta de 12CV. Previsto frontera-industria-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
