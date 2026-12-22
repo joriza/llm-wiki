@@ -1,8 +1,8 @@
 # WL-981 — La trágica historia de los náufragos en la isla Tromelin (Secretos de la Vida Cósmica)
 ![Thumbnail](https://i.ytimg.com/vi/WTGC0Tysflk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-14-la-tragica-historia-de-los-naufragos-en-la-isla-tromelin.md (YouTube WTGC0Tysflk, canal Secretos de la Vida Cósmica, 2026-09-13, ES con subs automáticos, 23:15).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto naufragios-y-exploracion/** — naufragio y supervivencia de 15 años en Tromelin (Océano Índico), con contexto de la trata de esclavos.
+- **Fuente original**: raw/naufragios-y-exploracion/2026-09-14-la-tragica-historia-de-los-naufragos-en-la-isla-tromelin.md (YouTube WTGC0Tysflk, canal Secretos de la Vida Cósmica, 2026-09-13, ES con subs automáticos, 23:15).
+- **Dominio**: `naufragios-y-exploracion/` — naufragio y supervivencia de 15 años en Tromelin (Océano Índico), con contexto de la trata de esclavos.
 
 ## Qué es
 

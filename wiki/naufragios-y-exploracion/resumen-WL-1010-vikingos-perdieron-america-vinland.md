@@ -1,8 +1,8 @@
 # WL-1010 — Cómo los vikingos perdieron América: la masacre y la huida a Groenlandia (El Mundo Más Allá del Horizonte)
 ![Thumbnail](https://i.ytimg.com/vi/7qde1Engmg0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-04-como-los-vikingos-perdieron-america-la-cruel-masacre-y-la-vergonzosa-huida-hacia.md (YouTube 7qde1Engmg0, canal El Mundo Más Allá del Horizonte, 2026-10-04, ES con subs automáticos, 57:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto naufragios-y-exploracion/** — expediciones nórdicas a América (Vinland), ~985-1013, narradas desde las sagas y L'Anse aux Meadows.
+- **Fuente original**: raw/naufragios-y-exploracion/2026-10-04-como-los-vikingos-perdieron-america-la-cruel-masacre-y-la-vergonzosa-huida-hacia.md (YouTube 7qde1Engmg0, canal El Mundo Más Allá del Horizonte, 2026-10-04, ES con subs automáticos, 57:42).
+- **Dominio**: `naufragios-y-exploracion/` — expediciones nórdicas a América (Vinland), ~985-1013, narradas desde las sagas y L'Anse aux Meadows.
 
 ## Qué es
 

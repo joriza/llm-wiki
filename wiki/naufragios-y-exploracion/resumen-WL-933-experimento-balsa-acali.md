@@ -1,8 +1,8 @@
 # WL-933 — 101 días de brutalidad y belleza: el Experimento de la Balsa Acali (Exocology)
 ![Thumbnail](https://i.ytimg.com/vi/4e1dlf-rQi8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-04-101-dias-de-brutalidad-y-belleza-el-experimento-de-la-balsa-acali.md (YouTube 4e1dlf-rQi8, canal Exocology, 2026-08-04, ES con subs automáticos, 11:28).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto naufragios-y-exploracion/** — travesía oceánica experimental; alternativamente ciencia-y-naturaleza/ (experimento social).
+- **Fuente original**: raw/naufragios-y-exploracion/2026-08-04-101-dias-de-brutalidad-y-belleza-el-experimento-de-la-balsa-acali.md (YouTube 4e1dlf-rQi8, canal Exocology, 2026-08-04, ES con subs automáticos, 11:28).
+- **Dominio**: `naufragios-y-exploracion/` — travesía oceánica experimental; alternativamente ciencia-y-naturaleza/ (experimento social).
 
 ## Qué es
 
