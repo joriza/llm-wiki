@@ -5641,3 +5641,6 @@ Fuente: KFfZxxpolDs (14:35, ES subs automáticos, pub 2026-08-31). Tramo 114, re
 ## [2026-12-19] ingesta | WL-954 — El streaming nunca será igual: Minimax H3 en directo (Fazt Code)
 Fuente: woF6a0AdqNg (02:12, ES subs automáticos, pub 2026-08-31). Tramo 114, relevo 11 — WL-954, micro-análisis del primer stream de TV generado íntegramente por IA en tiempo real: latencia sub-segundo-por-clip de H3 vía Fal, economía del stream 24/7 y la pregunta de moderación de contenido infinito generativo. Concepto demostrado, aún sin producto. Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-955 — La IA que hace tu SERIE de dibujos animados (DomoAI) (Javier Amblar: Estrategia · IA · Negocio)
+Fuente: hhQaeBhTsgo (23:01, ES subs automáticos, pub 2026-08-31). Tramo 114, relevo 11 — WL-955, walkthrough completo de producción de una serie animada (profesor explica las pirámides de Egipto): consistencia de personaje, gestión de costes por créditos, generación de audio con emociones separada del vídeo, y el nicho de negocio de vídeo educativo infantil con IA. Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
