@@ -6018,3 +6018,6 @@ Fuente: VR7rCjFX660 (09:37, ES con subs automáticos, pub 2026-09-15). Tramo 114
 ## [2026-12-19] ingesta | WL-1083 — Google lanza el profesor con IA definitivo (y es gratis) (Xavier Mitjana)
 Fuente: 4_fM3Nv8BB0 (16:35, ES con subs automáticos, pub 2026-09-16). Tramo 114, relevo 37 — WL-1083, demo de Gemini 3.8 Live: razona y habla a la vez mientras ve la pantalla; tutor de deberes, app de estudio con artefactos laterales (infografías/miniapps) y soporte guiado dentro de Premiere. Tesis: el salto es la simultaneidad, no solo responder. Previsto educacion-ia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1084 — Microsoft Access: el archivo que nadie se anima a tocar (ARCHIVO DEL FUTURO)
+Fuente: NllJOVKk9kI (23:25, ES voseo con subs automáticos, pub 2026-09-16). Tramo 114, relevo 37 — WL-1084, la guerra de las BD de escritorio desde el lado de Microsoft: Cirrus/Access, compra de Fox como puente, precio de 99 $, el giro Office (BD sin precio propio) y la herencia de sistemas intocables; dBase→nicho, Paradox→Corel, FoxPro sin v10 (fin de soporte 2015). Tesis: Access ganó cuando dejó de ser una decisión de compra. Previsto historia-informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
