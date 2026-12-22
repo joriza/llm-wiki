@@ -1,8 +1,8 @@
 # WL-1244 — MCP vs RAG vs API vs A2A: el mapa de la IA explicado en 19 minutos (Cognix)
 ![Thumbnail](https://i.ytimg.com/vi/no3pI3vGS5g/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-05-mcp-vs-rag-vs-api-vs-a2a-el-mapa-de-la-ia-explicado-en-19-minutos.md (YouTube no3pI3vGS5g, canal Cognix, 2026-10-05, es/subs automáticos es, 19:17).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — arquitectura de agentes: API, RAG, function calling, MCP y A2A explicados por capas con un agente ejemplo.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-05-mcp-vs-rag-vs-api-vs-a2a-el-mapa-de-la-ia-explicado-en-19-minutos.md (YouTube no3pI3vGS5g, canal Cognix, 2026-10-05, es/subs automáticos es, 19:17).
+- **Dominio**: `agentes-de-codigo/` — arquitectura de agentes: API, RAG, function calling, MCP y A2A explicados por capas con un agente ejemplo.
 
 ## Qué es
 

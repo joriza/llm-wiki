@@ -1,8 +1,8 @@
 # WL-1200 — Google Harness 2: cómo crear agentes de IA que aprenden solos (InzideTech)
 ![Thumbnail](https://i.ytimg.com/vi/Rrwnak3RRIw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-21-google-harness-2-como-crear-agentes-de-ia-que-aprenden-solos-sin-reentrenar-el-m.md (YouTube Rrwnak3RRIw, canal InzideTech, 2026-10-21, es con subs automáticos, 14:49).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — arquitectura de harness de agentes auto-mejorantes; cruza con IA local (modelos congelados Gemini/GLM) y con el debate harness/engineering de la wiki.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-21-google-harness-2-como-crear-agentes-de-ia-que-aprenden-solos-sin-reentrenar-el-m.md (YouTube Rrwnak3RRIw, canal InzideTech, 2026-10-21, es con subs automáticos, 14:49).
+- **Dominio**: `agentes-de-codigo/` — arquitectura de harness de agentes auto-mejorantes; cruza con IA local (modelos congelados Gemini/GLM) y con el debate harness/engineering de la wiki.
 
 ## Qué es
 

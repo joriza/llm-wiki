@@ -1,7 +1,7 @@
 # WL-1124 — Programar con agentes ya no basta: monta tu Software Factory (Eric Risco | Inteligencia Artificial)
 ![Thumbnail](https://i.ytimg.com/vi/p6nnqerea7w/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-23-programar-con-agentes-ya-no-basta-monta-tu-software-factory.md (YouTube p6nnqerea7w, canal Eric Risco | Inteligencia Artificial, 2026-10-23, ES con subs automáticos, 17:21).
+- **Fuente original**: raw/agentes-de-codigo/2026-10-23-programar-con-agentes-ya-no-basta-monta-tu-software-factory.md (YouTube p6nnqerea7w, canal Eric Risco | Inteligencia Artificial, 2026-10-23, ES con subs automáticos, 17:21).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/**
 
 ## Qué es

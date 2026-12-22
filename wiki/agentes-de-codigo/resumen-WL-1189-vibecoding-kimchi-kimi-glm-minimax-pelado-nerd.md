@@ -1,8 +1,8 @@
 # WL-1189 — Vibecoding con Kimi: usando Kimi, GLM y MiniMax (Pelado Nerd)
 ![Thumbnail](https://i.ytimg.com/vi/f2laroE5zgE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-29-vibecoding-con-kimchi-usando-kimi-glm-minimax.md (YouTube f2laroE5zgE, canal Pelado Nerd, 2026-09-29, ES con subs automáticos, 21:09).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — vibe coding con un harness multi-modelo de open source (Kimi K3, GLM 5.3, MiniMax, DeepSeek).
+- **Fuente original**: raw/agentes-de-codigo/2026-09-29-vibecoding-con-kimchi-usando-kimi-glm-minimax.md (YouTube f2laroE5zgE, canal Pelado Nerd, 2026-09-29, ES con subs automáticos, 21:09).
+- **Dominio**: `agentes-de-codigo/` — vibe coding con un harness multi-modelo de open source (Kimi K3, GLM 5.3, MiniMax, DeepSeek).
 
 ## Qué es
 

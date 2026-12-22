@@ -1,8 +1,8 @@
 # WL-1181 — Llevé código generado por IA a PRODUCCIÓN (hdeleon.net)
 ![Thumbnail](https://i.ytimg.com/vi/b15ferbj7KI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-14-lleve-codigo-generado-por-ia-a-produccion.md (YouTube b15ferbj7KI, canal hdeleon.net, 2026-09-14, ES con subs automáticos, 11:39).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — flujo real de código generado con agentes (Codex) pasado a producción con diseño de software.
+- **Fuente original**: raw/agentes-de-codigo/2026-09-14-lleve-codigo-generado-por-ia-a-produccion.md (YouTube b15ferbj7KI, canal hdeleon.net, 2026-09-14, ES con subs automáticos, 11:39).
+- **Dominio**: `agentes-de-codigo/` — flujo real de código generado con agentes (Codex) pasado a producción con diseño de software.
 
 ## Qué es
 

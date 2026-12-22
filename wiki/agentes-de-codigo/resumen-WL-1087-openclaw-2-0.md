@@ -1,8 +1,8 @@
 # WL-1087 — OpenClaw 2.0: la actualización que puede cambiarlo todo en la IA (CodeSimple)
 ![Thumbnail](https://i.ytimg.com/vi/mZAwl0XqlaY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-openclaw-2-0-la-actualizacion-que-puede-cambiarlo-todo-en-la-ia.md (YouTube mZAwl0XqlaY, canal CodeSimple, 2026-09-21, es con subs automáticos, 31:14).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — repaso en 7 casos de uso del salto de versión de un agente personal open source.
+- **Fuente original**: raw/agentes-de-codigo/2026-09-21-openclaw-2-0-la-actualizacion-que-puede-cambiarlo-todo-en-la-ia.md (YouTube mZAwl0XqlaY, canal CodeSimple, 2026-09-21, es con subs automáticos, 31:14).
+- **Dominio**: `agentes-de-codigo/` — repaso en 7 casos de uso del salto de versión de un agente personal open source.
 
 ## Qué es
 

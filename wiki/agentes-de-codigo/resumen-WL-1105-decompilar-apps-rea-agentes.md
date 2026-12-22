@@ -1,8 +1,8 @@
 # WL-1105 — Cualquiera puede decompilar apps ahora: REA + agentes de código (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/QMQTrLUlxBo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-cualquiera-puede-decompilar-apps-ahora-rea-agentes-de-codigo.md (YouTube QMQTrLUlxBo, canal Fazt, 2026-10-10, es con subs automáticos, 09:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — resumen semanal de noticias: ingeniería inversa accesible, incidentes de agentes, rumores cripto, cambios en entrevistas.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-11-cualquiera-puede-decompilar-apps-ahora-rea-agentes-de-codigo.md (YouTube QMQTrLUlxBo, canal Fazt, 2026-10-10, es con subs automáticos, 09:32).
+- **Dominio**: `agentes-de-codigo/` — resumen semanal de noticias: ingeniería inversa accesible, incidentes de agentes, rumores cripto, cambios en entrevistas.
 
 ## Qué es
 

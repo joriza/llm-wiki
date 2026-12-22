@@ -1,8 +1,8 @@
 # WL-1078 — Taller de Skills para Agentes de IA desde cero (Claude Code, OpenCode, Codex, Cursor…) (MoureDev by Brais Moure)
 ![Thumbnail](https://i.ytimg.com/vi/UGh6q6rKVM4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-10-taller-de-skills-para-agentes-de-ia-desde-cero-claude-code-opencode-codex-cursor.md (YouTube UGh6q6rKVM4, canal MoureDev by Brais Moure, 2026-09-10, ES con subs automáticos, 96:15).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — curso práctico sobre el estándar de Agent Skills y su uso en agentes de código (Claude Code, OpenCode, Codex, Cursor, VS Code/Copilot).
+- **Fuente original**: raw/agentes-de-codigo/2026-09-10-taller-de-skills-para-agentes-de-ia-desde-cero-claude-code-opencode-codex-cursor.md (YouTube UGh6q6rKVM4, canal MoureDev by Brais Moure, 2026-09-10, ES con subs automáticos, 96:15).
+- **Dominio**: `agentes-de-codigo/` — curso práctico sobre el estándar de Agent Skills y su uso en agentes de código (Claude Code, OpenCode, Codex, Cursor, VS Code/Copilot).
 
 ## Qué es
 

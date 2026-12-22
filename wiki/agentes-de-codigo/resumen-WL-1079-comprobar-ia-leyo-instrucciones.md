@@ -1,8 +1,8 @@
 # WL-1079 — Así compruebo que la IA leyó mis instrucciones (hdeleon.net)
 ![Thumbnail](https://i.ytimg.com/vi/qRCNuOG9bh8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-11-asi-compruebo-que-la-ia-leyo-mis-instrucciones-dev-ia-ai.md (YouTube qRCNuOG9bh8, canal hdeleon.net, 2026-09-11, ES con subs automáticos, 01:10).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — truco de verificación para archivos de instrucciones de agentes de código (Copilot, Claude, OpenAI).
+- **Fuente original**: raw/agentes-de-codigo/2026-09-11-asi-compruebo-que-la-ia-leyo-mis-instrucciones-dev-ia-ai.md (YouTube qRCNuOG9bh8, canal hdeleon.net, 2026-09-11, ES con subs automáticos, 01:10).
+- **Dominio**: `agentes-de-codigo/` — truco de verificación para archivos de instrucciones de agentes de código (Copilot, Claude, OpenAI).
 
 ## Qué es
 

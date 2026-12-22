@@ -1,8 +1,8 @@
 # WL-1262 — JEV: usando System One en Kubernetes (Pelado Nerd)
 ![Thumbnail](https://i.ytimg.com/vi/_vjc1EsygVs/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-10-jev-usando-system-one-en-kubernetes.md (YouTube _vjc1EsygVs, canal Pelado Nerd, 2026-11-10, ES con subs automáticos, 14:54).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — agentes LLM de decisión rápida integrados en infraestructura (K8s), patrón System One/Model Two.
+- **Fuente original**: raw/agentes-de-codigo/2026-11-10-jev-usando-system-one-en-kubernetes.md (YouTube _vjc1EsygVs, canal Pelado Nerd, 2026-11-10, ES con subs automáticos, 14:54).
+- **Dominio**: `agentes-de-codigo/` — agentes LLM de decisión rápida integrados en infraestructura (K8s), patrón System One/Model Two.
 
 ## Qué es
 

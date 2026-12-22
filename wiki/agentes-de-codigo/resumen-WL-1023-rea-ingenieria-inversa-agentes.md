@@ -1,8 +1,8 @@
 # WL-1023 — Cómo usar REA para clonar apps con IA (explicado fácil) (Martín Toledo | IA & Automatización)
 ![Thumbnail](https://i.ytimg.com/vi/1yUWkR32QXQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-15-como-usar-rea-para-clonar-apps-con-ia-explicado-facil.md (YouTube 1yUWkR32QXQ, canal Martín Toledo | IA & Automatización, 2026-10-15, es con subs automáticos, 25:21).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — agente de código (Claude Code/Codex) conectado vía MCP a herramientas de ingeniería inversa.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-15-como-usar-rea-para-clonar-apps-con-ia-explicado-facil.md (YouTube 1yUWkR32QXQ, canal Martín Toledo | IA & Automatización, 2026-10-15, es con subs automáticos, 25:21).
+- **Dominio**: `agentes-de-codigo/` — agente de código (Claude Code/Codex) conectado vía MCP a herramientas de ingeniería inversa.
 
 ## Qué es
 

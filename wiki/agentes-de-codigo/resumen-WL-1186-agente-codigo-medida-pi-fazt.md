@@ -1,8 +1,8 @@
 # WL-1186 — Así se arma un agente de código a tu medida con Pi (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/umfFbfApSAc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-24-asi-se-arma-un-agente-de-codigo-a-tu-medida-con-pi.md (YouTube umfFbfApSAc, canal Fazt, 2026-09-24, ES con subs automáticos, 49:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — tour completo de personalización del harness Pi (extensiones, skills, paquetes, MCPs).
+- **Fuente original**: raw/agentes-de-codigo/2026-09-24-asi-se-arma-un-agente-de-codigo-a-tu-medida-con-pi.md (YouTube umfFbfApSAc, canal Fazt, 2026-09-24, ES con subs automáticos, 49:30).
+- **Dominio**: `agentes-de-codigo/` — tour completo de personalización del harness Pi (extensiones, skills, paquetes, MCPs).
 
 ## Qué es
 

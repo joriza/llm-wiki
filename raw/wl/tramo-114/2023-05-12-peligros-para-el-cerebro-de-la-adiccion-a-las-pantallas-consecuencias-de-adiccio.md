@@ -3,7 +3,7 @@
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=qYJmkOWvZ5c)
 - **Canal**: Instituto Para Padres
 - **Publicado**: 2023-05-12
-- **Recopilado**: 2026-11-22
+- **Recopilado**: 2026-12-22
 - **Idioma**: es-419 (subtítulos manuales es-419 (manual), transcripción literal)
 - **Duración**: 16:13
 

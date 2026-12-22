@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/oZTXrgHRi-k/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-13-asi-creo-skills-de-ia-que-realmente-uso-todos-los-dias-7-tips.md (YouTube oZTXrgHRi-k, canal Fazt, 2026-10-13, ES con subs automáticos, 19:45).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — metodología práctica para escribir skills propios para agentes de código.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-13-asi-creo-skills-de-ia-que-realmente-uso-todos-los-dias-7-tips.md (YouTube oZTXrgHRi-k, canal Fazt, 2026-10-13, ES con subs automáticos, 19:45).
+- **Dominio**: `agentes-de-codigo/` — metodología práctica para escribir skills propios para agentes de código.
 
 ## Qué es
 

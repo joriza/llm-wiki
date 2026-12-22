@@ -1,8 +1,8 @@
 # WL-1098 — Así se programa con agentes de IA en 2026 (Eric Risco | Inteligencia Artificial)
 ![Thumbnail](https://i.ytimg.com/vi/wrhTDWv66kQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-06-asi-se-programa-con-agentes-de-ia-en-2026.md (YouTube wrhTDWv66kQ, canal Eric Risco | Inteligencia Artificial, 2026-10-06, ES con subs automáticos, 15:46).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — flujos de trabajo con agentes de código (Claude Code, Codex), memoria y documentación forzada.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-06-asi-se-programa-con-agentes-de-ia-en-2026.md (YouTube wrhTDWv66kQ, canal Eric Risco | Inteligencia Artificial, 2026-10-06, ES con subs automáticos, 15:46).
+- **Dominio**: `agentes-de-codigo/` — flujos de trabajo con agentes de código (Claude Code, Codex), memoria y documentación forzada.
 
 ## Qué es
 

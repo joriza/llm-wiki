@@ -1,8 +1,8 @@
 # WL-1048 — Ninguna metodología de programación con IA es la correcta (Eric Risco | Inteligencia Artificial)
 ![Thumbnail](https://i.ytimg.com/vi/gQJbQUQFMXc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-05-ninguna-metodologia-de-programacion-con-ia-es-la-correcta.md (YouTube gQJbQUQFMXc, canal Eric Risco | Inteligencia Artificial, 2026-11-05, es con subs automáticos, 24:09).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — comparativa de metodologías para gobernar agentes de código (SDD, ODD, FTD, ASTD) dentro de un meta-harness.
+- **Fuente original**: raw/agentes-de-codigo/2026-11-05-ninguna-metodologia-de-programacion-con-ia-es-la-correcta.md (YouTube gQJbQUQFMXc, canal Eric Risco | Inteligencia Artificial, 2026-11-05, es con subs automáticos, 24:09).
+- **Dominio**: `agentes-de-codigo/` — comparativa de metodologías para gobernar agentes de código (SDD, ODD, FTD, ASTD) dentro de un meta-harness.
 
 ## Qué es
 

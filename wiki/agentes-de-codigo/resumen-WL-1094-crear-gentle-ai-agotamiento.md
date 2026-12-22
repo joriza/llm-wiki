@@ -1,8 +1,8 @@
 # WL-1094 — Por qué crear Gentle AI casi me destruye (Gentleman Programming Vods)
 ![Thumbnail](https://i.ytimg.com/vi/0FXJWS6Dens/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-24-por-que-crear-gentle-ai-casi-me-destruye.md (YouTube 0FXJWS6Dens, canal Gentleman Programming Vods, 2026-09-24, ES con subs automáticos, 14:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — el creador cuenta el estado de su suite de agentes de código (Gentle AI, Gentle Shell, Engram) y el coste humano de mantenerla a ese ritmo.
+- **Fuente original**: raw/agentes-de-codigo/2026-09-24-por-que-crear-gentle-ai-casi-me-destruye.md (YouTube 0FXJWS6Dens, canal Gentleman Programming Vods, 2026-09-24, ES con subs automáticos, 14:30).
+- **Dominio**: `agentes-de-codigo/` — el creador cuenta el estado de su suite de agentes de código (Gentle AI, Gentle Shell, Engram) y el coste humano de mantenerla a ese ritmo.
 
 ## Qué es
 

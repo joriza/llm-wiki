@@ -1,8 +1,8 @@
 # WL-1263 — Hermes 0.23 cambia todo: tu primer equipo de agentes desde cero (Julio Barroeta | IA & Ciber)
 ![Thumbnail](https://i.ytimg.com/vi/mFuV9YYztjI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-hermes-0-23-cambia-todo-tu-primer-equipo-de-agentes-desde-cero.md (YouTube mFuV9YYztjI, canal Julio Barroeta | IA & Ciber, 2026-11-14, ES con subs automáticos, 35:41).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — orquestación multiagente, operaciones de agentes y su negocio asociado.
+- **Fuente original**: raw/agentes-de-codigo/2026-11-14-hermes-0-23-cambia-todo-tu-primer-equipo-de-agentes-desde-cero.md (YouTube mFuV9YYztjI, canal Julio Barroeta | IA & Ciber, 2026-11-14, ES con subs automáticos, 35:41).
+- **Dominio**: `agentes-de-codigo/` — orquestación multiagente, operaciones de agentes y su negocio asociado.
 
 ## Qué es
 

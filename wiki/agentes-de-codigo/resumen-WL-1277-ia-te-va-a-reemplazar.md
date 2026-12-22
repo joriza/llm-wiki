@@ -1,8 +1,8 @@
 # WL-1277 — La IA te va a reemplazar pero aún podés hacer ESTO (Soy Dalto)
 ![Thumbnail](https://i.ytimg.com/vi/kCGV1yt-54o/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-03-la-ia-te-va-a-reemplazar-pero-aun-podes-hacer-esto.md (YouTube kCGV1yt-54o, canal Soy Dalto, 2026-12-03, es con subs automáticos, 14:35).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — arquitectura práctica de tres agentes de programación + fuente de la verdad; sección de fundamentos candidata a futuro-programacion/.
+- **Fuente original**: raw/agentes-de-codigo/2026-12-03-la-ia-te-va-a-reemplazar-pero-aun-podes-hacer-esto.md (YouTube kCGV1yt-54o, canal Soy Dalto, 2026-12-03, es con subs automáticos, 14:35).
+- **Dominio**: `agentes-de-codigo/` — arquitectura práctica de tres agentes de programación + fuente de la verdad; sección de fundamentos candidata a futuro-programacion/.
 
 ## Qué es
 

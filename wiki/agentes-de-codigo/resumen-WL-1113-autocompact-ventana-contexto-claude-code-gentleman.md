@@ -1,8 +1,8 @@
 # WL-1113 — Inteligencia artificial: la verdad sobre el autocompact (y tips) (Gentleman Programming)
 ![Thumbnail](https://i.ytimg.com/vi/KeMRKkhLvEw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-14-inteligencia-artificial-la-verdad-sobre-el-autocompact-y-tips.md (YouTube KeMRKkhLvEw, canal Gentleman Programming, 2026-10-14, ES con subs automáticos, 14:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — gestión de la ventana de contexto en Claude Code.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-14-inteligencia-artificial-la-verdad-sobre-el-autocompact-y-tips.md (YouTube KeMRKkhLvEw, canal Gentleman Programming, 2026-10-14, ES con subs automáticos, 14:50).
+- **Dominio**: `agentes-de-codigo/` — gestión de la ventana de contexto en Claude Code.
 
 ## Qué es
 

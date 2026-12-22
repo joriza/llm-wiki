@@ -3,7 +3,7 @@
 - **Fuente**: [Vídeo en YouTube](https://www.youtube.com/watch?v=Me4PCYNZZ-Y)
 - **Canal**: Maxi Fontán
 - **Publicado**: 2026-09-13
-- **Recopilado**: 2026-11-16
+- **Recopilado**: 2026-12-22
 - **Idioma**: es (subtítulos automáticos es (auto), transcripción literal)
 - **Duración**: 00:27
 

@@ -1,8 +1,8 @@
 # WL-1258 — Hoy! les vuelo la peluca, yo que vos entro (Gentleman Programming Vods)
 ![Thumbnail](https://i.ytimg.com/vi/_Ex50pLRnXY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-26-hoy-les-vuelo-la-peluca-yo-que-vos-entro.md (YouTube _Ex50pLRnXY, canal Gentleman Programming Vods, 2026-10-26, ES con subs automáticos, 132:28).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — stream de desarrollo en vivo del ecosistema Gentle Shell/Engram: orquestación, ODD, contexto, UI de terminal.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-26-hoy-les-vuelo-la-peluca-yo-que-vos-entro.md (YouTube _Ex50pLRnXY, canal Gentleman Programming Vods, 2026-10-26, ES con subs automáticos, 132:28).
+- **Dominio**: `agentes-de-codigo/` — stream de desarrollo en vivo del ecosistema Gentle Shell/Engram: orquestación, ODD, contexto, UI de terminal.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1031 — Spec-Driven Development vs vibe coding: cuál usar y cuándo (Torti Code)
 ![Thumbnail](https://i.ytimg.com/vi/k83I32V0IFg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-17-spec-driven-development-vs-vibe-coding-cual-usar-y-cuando.md (YouTube k83I32V0IFg, canal Torti Code, 2026-10-17, ES con subs automáticos, 16:25).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto agentes-de-codigo/** — metodología de trabajo con agentes de código: especificaciones antes del prompt, SDD vs. vibe coding.
+- **Fuente original**: raw/agentes-de-codigo/2026-10-17-spec-driven-development-vs-vibe-coding-cual-usar-y-cuando.md (YouTube k83I32V0IFg, canal Torti Code, 2026-10-17, ES con subs automáticos, 16:25).
+- **Dominio**: `agentes-de-codigo/` — metodología de trabajo con agentes de código: especificaciones antes del prompt, SDD vs. vibe coding.
 
 ## Qué es
 
