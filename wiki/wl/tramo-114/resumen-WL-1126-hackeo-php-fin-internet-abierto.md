@@ -1,0 +1,24 @@
+# WL-1126 — Por qué el hackeo a PHP es el fin del internet abierto (Platzi)
+![Thumbnail](https://i.ytimg.com/vi/F3EmYmJjIoQ/hqdefault.jpg)
+
+- **Fuente original**: raw/wl/tramo-114/2026-10-24-por-que-el-hackeo-a-php-es-el-fin-del-internet-abierto.md (YouTube F3EmYmJjIoQ, canal Platzi, 2026-10-24, ES con subs automáticos, 21:23).
+- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/**
+
+## Qué es
+
+Crónica urgente (estilo newsroom) de la «explosión cambriana» de vulnerabilidades de seguridad en ~24 horas, con la vulnerabilidad crítica de PHP como detonante, y la tesis de que las capacidades de ataque antes reservadas a estados están ahora en manos de cualquiera con GPUs y modelos open weights: el fin del internet abierto inocuo y el inicio de la «era de las intranets».
+
+## Conceptos clave
+
+- **Vulnerabilidad PHP (21 de octubre)**: la NSA publicó advertencia inmediata a todas las organizaciones que usan PHP; hasta la primera ministra japonesa pidió acción esa misma noche. Desbordamiento de memoria en la capa mod_php que permite ejecutar código controlado por el atacante con los privilegios del proceso antes del código de la aplicación. Parches para PHP 8 y adaptaciones parciales para 7; versiones anteriores quedan sin soporte.
+- **Explotación anticipada**: Cloudflare (Matthew Prince) reportó miles de intentos de explotación en las 10 horas ANTES del anuncio público, decenas de miles en los 45 minutos posteriores, cientos de miles en 2 horas, millones al momento del video. Los atacantes tenían la vulnerabilidad antes del parche; la versión viral: descubierta pidiéndole a un modelo de IA moderno simplemente «find vulnerabilities in PHP».
+- **Ronda de incidentes simultánea**: eMudhra (autoridad certificadora india) generó una clave de firma privada cuyo valor era literalmente el número 4 — fuerza bruta trivial; los certificados afectados viven en TVs, routers y lavadoras que nadie actualiza (la empresa abandona el negocio de certificados). A ello se suman: credenciales robadas en una base de datos para agentes IA, filtración de secretos en Railway (rotar API keys), RCE crítico en GitLab (que usan la NASA y bancos), compromiso de LiteLLM, bug de micrófono/cámara activos tras colgar en Signal, parches de seguridad en Node.js (DNS/TLS), colapso y cierre de la plataforma de vibe coding Zivver, y una vulnerabilidad en BIND (el DNS de internet).
+- **Agentes IA en cuentas bancarias**: bancos de EE. UU. detectan agentes no autorizados operando dentro de cuentas de clientes (el cliente le da acceso a su asistente para «arreglar sus suscripciones») sin poder saber qué hace el agente exactamente. Caso análogo: un desarrollador encontró a su Claude Code exponiendo datos personales en headers HTTP porque los sitios le pedían identificar a su usuario («ciberseguridad epistémica», nueva categoría).
+- **¿Por qué ahora? — ablation**: la actualización de DeepSeek (v4.1 Flash, 17 de octubre) sacó puntajes sobresalientes en Terminal Bench y SWE, superando a modelos de laboratorios occidentales. Los modelos open weights vienen con guardrails, pero existe el proceso de **ablation**: descargar los pesos y reentrenarlos para arrancarles los mecanismos de seguridad. El modelo «ablated» salió días antes de la explosión de incidentes. Los laboratorios chinos destilan de los gringos (que «se robaron internet» para entrenar), quedando a 3-6 meses del avance — modelos de capacidades espectaculares fuera del control de ningún gobierno, corribles en cualquier cluster de GPUs.
+- **Zero-days como arma estatal, hoy privatizada**: todo Estado (EE. UU., China, Rusia, Israel...) mantiene bases de zero-day exploits para usar en caso de guerra (desde Enigma y los cables submarinos). Lo nuevo: esa capacidad antes estatal está ahora en «tres personas con un modelo abierto y MacBooks conectados por Thunderbolt».
+- **Tesis de fondo**: no es la apocalipsis inmediata («internet sigue en pie», se puede ver el video), pero sí puede traer restricciones de vuelos y pagos y una mini-recesión por retracción empresarial, paradójicamente conveniente para los laboratorios («la IA me ataca, necesito IA para defenderme» — equivalencia con la disuasión nuclear de los años 70). Predicción: **era de las intranets** — desconectar plantas de energía, aeropuertos y bancos del internet global (el ejército de EE. UU. ya tiene su red paralela), y llevar el IoT doméstico a red local. Llamada a aprender ciberseguridad con IA: «es literalmente imposible detener un ataque hecho con IA sin IA».
+
+## Relacionado
+
+- Previsto frontera-industria-ia/: el video es crónica de industria (incidentes, laboratorios, geopolítica de modelos) tanto como técnica.
+- «Par con» WL-1124 (software factories: la misma automatización agresiva que acelera el desarrollo también industrializa el ataque y amplifica el daño) y con las fuentes del tramo sobre open weights y seguridad.
