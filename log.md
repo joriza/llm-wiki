@@ -5530,3 +5530,6 @@ Fuente: JYOYT_Pths8 (17:44, ES con subs automáticos, pub 2025-03-07). Tramo 114
 ## [2026-12-19] ingesta | WL-917 — Florencia vs Lizy: la verdad incómoda que nadie se anima a decir (Themateoteo)
 Fuente: w5DnMsCZ4K4 (32:32, es subs automáticos, pub 2025-03-18). Tramo 114, relevo 4 — WL-917, Comparativa mediática Florencia de la V vs. Lizy Tagliani: tesis de que la aceptación social depende de actitud (confrontación militante vs. humor natural), con biografías paralelas, caso Ratala/INADI 2014 y contraste de maternidades como símbolos. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-918 — Tu cuento infantil animado en 3 minutos sin grabar (Blotato) (Javier Amblar)
+Fuente: M9fsioOI5O4 (16:25, es subs automáticos, pub 2025-03-25). Tramo 114, relevo 4 — WL-918, Plataforma SaaS de contenido faceless que integra generación de guion, imágenes (4 modelos), vídeo, voz ElevenLabs y publicación programada en un solo pipeline — par del stack DIY de la wiki (FAV-419). Previsto ia-media-generativa/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
