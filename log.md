@@ -6451,3 +6451,6 @@ Fuente: IqOLnQUgCZ0 (29:57, ES con subs automáticos, pub 2026-08-26). Tramo 114
 ## [2026-12-19] ingesta | WL-1229 — Mejor que DeepSeek V4 Pro en mi PC: Qwen 3.8 Flash Next es increíble (Nichonauta)
 Fuente: RirKlGTe9fE (09:59, ES con subs automáticos, pub 2026-08-27). Tramo 114, relevo 66 — WL-1229, prueba práctica de Qwen3.8 Flash Next en hardware de consumo vía llama.cpp recién actualizado: arquitectura MoE con n-gram + MTP pendientes de soporte, afinado de capas CPU/GPU (43/47 en RAM, 4 en GPU) para duplicar velocidad, comparativa con DeepSeek V4 Pro (checkpoint 0813) y GLM 5.3 Flash por benchmarks y por qué cabe en qué memoria. Dato duro: modelo top de pesos abiertos corre con 12 GB VRAM + 128 GB RAM. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1230 — Llama 3.1 8B: ¿sigue siendo valioso o ya es obsoleto? (Nichonauta)
+Fuente: ZiidlVYPIQ4 (07:33, ES con subs automáticos, pub 2026-09-02). Tramo 114, relevo 67 — WL-1230, prueba en llama.cpp del veterano modelo de Meta: obsoleto como modelo general (pierde contra un 0.8B actual) pero aún usado para fine-tunings de tareas específicas; ilustra la caducidad de ~2 años en ia-local. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
