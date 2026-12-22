@@ -3,6 +3,7 @@
 
 - **Fuente original (raw)**: `raw/wl/tramo-112/2026-11-20-como-funciona-un-llm-por-dentro-de-tu-pregunta-a-su-respuesta.md`
 - **Video**: https://www.youtube.com/watch?v=4J05_MfqiH0
+- **Duplicado de**: [[resumen-WL-1214-como-funciona-un-llm-chris-tech]] (mismo video, WL-1214 — mismo YouTube 4J05_MfqiH0).
 - **Canal**: Chris Tech (1.ª fuente del canal; «Lo que pasa en tecnología, sin humo» — parte 3 de una serie sobre LLMs; subtítulos MANUALES es-ES)
 - **Publicado**: 2026-11-20 · **Duración**: 15:50 · **Idioma**: es (subtítulos manuales)
 - **Dominio destino previsto**: informatica-teoria/

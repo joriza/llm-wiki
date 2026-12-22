@@ -2,6 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/jY6IS53ESP8/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-77/2026-08-27-pyinstaller-nuitka-y-briefcase-empaquete-la-misma-app-tres-veces-y-una-tardo-40-.md` ([Vídeo](https://www.youtube.com/watch?v=jY6IS53ESP8))
+- **Duplicado de**: [[resumen-WL-1172-pyinstaller-nuitka-briefcase]] (mismo video, WL-1172 — mismo YouTube jY6IS53ESP8).
 - **Canal**: Código Espinoza - Automatiza tu Vida
 - **Publicado**: 2026-08-27 · **Duración**: 05:59
 - **Dominio provisional**: python-practico (empaquetado/distribución de apps Python)

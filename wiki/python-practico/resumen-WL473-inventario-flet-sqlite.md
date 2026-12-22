@@ -2,6 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/jw1IOxgbd3s/hqdefault.jpg)
 
 - **Fuente original**: `raw/wl/tramo-78/2026-08-25-construi-un-control-de-inventario-en-flet-sqlite-y-lo-entregue-en-4-dias.md` ([Vídeo](https://www.youtube.com/watch?v=jw1IOxgbd3s))
+- **Duplicado de**: [[resumen-WL-1226-control-inventario-flet-sqlite]] (mismo video, WL-1226 — mismo YouTube jw1IOxgbd3s).
 - **Canal**: Código Espinoza - Automatiza tu Vida
 - **Publicado**: 2026-08-25 · **Duración**: 08:28
 - **Dominio provisional**: python-practico (CRUD de escritorio Flet+SQLite — caso entregado a cliente)

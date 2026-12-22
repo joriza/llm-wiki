@@ -3,6 +3,7 @@
 
 - **Fuente original (raw)**: `raw/informatica-teoria/2026-12-03-asi-aprende-una-ia-por-dentro-explicado-desde-cero.md`
 - **Video**: https://www.youtube.com/watch?v=HGKGbF-Bpgo
+- **Duplicado de**: [[resumen-WL-1275-asi-aprende-una-ia-por-dentro]] (mismo video, WL-1275 — mismo YouTube HGKGbF-Bpgo).
 - **Canal**: Variable Oculta (1.ª fuente del canal; subtítulos MANUALES es-419)
 - **Publicado**: 2026-12-03 · **Duración**: 22:18 · **Idioma**: es (subtítulos manuales)
 

@@ -3,6 +3,7 @@
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-13-el-lenguaje-latinoamericano-que-supera-a-python.md`
 - **Video**: [El Lenguaje Latinoamericano Que Supera A Python 🦅🐍](https://www.youtube.com/watch?v=VW9WXSZ7HfE)
+- **Duplicado de**: [[resumen-WL-1250-aguila-lenguaje-espanol]] (mismo video, WL-1250 — mismo YouTube VW9WXSZ7HfE).
 - **Canal**: Tirando Código
 - **Publicado**: 2026-10-13 · **Duración**: 11:44 · **Ingesta**: 2026-11-15 (tramo 30, formato dominio pendiente de consolidación)
 - **Marco**: reseña con entrevista al creador (Emerson Espinosa, Perú); benchmarks propios del canal sobre Fibonacci recursivo (n=40), sin metodología controlada; título clickbait («supera a Python») señalado.

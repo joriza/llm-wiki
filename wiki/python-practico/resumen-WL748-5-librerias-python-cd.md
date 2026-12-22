@@ -24,6 +24,9 @@ Las herramientas que más rápido crecen **no compiten con Python: se esconden d
 
 ## Cruces
 
+- Par con [[resumen-WL-1172-pyinstaller-nuitka-briefcase]]: otra cara del tooling Python (distribución/empaquetado de apps vs librerías de productividad).
+## Cruces
+
 - Hilo de 2.ª fuente de las herramientas ya fichadas: [[resumen-tutorial-duckdb-la-bbdd-rapida-y-ligera-ideal-para-analitica-etl-scripting-micro]] (tutorial previo del dominio), [[polars]], [[playwright]], [[resumen-FAV-333-uv-reemplaza-pip]] (mismo sujeto, enfoque reemplazo de pip) — el video añade la capa de contexto de ecosistema: la compra de Astral por OpenAI y el patrón "Python como idioma de órdenes".
 - [[fastapi]]: origen compartido con Typer (mismo autor).
 - Espejo temático del hilo ecosistema: [[mapa-del-ecosistema-python]].

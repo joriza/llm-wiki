@@ -2,6 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/pU_-j8XMqa0/hqdefault.jpg)
 
 - **Fuente**: `raw/informatica-teoria/2026-09-10-sucedio-broadcom-confisca-vmware-nutanix-proxmox-hyper-v-o-xcp-ng.md` (`pU_-j8XMqa0`, https://www.youtube.com/watch?v=pU_-j8XMqa0)
+- **Duplicado de**: [[resumen-WL-1234-broadcom-vmware]] (mismo video, WL-1234 — mismo YouTube pU_-j8XMqa0).
 - **Canal**: Profe Carlos Leal (1.ª fuente WL)
 - **Publicado**: 2026-09-10 · **Duración**: 25:04 · **Idioma**: es (subtítulos automáticos)
 - **Dominio previsto**: informatica-teoria o general (virtualización/infraestructura; tono divulgativo-docente con editorialización)

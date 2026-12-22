@@ -3,6 +3,7 @@
 
 - **Fuente original**: `raw/informatica-teoria/2026-10-17-benchmark-de-lenguajes-de-programacion-cual-gana.md`
 - **Video**: [Benchmark de lenguajes de programación: ¿cuál gana?](https://www.youtube.com/watch?v=y3Fjr2LGW_w)
+- **Duplicado de**: [[resumen-WL-1253-benchmark-lenguajes-servidor-12usd]] (mismo video, WL-1253 — mismo YouTube y3Fjr2LGW_w).
 - **Canal**: CodeSimple
 - **Publicado**: 2026-10-17 · **Duración**: 17:58 · **Ingesta**: 2026-11-15 (tramo 30, formato dominio pendiente de consolidación)
 - **Marco**: narración divulgativa de un reto comunitario de terceros (servidor de 12 USD, 1 vCPU/2 GB); cifras del autor del reto citadas sin verificación independiente; cierre de canal excluido.
