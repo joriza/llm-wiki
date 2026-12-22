@@ -6376,3 +6376,6 @@ Fuente: ZlfY3tF3qBY (16:00, es/subs auto, pub 2026-10-25). Tramo 114, relevo 61 
 ## [2026-12-19] ingesta | WL-1204 — Espié a mi IA local… y descubrí algo inesperado (Cognix)
 Fuente: WdOLEwGuEN8 (15:52, es/subs auto, pub 2026-10-26). Tramo 114, relevo 61 — WL-1204. Auditoría empírica de privacidad de 4 apps de IA local con captura de tráfico y cadenas canario: distinción local/sin conexión/privado, telemetría silenciosa, modelos cloud camuflados en ollama list, prompts en logs de LM Studio y la trampa de OLLAMA_HOST=0.0.0.0. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1205 — El levantamiento de Kanal K por un chiste con el Papa (Chelo Margal)
+Fuente: PVzOf0UegCM (12:35, ES con subs automáticos, pub 2026-11-11). Tramo 114, relevo 62 — WL-1205, memorioso sobre Canal K: adaptación de Spitting Image ideada por Castelo, muñecos de Sergio Fasola, voces de Pelusa Suero; temporadas 1990–91 en Canal 13 y 1992 en Telefe, levantado por el sketch del Papa (según Nielsen) que ambos entrevistados creen excusa de presiones mayores. Nunca volvió al aire, solo VHS casero. Previsto argentina/historia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
