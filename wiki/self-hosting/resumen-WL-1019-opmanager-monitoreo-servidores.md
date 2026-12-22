@@ -1,7 +1,7 @@
 # WL-1019 — OpManager: el panel que todo DevOps debería usar (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/OZ3MNPZV6xc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-13-opmanager-el-panel-que-todo-devops-deberia-usar.md (YouTube OZ3MNPZV6xc, canal Fazt, 2026-10-12, ES con subs automáticos, 20:18).
+- **Fuente original**: raw/self-hosting/2026-10-13-opmanager-el-panel-que-todo-devops-deberia-usar.md (YouTube OZ3MNPZV6xc, canal Fazt, 2026-10-12, ES con subs automáticos, 20:18).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto self-hosting/**
 
 ## Qué es

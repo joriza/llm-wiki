@@ -1,8 +1,8 @@
 # WL-927 — Frigate + Home Assistant: cámaras locales sin nubes y suscripciones (Home Assistant y Domótica Fácil)
 ![Thumbnail](https://i.ytimg.com/vi/n2IySV8mBKQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-06-25-frigate-home-assistant-camaras-locales-sin-nubes-y-suscripciones.md (YouTube n2IySV8mBKQ, canal Home Assistant y Domótica Fácil, 2026-06-25, es-ES con subs manuales es-ES, 17:13).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto self-hosting/** — guía de cámaras de seguridad 100% locales con Frigate + Home Assistant.
+- **Fuente original**: raw/self-hosting/2026-06-25-frigate-home-assistant-camaras-locales-sin-nubes-y-suscripciones.md (YouTube n2IySV8mBKQ, canal Home Assistant y Domótica Fácil, 2026-06-25, es-ES con subs manuales es-ES, 17:13).
+- **Dominio**: `self-hosting/` — guía de cámaras de seguridad 100% locales con Frigate + Home Assistant.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-994 — Despliega tu propio Bitly - GRATIS y OPEN SOURCE (Pelado Nerd)
 ![Thumbnail](https://i.ytimg.com/vi/rGwNTdniad0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-22-despliega-tu-propio-bitly-gratis-y-open-source.md (YouTube rGwNTdniad0, canal Pelado Nerd, 2026-09-22, es con subs automáticos es, 10:02).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto self-hosting/** — tutorial de despliegue Docker de un acortador de enlaces propio (Link Shortener) como reemplazo de Bitly.
+- **Fuente original**: raw/self-hosting/2026-09-22-despliega-tu-propio-bitly-gratis-y-open-source.md (YouTube rGwNTdniad0, canal Pelado Nerd, 2026-09-22, es con subs automáticos es, 10:02).
+- **Dominio**: `self-hosting/` — tutorial de despliegue Docker de un acortador de enlaces propio (Link Shortener) como reemplazo de Bitly.
 
 ## Qué es
 
