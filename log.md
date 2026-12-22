@@ -6409,3 +6409,6 @@ Fuente: 4J05_MfqiH0 (15:50, ES-ES con subs manuales, pub 2026-11-20). Tramo 114,
 ## [2026-12-19] ingesta | WL-1215 — Ejecuta modelos LLM enormes en tu portátil patata (AirLLM) (Jorge Marfil)
 Fuente: oX0cSAEUQU4 (41:08, ES subs automáticos, pub 2026-11-28). Tramo 114, relevo 64 — WL-1215, análisis riguroso de AirLLM: la cifra del README dice si el modelo carga, no cuánto esperas; la cuenta GB÷(GB/s del disco) por token es la que manda. Comparación con llama.cpp/Ollama, MoE (solo Kimi carga expertos), incidencias GitHub y motores alternativos. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1216 — ¿Qué dice la ciencia sobre quién eres? (Psicología para todos)
+Fuente: R6nadleU7fQ (05:44, ES subs automáticos, pub 2026-11-28). Tramo 114, relevo 64 — WL-1216, micro-divulgación psicológica: MBTI vs Big Five, por qué los tipos discretos no aguantan el escrutinio científico y cómo usar los modelos como punto de partida de autoconocimiento sin tomarlos por diagnóstico. Previsto desarrollo-personal/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
