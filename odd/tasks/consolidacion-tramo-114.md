@@ -15,9 +15,10 @@ Consolidación aplazada por diseño en el cierre del tramo (log 2026-12-19): pá
 - T3 (S3) ✅ commit 3fbbf08a3: entidades de entidad para canales/personas con ≥3 fuentes nuevas del tramo sin página.
 - T4 (S1) ✅ commit 0acdc2fb2: cruces [[...]] desde resúmenes del tramo hacia las páginas nuevas.
 - T5 (S1) ✅ commit 7ce199361: actualizar overview.md y sintesis.md.
-- T6 (S5): propuesta de división de dominios para el usuario.
+- T6 (S5) ✅ commit anterior: propuesta de división de dominios para el usuario.
 
 ## Log
 - L1: "realice el lint" → lint ejecutado (log.md 2026-12-22, commit 975711555); usuario aprobó consolidación con "si".
 - L2: T1 completo (worker mxytjdyl-1-2df0 + integración): 9 pares = mismo video; WL-748/WL-1172 distintos. 9 descartados retirados (git rm), filas de index limpias, log.md registrado. Commit 122f627a6.
 - L3: T2-T5 integrados por el orquestador (workers mxytjqe3-2-enmv): 10 páginas nuevas, 10 cruces núcleo, overview/sintesis/log actualizados. Commits 3fbbf08a3, 0acdc2fb2, 7ce199361. Restante: T6 (propuesta de división de dominios) — presentada al usuario en la conversación; requiere decisión humana.
+- L4: T6 ejecutado con aprobación del usuario («Dividir solo general/»): 55 migraciones git mv, index/dominios/log actualizados. Feature completa.
