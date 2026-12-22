@@ -1,8 +1,8 @@
 # WL-1086 — Truco para eliminar la obsolescencia programada en focos (EL ANGELITO)
 ![Thumbnail](https://i.ytimg.com/vi/RSR-JaOYROo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-18-truco-para-eliminar-la-obsolescencia-programada-en-focos.md (YouTube RSR-JaOYROo, canal EL ANGELITO, 2026-09-18, ES con subs automáticos, 10:53).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto leds-y-pantallas/** — modificación práctica de focos LED (regulación por resistencia) contra el calor que mata los LED; alternativa a electronica-y-energia/.
+- **Fuente original**: raw/leds-y-pantallas/2026-09-18-truco-para-eliminar-la-obsolescencia-programada-en-focos.md (YouTube RSR-JaOYROo, canal EL ANGELITO, 2026-09-18, ES con subs automáticos, 10:53).
+- **Dominio**: `leds-y-pantallas/` — modificación práctica de focos LED (regulación por resistencia) contra el calor que mata los LED; alternativa a electronica-y-energia/.
 
 ## Qué es
 
