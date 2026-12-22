@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/hhQaeBhTsgo/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-31-la-ia-que-hace-tu-serie-de-dibujos-animados-domoai.md (YouTube hhQaeBhTsgo, canal Javier Amblar: Estrategia · IA · Negocio, 2026-08-31, ES con subs automáticos, 23:01).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/** — tutorial de producción de series animadas con IA (personajes consistentes, escenas, voz).
+- **Fuente original**: raw/ia-media-generativa/2026-08-31-la-ia-que-hace-tu-serie-de-dibujos-animados-domoai.md (YouTube hhQaeBhTsgo, canal Javier Amblar: Estrategia · IA · Negocio, 2026-08-31, ES con subs automáticos, 23:01).
+- **Dominio**: `ia-media-generativa/` — tutorial de producción de series animadas con IA (personajes consistentes, escenas, voz).
 
 ## Qué es
 

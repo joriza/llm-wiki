@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/ZFzkZnJbxGI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-02-asi-pueden-saber-que-usaste-ia.md (YouTube ZFzkZnJbxGI, canal Marta Arroyo 🥷, 2026-12-02, es con subs automáticos, 13:59).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/** — marcas de agua y trazabilidad de contenido generado por IA (texto, imagen, audio, vídeo).
+- **Fuente original**: raw/ia-media-generativa/2026-12-02-asi-pueden-saber-que-usaste-ia.md (YouTube ZFzkZnJbxGI, canal Marta Arroyo 🥷, 2026-12-02, es con subs automáticos, 13:59).
+- **Dominio**: `ia-media-generativa/` — marcas de agua y trazabilidad de contenido generado por IA (texto, imagen, audio, vídeo).
 
 ## Qué es
 

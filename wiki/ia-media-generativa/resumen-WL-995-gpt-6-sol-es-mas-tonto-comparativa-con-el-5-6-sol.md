@@ -1,8 +1,8 @@
 # WL-995 — GPT 6 Sol es más tonto 📉 COMPARATIVA con el 5.6 SOL para ver si EMPEORÓ (Nichonauta)
 ![Thumbnail](https://i.ytimg.com/vi/EjpkHj0m0NQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-22-gpt-6-sol-es-mas-tonto-comparativa-con-el-5-6-sol-para-ver-si-empeoro.md (YouTube EjpkHj0m0NQ, canal Nichonauta, 2026-09-22, es con subs automáticos es, 04:01).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/** — comparativa empírica de calidad entre versiones de GPT (5.6 Sol vs. 6 Sol) para tareas creativas/código.
+- **Fuente original**: raw/ia-media-generativa/2026-09-22-gpt-6-sol-es-mas-tonto-comparativa-con-el-5-6-sol-para-ver-si-empeoro.md (YouTube EjpkHj0m0NQ, canal Nichonauta, 2026-09-22, es con subs automáticos es, 04:01).
+- **Dominio**: `ia-media-generativa/` — comparativa empírica de calidad entre versiones de GPT (5.6 Sol vs. 6 Sol) para tareas creativas/código.
 
 ## Qué es
 

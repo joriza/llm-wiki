@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/woF6a0AdqNg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-31-el-streaming-nunca-sera-igual-minimax-h3-en-directo.md (YouTube woF6a0AdqNg, canal Fazt Code, 2026-08-31, ES con subs automáticos, 02:12).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/** — generación de vídeo IA en tiempo real y el umbral del «stream infinito».
+- **Fuente original**: raw/ia-media-generativa/2026-08-31-el-streaming-nunca-sera-igual-minimax-h3-en-directo.md (YouTube woF6a0AdqNg, canal Fazt Code, 2026-08-31, ES con subs automáticos, 02:12).
+- **Dominio**: `ia-media-generativa/` — generación de vídeo IA en tiempo real y el umbral del «stream infinito».
 
 ## Qué es
 

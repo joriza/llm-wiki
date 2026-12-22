@@ -1,8 +1,8 @@
 # WL-1238 — Fish Audio: la alternativa a ElevenLabs — clona tu voz + agentes de llamadas + MCP (Pablo Martínez)
 ![Thumbnail](https://i.ytimg.com/vi/1Lbb4yGZ9v4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-20-fish-audio-la-alternativa-a-elevenlabs-clona-tu-voz-agentes-de-llamadas-mcp-con-.md (YouTube 1Lbb4yGZ9v4, canal Pablo Martínez, 2026-09-20, es con subs automáticos, 61:48).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/** — tutorial completo de una plataforma de voz generativa (clonación, TTS, agentes de voz).
+- **Fuente original**: raw/ia-media-generativa/2026-09-20-fish-audio-la-alternativa-a-elevenlabs-clona-tu-voz-agentes-de-llamadas-mcp-con-.md (YouTube 1Lbb4yGZ9v4, canal Pablo Martínez, 2026-09-20, es con subs automáticos, 61:48).
+- **Dominio**: `ia-media-generativa/` — tutorial completo de una plataforma de voz generativa (clonación, TTS, agentes de voz).
 
 ## Qué es
 

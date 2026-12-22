@@ -1,7 +1,7 @@
 # WL-1246 — GPT-6 Astra convierte fotos en un mundo 3D que puedes recorrer (Fazt)
 ![Thumbnail](https://i.ytimg.com/vi/9a5eJ3nkB54/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-08-gpt-6-astra-convierte-fotos-en-un-mundo-3d-que-puedes-recorrer.md (YouTube 9a5eJ3nkB54, canal Fazt, 2026-10-08, ES con subs automáticos, 12:13).
+- **Fuente original**: raw/ia-media-generativa/2026-10-08-gpt-6-astra-convierte-fotos-en-un-mundo-3d-que-puedes-recorrer.md (YouTube 9a5eJ3nkB54, canal Fazt, 2026-10-08, ES con subs automáticos, 12:13).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/**
 
 ## Qué es

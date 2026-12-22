@@ -1,7 +1,7 @@
 # WL-1221 — ¿Por qué diablos ahora TODO está hecho con IA? (Santiago Bilinkis)
 ![Thumbnail](https://i.ytimg.com/vi/ABHR4NxBggg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-04-por-que-diablos-ahora-todo-esta-hecho-con-ia.md (YouTube ABHR4NxBggg, canal Santiago Bilinkis, 2026-12-04, ES con subs automáticos, 25:51).
+- **Fuente original**: raw/ia-media-generativa/2026-12-04-por-que-diablos-ahora-todo-esta-hecho-con-ia.md (YouTube ABHR4NxBggg, canal Santiago Bilinkis, 2026-12-04, ES con subs automáticos, 25:51).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto ia-media-generativa/**
 
 ## Qué es
