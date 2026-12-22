@@ -6239,3 +6239,5 @@ Fuente: 7q5Q2SVGZs0 (12:16, es con subs automáticos, pub 2026-11-29). Tramo 114
 
 ## [2026-12-19] ingesta | WL-1157 — Haiku OS: el sistema operativo que ignora a Windows y Linux (El Bit Informado)
 Fuente: 8ezBeW-Iegw (27:17, es con subs automáticos, pub 2026-12-01). Tramo 114, relevo 52 — WL-1157, historia completa de BeOS (Apple/NeXT, Microsoft, Palm) y Haiku como reconstrucción open source con compatibilidad binaria; hito R1 beta 6 con Firefox oficial y la polémica de rechazar código IA por riesgo legal. Previsto historia-informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+## [2026-12-19] ingesta | WL-1158 — Shirudo: el nuevo escudo IA para el kernel de Linux (Pelado Nerd)
+Fuente: NLXZ3VEN4F0 (12:54, es con subs automáticos, pub 2026-12-01). Tramo 114, relevo 52 — WL-1158, explicación de eBPF como «internal firewall» del kernel y demo de parche en caliente sin reinicio vía agentes; tesis: nadie puede parchear kernels a mano al ritmo diario de CVEs. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
