@@ -1,8 +1,8 @@
 # WL-1007 — ¡Nos mintieron! Nuevo descubrimiento en Egipto que cambiará la historia (TopFacts ES)
 ![Thumbnail](https://i.ytimg.com/vi/DYLNggoAbFU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-02-nos-mintieron-nuevo-descubrimiento-impactante-en-egipto-que-cambiara-la-historia.md (YouTube DYLNggoAbFU, canal TopFacts ES, 2026-10-02, ES con subs automáticos, 40:30).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-y-archivo/** — arqueología de Guiza, datos instrumentales y gestión institucional de permisos de excavación.
+- **Fuente original**: raw/historia-informatica/2026-10-02-nos-mintieron-nuevo-descubrimiento-impactante-en-egipto-que-cambiara-la-historia.md (YouTube DYLNggoAbFU, canal TopFacts ES, 2026-10-02, ES con subs automáticos, 40:30).
+- **Dominio**: `historia-informatica/` — arqueología de Guiza, datos instrumentales y gestión institucional de permisos de excavación.
 
 ## Qué es
 

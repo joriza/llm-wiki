@@ -1,8 +1,8 @@
 # WL-1084 — Microsoft Access: el archivo que nadie se anima a tocar (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/NllJOVKk9kI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-16-microsoft-access-el-archivo-que-nadie-se-anima-a-tocar.md (YouTube NllJOVKk9kI, canal ARCHIVO DEL FUTURO, 2026-09-16, ES (voseo rioplatense) con subs automáticos, 23:25).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia documentada de la guerra de las bases de datos de escritorio (dBase, Paradox, FoxPro, Access) con fuentes de época.
+- **Fuente original**: raw/historia-informatica/2026-09-16-microsoft-access-el-archivo-que-nadie-se-anima-a-tocar.md (YouTube NllJOVKk9kI, canal ARCHIVO DEL FUTURO, 2026-09-16, ES (voseo rioplatense) con subs automáticos, 23:25).
+- **Dominio**: `historia-informatica/` — historia documentada de la guerra de las bases de datos de escritorio (dBase, Paradox, FoxPro, Access) con fuentes de época.
 
 ## Qué es
 

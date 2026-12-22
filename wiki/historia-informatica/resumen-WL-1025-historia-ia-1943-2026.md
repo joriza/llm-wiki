@@ -1,8 +1,8 @@
 # WL-1025 — Historia de la Inteligencia Artificial: cronología completa 1943–2026 (El Próximo Framework en Ingeniería)
 ![Thumbnail](https://i.ytimg.com/vi/qYkcLYHxh2g/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-15-historia-de-la-inteligencia-artificial-cronologia-completa-19432026.md (YouTube qYkcLYHxh2g, canal El Próximo Framework en Ingeniería, 2026-10-15, es con subs automáticos, 59:40).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — documental cronológico de la IA desde la neurona de McCulloch-Pitts hasta 2026.
+- **Fuente original**: raw/historia-informatica/2026-10-15-historia-de-la-inteligencia-artificial-cronologia-completa-19432026.md (YouTube qYkcLYHxh2g, canal El Próximo Framework en Ingeniería, 2026-10-15, es con subs automáticos, 59:40).
+- **Dominio**: `historia-informatica/` — documental cronológico de la IA desde la neurona de McCulloch-Pitts hasta 2026.
 
 ## Qué es
 

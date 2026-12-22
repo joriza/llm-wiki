@@ -1,8 +1,8 @@
 # WL-1040 — ¿Cómo funcionaban los videojuegos sin procesador? (Herschel González)
 ![Thumbnail](https://i.ytimg.com/vi/x1N0-uv-D_U/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-02-como-funcionaban-los-videojuegos-sin-procesador.md (YouTube x1N0-uv-D_U, canal Herschel González, 2026-11-02, ES con subs automáticos, 14:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — electrónica digital discreta y prehistoria de los arcades.
+- **Fuente original**: raw/historia-informatica/2026-11-02-como-funcionaban-los-videojuegos-sin-procesador.md (YouTube x1N0-uv-D_U, canal Herschel González, 2026-11-02, ES con subs automáticos, 14:50).
+- **Dominio**: `historia-informatica/` — electrónica digital discreta y prehistoria de los arcades.
 
 ## Qué es
 

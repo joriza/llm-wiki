@@ -1,8 +1,8 @@
 # WL-1003 — Token Ring: por qué Ethernet le ganó a la red de IBM (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/FhckjDk-WNU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-24-token-ring-por-que-ethernet-le-gano-a-la-red-de-ibm.md (YouTube FhckjDk-WNU, canal ARCHIVO DEL FUTURO, 2026-09-23, ES con subs automáticos, 25:16).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia de redes LAN de los 80–90: estándares, patentes y guerra comercial IBM vs Ethernet.
+- **Fuente original**: raw/historia-informatica/2026-09-24-token-ring-por-que-ethernet-le-gano-a-la-red-de-ibm.md (YouTube FhckjDk-WNU, canal ARCHIVO DEL FUTURO, 2026-09-23, ES con subs automáticos, 25:16).
+- **Dominio**: `historia-informatica/` — historia de redes LAN de los 80–90: estándares, patentes y guerra comercial IBM vs Ethernet.
 
 ## Qué es
 

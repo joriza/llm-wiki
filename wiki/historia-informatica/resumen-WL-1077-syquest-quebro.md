@@ -1,8 +1,8 @@
 # WL-1077 — SyQuest facturó US$300 millones y quebró 3 años después (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/MM90CugduWc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-10-syquest-facturo-us-300-millones-y-quebro-3-anos-despues.md (YouTube MM90CugduWc, canal ARCHIVO DEL FUTURO, 2026-09-10, ES con subs automáticos, 27:48).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia empresarial de hardware de almacenamiento removible (SyQuest vs Iomega Zip), encaja con el dominio de historia de la informática.
+- **Fuente original**: raw/historia-informatica/2026-09-10-syquest-facturo-us-300-millones-y-quebro-3-anos-despues.md (YouTube MM90CugduWc, canal ARCHIVO DEL FUTURO, 2026-09-10, ES con subs automáticos, 27:48).
+- **Dominio**: `historia-informatica/` — historia empresarial de hardware de almacenamiento removible (SyQuest vs Iomega Zip), encaja con el dominio de historia de la informática.
 
 ## Qué es
 

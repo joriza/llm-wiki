@@ -1,8 +1,8 @@
 # WL-1239 — Microsoft Works: el programa que casi todos tenían y casi nadie eligió (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/SthQ9b4SB8Y/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-microsoft-works-el-programa-que-casi-todos-tenian-y-casi-nadie-eligio.md (YouTube SthQ9b4SB8Y, canal ARCHIVO DEL FUTURO, 2026-09-21, es con subs automáticos, 28:32).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia y estrategia de producto de una suite de ofimática (1986-2012), no una fuente técnica de IA.
+- **Fuente original**: raw/historia-informatica/2026-09-21-microsoft-works-el-programa-que-casi-todos-tenian-y-casi-nadie-eligio.md (YouTube SthQ9b4SB8Y, canal ARCHIVO DEL FUTURO, 2026-09-21, es con subs automáticos, 28:32).
+- **Dominio**: `historia-informatica/` — historia y estrategia de producto de una suite de ofimática (1986-2012), no una fuente técnica de IA.
 
 ## Qué es
 

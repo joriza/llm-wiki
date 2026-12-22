@@ -1,8 +1,8 @@
 # WL-1138 — Qué hace un lenguaje de 1959 manejando nuestro dinero (Gilada)
 ![Thumbnail](https://i.ytimg.com/vi/RsQv7VecLoI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-que-hace-un-lenguaje-de-1959-manejando-nuestro-dinero.md (YouTube RsQv7VecLoI, canal Gilada, 2026-11-14, ES-419 con subs manuales, 16:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia de COBOL (1959–hoy), su origen, el Y2K y la modernización pendiente son historia de la informática pura.
+- **Fuente original**: raw/historia-informatica/2026-11-14-que-hace-un-lenguaje-de-1959-manejando-nuestro-dinero.md (YouTube RsQv7VecLoI, canal Gilada, 2026-11-14, ES-419 con subs manuales, 16:38).
+- **Dominio**: `historia-informatica/` — historia de COBOL (1959–hoy), su origen, el Y2K y la modernización pendiente son historia de la informática pura.
 
 ## Qué es
 

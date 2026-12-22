@@ -1,8 +1,8 @@
 # WL-978 — dBASE: el padre de FoxPro y Clipper que quiso ser dueño de su idioma (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/WKeVHGRUf9s/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-14-dbase-el-padre-de-foxpro-y-clipper-que-quiso-ser-dueno-de-su-idioma.md (YouTube WKeVHGRUf9s, canal ARCHIVO DEL FUTURO, 2026-09-14, ES con subs automáticos, 26:12).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia de dBASE, Ashton-Tate y el ecosistema Xbase.
+- **Fuente original**: raw/historia-informatica/2026-09-14-dbase-el-padre-de-foxpro-y-clipper-que-quiso-ser-dueno-de-su-idioma.md (YouTube WKeVHGRUf9s, canal ARCHIVO DEL FUTURO, 2026-09-14, ES con subs automáticos, 26:12).
+- **Dominio**: `historia-informatica/` — historia de dBASE, Ashton-Tate y el ecosistema Xbase.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-992 — Vim: la imitación gratuita que le ganó al original (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/kMn9gZFeuS0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-vim-la-imitacion-gratuita-que-le-gano-al-original.md (YouTube kMn9gZFeuS0, canal ARCHIVO DEL FUTURO, 2026-09-21, es con subs automáticos es, 25:22).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia del editor vi/Vim desde Ed (1969) hasta la muerte de Bram Moolenaar (2023).
+- **Fuente original**: raw/historia-informatica/2026-09-21-vim-la-imitacion-gratuita-que-le-gano-al-original.md (YouTube kMn9gZFeuS0, canal ARCHIVO DEL FUTURO, 2026-09-21, es con subs automáticos es, 25:22).
+- **Dominio**: `historia-informatica/` — historia del editor vi/Vim desde Ed (1969) hasta la muerte de Bram Moolenaar (2023).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1030 — Su ascensor se averió. Creó Rust (CodingBiceps)
 ![Thumbnail](https://i.ytimg.com/vi/BIy9mNZAb_U/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-17-son-ascenseur-est-tombe-en-panne-il-a-cree-rust.md (YouTube BIy9mNZAb_U, canal CodingBiceps, 2026-10-17, ES-ES con subs manuales, 17:11).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — crónica narrada de la historia de Rust, de Graydon Hoare al núcleo Linux (2005-2025).
+- **Fuente original**: raw/historia-informatica/2026-10-17-son-ascenseur-est-tombe-en-panne-il-a-cree-rust.md (YouTube BIy9mNZAb_U, canal CodingBiceps, 2026-10-17, ES-ES con subs manuales, 17:11).
+- **Dominio**: `historia-informatica/` — crónica narrada de la historia de Rust, de Graydon Hoare al núcleo Linux (2005-2025).
 
 ## Qué es
 

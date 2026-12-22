@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/8ezBeW-Iegw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-01-haiku-os-el-sistema-operativo-que-ignora-a-windows-y-linux.md (YouTube 8ezBeW-Iegw, canal El Bit Informado, 2026-12-01, es con subs automáticos, 27:17).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia de BeOS/Be Inc. y del proyecto Haiku, con estado técnico actual (R1 beta 6, agosto 2026).
+- **Fuente original**: raw/historia-informatica/2026-12-01-haiku-os-el-sistema-operativo-que-ignora-a-windows-y-linux.md (YouTube 8ezBeW-Iegw, canal El Bit Informado, 2026-12-01, es con subs automáticos, 27:17).
+- **Dominio**: `historia-informatica/` — historia de BeOS/Be Inc. y del proyecto Haiku, con estado técnico actual (R1 beta 6, agosto 2026).
 
 ## Qué es
 

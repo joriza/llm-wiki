@@ -1,8 +1,8 @@
 # WL-936 — Este ERROR en la música de Terminator cambió la historia del cine (Jordi Longán | Compositor)
 ![Thumbnail](https://i.ytimg.com/vi/8-WT6e736OE/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-26-este-error-en-la-musica-de-terminator-cambio-la-historia-del-cine.md (YouTube 8-WT6e736OE, canal Jordi Longán | Compositor, 2026-08-26, ES con subs automáticos, 20:05).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-y-archivo/** — análisis histórico de una banda sonora mítica y su tecnología; alternativa general/.
+- **Fuente original**: raw/historia-informatica/2026-08-26-este-error-en-la-musica-de-terminator-cambio-la-historia-del-cine.md (YouTube 8-WT6e736OE, canal Jordi Longán | Compositor, 2026-08-26, ES con subs automáticos, 20:05).
+- **Dominio**: `historia-informatica/` — análisis histórico de una banda sonora mítica y su tecnología; alternativa general/.
 
 ## Qué es
 

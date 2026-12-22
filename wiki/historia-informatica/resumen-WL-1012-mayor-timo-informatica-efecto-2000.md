@@ -1,8 +1,8 @@
 # WL-1012 — ¿El mayor TIMO de la informática? El efecto 2000 (LinuxChad)
 ![Thumbnail](https://i.ytimg.com/vi/KfC_gkjZewM/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-el-mayor-timo-de-la-informatica.md (YouTube KfC_gkjZewM, canal LinuxChad, 2026-10-11, ES con subs automáticos, 31:01).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — crónica técnica del efecto Y2K: origen, remediation, fallos reales y herederos (Y2.038K).
+- **Fuente original**: raw/historia-informatica/2026-10-11-el-mayor-timo-de-la-informatica.md (YouTube KfC_gkjZewM, canal LinuxChad, 2026-10-11, ES con subs automáticos, 31:01).
+- **Dominio**: `historia-informatica/` — crónica técnica del efecto Y2K: origen, remediation, fallos reales y herederos (Y2.038K).
 
 ## Qué es
 

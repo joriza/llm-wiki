@@ -1,8 +1,8 @@
 # WL-1228 — Zip Drive prometía salvar tus archivos… hasta que empezó a hacer clic (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/IqOLnQUgCZ0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-zip-drive-prometia-salvar-tus-archivos-hasta-que-empezo-a-hacer-clic.md (YouTube IqOLnQUgCZ0, canal ARCHIVO DEL FUTURO, 2026-08-26, ES con subs automáticos, 29:57).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia del formato Iomega Zip, el «click of death» y la caída de Iomega.
+- **Fuente original**: raw/historia-informatica/2026-08-27-zip-drive-prometia-salvar-tus-archivos-hasta-que-empezo-a-hacer-clic.md (YouTube IqOLnQUgCZ0, canal ARCHIVO DEL FUTURO, 2026-08-26, ES con subs automáticos, 29:57).
+- **Dominio**: `historia-informatica/` — historia del formato Iomega Zip, el «click of death» y la caída de Iomega.
 
 ## Qué es
 

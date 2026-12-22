@@ -1,8 +1,8 @@
 # WL-1016 — Por qué dejamos de comprar tarjetas de sonido (Archivo del Futuro)
 ![Thumbnail](https://i.ytimg.com/vi/2wMvLuSbaE0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-por-que-dejamos-de-comprar-tarjetas-de-sonido.md (YouTube 2wMvLuSbaE0, canal Archivo del Futuro, 2026-10-11, ES con subs automáticos, 24:08).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia del audio en la PC: auge de Sound Blaster, competencia, y la muerte de la compra por el sonido integrado.
+- **Fuente original**: raw/historia-informatica/2026-10-11-por-que-dejamos-de-comprar-tarjetas-de-sonido.md (YouTube 2wMvLuSbaE0, canal Archivo del Futuro, 2026-10-11, ES con subs automáticos, 24:08).
+- **Dominio**: `historia-informatica/` — historia del audio en la PC: auge de Sound Blaster, competencia, y la muerte de la compra por el sonido integrado.
 
 ## Qué es
 

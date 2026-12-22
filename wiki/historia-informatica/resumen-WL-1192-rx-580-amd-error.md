@@ -1,8 +1,8 @@
 # WL-1192 — RX 580: Por Qué AMD NUNCA Volverá a Repetir Ese Error (FRANK SIERRA)
 ![Thumbnail](https://i.ytimg.com/vi/tdLRNfeTow8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-rx-580-por-que-amd-nunca-volvera-a-repetir-ese-error.md (YouTube tdLRNfeTow8, canal FRANK SIERRA, 2026-10-11, ES con subs automáticos, 15:47).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia del hardware: el accidente irrepetible de la Radeon RX 580.
+- **Fuente original**: raw/historia-informatica/2026-10-11-rx-580-por-que-amd-nunca-volvera-a-repetir-ese-error.md (YouTube tdLRNfeTow8, canal FRANK SIERRA, 2026-10-11, ES con subs automáticos, 15:47).
+- **Dominio**: `historia-informatica/` — historia del hardware: el accidente irrepetible de la Radeon RX 580.
 
 ## Qué es
 

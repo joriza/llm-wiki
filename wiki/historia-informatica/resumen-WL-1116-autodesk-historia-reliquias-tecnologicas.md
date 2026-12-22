@@ -1,8 +1,8 @@
 # WL-1116 — La Historia de Autodesk — La Empresa Que Llevó el Diseño de Ingeniería al PC (Reliquias Tecnológicas)
 ![Thumbnail](https://i.ytimg.com/vi/bTCw5Dd6UMU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-16-la-historia-de-autodesk-la-empresa-que-llevo-el-dieno-de-ingenieria-al-pc.md (YouTube bTCw5Dd6UMU, canal Reliquias Tecnológicas, 2026-10-16, ES con subs automáticos, 42:54).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia de AutoCAD, Autodesk y el CAD en el PC.
+- **Fuente original**: raw/historia-informatica/2026-10-16-la-historia-de-autodesk-la-empresa-que-llevo-el-dieno-de-ingenieria-al-pc.md (YouTube bTCw5Dd6UMU, canal Reliquias Tecnológicas, 2026-10-16, ES con subs automáticos, 42:54).
+- **Dominio**: `historia-informatica/` — historia de AutoCAD, Autodesk y el CAD en el PC.
 
 ## Qué es
 

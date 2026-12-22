@@ -1,8 +1,8 @@
 # WL-998 — Maxtor: por qué desapareció el disco que había en tu PC (ARCHIVO DEL FUTURO)
 ![Thumbnail](https://i.ytimg.com/vi/fnVeInXVrKU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-23-maxtor-por-que-desaparecio-el-disco-que-habia-en-tu-pc.md (YouTube fnVeInXVrKU, canal ARCHIVO DEL FUTURO, 2026-09-23, ES con subs automáticos, 31:19).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto historia-informatica/** — historia de la industria del hardware (disco duro, 1982–2006).
+- **Fuente original**: raw/historia-informatica/2026-09-23-maxtor-por-que-desaparecio-el-disco-que-habia-en-tu-pc.md (YouTube fnVeInXVrKU, canal ARCHIVO DEL FUTURO, 2026-09-23, ES con subs automáticos, 31:19).
+- **Dominio**: `historia-informatica/` — historia de la industria del hardware (disco duro, 1982–2006).
 
 ## Qué es
 
