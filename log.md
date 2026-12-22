@@ -6367,3 +6367,6 @@ Fuente: Rrwnak3RRIw (14:49, es/subs auto, pub 2026-10-21). Tramo 114, relevo 61 
 ## [2026-12-19] ingesta | WL-1201 — Fenómeno pañal: Milei se desgració (Emanuel Rodríguez)
 Fuente: go8Yx612mhs (13:05, es/subs auto, pub 2026-10-22). Tramo 114, relevo 61 — WL-1201. Editorial satírico (Peroncho Delivery) sobre el papelón de Milei en España y actualidad argentina: concepto de salario indisponible, datos de deterioro universitario y abandono de Belgrano Cargas como estrategia anti-Estado. Previsto argentina/sociedad/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1202 — VirtualDJ 2026: el software que nadie respetaba ahora sorprende a todos (Portal DJ)
+Fuente: wTZkkpN70g0 (16:21, es/subs auto, pub 2026-10-23). Tramo 114, relevo 61 — WL-1202. Historia técnica y comercial de VirtualDJ y comparativa 2026 contra Serato/Rekordbox (motor, keylock, CPU/GPU, stems IA): del "hazmerreír" al líder técnico con barreras comerciales y de ego como único freno. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
