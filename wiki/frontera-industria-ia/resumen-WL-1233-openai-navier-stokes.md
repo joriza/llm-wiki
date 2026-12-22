@@ -1,8 +1,8 @@
 # WL-1233 — La IA resuelve un problema del Milenio: OpenAI y Navier-Stokes (Dot CSV Lab)
 ![Thumbnail](https://i.ytimg.com/vi/VKp60PuOzvI/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-09-la-ia-resuelve-un-problema-del-milenio-openai-y-navier-stokes.md (YouTube VKp60PuOzvI, canal Dot CSV Lab, 2026-09-09, ES con subs automáticos, 27:42).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — primera resolución declarada de un problema del Milenio por IA, con la polémica competitiva incluida.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-09-la-ia-resuelve-un-problema-del-milenio-openai-y-navier-stokes.md (YouTube VKp60PuOzvI, canal Dot CSV Lab, 2026-09-09, ES con subs automáticos, 27:42).
+- **Dominio**: `frontera-industria-ia/` — primera resolución declarada de un problema del Milenio por IA, con la polémica competitiva incluida.
 
 ## Qué es
 

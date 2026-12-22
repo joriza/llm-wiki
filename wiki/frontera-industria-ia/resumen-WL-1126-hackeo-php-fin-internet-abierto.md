@@ -1,7 +1,7 @@
 # WL-1126 — Por qué el hackeo a PHP es el fin del internet abierto (Platzi)
 ![Thumbnail](https://i.ytimg.com/vi/F3EmYmJjIoQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-24-por-que-el-hackeo-a-php-es-el-fin-del-internet-abierto.md (YouTube F3EmYmJjIoQ, canal Platzi, 2026-10-24, ES con subs automáticos, 21:23).
+- **Fuente original**: raw/frontera-industria-ia/2026-10-24-por-que-el-hackeo-a-php-es-el-fin-del-internet-abierto.md (YouTube F3EmYmJjIoQ, canal Platzi, 2026-10-24, ES con subs automáticos, 21:23).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/**
 
 ## Qué es

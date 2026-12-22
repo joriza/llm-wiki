@@ -1,8 +1,8 @@
 # WL-989 — Un negocio especial: el líder de los chips analógicos (Value School)
 ![Thumbnail](https://i.ytimg.com/vi/INUCSj7HM_M/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-20-un-negocio-especial-el-lider-de-los-chips-analogicos.md (YouTube INUCSj7HM_M, canal Value School, 2026-09-20, es (subs automáticos), 17:00).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — análisis de negocio de la industria semiconductora (lado analógico) y su relación con el boom de IA.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-20-un-negocio-especial-el-lider-de-los-chips-analogicos.md (YouTube INUCSj7HM_M, canal Value School, 2026-09-20, es (subs automáticos), 17:00).
+- **Dominio**: `frontera-industria-ia/` — análisis de negocio de la industria semiconductora (lado analógico) y su relación con el boom de IA.
 
 ## Qué es
 

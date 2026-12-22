@@ -1,8 +1,8 @@
 # WL-1241 — ¿Qué es JEV? Y por qué fue destronado por LAYA (Tobias Simonetti | IA y Tecnología)
 ![Thumbnail](https://i.ytimg.com/vi/WKsRwtR1D3I/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-22-que-es-jev-y-porque-fue-destronado-por-laya.md (YouTube WKsRwtR1D3I, canal Tobias Simonetti | IA y Tecnología, 2026-09-22, es/subs automáticos es, 07:06).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — lanzamiento rival de dos modelos de clasificación (servicio cloud vs open source local) y su economía.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-22-que-es-jev-y-porque-fue-destronado-por-laya.md (YouTube WKsRwtR1D3I, canal Tobias Simonetti | IA y Tecnología, 2026-09-22, es/subs automáticos es, 07:06).
+- **Dominio**: `frontera-industria-ia/` — lanzamiento rival de dos modelos de clasificación (servicio cloud vs open source local) y su economía.
 - **NOTA ASR**: los subtítulos automáticos mutilan los nombres (JEV ≈ "Shep", LAYA ≈ "LLaMA"/"Haya"); se normalizan según el título del video, no según el ASR.
 
 ## Qué es

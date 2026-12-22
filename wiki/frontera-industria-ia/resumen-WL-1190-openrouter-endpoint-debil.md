@@ -1,8 +1,8 @@
 # WL-1190 — OpenRouter está usando un modelo de IA DEBILITADO (y podrías estar usando el endpoint equivocado) (Cognix)
 ![Thumbnail](https://i.ytimg.com/vi/AwWRZgbLExU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-08-openrouter-esta-usando-un-modelo-de-ia-debilitado-y-podrias-estar-usando-el-endp.md (YouTube AwWRZgbLExU, canal Cognix, 2026-10-08, ES con subs automáticos, 16:10).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — investigación de infraestructura de inferencia y prácticas de enrutamiento de la industria LLM.
+- **Fuente original**: raw/frontera-industria-ia/2026-10-08-openrouter-esta-usando-un-modelo-de-ia-debilitado-y-podrias-estar-usando-el-endp.md (YouTube AwWRZgbLExU, canal Cognix, 2026-10-08, ES con subs automáticos, 16:10).
+- **Dominio**: `frontera-industria-ia/` — investigación de infraestructura de inferencia y prácticas de enrutamiento de la industria LLM.
 
 ## Qué es
 

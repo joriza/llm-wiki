@@ -1,8 +1,8 @@
 # WL-1232 — Claude rompe la Hipótesis de Riemann (Math Rocks)
 ![Thumbnail](https://i.ytimg.com/vi/myRrOq1G_fg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-03-claude-rompe-la-hipotesis-de-riemann-lo-mas-dificil-en-matematica.md (YouTube myRrOq1G_fg, canal Math Rocks, 2026-09-03, ES con subs automáticos, 21:49).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — salto histórico de la IA en matemática profunda (Riemann), con divulgación matemática de fondo.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-03-claude-rompe-la-hipotesis-de-riemann-lo-mas-dificil-en-matematica.md (YouTube myRrOq1G_fg, canal Math Rocks, 2026-09-03, ES con subs automáticos, 21:49).
+- **Dominio**: `frontera-industria-ia/` — salto histórico de la IA en matemática profunda (Riemann), con divulgación matemática de fondo.
 
 ## Qué es
 

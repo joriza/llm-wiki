@@ -1,8 +1,8 @@
 # WL-942 — El Nuevo "YouTube" Chino llega a LATAM y También MONETIZA (Joseph Gooding)
 ![Thumbnail](https://i.ytimg.com/vi/9u6q7-5Rcmk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-el-nuevo-youtube-chino-llega-a-latam-y-tambien-monetiza.md (YouTube 9u6q7-5Rcmk, canal Joseph Gooding, 2026-08-27, ES con subs automáticos, 15:08).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — análisis de la expansión occidental de Bilibili y su impacto en la economía de creadores (decisión final en consolidación).
+- **Fuente original**: raw/frontera-industria-ia/2026-08-27-el-nuevo-youtube-chino-llega-a-latam-y-tambien-monetiza.md (YouTube 9u6q7-5Rcmk, canal Joseph Gooding, 2026-08-27, ES con subs automáticos, 15:08).
+- **Dominio**: `frontera-industria-ia/` — análisis de la expansión occidental de Bilibili y su impacto en la economía de creadores (decisión final en consolidación).
 
 ## Qué es
 

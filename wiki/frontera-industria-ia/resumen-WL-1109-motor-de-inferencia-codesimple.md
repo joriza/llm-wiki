@@ -2,8 +2,8 @@
 
 ![Thumbnail](https://i.ytimg.com/vi/HwNaAPvs31I/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-12-el-secreto-detras-de-chatgpt-que-es-un-motor-de-inferencia.md (YouTube HwNaAPvs31I, canal CodeSimple, 2026-10-12, ES con subs automáticos, 12:08).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — infraestructura de IA: el ecosistema de motores de inferencia y su historia (2023–hoy).
+- **Fuente original**: raw/frontera-industria-ia/2026-10-12-el-secreto-detras-de-chatgpt-que-es-un-motor-de-inferencia.md (YouTube HwNaAPvs31I, canal CodeSimple, 2026-10-12, ES con subs automáticos, 12:08).
+- **Dominio**: `frontera-industria-ia/` — infraestructura de IA: el ecosistema de motores de inferencia y su historia (2023–hoy).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1136 — Auge y caída del fundador de NVIDIA, el hombre más poderoso de la IA (Gustavo Entrala)
 ![Thumbnail](https://i.ytimg.com/vi/cHUvtGd6GSg/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-14-auge-y-caida-del-fundador-de-nvidia-el-hombre-mas-poderoso-de-la-ia.md (YouTube cHUvtGd6GSg, canal Gustavo Entrala, 2026-11-14, es-US con subs manuales, 47:09).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — biografía empresarial de Jensen Huang, estructura de poder de la industria de la IA y geopolítica de chips. Contenido promovido por el propio canal (su libro *El Juego de Tronos de la Inteligencia Artificial*, publicado el 11-11) excluido del resumen.
+- **Fuente original**: raw/frontera-industria-ia/2026-11-14-auge-y-caida-del-fundador-de-nvidia-el-hombre-mas-poderoso-de-la-ia.md (YouTube cHUvtGd6GSg, canal Gustavo Entrala, 2026-11-14, es-US con subs manuales, 47:09).
+- **Dominio**: `frontera-industria-ia/` — biografía empresarial de Jensen Huang, estructura de poder de la industria de la IA y geopolítica de chips. Contenido promovido por el propio canal (su libro *El Juego de Tronos de la Inteligencia Artificial*, publicado el 11-11) excluido del resumen.
 
 ## Qué es
 

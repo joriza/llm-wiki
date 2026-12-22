@@ -1,8 +1,8 @@
 # WL-1088 — Qué es Jev AI y por qué todo el mundo habla de ello (return(GiS);)
 ![Thumbnail](https://i.ytimg.com/vi/D73kVkGCPiY/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-que-es-jev-ai-y-por-que-todo-el-mundo-habla-de-ello.md (YouTube D73kVkGCPiY, canal return(GiS);, 2026-09-21, es con subs automáticos, 20:33).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — nuevo paradigma de modelo de decisiones (no generador de texto) lanzado por TypeSafe.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-21-que-es-jev-ai-y-por-que-todo-el-mundo-habla-de-ello.md (YouTube D73kVkGCPiY, canal return(GiS);, 2026-09-21, es con subs automáticos, 20:33).
+- **Dominio**: `frontera-industria-ia/` — nuevo paradigma de modelo de decisiones (no generador de texto) lanzado por TypeSafe.
 
 ## Qué es
 

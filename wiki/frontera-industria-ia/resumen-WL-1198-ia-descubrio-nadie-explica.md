@@ -1,8 +1,8 @@
 # WL-1198 — Todo lo que la IA descubrió sola y nadie sabe explicar (Cómo Funciona El Mundo)
 ![Thumbnail](https://i.ytimg.com/vi/Be-nO6yOOLQ/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-16-todo-lo-que-la-ia-descubrio-sola-y-nadie-sabe-explicar.md (YouTube Be-nO6yOOLQ, canal Cómo Funciona El Mundo, 2026-10-16, ES con subs automáticos, 13:33).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — hallazgos científicos de IA interpretables solo parcialmente (AlphaGo, AlphaFold, alicina, Navier-Stokes, ART).
+- **Fuente original**: raw/frontera-industria-ia/2026-10-16-todo-lo-que-la-ia-descubrio-sola-y-nadie-sabe-explicar.md (YouTube Be-nO6yOOLQ, canal Cómo Funciona El Mundo, 2026-10-16, ES con subs automáticos, 13:33).
+- **Dominio**: `frontera-industria-ia/` — hallazgos científicos de IA interpretables solo parcialmente (AlphaGo, AlphaFold, alicina, Navier-Stokes, ART).
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1180 — Ahora TODOS quieren FRENAR la IA... ¿Por qué? (Dot CSV Lab)
 ![Thumbnail](https://i.ytimg.com/vi/t2DE62wxDxA/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-14-ahora-todos-quieren-frenar-la-ia-por-que.md (YouTube t2DE62wxDxA, canal Dot CSV Lab, 2026-09-14, ES con subs automáticos, 32:53).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — análisis de la industria de modelos frontera, seguridad y geopolítica de la IA.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-14-ahora-todos-quieren-frenar-la-ia-por-que.md (YouTube t2DE62wxDxA, canal Dot CSV Lab, 2026-09-14, ES con subs automáticos, 32:53).
+- **Dominio**: `frontera-industria-ia/` — análisis de la industria de modelos frontera, seguridad y geopolítica de la IA.
 
 ## Qué es
 

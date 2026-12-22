@@ -1,8 +1,8 @@
 # WL-1051 — Pasé 7 años descifrando el sistema operativo de Elon Musk (Alejandro Sahuquillo)
 ![Thumbnail](https://i.ytimg.com/vi/rBS-nD6ki2M/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-06-pase-7-anos-descifrando-el-sistema-operativo-de-elon-musk.md (YouTube rBS-nD6ki2M, canal Alejandro Sahuquillo, 2026-11-06, es-ES con subs manuales, 51:43).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — metodología de gestión e ingeniería del ecosistema empresarial Musk (SpaceX/Tesla/Neuralink); también valdría general/, pero el eje industria tecnológica empuja al primero.
+- **Fuente original**: raw/frontera-industria-ia/2026-11-06-pase-7-anos-descifrando-el-sistema-operativo-de-elon-musk.md (YouTube rBS-nD6ki2M, canal Alejandro Sahuquillo, 2026-11-06, es-ES con subs manuales, 51:43).
+- **Dominio**: `frontera-industria-ia/` — metodología de gestión e ingeniería del ecosistema empresarial Musk (SpaceX/Tesla/Neuralink); también valdría general/, pero el eje industria tecnológica empuja al primero.
 
 ## Qué es
 

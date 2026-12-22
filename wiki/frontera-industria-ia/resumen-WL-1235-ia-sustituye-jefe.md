@@ -1,8 +1,8 @@
 # WL-1235 — La IA que sustituye a tu jefe, no a ti ¿funciona? (Joaquín Ruiz — IA para Desarrolladores)
 ![Thumbnail](https://i.ytimg.com/vi/fSmJYsyz6kU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-12-la-ia-que-sustituye-a-tu-jefe-no-a-ti-funciona.md (YouTube fSmJYsyz6kU, canal Joaquín Ruiz — IA para Desarrolladores, 2026-09-12, es-ES con subs manuales, 18:14).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — análisis de si la capa ejecutiva (decisiones, no tareas) es automatizable, con datos de despidos por IA.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-12-la-ia-que-sustituye-a-tu-jefe-no-a-ti-funciona.md (YouTube fSmJYsyz6kU, canal Joaquín Ruiz — IA para Desarrolladores, 2026-09-12, es-ES con subs manuales, 18:14).
+- **Dominio**: `frontera-industria-ia/` — análisis de si la capa ejecutiva (decisiones, no tareas) es automatizable, con datos de despidos por IA.
 
 ## Qué es
 

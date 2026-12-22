@@ -1,8 +1,8 @@
 # WL-1231 — ChatGPT, Claude y Gemini están caídos: miles de usuarios afectados (hdeleon.net)
 ![Thumbnail](https://i.ytimg.com/vi/vb-0C1GdxdU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-03-chatgpt-claude-y-gemini-estan-caidos-miles-de-usuarios-afectados-dev-ai.md (YouTube vb-0C1GdxdU, canal hdeleon.net, 2026-09-03, ES con subs automáticos, 00:56).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — caída simultánea de los tres grandes proveedores de IA y su lección de resiliencia.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-03-chatgpt-claude-y-gemini-estan-caidos-miles-de-usuarios-afectados-dev-ai.md (YouTube vb-0C1GdxdU, canal hdeleon.net, 2026-09-03, ES con subs automáticos, 00:56).
+- **Dominio**: `frontera-industria-ia/` — caída simultánea de los tres grandes proveedores de IA y su lección de resiliencia.
 
 ## Qué es
 

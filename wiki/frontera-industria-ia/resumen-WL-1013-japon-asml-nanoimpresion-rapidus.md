@@ -1,8 +1,8 @@
 # WL-1013 — Japón acaba de construir lo que ASML más temía (Throne Dust)
 ![Thumbnail](https://i.ytimg.com/vi/VOFdOZOb1bc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-11-japon-acaba-de-construir-lo-que-asml-mas-temia.md (YouTube VOFdOZOb1bc, canal Throne Dust, 2026-10-11, ES con subs automáticos, 33:07).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — geopolítica de semiconductores: el monopolio EUV de ASML y los cuatro caminos japoneses para erosionarlo.
+- **Fuente original**: raw/frontera-industria-ia/2026-10-11-japon-acaba-de-construir-lo-que-asml-mas-temia.md (YouTube VOFdOZOb1bc, canal Throne Dust, 2026-10-11, ES con subs automáticos, 33:07).
+- **Dominio**: `frontera-industria-ia/` — geopolítica de semiconductores: el monopolio EUV de ASML y los cuatro caminos japoneses para erosionarlo.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1169 — Las ÚNICAS 9 carreras que la IA no va a destruir (Charlie Sebastián)
 ![Thumbnail](https://i.ytimg.com/vi/K5hmsX4z0zw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-12-las-unicas-9-carreras-que-la-ia-no-va-a-destruir-la-tuya-probablemente-no-esta.md (YouTube K5hmsX4z0zw, canal Charlie Sebastián, 2026-12-11, ES con subs automáticos, 43:45).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — impacto de la IA en el mercado laboral y la educación; cruza con educacion-ia/.
+- **Fuente original**: raw/frontera-industria-ia/2026-12-12-las-unicas-9-carreras-que-la-ia-no-va-a-destruir-la-tuya-probablemente-no-esta.md (YouTube K5hmsX4z0zw, canal Charlie Sebastián, 2026-12-11, ES con subs automáticos, 43:45).
+- **Dominio**: `frontera-industria-ia/` — impacto de la IA en el mercado laboral y la educación; cruza con educacion-ia/.
 
 ## Qué es
 

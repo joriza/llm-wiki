@@ -1,8 +1,8 @@
 # WL-979 — EL PELIGRO DE LA IA: ¿Por qué quieren frenar su desarrollo? (Date un Vlog)
 ![Thumbnail](https://i.ytimg.com/vi/QGdEfeektgw/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-14-el-peligro-de-la-ia-por-que-quieren-frenar-su-desarrollo.md (YouTube QGdEfeektgw, canal Date un Vlog, 2026-09-14, ES con subs automáticos, 40:05).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — carrera industrial de la IA, riesgos existenciales y pedido de freno compartido por Altman/Amodei/Musk.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-14-el-peligro-de-la-ia-por-que-quieren-frenar-su-desarrollo.md (YouTube QGdEfeektgw, canal Date un Vlog, 2026-09-14, ES con subs automáticos, 40:05).
+- **Dominio**: `frontera-industria-ia/` — carrera industrial de la IA, riesgos existenciales y pedido de freno compartido por Altman/Amodei/Musk.
 
 ## Qué es
 

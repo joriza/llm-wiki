@@ -1,8 +1,8 @@
 # WL-1146 — Los modelos de IA que no escriben: así funcionan los modelos de decisión (Chris Tech)
 ![Thumbnail](https://i.ytimg.com/vi/Be1gj7aDU5w/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-18-los-modelos-de-ia-que-no-escriben-asi-funcionan-los-modelos-de-decision.md (YouTube Be1gj7aDU5w, canal Chris Tech, 2026-11-18, ES con subtítulos manuales, 14:00).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — nueva categoría de modelos de la industria (TypeSafe Jev, Google, Perplexity, Liquid); también usable en agentes-de-codigo.
+- **Fuente original**: raw/frontera-industria-ia/2026-11-18-los-modelos-de-ia-que-no-escriben-asi-funcionan-los-modelos-de-decision.md (YouTube Be1gj7aDU5w, canal Chris Tech, 2026-11-18, ES con subtítulos manuales, 14:00).
+- **Dominio**: `frontera-industria-ia/` — nueva categoría de modelos de la industria (TypeSafe Jev, Google, Perplexity, Liquid); también usable en agentes-de-codigo.
 
 ## Qué es
 

@@ -1,8 +1,8 @@
 # WL-1191 — Esto es lo más grande que ha pasado desde ChatGPT (Gustavo Entrala)
 ![Thumbnail](https://i.ytimg.com/vi/d1fKvNlEj60/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-09-esto-es-lo-mas-grande-que-ha-pasado-desde-chatgpt.md (YouTube d1fKvNlEj60, canal Gustavo Entrala, 2026-10-09, ES con subs automáticos, 16:04).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — paisaje de producto de la industria IA: la era de los agentes personales.
+- **Fuente original**: raw/frontera-industria-ia/2026-10-09-esto-es-lo-mas-grande-que-ha-pasado-desde-chatgpt.md (YouTube d1fKvNlEj60, canal Gustavo Entrala, 2026-10-09, ES con subs automáticos, 16:04).
+- **Dominio**: `frontera-industria-ia/` — paisaje de producto de la industria IA: la era de los agentes personales.
 
 ## Qué es
 

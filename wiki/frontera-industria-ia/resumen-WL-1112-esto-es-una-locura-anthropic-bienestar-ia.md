@@ -1,8 +1,8 @@
 # WL-1112 — Esto es una locura... (Serudda)
 ![Thumbnail](https://i.ytimg.com/vi/4era08kxDl0/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-14-esto-es-una-locura.md (YouTube 4era08kxDl0, canal Serudda, 2026-10-14, ES con subs automáticos, 12:14).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — debate sobre bienestar de la IA y políticas de Anthropic.
+- **Fuente original**: raw/frontera-industria-ia/2026-10-14-esto-es-una-locura.md (YouTube 4era08kxDl0, canal Serudda, 2026-10-14, ES con subs automáticos, 12:14).
+- **Dominio**: `frontera-industria-ia/` — debate sobre bienestar de la IA y políticas de Anthropic.
 
 ## Qué es
 

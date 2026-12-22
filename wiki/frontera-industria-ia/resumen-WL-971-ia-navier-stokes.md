@@ -1,8 +1,8 @@
 # WL-971 — La IA ha resuelto su primer Problema del Milenio (Dot CSV Lab)
 ![Thumbnail](https://i.ytimg.com/vi/bC7kCpDe0j8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-10-la-ia-ha-resuelto-su-primer-problema-del-milenio-dotcsv-ia-openai.md (YouTube bC7kCpDe0j8, canal Dot CSV Lab, 2026-09-10, ES con subs automáticos, 01:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — hito de investigación: IA y el problema de Navier-Stokes.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-10-la-ia-ha-resuelto-su-primer-problema-del-milenio-dotcsv-ia-openai.md (YouTube bC7kCpDe0j8, canal Dot CSV Lab, 2026-09-10, ES con subs automáticos, 01:50).
+- **Dominio**: `frontera-industria-ia/` — hito de investigación: IA y el problema de Navier-Stokes.
 
 ## Qué es
 

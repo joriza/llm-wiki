@@ -1,8 +1,8 @@
 # WL-1129 — El Futuro de las Empresas: De la IA a los Criterios ESG (GSG Business Hub)
 ![Thumbnail](https://i.ytimg.com/vi/5F49Op3IMwU/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-29-el-futuro-de-las-empresas-de-la-ia-a-los-criterios-esg.md (YouTube 5F49Op3IMwU, canal GSG Business Hub, 2026-10-29, ES con subs automáticos, 15:50).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — podcast corporativo sobre IA, sostenibilidad ESG y transformación del tejido empresarial. Contiene autopromoción del producto «Bombu» (excluida del contenido).
+- **Fuente original**: raw/frontera-industria-ia/2026-10-29-el-futuro-de-las-empresas-de-la-ia-a-los-criterios-esg.md (YouTube 5F49Op3IMwU, canal GSG Business Hub, 2026-10-29, ES con subs automáticos, 15:50).
+- **Dominio**: `frontera-industria-ia/` — podcast corporativo sobre IA, sostenibilidad ESG y transformación del tejido empresarial. Contiene autopromoción del producto «Bombu» (excluida del contenido).
 
 ## Qué es
 

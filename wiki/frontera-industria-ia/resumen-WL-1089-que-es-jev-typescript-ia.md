@@ -1,8 +1,8 @@
 # WL-1089 — ¿Qué joraca es Jev? El TypeScript de la IA (Dos Dager)
 ![Thumbnail](https://i.ytimg.com/vi/EejD_ojLYzc/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-09-21-que-joraca-es-jev-el-typescript-de-la-ia.md (YouTube EejD_ojLYzc, canal Dos Dager, 2026-09-21, es (argentino) con subs automáticos, 17:26).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — desmontaje crítico-técnico de Jev (TypeSafe): «un clasificador con otro nombre», con análisis de qué aporta de verdad.
+- **Fuente original**: raw/frontera-industria-ia/2026-09-21-que-joraca-es-jev-el-typescript-de-la-ia.md (YouTube EejD_ojLYzc, canal Dos Dager, 2026-09-21, es (argentino) con subs automáticos, 17:26).
+- **Dominio**: `frontera-industria-ia/` — desmontaje crítico-técnico de Jev (TypeSafe): «un clasificador con otro nombre», con análisis de qué aporta de verdad.
 
 ## Qué es
 

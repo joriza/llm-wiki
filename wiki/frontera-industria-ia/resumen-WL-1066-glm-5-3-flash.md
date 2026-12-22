@@ -1,8 +1,8 @@
 # WL-1066 — Probando GLM-5.3 Flash: calidad y rendimiento al menor costo (Carlos Alarcón - AI)
 ![Thumbnail](https://i.ytimg.com/vi/cmJlSpna5a4/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-08-27-probando-glm-5-3-flash-calidad-y-rendimiento-al-menor-costo.md (YouTube cmJlSpna5a4, canal Carlos Alarcón - AI, 2026-08-27, ES con subs automáticos, 21:40).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — review de lanzamiento y benchmarks de un modelo frontera chino de pesos abiertos, con pruebas prácticas en agentes de código.
+- **Fuente original**: raw/frontera-industria-ia/2026-08-27-probando-glm-5-3-flash-calidad-y-rendimiento-al-menor-costo.md (YouTube cmJlSpna5a4, canal Carlos Alarcón - AI, 2026-08-27, ES con subs automáticos, 21:40).
+- **Dominio**: `frontera-industria-ia/` — review de lanzamiento y benchmarks de un modelo frontera chino de pesos abiertos, con pruebas prácticas en agentes de código.
 
 ## Qué es
 

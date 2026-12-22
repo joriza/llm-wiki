@@ -1,8 +1,8 @@
 # WL-1273 — Dicen que la IA ha roto Bitcoin: esto es lo que encontró de verdad (Bitcoin con Jaime)
 ![Thumbnail](https://i.ytimg.com/vi/h8LrtVtz_0Q/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-01-dicen-que-la-ia-ha-roto-bitcoin-esto-es-lo-que-encontro-de-verdad.md (YouTube h8LrtVtz_0Q, canal Bitcoin con Jaime, 2026-12-01, es con subs automáticos es, 18:38).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — IA aplicada a matemáticas avanzadas, criptografía postcuántica y el riesgo cuántico de Bitcoin.
+- **Fuente original**: raw/frontera-industria-ia/2026-12-01-dicen-que-la-ia-ha-roto-bitcoin-esto-es-lo-que-encontro-de-verdad.md (YouTube h8LrtVtz_0Q, canal Bitcoin con Jaime, 2026-12-01, es con subs automáticos es, 18:38).
+- **Dominio**: `frontera-industria-ia/` — IA aplicada a matemáticas avanzadas, criptografía postcuántica y el riesgo cuántico de Bitcoin.
 
 ## Qué es
 

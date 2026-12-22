@@ -1,7 +1,7 @@
 # WL-1119 — El Chip de IBM de 12 nm Ridiculiza a Nvidia de 4 nm (Marfil Lab)
 ![Thumbnail](https://i.ytimg.com/vi/aGFaZF81Fz8/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-10-18-el-chip-de-ibm-de-12-nm-ridiculiza-a-nvidia-de-4-nm.md (YouTube aGFaZF81Fz8, canal Marfil Lab, 2026-10-18, es con subs automáticos es (auto), 25:50).
+- **Fuente original**: raw/frontera-industria-ia/2026-10-18-el-chip-de-ibm-de-12-nm-ridiculiza-a-nvidia-de-4-nm.md (YouTube aGFaZF81Fz8, canal Marfil Lab, 2026-10-18, es con subs automáticos es (auto), 25:50).
 - **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/**
 
 ## Qué es

@@ -1,8 +1,8 @@
 # WL-1213 — Algo extraño está pasando (Species)
 ![Thumbnail](https://i.ytimg.com/vi/ejFq8l74VBk/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-11-20-algo-extrano-esta-pasando.md (YouTube ejFq8l74VBk, canal Species, 2026-11-20, ES con subs manuales, 21:07).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — seguridad de IA, sycophancy, emergencia de comportamiento no alineado; también candidato a critica-tecnologica/.
+- **Fuente original**: raw/frontera-industria-ia/2026-11-20-algo-extrano-esta-pasando.md (YouTube ejFq8l74VBk, canal Species, 2026-11-20, ES con subs manuales, 21:07).
+- **Dominio**: `frontera-industria-ia/` — seguridad de IA, sycophancy, emergencia de comportamiento no alineado; también candidato a critica-tecnologica/.
 
 ## Qué es
 

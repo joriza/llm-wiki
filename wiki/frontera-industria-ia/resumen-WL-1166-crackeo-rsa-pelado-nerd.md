@@ -1,8 +1,8 @@
 # WL-1166 — Todo lo que tenés que saber sobre el crackeo a RSA está en este video (Pelado Nerd)
 ![Thumbnail](https://i.ytimg.com/vi/Py19izduL9c/hqdefault.jpg)
 
-- **Fuente original**: raw/wl/tramo-114/2026-12-08-todo-lo-que-tenes-que-saber-sobre-el-crackeo-a-rsa-esta-en-este-video.md (YouTube Py19izduL9c, canal Pelado Nerd, 2026-12-08, es con subs automáticos, 21:18).
-- **Dominio**: estación de triage `wl/tramo-114/`. **Previsto frontera-industria-ia/** — episodio de actualidad: laboratorios de IA de frontera (Anthropic/OpenAI) reportan debilidades criptográficas; la parte didáctica de RSA/curvas elípticas es claramente informatica-teoria/.
+- **Fuente original**: raw/frontera-industria-ia/2026-12-08-todo-lo-que-tenes-que-saber-sobre-el-crackeo-a-rsa-esta-en-este-video.md (YouTube Py19izduL9c, canal Pelado Nerd, 2026-12-08, es con subs automáticos, 21:18).
+- **Dominio**: `frontera-industria-ia/` — episodio de actualidad: laboratorios de IA de frontera (Anthropic/OpenAI) reportan debilidades criptográficas; la parte didáctica de RSA/curvas elípticas es claramente informatica-teoria/.
 
 ## Qué es
 
