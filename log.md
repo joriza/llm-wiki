@@ -6370,3 +6370,9 @@ Fuente: go8Yx612mhs (13:05, es/subs auto, pub 2026-10-22). Tramo 114, relevo 61 
 ## [2026-12-19] ingesta | WL-1202 — VirtualDJ 2026: el software que nadie respetaba ahora sorprende a todos (Portal DJ)
 Fuente: wTZkkpN70g0 (16:21, es/subs auto, pub 2026-10-23). Tramo 114, relevo 61 — WL-1202. Historia técnica y comercial de VirtualDJ y comparativa 2026 contra Serato/Rekordbox (motor, keylock, CPU/GPU, stems IA): del "hazmerreír" al líder técnico con barreras comerciales y de ego como único freno. Previsto informatica/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1203 — Los 7 lenguajes de programación más raros (LinuxChad)
+Fuente: ZlfY3tF3qBY (16:00, es/subs auto, pub 2026-10-25). Tramo 114, relevo 61 — WL-1203. Recorrido por lenguajes esotéricos (Chef, Rockstar, Shakespeare, Perligata, Piet, Whitespace, Folders) con sus autores e historias, la frontera Turing-completa y el código como expresión (DeCSS). Previsto informatica-teoria/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-19] ingesta | WL-1204 — Espié a mi IA local… y descubrí algo inesperado (Cognix)
+Fuente: WdOLEwGuEN8 (15:52, es/subs auto, pub 2026-10-26). Tramo 114, relevo 61 — WL-1204. Auditoría empírica de privacidad de 4 apps de IA local con captura de tráfico y cadenas canario: distinción local/sin conexión/privado, telemetría silenciosa, modelos cloud camuflados en ollama list, prompts en logs de LM Studio y la trampa de OLLAMA_HOST=0.0.0.0. Previsto ia-local/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
