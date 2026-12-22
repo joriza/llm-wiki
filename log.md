@@ -6289,3 +6289,6 @@ Fuente: kX6t3GnSmUk (01:47, es con subs automáticos, pub 2026-08-27). Tramo 114
 ## [2026-12-19] ingesta | WL-1175 — El gastito de Jorge Macri: más de 3 mil millones de pesos en un chatbot con IA (Abigail Luna)
 Fuente: tArNhT82h7U (01:30, ES con subs automáticos, pub 2026-09-03). Tramo 114, relevo 56 — WL-1175, pieza corta de crítica fiscal: licitación porteña por ~USD 2M para IA en oficinas de salud/ayuda social (Solar Insight S.A., 12 meses); tesis: el chatbot de gobierno sustituye atención humana sensible y el costo lo paga el contribuyente. Previsto argentina/economia/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
 
+## [2026-12-19] ingesta | WL-1176 — Google Gemini ya no es solo un Chatbot: 4 herramientas que lo cambian todo (Patricia Palazón | IA)
+Fuente: ds6DUWA9DDM (15:22, ES con subs automáticos, pub 2026-09-05). Tramo 114, relevo 56 — WL-1176, demo práctica del ecosistema agéntico de Google (Spark, AI Studio/Flash, Notebook, Antigravity): de chat reactivo a agentes asíncronos y jerarquías multiagente; nota de disponibilidad regulatoria en Europa (VPN). Cruza con agentes-de-codigo/. Previsto ia-uso-practico/. Raw en raw/wl/tramo-114/, resumen en wiki/wl/tramo-114/, fila en index.md. Consolidación aplazada.
+
