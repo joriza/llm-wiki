@@ -19,6 +19,6 @@ Análisis de Héctor de León del rol **Forward Deploy Engineer (FDE)**: ingenie
 
 ## Relacionado
 
-- **Par con** [[WL-1063]] (SDD de MoureDev): misma tesis de fondo — el valor del programador se desplaza del tecleo de código a la especificación, el negocio y la revisión; la IA ocupa la implementación.
-- **Par con** [[WL-1062]] (pensamiento analítico): entrevistar, descomponer el problema y preguntar «¿para qué?» son exactamente las habilidades del FDE.
-- Meme compartido: abre mencionando el «farmeo de aura» — contraste con [[WL-1064]] (misma fecha, crítica cultural de Danann al mismo fenómeno).
+- **Par con** [[futuro-programacion/resumen-WL-1063-fin-del-vibe-coding-sdd|WL-1063]] (SDD de MoureDev): misma tesis de fondo — el valor del programador se desplaza del tecleo de código a la especificación, el negocio y la revisión; la IA ocupa la implementación.
+- **Par con** [[educacion-ia/resumen-WL-1062-pensar-como-analista|WL-1062]] (pensamiento analítico): entrevistar, descomponer el problema y preguntar «¿para qué?» son exactamente las habilidades del FDE.
+- Meme compartido: abre mencionando el «farmeo de aura» — contraste con [[argentina/resumen-WL-1064-kakas-terian-farmear-aura|WL-1064]] (misma fecha, crítica cultural de Danann al mismo fenómeno).

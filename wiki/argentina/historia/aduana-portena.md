@@ -17,7 +17,7 @@ La renta aduanera de Buenos Aires como **eje de la economía política argentina
 
 ## Fuentes
 
-1. [[resumen-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa]] — Felipe Pigna en #TodoPasa (2024-04-05)
+1. [[resumen-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa]] — Felipe Pigna en \#TodoPasa (2024-04-05)
 2. [[resumen-por-que-la-costa-argentina-esta-tan-vacia-mundo-olvidado]] — Mundo Olvidado (2026-08-12)
 
 **Nota**: ambas fuentes llegan a la misma tesis desde disciplinas distintas (historia política y análisis económico-territorial); el cruce no proviene de ninguna de las dos sino de esta consolidación.

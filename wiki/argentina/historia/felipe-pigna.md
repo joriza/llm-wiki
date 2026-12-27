@@ -2,7 +2,7 @@
 
 **Tipo**: entidad (persona) · **Dominio**: historia-argentina
 
-Historiador argentino, especializado en los siglos XVIII-XIX y en divulgación histórica masiva. Ex conductor de *Historia de un país* y *Algo habrán hecho*, autor de numerosos libros de difusión. En la wiki aparece como entrevistado en el programa *#TodoPasa*.
+Historiador argentino, especializado en los siglos XVIII-XIX y en divulgación histórica masiva. Ex conductor de *Historia de un país* y *Algo habrán hecho*, autor de numerosos libros de difusión. En la wiki aparece como entrevistado en el programa *\#TodoPasa*.
 
 ## Apariciones
 

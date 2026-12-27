@@ -18,5 +18,5 @@ Demo práctica en pantalla de **cuatro capas del ecosistema agéntico de Google*
 
 ## Relacionado
 
-- Par con [[resumen-WL-1175]] (adopción crítica de IA en el Estado argentino): mismo fenómeno con signo opuesto.
+- Par con [[argentina/resumen-WL-1175-macri-gastito-chatbot-ia|resumen-WL-1175]] (adopción crítica de IA en el Estado argentino): mismo fenómeno con signo opuesto.
 - Cruza con `agentes-de-codigo/` (Antigravity es el equivalente multiagente de Claude Code/Antigravity-style workflows) y con fuentes de NotebookLM del dominio `ia-uso-practico/`.

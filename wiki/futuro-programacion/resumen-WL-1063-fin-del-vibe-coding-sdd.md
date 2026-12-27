@@ -19,6 +19,6 @@ Curso extenso (2 h) de **Spec Driven Development (SDD)**: el desarrollo dirigido
 
 ## Relacionado
 
-- **Par con** [[WL-1065]] (Forward Deploy Engineer): ambos describen la mutación del rol — menos «albañil del código», más especificación, negocio y revisión.
-- **Par con** [[WL-1062]] (pensamiento analítico): la spec es, en el fondo, formular buenas preguntas antes de tocar datos/código.
+- **Par con** [[futuro-programacion/resumen-WL-1065-forward-deploy-engineer|WL-1065]] (Forward Deploy Engineer): ambos describen la mutación del rol — menos «albañil del código», más especificación, negocio y revisión.
+- **Par con** [[educacion-ia/resumen-WL-1062-pensar-como-analista|WL-1062]] (pensamiento analítico): la spec es, en el fondo, formular buenas preguntas antes de tocar datos/código.
 - Cruza con las fuentes de agentes de código del tramo (arneses, reglas, contexto, MCP): el SDD es «la última pieza» del arnés.

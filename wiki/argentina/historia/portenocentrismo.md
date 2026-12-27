@@ -16,5 +16,5 @@ La naturalización cultural de Buenos Aires como centro y el «interior» como a
 
 ## Fuentes
 
-1. [[resumen-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa]] — Felipe Pigna en #TodoPasa (2024-04-05)
+1. [[resumen-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa]] — Felipe Pigna en \#TodoPasa (2024-04-05)
 2. [[resumen-por-que-la-costa-argentina-esta-tan-vacia-mundo-olvidado]] — Mundo Olvidado (2026-08-12)

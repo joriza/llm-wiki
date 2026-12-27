@@ -2,7 +2,7 @@
 ![Thumbnail](https://i.ytimg.com/vi/wTZkkpN70g0/hqdefault.jpg)
 
 - **Fuente original**: raw/informatica/2026-10-24-virtualdj-2026-el-software-que-nadie-respetaba-ahora-sorprende-a-todos.md (YouTube wTZkkpN70g0, canal Portal DJ, 2026-10-23, es con subs automáticos, 16:21).
-- **Dominio**: `informatica/` — historia y evaluación técnica de un software de audio; par con [[resumen-WL-1203-lenguajes-raros]] en la línea "software despreciado que terminó liderando".
+- **Dominio**: `informatica/` — historia y evaluación técnica de un software de audio; par con [[informatica-teoria/resumen-WL-1203-los-7-lenguajes-de-programacion-mas-raros|resumen-WL-1203-lenguajes-raros]] en la línea "software despreciado que terminó liderando".
 
 ## Qué es
 
@@ -19,5 +19,5 @@ Historia y comparativa técnica de **VirtualDJ** (Atomix Productions): del progr
 
 ## Relacionado
 
-- Par con [[resumen-WL-1203-lenguajes-raros]]: percepción vs. realidad técnica del software "poco serio".
+- Par con [[informatica-teoria/resumen-WL-1203-los-7-lenguajes-de-programacion-mas-raros|resumen-WL-1203-lenguajes-raros]]: percepción vs. realidad técnica del software "poco serio".
 - Tema transversal del tramo: la reputación heredada sobrevive a la mejora técnica (FL Studio, Vim sobre su original).

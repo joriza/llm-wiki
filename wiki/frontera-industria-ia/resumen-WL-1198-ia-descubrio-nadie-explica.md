@@ -20,5 +20,5 @@ Recorrido por **seis hallazgos donde la IA produjo resultados correctos o inédi
 
 ## Relacionado
 
-- Con [[resumen-WL-1197]]: ambos en la frontera industria-IA; este documenta la capacidad técnica emergente, aquél el cuello de botella económico.
+- Con [[critica-tecnologica/resumen-WL-1197-ia-rapidos-no-ricos|resumen-WL-1197]]: ambos en la frontera industria-IA; este documenta la capacidad técnica emergente, aquél el cuello de botella económico.
 - Cruza con ia-local y agentes-de-codigo (comportamiento no determinista de agentes), y con historia-informatica (AlphaGo como hito post-Deep Blue).

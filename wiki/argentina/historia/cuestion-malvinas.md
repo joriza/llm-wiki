@@ -17,5 +17,5 @@ La disputa de soberanía por las Islas Malvinas vista desde los distintos regist
 
 ## Fuentes
 
-1. [[resumen-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa]] — Felipe Pigna en #TodoPasa (2024-04-05)
+1. [[resumen-unitarios-y-federales-como-empezo-todo-felipe-pigna-todopasa]] — Felipe Pigna en \#TodoPasa (2024-04-05)
 2. [[resumen-argentina-es-el-proximo-objetivo-del-poder-anglosajon]] — Marcelo Gullo Omodeo (2026-10-21)
