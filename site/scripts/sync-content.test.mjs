@@ -11,6 +11,7 @@ import {
   sanitizeForbiddenReferences,
   parseIndexDescriptions,
   loadDominios,
+  withFrontmatter,
 } from "./sync-content.mjs"
 
 const SCRIPT = fileURLToPath(new URL("./sync-content.mjs", import.meta.url))
@@ -245,4 +246,16 @@ test("loadDominios falla con error legible si wiki/dominios.md falta", () => {
   } finally {
     fs.rmSync(dir, { recursive: true, force: true })
   }
+})
+
+test("withFrontmatter sanea la description inyectada desde index.md", () => {
+  const out = withFrontmatter(
+    "# Titulo\n\nCuerpo",
+    "dominio/resumen.md",
+    "Resumen que menciona raw/informatica/x.md y odd/tareas/y.md",
+  )
+  assert.ok(!/raw\//.test(out))
+  assert.ok(!/odd\//.test(out))
+  assert.ok(out.includes("[ruta interna]"))
+  assert.ok(out.includes("description:"))
 })

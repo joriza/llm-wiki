@@ -214,8 +214,9 @@ function extractTitle(md) {
   return null
 }
 
-function withFrontmatter(md, relPath, description) {
+export function withFrontmatter(md, relPath, description) {
   md = sanitizeForbiddenReferences(md)
+  if (description) description = sanitizeForbiddenReferences(description)
   if (md.startsWith("---")) {
     // Ya tiene frontmatter: inyectar description si hay fila en index.md y aún no la tiene.
     if (!description) return md
