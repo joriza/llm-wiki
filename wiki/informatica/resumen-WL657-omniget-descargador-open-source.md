@@ -22,5 +22,5 @@ El autor (Manifestiax, tono entusiasta y coloquial) no detecta fallas serias: lo
 
 ## Conexiones
 
-- Tema de herramientas open source de escritorio; encaja con el interés de la wiki por [self-hosting](../general/self-hosting.md) y herramientas libres (ver [[index]] para páginas afines de descarga y medios).
+- Tema de herramientas open source de escritorio; encaja con el interés de la wiki por [[self-hosting/self-hosting|self-hosting]] y herramientas libres (ver [[index]] para páginas afines de descarga y medios).
 - La conexión de proveedores de IA y el comentario sobre MCP lo roza con [[agentes-de-codigo]] solo tangencialmente.

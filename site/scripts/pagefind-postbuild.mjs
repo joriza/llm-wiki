@@ -5,56 +5,81 @@
 // 3. Genera public/busqueda.html con la API JS de Pagefind:
 //    modo oscuro por preferencia del sistema y solo filtros con conteo > 0.
 // Uso: node scripts/pagefind-postbuild.mjs  (después de `quartz build`)
-import { execSync } from "node:child_process"
+import { execFileSync } from "node:child_process"
 import { readdirSync, readFileSync, writeFileSync, statSync } from "node:fs"
-import { join, dirname, relative } from "node:path"
+import { join, dirname, relative, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 
-const ROOT = dirname(dirname(fileURLToPath(import.meta.url))) // site/
-const PUBLIC = join(ROOT, "public")
-const REPO = dirname(ROOT)
-// dominios reales = carpetas de primer nivel de wiki/ (excluye entidades, hubs, mapas y sueltos)
-const DOMINIOS = new Set(
-  readdirSync(join(REPO, "wiki"), { withFileTypes: true })
-    .filter((e) => e.isDirectory() && !new Set(["entidades", "hubs", "mapas"]).has(e.name))
-    .map((e) => e.name),
-)
-
-function walkHtml(dir, acc = []) {
-  for (const entry of readdirSync(dir)) {
-    const p = join(dir, entry)
-    if (statSync(p).isDirectory()) walkHtml(p, acc)
-    else if (entry.endsWith(".html")) acc.push(p)
+export function resolveBaseUrl(config) {
+  const match = String(config ?? "").match(/baseUrl:\s*["']([^"']+)["']/)
+  if (!match || !match[1].trim()) {
+    throw new Error(
+      "pagefind-postbuild: no se pudo resolver baseUrl en quartz.config.ts (se requiere una URL base explícita)",
+    )
   }
-  return acc
+  return `https://${match[1].trim()}/`
 }
 
-const files = walkHtml(PUBLIC)
-let tagged = 0
-for (const file of files) {
-  let html = readFileSync(file, "utf8")
-  const rel = relative(PUBLIC, file).replaceAll("\\", "/")
-  const segments = rel.split("/").slice(0, -1)
-  const dominio = segments.length > 0 && DOMINIOS.has(segments[0]) ? segments[0] : "otros"
-  const nuevo = /<body(\s[^>]*?)? data-pagefind-filter="[^"]*"/.test(html)
-    ? html.replace(
-        /(<body[^>]*?) data-pagefind-filter="[^"]*"/,
-        `$1 data-pagefind-filter="Dominio: ${dominio}"`,
-      )
-    : html.replace(/<body(\s|>)/, `<body data-pagefind-filter="Dominio: ${dominio}"$1`)
-  if (nuevo !== html) writeFileSync(file, nuevo)
-  tagged++
+export function resolvePagefindBinary(root, platform = process.platform) {
+  const name = platform === "win32" ? "pagefind.cmd" : "pagefind"
+  return join(root, "node_modules", ".bin", name)
 }
-console.log(`pagefind-postbuild: filtro Dominio inyectado en ${tagged} páginas`)
 
-console.log("pagefind-postbuild: indexando con Pagefind…")
-execSync(`npx --yes pagefind --site public`, { cwd: ROOT, stdio: "inherit" })
+function runPagefind(root) {
+  const binary = resolvePagefindBinary(root)
+  const args = ["--site", "public"]
+  execFileSync(binary, args, {
+    cwd: root,
+    stdio: "inherit",
+    shell: process.platform === "win32",
+  })
+}
 
-// La plantilla emite HTML literal: los ${} que pertenecen al script embebido van escapados (\${}).
-const config = readFileSync(join(ROOT, "quartz.config.ts"), "utf8")
-const baseUrlMatch = config.match(/baseUrl:\s*"([^"]+)"/)
-const BASE = baseUrlMatch ? `https://${baseUrlMatch[1]}/` : "/"  // eslint-disable-line no-template-curly-in-string
-const busqueda = `<!doctype html>
+function main() {
+  const ROOT = dirname(dirname(fileURLToPath(import.meta.url))) // site/
+  const PUBLIC = join(ROOT, "public")
+  const REPO = dirname(ROOT)
+  // dominios reales = carpetas de primer nivel de wiki/ (excluye entidades, hubs, mapas y sueltos)
+  const DOMINIOS = new Set(
+    readdirSync(join(REPO, "wiki"), { withFileTypes: true })
+      .filter((e) => e.isDirectory() && !new Set(["entidades", "hubs", "mapas"]).has(e.name))
+      .map((e) => e.name),
+  )
+
+  function walkHtml(dir, acc = []) {
+    for (const entry of readdirSync(dir)) {
+      const p = join(dir, entry)
+      if (statSync(p).isDirectory()) walkHtml(p, acc)
+      else if (entry.endsWith(".html")) acc.push(p)
+    }
+    return acc
+  }
+
+  const files = walkHtml(PUBLIC)
+  let tagged = 0
+  for (const file of files) {
+    let html = readFileSync(file, "utf8")
+    const rel = relative(PUBLIC, file).replaceAll("\\", "/")
+    const segments = rel.split("/").slice(0, -1)
+    const dominio = segments.length > 0 && DOMINIOS.has(segments[0]) ? segments[0] : "otros"
+    const nuevo = /<body(\s[^>]*?)? data-pagefind-filter="[^"]*"/.test(html)
+      ? html.replace(
+          /(<body[^>]*?) data-pagefind-filter="[^"]*"/,
+          `$1 data-pagefind-filter="Dominio: ${dominio}"`,
+        )
+      : html.replace(/<body(\s|>)/, `<body data-pagefind-filter="Dominio: ${dominio}"$1`)
+    if (nuevo !== html) writeFileSync(file, nuevo)
+    tagged++
+  }
+  console.log(`pagefind-postbuild: filtro Dominio inyectado en ${tagged} páginas`)
+
+  // La plantilla emite HTML literal: los ${} que pertenecen al script embebido van escapados (\${}).
+  const config = readFileSync(join(ROOT, "quartz.config.ts"), "utf8")
+  const BASE = resolveBaseUrl(config) // sin fallback silencioso a "/"
+
+  console.log("pagefind-postbuild: indexando con Pagefind…")
+  runPagefind(ROOT)
+  const busqueda = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <title>Búsqueda — wiki</title>
 <style>
@@ -176,5 +201,15 @@ q.addEventListener("input", function () {
 });
 </script></body></html>
 `
-writeFileSync(join(PUBLIC, "busqueda.html"), busqueda)
-console.log("pagefind-postbuild: public/busqueda.html generado")
+  writeFileSync(join(PUBLIC, "busqueda.html"), busqueda)
+  console.log("pagefind-postbuild: public/busqueda.html generado")
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  try {
+    main()
+  } catch (err) {
+    console.error(err instanceof Error ? err.message : String(err))
+    process.exitCode = 1
+  }
+}

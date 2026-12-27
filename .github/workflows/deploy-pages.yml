@@ -4,8 +4,11 @@ on:
   push:
     branches: [master, main]
     paths:
+      - "index.md"
       - "wiki/**"
       - "site/**"
+      - ".atl/**"
+      - "scripts/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -30,8 +33,17 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: site/package-lock.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: Instalar dependencias de Quartz
         run: npm ci
+        working-directory: site
+      - name: Verificar tipos y formato
+        run: npm run check
+        working-directory: site
+      - name: Ejecutar tests del sitio
+        run: npm test
         working-directory: site
       - name: Sincronizar contenido wiki → site/content
         run: node scripts/sync-content.mjs
@@ -42,6 +54,11 @@ jobs:
       - name: Auditoría anti-fuga (raw/, log.md, .atl/, odd/)
         run: node scripts/sync-content.mjs audit public
         working-directory: site
+      - name: Verificar enlaces internos
+        run: node scripts/check-links.mjs
+        working-directory: site
+      - name: Tests offline de ingesta YouTube
+        run: python .atl/test_descarga_v2.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site/public

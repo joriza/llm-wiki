@@ -28,7 +28,7 @@ Demo de primera mano de **DomoAI** para producir una serie animada educativa (pr
 
 ## Cruces
 
-- Cluster herramientas IA generativas: WL-349/350 (demos de producto IA), WL-274/278 (routing), WL-350 (skills/MCP). Entidad candidata: Javier Amblar ya existe ([[...]] según consolidación previa — texto plano por umbral si <2).
+- Cluster herramientas IA generativas: WL-349/350 (demos de producto IA), WL-274/278 (routing), WL-350 (skills/MCP). Entidad candidata: Javier Amblar ya existe (sin vínculo aún según consolidación previa — texto plano por umbral si <2).
 - Tema «series educativas IA para niños en YouTube» como modelo de negocio — conecta con [[brecha-junior-ia]] solo marginalmente.
 
 ## Veredicto de triage

@@ -1,4 +1,4 @@
-# WL-980 — Esfuerzo, estudio, trabajo: NADA ALCANZA | MAYRA ARENA en #LaCumbre (SE VIENE)
+# WL-980 — Esfuerzo, estudio, trabajo: NADA ALCANZA | MAYRA ARENA en LaCumbre (SE VIENE)
 ![Thumbnail](https://i.ytimg.com/vi/AZCDAoOb6lc/hqdefault.jpg)
 
 - **Fuente original**: raw/argentina/2026-09-14-esfuerzo-estudio-trabajo-nada-alcanza-mayra-arena-en-lacumbre.md (YouTube AZCDAoOb6lc, canal SE VIENE, 2026-09-14, ES con subs automáticos, 34:24).
@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Entrevista larga a **Mayra Arena** (consultora, analista social, de Villa Blanca) en el programa #LaCumbre sobre la situación social argentina vista desde la periferia: juventud sin horizonte, disolución de la clase media, y economías de la desesperación (apuestas online, prostitución virtual).
+Entrevista larga a **Mayra Arena** (consultora, analista social, de Villa Blanca) en el programa LaCumbre sobre la situación social argentina vista desde la periferia: juventud sin horizonte, disolución de la clase media, y economías de la desesperación (apuestas online, prostitución virtual).
 
 ## Tesis principales
 

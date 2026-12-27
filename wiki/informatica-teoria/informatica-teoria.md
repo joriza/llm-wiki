@@ -9,7 +9,7 @@
 
 ## Lenguajes de programación y su genealogía
 
-[[resumen-WL080-rust-ascensor-graydon-hoare]] · [[resumen-WL055-gus-lenguaje-sin-heap]] · [[resumen-WL046-no-reescribo-todo-en-rust]] · [[resumen-como-aprender-rust-si-ya-sabes-programar-roadmap-2026]] · [[resumen-rust-no-viene-a-por-python-viene-a-por-algo-peor]] · [[resumen-WL064-visual-basic-historia]] · [[resumen-WL087-javascript-10-dias-reaccion]] · [[resumen-WL155-los-7-lenguajes-de-programacion-mas-raros]] · [[resumen-WL216-benchmark-de-lenguajes-de-programacion]] · [[resumen-WL217-lenguaje-aguila-programacion-en-espanol]] · [[resumen-WL069-clarion-generador-aplicaciones]] · [[resumen-WL313-cobol-lenguaje-1959-dinero-gilada]] · [[resumen-WL656-cobol-codigo-importante-imperios-obsoletos]] · [[resumen-c-sharp-15-ya-esta-aqui-estas-son-sus-novedades]] · [[resumen-every-programming-language-explained-in-16-minutes-just-explained]] · [[resumen-el-lenguaje-que-nacio-de-una-derrota]] · Sede: [[lenguaje-rust]] · [[historia-lenguajes-programacion]] · [[generadores-4gl-1986-2026]].
+[[resumen-WL080-rust-ascensor-graydon-hoare]] · [[resumen-WL055-gus-lenguaje-sin-heap]] · [[resumen-WL046-no-reescribo-todo-en-rust]] · [[resumen-como-aprender-rust-si-ya-sabes-programar-roadmap-2026]] · [[resumen-rust-no-viene-a-por-python-viene-a-por-algo-peor]] · [[resumen-WL064-visual-basic-historia]] · [[resumen-WL087-javascript-10-dias-reaccion]] · [[informatica-teoria/resumen-WL-1203-los-7-lenguajes-de-programacion-mas-raros|resumen-WL155-los-7-lenguajes-de-programacion-mas-raros]] · [[resumen-WL216-benchmark-de-lenguajes-de-programacion]] · [[resumen-WL217-lenguaje-aguila-programacion-en-espanol]] · [[resumen-WL069-clarion-generador-aplicaciones]] · [[resumen-WL313-cobol-lenguaje-1959-dinero-gilada]] · [[resumen-WL656-cobol-codigo-importante-imperios-obsoletos]] · [[resumen-c-sharp-15-ya-esta-aqui-estas-son-sus-novedades]] · [[resumen-every-programming-language-explained-in-16-minutes-just-explained]] · [[resumen-el-lenguaje-que-nacio-de-una-derrota]] · Sede: [[lenguaje-rust]] · [[historia-lenguajes-programacion]] · [[generadores-4gl-1986-2026]].
 
 ## Bases de datos
 
@@ -29,7 +29,7 @@
 
 ## Archivo del Futuro: la serie histórica del dominio
 
-[[resumen-WL341-vim-archivo-del-futuro]] · [[resumen-WL356-mysql-historia-oracle-mariadb-archivo-del-futuro]] · [[resumen-WL358-microsoft-access-historia-archivo-del-futuro]] · [[resumen-WL384-dbase-ashton-tate-xbase]] · [[resumen-WL405-sqlite-archivo-del-futuro]] · [[resumen-WL410-syquest-quiebre-archivo-del-futuro]] · [[resumen-WL475-zip-drive-iomega]] · Sede: [[archivo-del-futuro]] · [[el-bit-informado]].
+[[resumen-WL341-vim-archivo-del-futuro]] · [[resumen-WL356-mysql-historia-oracle-mariadb-archivo-del-futuro]] · [[resumen-WL358-microsoft-access-historia-archivo-del-futuro]] · [[resumen-WL384-dbase-ashton-tate-xbase]] · [[resumen-WL405-sqlite-archivo-del-futuro]] · [[resumen-WL410-syquest-quiebre-archivo-del-futuro]] · [[historia-informatica/resumen-WL-1228-zip-drive-click-muerte|resumen-WL475-zip-drive-iomega]] · Sede: [[archivo-del-futuro]] · [[el-bit-informado]].
 
 ## Canales del dominio
 

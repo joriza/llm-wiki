@@ -22,5 +22,5 @@ Recorrido por la cadena de fabricación de un minisplit — de la mina de cobre 
 
 ## Relacionado
 
-- [[resumen-WL-1070-salamandra-eco-7000-tromen]] (verificar slug en consolidación) — misma línea de clima/equipamiento del hogar explicado por dentro.
+- [[casa-calefaccion/resumen-WL-919-salamandra-eco-7000-tromen|resumen-WL-1070-salamandra-eco-7000-tromen]] (verificar slug en consolidación) — misma línea de clima/equipamiento del hogar explicado por dentro.
 - Ángulo consumidor: «recarga de gas» como cargo recurrente injustificado → estafas-y-consumidor/ (par con la línea de herramientas baratas y estafas de la wiki).

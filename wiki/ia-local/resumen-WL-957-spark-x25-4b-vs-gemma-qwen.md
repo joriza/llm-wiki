@@ -27,5 +27,5 @@ Incluso cargando este 4B **a precisión completa** frente a Qwen 3.5 2B y Gemma 
 
 ## Relacionado
 
-- Contraste directo con [[resumen-WL-961-gemma-4-e4b-inteligencia]] — Gemma 4 E4B/E2B sí pasa las mismas pruebas.
+- Contraste directo con [[ia-local/resumen-WL-961-gemma-4-e4b-vs-e2b|resumen-WL-961-gemma-4-e4b-inteligencia]] — Gemma 4 E4B/E2B sí pasa las mismas pruebas.
 - Serie de pruebas de modelos locales del canal Nichonauta (Qwen 3.5, Gemma 4) — candidatos a cruzar en consolidación.

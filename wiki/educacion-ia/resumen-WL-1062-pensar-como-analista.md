@@ -18,5 +18,5 @@ Vídeo de divulgación profesional de la analista Caterina Abanoni (ex finanzas,
 
 ## Relacionado
 
-- **Par con** las fuentes del tramo sobre nuevos roles tech ([[WL-1065]] Forward Deploy Engineer): ambos sitúan el valor profesional en entender el negocio y preguntar bien, no en teclear código que la IA ya genera.
+- **Par con** las fuentes del tramo sobre nuevos roles tech ([[futuro-programacion/resumen-WL-1065-forward-deploy-engineer|WL-1065]] Forward Deploy Engineer): ambos sitúan el valor profesional en entender el negocio y preguntar bien, no en teclear código que la IA ya genera.
 - Conecta con la serie «futuro-programacion/» sobre qué habilidades sobreviven a la automatización del código.

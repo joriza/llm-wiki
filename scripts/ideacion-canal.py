@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Ideacion de contenido para el canal desde la wiki.
 
-Cruza index.md y wiki/dominios.md para proponer temas de video:
+Lee index.md y propone temas de video a partir de las filas del catalogo:
   1. Clusters de conceptos transversales [[...]] compartidos por varias fuentes.
-  2. Dominios con masa critica (series viables).
+  2. Dominios con masa critica (series viables), incluidos los subdominios con '/'.
   3. Fuentes recientes (fin del index) como candidatos frescos.
 
 Uso: python scripts/ideacion-canal.py [--min-cluster N] [--top N]
@@ -14,15 +14,33 @@ Salida: reporte de texto con candidatos priorizados.
 from __future__ import annotations
 
 import argparse
+import io
 import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+
+def _salida_utf8(stream):
+    """Garantiza UTF-8 tolerante en consolas/redirecciones Windows (cp1252)."""
+    reconfigure = getattr(stream, "reconfigure", None)
+    if callable(reconfigure):
+        reconfigure(encoding="utf-8", errors="replace")
+        return stream
+    buffer = getattr(stream, "buffer", None)
+    if buffer is not None:
+        return io.TextIOWrapper(buffer, encoding="utf-8", errors="replace")
+    return stream
+
+
+# Salida UTF-8 siempre (consolas/redirecciones Windows con cp1252 no crashean).
+sys.stdout = _salida_utf8(sys.stdout)
+sys.stderr = _salida_utf8(sys.stderr)
+
 RAIZ = Path(__file__).resolve().parent.parent
 INDEX = RAIZ / "index.md"
 
-FILA = re.compile(r"^\|\s*\[(.+?)\]\((.+?)\)\s*\|\s*(.*?)\s*\|\s*([a-z-]+)\s*\|")
+FILA = re.compile(r"^\|\s*\[(.+?)\]\((.+?)\)\s*\|\s*(.*?)\s*\|\s*([^|]+?)\s*\|\s*$")
 CONCEPTO = re.compile(r"\[\[([a-zA-Z0-9-]+)\]\]")
 
 

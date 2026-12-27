@@ -21,5 +21,5 @@ Análisis del proyecto **Harness 2 (Harness²)**, publicado en abierto por Googl
 
 ## Relacionado
 
-- Tesis de cierre: paso del *prompt engineering* manual al **automated harness engineering**. Par con las fuentes de la wiki sobre harnesses y agentes ([[asi-se-arma-un-agente-de-codigo-a-tu-medida-con-pi]], skills para agentes, software factory).
+- Tesis de cierre: paso del *prompt engineering* manual al **automated harness engineering**. Par con las fuentes de la wiki sobre harnesses y agentes ([[agentes-de-codigo/resumen-WL-1186-agente-codigo-medida-pi-fazt|asi-se-arma-un-agente-de-codigo-a-tu-medida-con-pi]], skills para agentes, software factory).
 - Contraste con [[resumen-WL-1204-espie-a-mi-ia-local]]: el riesgo de ejecutores sin sandbox conectados a la nube es exactamente el vector de fuga documentado ahí.

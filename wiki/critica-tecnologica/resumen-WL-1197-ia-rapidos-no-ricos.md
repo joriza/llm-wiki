@@ -20,4 +20,4 @@ Ensayo divulgativo sobre la **paradoja de productividad de la IA**: cientos de m
 ## Relacionado
 
 - Complementa las fuentes de futuro-programacion (fin del código manual, trampa de la eficiencia) con el marco económico: la hora ahorrada solo vale si el proceso alrededor cambia.
-- Con [[resumen-WL-1198]]: mismo dominio frontera IA-industria, tesis complementaria (capacidad técnica vs capacidad organizativa).
+- Con [[frontera-industria-ia/resumen-WL-1198-ia-descubrio-nadie-explica|resumen-WL-1198]]: mismo dominio frontera IA-industria, tesis complementaria (capacidad técnica vs capacidad organizativa).
