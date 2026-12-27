@@ -53,7 +53,8 @@ import subprocess
 import sys
 import time
 import random
-import unicodedata
+
+from yt_common import slugify  # pyright: ignore[reportMissingImports]
 
 try:
     import requests
@@ -76,19 +77,26 @@ STATUSES_SKIP = {"downloaded", "ingested", "committed", "skip-nosubs", "skip-pri
                  "skip-duplicate", "meta-fail"}
 
 
-def log(msg):
-    line = "[%s] %s" % (time.strftime("%H:%M:%S"), msg)
-    logf.write(line + "\n")
-    logf.flush()
-    try:
-        print(line, flush=True)
-    except UnicodeEncodeError:  # consola cp1252 de Windows ante titulos con emoji
-        print(line.encode("ascii", "backslashreplace").decode("ascii"), flush=True)
+USAGE = "usage: descarga_playlist.py <playlist_url_or_id> <out_dir_name> [flags]"
 
 
-def slugify(title):
-    t = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode("ascii")
-    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:80]
+class Logger:
+    def __init__(self, stream):
+        self.stream = stream
+
+    def __call__(self, msg):
+        line = "[%s] %s" % (time.strftime("%H:%M:%S"), msg)
+        self.stream.write(line + "\n")
+        self.stream.flush()
+        try:
+            print(line, flush=True)
+        except UnicodeEncodeError:  # consola cp1252 de Windows ante titulos con emoji
+            print(line.encode("ascii", "backslashreplace").decode("ascii"), flush=True)
+
+
+def _usage_error(msg):
+    sys.stderr.write(msg + "\n" + USAGE + "\n")
+    sys.exit(9)
 
 
 def parse_args(argv):
@@ -102,15 +110,21 @@ def parse_args(argv):
         if a in bools:
             bools[a] = True
         elif a in opts:
+            if i + 1 >= len(argv):
+                _usage_error(f"error: {a} requiere un valor")
             i += 1
             v = argv[i]
-            opts[a] = int(v) if a == "--budget" else float(v) if a != "--probe-id" else v
+            try:
+                opts[a] = int(v) if a == "--budget" else v if a == "--probe-id" else float(v)
+            except ValueError:
+                _usage_error(f"error: valor invalido para {a}: {v}")
+        elif a.startswith("-"):
+            _usage_error(f"error: flag desconocido: {a}")
         else:
             pos.append(a)
         i += 1
     if not bools["--gate-status"] and len(pos) < 2:
-        print("usage: descarga_playlist.py <playlist_url_or_id> <out_dir_name> [flags]")
-        sys.exit(9)
+        _usage_error("error: faltan <playlist_url_or_id> y <out_dir_name>")
     return pos, bools, opts
 
 
@@ -138,7 +152,7 @@ def route_identity():
     return None, "unknown"
 
 
-def load_gate():
+def load_gate(log=print):
     try:
         with open(GATE_FILE, encoding="utf-8") as f:
             g = json.load(f)
@@ -198,7 +212,7 @@ def pid_alive(pid):
         return False
 
 
-def acquire_lock():
+def acquire_lock(log=print):
     if os.path.exists(LOCK_FILE):
         try:
             with open(LOCK_FILE, encoding="utf-8") as f:
@@ -224,7 +238,7 @@ def release_lock():
         pass
 
 
-def load_estado(entries, out_dir):
+def load_estado(entries, out_dir, log=print):
     path = os.path.join(out_dir, "estado.json")
     st = {}
     try:
@@ -309,19 +323,19 @@ def run_fetch(vid, outp, timeout=900):
 
 
 def main():
-    global logf
     pos, FL, OP = parse_args(sys.argv[1:])
     PL, NAME = (pos + [None, None])[:2]
     OUT = os.path.join(ATL, "scratch", NAME or "gate-status")
     LOG = os.path.join(ATL, "descarga-%s.log" % (NAME or "gate-status"))
     os.makedirs(OUT, exist_ok=True)
     logf = open(LOG, "a", encoding="utf-8")
+    log = Logger(logf)
 
     try:
         # ---- gate-status: read-only inspection ----
         if FL["--gate-status"]:
             rid, rst = route_identity()
-            g = load_gate()
+            g = load_gate(log)
             wait = gate_remainder(g, OP["--gate-floor"])
             print(json.dumps({"route": rid, "route_status": rst, "gate": g,
                               "remainder_s": round(wait, 1),
@@ -329,7 +343,7 @@ def main():
             sys.exit(0)
 
         # ---- anti-double-session lock ----
-        if not acquire_lock():
+        if not acquire_lock(log):
             log("LOCK-HELD: otra instancia viva -> no lanzar segunda descarga")
             sys.exit(5)
 
@@ -344,7 +358,7 @@ def main():
             log("EGRESS-UNKNOWN: no se pudo verificar la IP de salida (check failure != cambio)")
 
         # ---- gate: rotation detection (expected at launch), budget carry ----
-        g = load_gate()
+        g = load_gate(log)
         rotated = bool(g.get("egress") and rid and g["egress"] != rid)
         if rotated:
             log("EXIT-ROTATED %s -> %s (presupuesto reiniciado)" % (g["egress"], rid))
@@ -432,7 +446,7 @@ def main():
                     json.dump(entries, f, ensure_ascii=False, indent=1)
                 log("PLAYLIST entries=%d (rc=%d)" % (len(entries), r.returncode))
 
-        estado, est_path = load_estado(entries, OUT)
+        estado, est_path = load_estado(entries, OUT, log)
         done_ids = raw_processed_ids()
         log("DEDUPE-PREFLIGHT %d ids ya procesados en raw/" % len(done_ids))
 
@@ -486,6 +500,7 @@ def main():
             # metadata (watch page + player API; no timedtext) — 3 intentos: la llamada
             # --dump-json vuelve vacía de forma intermitente (bot-check puntual)
             m = None
+            m_exc = None
             for _attempt in range(3):
                 meta = subprocess.run(
                     [sys.executable, "-m", "yt_dlp", "--dump-json", "--no-warnings",

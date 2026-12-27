@@ -13,6 +13,7 @@ import subprocess
 import sys
 
 import requests
+from yt_common import blockify, fmt_ts  # pyright: ignore[reportMissingImports]
 
 # Salida UTF-8 siempre: titulos/descripciones con emojis crashean stdout cp1252 (Windows).
 sys.stdout = __import__('io').TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
@@ -45,12 +46,10 @@ def ytdlp_transcript(video_id):
         cmd += ["--source-address", sa]
     cmd += ["--js-runtimes", "node"]
     # Cookies de Firefox (perfil real): levanta el 429 de timedtext tras bloqueo de IP.
-    try:
-        cmd += ["--cookies-from-browser", "firefox"]
-    except Exception:
-        pass
+    cmd += ["--cookies-from-browser", "firefox"]
     # Cliente por defecto primero (sin extractor-args): evita el 429 de timedtext via
     # FYT_SOURCE (ruta celular); mweb/web_embedded/ios quedan como fallbacks.
+    files = []
     for client in [None] + YTDLP_CLIENTS:
         c = cmd + (["--extractor-args", f"youtube:player_client={client}"] if client else [])
         c += ["-o", os.path.join(tmpd, "subs"), f"https://www.youtube.com/watch?v={video_id}"]
@@ -103,20 +102,13 @@ def get_player_response(video_id):
     html = r.text
     m = re.search(r"ytInitialPlayerResponse\s*=\s*", html)
     if not m:
-        return None, None
+        return None
     start = m.end()
     try:
         data, _ = json.JSONDecoder().raw_decode(html[start:])
     except ValueError:
-        return None, None
-    m2 = re.search(r"ytInitialData\s*=\s*", html)
-    ytdata = None
-    if m2:
-        try:
-            ytdata, _ = json.JSONDecoder().raw_decode(html[m2.end():])
-        except ValueError:
-            ytdata = None
-    return data, ytdata
+        return None
+    return data
 
 
 class _Cue:
@@ -128,7 +120,7 @@ class _Cue:
 def get_transcript(video_id):
     """Primary: youtube-transcript-api. Fallback: yt-dlp VTT (block use; spacing >= 60 s)."""
     try:
-        from youtube_transcript_api import YouTubeTranscriptApi
+        from youtube_transcript_api import YouTubeTranscriptApi  # pyright: ignore[reportMissingImports]
 
         api = YouTubeTranscriptApi()
         tlist = api.list(video_id)
@@ -153,45 +145,6 @@ def get_transcript(video_id):
         return f"{lang} (yt-dlp, auto)", True, [_Cue(s, t) for s, t in cues]
 
 
-def fmt_ts(seconds):
-    s = int(round(seconds))
-    return f"{s // 60:02d}:{s % 60:02d}"
-
-
-def blockify(snippets):
-    """Group transcript snippets into readable blocks starting at [mm:ss]."""
-    blocks = []
-    buf = []
-    buf_start = None
-    buf_len = 0
-
-    def flush():
-        nonlocal buf, buf_start, buf_len
-        if buf:
-            text = " ".join(x.strip() for x in buf if x.strip())
-            text = re.sub(r"\s+", " ", text)
-            if text:
-                blocks.append((buf_start, text))
-            buf = []
-            buf_start = None
-            buf_len = 0
-
-    for sn in fetched if False else snippets:
-        start = sn.start
-        text = sn.text.replace("\n", " ").strip()
-        if not text:
-            continue
-        if buf_start is None:
-            buf_start = start
-        buf.append(text)
-        buf_len += len(text) + 1
-        ends_sentence = bool(re.search(r"[.!?…»\"\)]$", text))
-        if (buf_len >= 220 and ends_sentence) or buf_len >= 480:
-            flush()
-    flush()
-    return blocks
-
-
 def main():
     video_id = sys.argv[1]
     args = sys.argv[2:]
@@ -204,7 +157,7 @@ def main():
         slug = args[args.index("--slug") + 1]
     if "--proxy" in args:
         PROXY = args[args.index("--proxy") + 1]
-    pr, ytdata = get_player_response(video_id)
+    pr = get_player_response(video_id)
     vd = (pr or {}).get("videoDetails", {})
     mf = ((pr or {}).get("microformat", {}) or {}).get("playerMicroformatRenderer", {})
 

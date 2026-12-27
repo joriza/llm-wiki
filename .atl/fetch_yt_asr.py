@@ -8,12 +8,13 @@ Never modifies anything else; respects AGENTS.md raw conventions.
 import argparse
 import json
 import os
-import re
 import shutil
 import subprocess
 import sys
 import tempfile
 from datetime import date
+
+from yt_common import blockify, fmt_ts  # pyright: ignore[reportMissingImports]
 
 YTDLP = sys.executable
 YTDLP_CMD = [YTDLP, "-m", "yt_dlp"]
@@ -55,11 +56,6 @@ def download_audio(video_id, tmpd):
     raise RuntimeError("no audio file found")
 
 
-def fmt_ts(seconds):
-    s = int(round(seconds))
-    return f"{s // 60:02d}:{s % 60:02d}"
-
-
 def transcribe(audio_path, model_name="small"):
     import warnings
     warnings.filterwarnings("ignore")
@@ -68,32 +64,6 @@ def transcribe(audio_path, model_name="small"):
     model = WhisperModel(model_name, device="cpu", compute_type="int8")
     segments, info = model.transcribe(audio_path, language="es", vad_filter=True)
     return list(segments), info
-
-
-def blockify(segs):
-    blocks = []
-    buf, buf_start, buf_len = [], None, 0
-
-    def flush():
-        nonlocal buf, buf_start, buf_len
-        if buf:
-            text = re.sub(r"\s+", " ", " ".join(buf)).strip()
-            if text:
-                blocks.append((buf_start, text))
-            buf, buf_start, buf_len = [], None, 0
-
-    for sn in segs:
-        text = sn.text.strip()
-        if not text:
-            continue
-        if buf_start is None:
-            buf_start = sn.start
-        buf.append(text)
-        buf_len += len(text) + 1
-        if (buf_len >= 220 and re.search(r"[.!?…»\")]", text)) or buf_len >= 480:
-            flush()
-    flush()
-    return blocks
 
 
 def main():

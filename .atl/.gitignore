@@ -4,12 +4,14 @@
 
 # Allowlist: solo código operativo y documentación del protocolo de ingesta.
 !/bloqueo-ip-youtube.md
-!/busca_playlist_codist.py
 !/check_yt.py
 !/descarga_playlist.py
 !/descarga_playlist_8M.py
 !/fetch_yt.py
 !/fetch_yt_asr.py
 !/loop-salud.sh
-!/reingreso_lote.py
 !/test_descarga_v2.py
+!/test_fetch_yt.py
+!/test_fetch_yt_asr.py
+!/test_yt_common.py
+!/yt_common.py

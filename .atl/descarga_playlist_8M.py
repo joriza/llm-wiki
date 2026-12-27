@@ -8,11 +8,11 @@ Log: .atl/descarga-8M.log
 import json
 import os
 import random
-import re
 import subprocess
 import sys
 import time
-import unicodedata
+
+from yt_common import slugify  # pyright: ignore[reportMissingImports]
 
 PL = "https://www.youtube.com/playlist?list=PLqe2XRWDm9RF9H0q6sr6NqwLiWWe88j8M"
 OUT = os.path.join(".atl", "scratch", "8M")
@@ -32,10 +32,6 @@ def log(msg):
     logf.flush()
     print(line, flush=True)
 
-
-def slugify(title):
-    t = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode("ascii")
-    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:80]
 
 
 log("START playlist 8M")

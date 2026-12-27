@@ -82,6 +82,7 @@ def fresh_sandbox():
     atlx = os.path.join(SANDBOX, ".atl")
     os.makedirs(atlx, exist_ok=True)
     shutil.copy(RUNNER, os.path.join(atlx, "descarga_playlist.py"))
+    shutil.copy(os.path.join(BASE, "yt_common.py"), os.path.join(atlx, "yt_common.py"))
     write(os.path.join(atlx, "fetch_yt.py"), STUB_FETCH)
     write(os.path.join(SANDBOX, "stubs", "yt_dlp.py"), STUB_YTDLP)
     return atlx
@@ -103,7 +104,7 @@ class IPHandler(BaseHTTPRequestHandler):
         self.send_response(200)
         self.end_headers()
         self.wfile.write(val.encode())
-    def log_message(self, *a):
+    def log_message(self, format, *args):
         pass
 
 
@@ -307,6 +308,22 @@ def main():
     est2 = json.loads(read(os.path.join(atlx, "scratch", "t17", "estado.json")) or "{}")
     check("T18 sin re-descarga", est2.get("new11111111", {}).get("status") == "downloaded"
           and est2.get("dup11111111", {}).get("status") == "skip-duplicate")
+
+    # T19 parser: opción sin valor -> uso/exit 9 sin traceback
+    atlx = fresh_sandbox()
+    r = run(atlx, ["plurl", "t19", "--budget"], {"STUB_ENTRIES": "[]"})
+    check("T19 --budget sin valor exit 9", r.returncode == 9, f"rc={r.returncode} out={r.stdout + r.stderr}")
+    check("T19 uso y sin traceback",
+          "usage:" in (r.stdout + r.stderr).lower() and "Traceback" not in r.stderr,
+          r.stdout + r.stderr)
+
+    # T20 parser: flag desconocido -> uso/exit 9 sin traceback
+    atlx = fresh_sandbox()
+    r = run(atlx, ["plurl", "t20", "--bogus"], {"STUB_ENTRIES": "[]"})
+    check("T20 flag desconocido exit 9", r.returncode == 9, f"rc={r.returncode} out={r.stdout + r.stderr}")
+    check("T20 uso y sin traceback",
+          "usage:" in (r.stdout + r.stderr).lower() and "Traceback" not in r.stderr,
+          r.stdout + r.stderr)
 
     srv.shutdown()
     print("\n%d passed, %d failed" % (len(PASS), len(FAIL)))
