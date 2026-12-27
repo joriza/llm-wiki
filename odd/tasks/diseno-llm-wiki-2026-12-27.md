@@ -20,7 +20,7 @@ H11 queda solo documentado (sin cambio de código), según el plan.
 
 ## Tasks
 
-- T1 — S1 — E1 versionar código operativo `.atl/` — route inline — commit pending
+- T1 — S1 — E1 versionar código operativo `.atl/` — route inline — commit b9c48c3df
 - T2 — S2,S3,S4 — E2 herramientas Python sanas — route worker — commit pending
 - T3 — S5 — E3 CI útil — route worker — commit pending
 - T4 — S6,S7,S8 — E4 build del sitio robusto — route worker — commit pending
@@ -30,3 +30,5 @@ H11 queda solo documentado (sin cambio de código), según el plan.
 
 L1: realice las modificaciones del plan de diseño.
 Realice todo lo posible en sub agentes para preservar el contexto principal
+
+L2: T1 completada (b9c48c3df): `.atl/.gitignore` allowlist de 10 scripts + `bloqueo-ip-youtube.md`; cookies/logs/scratch siguen ignorados. Baseline de `python .atl/test_descarga_v2.py` en esta máquina antes de tocar scripts: 39 passed, 5 failed (T1 gate egress+used, T9 ROUTE-CHANGED exit/log, T12 PROBE-OK/probe-429), fallas preexistentes ajenas a E1.
