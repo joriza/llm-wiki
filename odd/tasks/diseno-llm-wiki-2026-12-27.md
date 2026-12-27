@@ -32,3 +32,5 @@ L1: realice las modificaciones del plan de diseño.
 Realice todo lo posible en sub agentes para preservar el contexto principal
 
 L2: T1 completada (b9c48c3df): `.atl/.gitignore` allowlist de 10 scripts + `bloqueo-ip-youtube.md`; cookies/logs/scratch siguen ignorados. Baseline de `python .atl/test_descarga_v2.py` en esta máquina antes de tocar scripts: 39 passed, 5 failed (T1 gate egress+used, T9 ROUTE-CHANGED exit/log, T12 PROBE-OK/probe-429), fallas preexistentes ajenas a E1.
+
+L3: T2 completada por worker: ideacion-canal.py acepta dominios con `/` (1685/1685 filas), guard UTF-8 cp1252; fetch_yt_asr.py sin rutas hermes, fecha dinámica, --help; descarga_playlist_8M.py sin rutas hermes. Tests `scripts/test_ideacion_canal.py` 2/2 OK y `.atl/test_fetch_yt_asr.py` 4/4 OK.
