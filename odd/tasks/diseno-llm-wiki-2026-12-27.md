@@ -22,9 +22,9 @@ H11 queda solo documentado (sin cambio de código), según el plan.
 
 - T1 — S1 — E1 versionar código operativo `.atl/` — route inline — commit b9c48c3df
 - T2 — S2,S3,S4 — E2 herramientas Python sanas — route worker — commit bc20c5018
-- T3 — S5 — E3 CI útil — route worker — commit 37f2682c6 (+fixes posteriores)
-- T4 — S6,S7,S8 — E4 build del sitio robusto — route worker — commit 74562f342 (+fixes posteriores)
-- T5 — S9,S10,S11 — E5 consolidar scripts `.atl` — route worker (depende de T2) — commit adea11f88 (+fixes posteriores)
+- T3 — S5 — E3 CI útil — route worker — commits 37f2682c6, 73de18c83, 3e94c8b92, 312f82cf3
+- T4 — S6,S7,S8 — E4 build del sitio robusto — route worker — commits 74562f342, 42551925e, 4aedea72d
+- T5 — S9,S10,S11 — E5 consolidar scripts `.atl` — route worker (depende de T2) — commits adea11f88, 42551925e
 
 ## Log
 
@@ -36,3 +36,11 @@ L2: T1 completada (b9c48c3df): `.atl/.gitignore` allowlist de 10 scripts + `bloq
 L3: T2 completada por worker: ideacion-canal.py acepta dominios con `/` (1685/1685 filas), guard UTF-8 cp1252; fetch_yt_asr.py sin rutas hermes, fecha dinámica, --help; descarga_playlist_8M.py sin rutas hermes. Tests `scripts/test_ideacion_canal.py` 2/2 OK y `.atl/test_fetch_yt_asr.py` 4/4 OK.
 
 L4: T3 (37f2682c6: workflow con index.md/check/test/check-links/test Python, check-links con exit 1 y arg dir), T4 (74562f342: pagefind 1.6.0 fijado y binario local, isForbiddenReference único, audit fatal, errores explícitos index.md/dominios.md; npm test 66/66 y npm run check OK) y T5 (adea11f88: yt_common con slugify/fmt_ts/blockify, parser estricto exit 9 sin traceback, limpieza fetch_yt, legacy reingreso_lote.py y busca_playlist_codist.py retirados; descarga_playlist_8M.py conservado porque test_fetch_yt_asr.py lo verifica). Verificación independiente gentle-ai-verify: S5-S8 MET con defectos D1 (test_descarga_v2 falla 5/43 sin requests), D2 (bypass codificado %2F/entidades), D4 (regex check-links pierde class antes de href), D5 (paths sin .atl/** ni scripts/**). Correcciones delegadas a tres workers.
+
+L5: Correcciones post-verificación: D4/D5 (73de18c83), D2 (42551925e), D1 test offline autosuficiente 48/48 (42551925e), D3 (4aedea72d: description inyectada desde index.md saneada). Rebuild: audit OK y check-links detectó 24 enlaces internos rotos reales en wiki/ (wikilinks con dominio, enlace self-hosting, hashtags Quartz, literal [[...]]); corregidos en 3e94c8b92 y 312f82cf3. Rebuild final (job-4): audit OK (0 fugas), check-links 21187 verificados / 0 rotos, exit 0. Suite final: npm test 72/72, npm run check OK, .atl/test_descarga_v2.py 48/48, test_ideacion_canal 2/2, test_fetch_yt_asr 4/4, test_yt_common 9/9, test_fetch_yt 2/2.
+
+## Estado
+
+- Implementación: **completa** en rama `design/diseno-llm-wiki-2026-12-27` (sin push ni merge).
+- S1–S11 verificados; S12 (H11) solo documentado según el plan.
+- Pendiente: revisar/mergear la rama; `odd/tasks/revision-diseno-apd-scrap-2026-12-27-b.md` sigue borrado en el worktree por decisión previa del usuario.
