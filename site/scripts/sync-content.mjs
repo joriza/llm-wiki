@@ -18,14 +18,38 @@ const siteDir = path.resolve(scriptDir, "..")
 const WIKI = path.resolve(siteDir, "..", "wiki")
 const CONTENT = path.join(siteDir, "content")
 
-// Segmentos/rutas prohibidos en el contenido del sitio (regla dura S6)
-const FORBIDDEN_SEGMENTS = ["raw", ".atl", "odd"]
-const FORBIDDEN_FILES = new Set(["log.md"])
+// Regla dura anti-fuga: segmentos raw/, .atl/, odd/ y archivo log.md, tanto en
+// rutas/referencias (href, src, URLs) como en texto suelto.
+const FORBIDDEN_REFERENCE_SOURCE = String.raw`(?<![a-z0-9_.-])(?:raw|odd)(?=[\\/])|(?<![a-z0-9_-])\.atl(?=[\\/])|(?<![a-z0-9_-])log\.md(?![a-z0-9_-])`
+const FORBIDDEN_TEST_RE = new RegExp(FORBIDDEN_REFERENCE_SOURCE, "i")
+const FORBIDDEN_GLOBAL_RE = new RegExp(FORBIDDEN_REFERENCE_SOURCE, "gi")
+
+export function isForbiddenReference(value) {
+  return FORBIDDEN_TEST_RE.test(String(value ?? ""))
+}
+
+function findForbiddenReferences(text) {
+  return String(text ?? "").match(FORBIDDEN_GLOBAL_RE) ?? []
+}
+
+export function sanitizeForbiddenReferences(md) {
+  // Los resúmenes citan raws como enlaces Markdown a ../../raw/...; en el sitio
+  // la cita queda como texto plano (S6: sin enlace al archivo original).
+  const withoutLinks = md.replace(/\[([^\]\n]+)\]\(([^)\n]+)\)/g, (m, label, url) => {
+    if (isForbiddenReference(url)) return label
+    return m
+  })
+  // Neutraliza también menciones de rutas internas en texto suelto.
+  return withoutLinks.replace(FORBIDDEN_GLOBAL_RE, "[ruta interna]")
+}
+
+// Alias histórico.
+export function sanitizeRawLinks(md) {
+  return sanitizeForbiddenReferences(md)
+}
 
 function isForbidden(relPath) {
-  const parts = relPath.split(/[\\/]/)
-  if (FORBIDDEN_FILES.has(parts.at(-1).toLowerCase())) return true
-  return parts.some((p) => FORBIDDEN_SEGMENTS.includes(p.toLowerCase()))
+  return isForbiddenReference(relPath) || isForbiddenReference(`${relPath}/`)
 }
 
 function walkMd(dir, base = dir) {
@@ -42,14 +66,16 @@ function walkMd(dir, base = dir) {
 
 // Descripciones desde index.md (fuente de verdad): fila
 // `| [Título](wiki/ruta/resumen.md) | descripción | dominio |` → ruta relativa a wiki/ → descripción.
-function parseIndexDescriptions() {
-  const indexPath = path.resolve(siteDir, "..", "index.md")
+export function parseIndexDescriptions(indexPath = path.resolve(siteDir, "..", "index.md")) {
   const map = new Map()
   let md
   try {
     md = fs.readFileSync(indexPath, "utf8")
   } catch {
-    return map // sin index.md: sin descripciones (degradación silenciosa)
+    throw new Error(`sync-content: no se pudo leer index.md en ${indexPath}`)
+  }
+  if (!md.trim()) {
+    throw new Error(`sync-content: index.md está vacío (${indexPath})`)
   }
   for (const line of md.split(/\r?\n/)) {
     const m = line.match(/^\|\s*\[.*?\]\(([^)]+)\)\s*\|(.+)\|\s*[^|]+\|\s*$/)
@@ -61,7 +87,20 @@ function parseIndexDescriptions() {
     const desc = m[2].trim()
     if (rel && desc) map.set(rel, desc)
   }
+  if (map.size === 0) {
+    throw new Error(
+      `sync-content: index.md no contiene descripciones ni filas de catálogo (${indexPath})`,
+    )
+  }
   return map
+}
+
+export function loadDominios(dominiosPath = path.join(WIKI, "dominios.md")) {
+  try {
+    return fs.readFileSync(dominiosPath, "utf8")
+  } catch {
+    throw new Error(`sync-content: no se pudo leer wiki/dominios.md en ${dominiosPath}`)
+  }
 }
 
 function extractTitle(md) {
@@ -72,19 +111,8 @@ function extractTitle(md) {
   return null
 }
 
-function sanitizeRawLinks(md) {
-  // Los resúmenes citan raws como enlaces Markdown a ../../raw/...; en el sitio
-  // la cita queda como texto plano (S6: sin enlace al archivo original).
-  return md.replace(/\[([^\]\n]+)\]\(([^)\n]+)\)/g, (m, label, url) => {
-    const target = url.toLowerCase()
-    if (/(^|[\\/.])raw\//.test(target) || /\.atl\//.test(target) || /(^|[\\/.])odd\//.test(target))
-      return label
-    return m
-  })
-}
-
 function withFrontmatter(md, relPath, description) {
-  md = sanitizeRawLinks(md)
+  md = sanitizeForbiddenReferences(md)
   if (md.startsWith("---")) {
     // Ya tiene frontmatter: inyectar description si hay fila en index.md y aún no la tiene.
     if (!description) return md
@@ -104,9 +132,7 @@ function clearContent() {
   fs.mkdirSync(CONTENT, { recursive: true })
 }
 
-function buildIndex() {
-  const dominiosPath = path.join(WIKI, "dominios.md")
-  const dominiosMd = fs.readFileSync(dominiosPath, "utf8")
+function buildIndex(dominiosMd) {
   const rows = dominiosMd
     .split(/\r?\n/)
     .filter((l) => /^\| `[^`]+\/`\s*\|/.test(l))
@@ -211,6 +237,7 @@ export const buildMeta: BuildMeta = ${JSON.stringify(meta, null, 2)}
 function sync() {
   const files = walkMd(WIKI)
   const descriptions = parseIndexDescriptions()
+  const dominiosMd = loadDominios()
   writeBuildMeta(collectBuildMeta(files))
   clearContent()
   let copied = 0
@@ -224,7 +251,7 @@ function sync() {
     fs.writeFileSync(dest, withFrontmatter(fs.readFileSync(f, "utf8"), rel, desc), "utf8")
     copied++
   }
-  const stats = buildIndex()
+  const stats = buildIndex(dominiosMd)
   console.log(
     `sync-content: ${copied} archivos copiados (${described} con description de index.md), ${stats.domains} dominios, portada generada.`,
   )
@@ -246,27 +273,25 @@ function audit(dir) {
   }
   walk(dir)
   // además, buscar referencias de ruta prohibida dentro del HTML generado
-  const contentLeaks = []
+  const contentLeaks = new Set()
   function scanHtml(d) {
     for (const entry of fs.readdirSync(d, { withFileTypes: true })) {
       const full = path.join(d, entry.name)
       if (entry.isDirectory()) scanHtml(full)
       else if (/\.(html|js|css)$/.test(entry.name)) {
+        const rel = path.relative(dir, full)
         const text = fs.readFileSync(full, "utf8")
         // FUGA dura: enlaces (href/src) hacia rutas prohibidas en el output generado
         const hrefRe = /(?:href|src)="([^"]*)"/g
         let hm
         while ((hm = hrefRe.exec(text))) {
-          const t = hm[1].toLowerCase()
-          if (/(^|[\\/.])raw\//.test(t) || /\.atl\//.test(t) || /(^|[\\/.])odd\//.test(t)) {
-            contentLeaks.push(`${path.relative(dir, full)}: ENLACE ${hm[1]}`)
+          if (isForbiddenReference(hm[1])) {
+            contentLeaks.add(`${rel}: ENLACE ${hm[1]}`)
           }
         }
-        // Avisos: texto citando rutas raw/ (cita textual, sin enlace)
-        const m = text.match(/[\w\-. /\\]*\braw\/[\w\-. /\\]+/g)
-        for (const hit of m ?? []) {
-          if (!/chokidar|raw\/picocss|quartz/.test(hit))
-            contentLeaks.push(`${path.relative(dir, full)}: texto ${hit.trim()}`)
+        // FUGA dura: cualquier referencia prohibida en texto (citas incluidas)
+        for (const hit of findForbiddenReferences(text)) {
+          contentLeaks.add(`${rel}: TEXTO ${hit}`)
         }
       }
     }
@@ -277,17 +302,25 @@ function audit(dir) {
     for (const l of leaks) console.error(`  ${l}`)
     process.exit(1)
   }
-  if (contentLeaks.length) {
-    console.warn(
-      `audit: avisos de referencias a rutas prohibidas en texto (citas, sin enlace): ${contentLeaks.length}`,
+  if (contentLeaks.size) {
+    const uniq = [...contentLeaks]
+    console.error(
+      `audit: FUGA — ${uniq.length} referencias prohibidas (raw/, .atl/, odd/, log.md) en el output:`,
     )
-    const uniq = [...new Set(contentLeaks)]
-    for (const l of uniq.slice(0, 10)) console.warn(`  ${l}`)
-    if (uniq.length > 10) console.warn(`  ... y ${uniq.length - 10} más`)
+    for (const l of uniq.slice(0, 20)) console.error(`  ${l}`)
+    if (uniq.length > 20) console.error(`  ... y ${uniq.length - 20} más`)
+    process.exit(1)
   }
   console.log(`audit: OK — 0 archivos prohibidos en ${dir}.`)
 }
 
-const mode = process.argv[2]
-if (mode === "audit") audit(path.resolve(process.argv[3] ?? path.join(siteDir, "public")))
-else sync()
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  try {
+    const mode = process.argv[2]
+    if (mode === "audit") audit(path.resolve(process.argv[3] ?? path.join(siteDir, "public")))
+    else sync()
+  } catch (err) {
+    console.error(err instanceof Error ? err.message : String(err))
+    process.exitCode = 1
+  }
+}
