@@ -1,0 +1,32 @@
+# Implementación revisión de diseño — llm-wiki (2026-12-27)
+
+Implementa las etapas E1–E5 del plan `odd/tasks/revision-diseno-llm-wiki-2026-12-27.md` (H1–H12).
+H11 queda solo documentado (sin cambio de código), según el plan.
+
+## Specs
+
+- S1 (H1): `git ls-files .atl` lista los scripts operativos; `python .atl/test_descarga_v2.py` pasa en un checkout limpio; `cookies.txt`/logs siguen ignorados.
+- S2 (H2): Test que `leer_fuentes()` devuelve la misma cantidad de filas `^\| \[` que `index.md` (1.685/1.685) e incluye dominios con `/`.
+- S3 (H12): Ejecución con `PYTHONIOENCODING=cp1252` no lanza excepción y muestra texto legible/escapado.
+- S4 (H3): Grep sin rutas `C:\Users\...\hermes`; smoke test de `fetch_yt_asr.py --help`/import sin error de ruta; test de que la fecha de recopilación es la del día.
+- S5 (H4): `check-links.mjs` devuelve exit 1 con un enlace roto inyectado en un dir temporal y 0 sin rotos; workflow incluye `index.md`, `npm run check`, `npm test`, `node scripts/check-links.mjs` (con dependencia del build) y el test offline de descarga cuando H1 esté versionado.
+- S6 (H5): `pagefind` fijado en `devDependencies`/lock y ejecutado desde `node_modules/.bin`; si no se puede resolver `baseUrl`, el script falla con mensaje explícito en vez de usar `/`.
+- S7 (H6): Tests de `isForbiddenReference` para `raw/`, `.atl/`, `odd/`, `log.md` (enlaces y texto); `audit` falla si se cuela cualquiera de ellos.
+- S8 (H7): Test con `index.md` ausente/vacío que falla con mensaje explícito (o warning fatal según decisión) y con `dominios.md` ausente con error legible.
+- S9 (H8): `python .atl/descarga_playlist.py --budget` falla con uso/exit 9 y sin traceback; flag desconocido rechazado; `test_descarga_v2.py` sigue 18/18.
+- S10 (H9): Un solo `slugify`, `fmt_ts`, `blockify` importados; `test_descarga_v2.py` verde y test de `blockify` sobre fixtures existentes.
+- S11 (H10): Suite offline y smoke de `fetch_yt.py --out` con stub pasan tras la limpieza.
+- S12 (H11): Solo documentar: `doc/vaciar-ver-mas-tarde.js` cuenta como removidos los ítems salteados; no se modifica.
+
+## Tasks
+
+- T1 — S1 — E1 versionar código operativo `.atl/` — route inline — commit pending
+- T2 — S2,S3,S4 — E2 herramientas Python sanas — route worker — commit pending
+- T3 — S5 — E3 CI útil — route worker — commit pending
+- T4 — S6,S7,S8 — E4 build del sitio robusto — route worker — commit pending
+- T5 — S9,S10,S11 — E5 consolidar scripts `.atl` — route worker (depende de T2) — commit pending
+
+## Log
+
+L1: realice las modificaciones del plan de diseño.
+Realice todo lo posible en sub agentes para preservar el contexto principal
