@@ -106,20 +106,22 @@
     if (!res.ok) return null; // el llamador decide (bisect)
     const j = await res.json();
     if (j.errors) console.log('ℹ errores API:', JSON.stringify(j.errors).slice(0,200));
-    return true;
+    return items; // lista de ítems realmente removidos
   }
 
   // reintenta un lote partiendo en mitades hasta aislar los elementos malos
+  // devuelve la lista de ítems realmente removidos; null = HTTP persistente (frenar)
   async function removeResilient(items) {
     if (items.length === 1) {
       console.log('ℹ entrada problematica salteada:', items[0].title || items[0].svid);
-      return false;
+      return []; // salteado: no removido, no se cuenta
     }
     const mid = Math.ceil(items.length / 2);
     const a = await removeResilient(items.slice(0, mid));
-    const b = await removeResilient(items.slice(mid));
+    const b = a === null ? null : await removeResilient(items.slice(mid));
+    if (a === null || b === null) return null; // propagar HTTP persistente
     await sleep(500);
-    return a || b;
+    return [...a, ...b];
   }
 
   let removed = 0, noDom = 0;
@@ -145,12 +147,12 @@
       }
     }
     let batch = items.slice(0, BATCH);
-    let ok = await removeBatch(batch);
-    if (ok === null) ok = await removeResilient(batch); // 400 -> bisect
-    if (ok === null) { console.log('✋ HTTP persistente; F5 y repetir.'); break; }
-    batch.forEach(i => { if (i.node && i.node.remove) i.node.remove(); else noDom++; });
-    removed += batch.length;
-    console.log(`✔ ${removed} removidos… (último: ${batch[batch.length-1].title || '(sin titulo)'})`);
+    let done = await removeBatch(batch);
+    if (done === null) done = await removeResilient(batch); // 400 -> bisect
+    if (done === null) { console.log('✋ HTTP persistente; F5 y repetir.'); break; }
+    done.forEach(i => { if (i.node && i.node.remove) i.node.remove(); else noDom++; });
+    removed += done.length;
+    console.log(`✔ ${removed} removidos… (último: ${done.length ? done[done.length-1].title || '(sin titulo)' : '(ninguno)'})`);
     await sleep(rand(900, 1600));
     if (batch.every(i => !i.node)) await sleep(1200); // fuente sin DOM: dejar respirar
   }
