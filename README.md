@@ -22,7 +22,7 @@ con búsqueda, grafo, backlinks y navegación por dominios.
 
 ## Números actuales
 
-- **~1.469 fuentes procesadas** en **30 dominios**, más páginas de concepto, entidades, hubs y mapas.
+- **~1.685 fuentes procesadas** en **30 dominios** (más `general/` como estación de espera), ~1.835 resúmenes y ~2.229 páginas de concepto, entidades, hubs y mapas.
 - Cada resumen cita su archivo original de `raw/` (la cita viaja como texto; el sitio nunca expone `raw/`).
 
 ## Cómo se alimenta la wiki
@@ -39,9 +39,13 @@ Los videos de YouTube se ingestan bajo un protocolo propio (`protocolo-ingesta-y
 
 ## Publicación
 
-Push a `master` → GitHub Actions (`site/.github/../../.github/workflows/deploy-pages.yml`):
-sincroniza contenido, compila Quartz, ejecuta una auditoría anti-fuga (garantiza que `raw/`,
-`log.md` y archivos internos no se publiquen) y despliega a GitHub Pages.
+Push a `master` (o cambios en `index.md`, `wiki/**`, `site/**`, `.atl/**`, `scripts/**`) →
+GitHub Actions (`.github/workflows/deploy-pages.yml`): ejecuta `npm run check` y `npm test`,
+sincroniza contenido, compila Quartz con búsqueda Pagefind, corre la auditoría anti-fuga
+(garantiza que `raw/`, `log.md`, `.atl/`, `odd/` y archivos internos no se publiquen),
+verifica los enlaces internos del sitio (`check-links`) y despliega a GitHub Pages.
+Los scripts operativos de ingesta (`.atl/`) están versionados; pruebas offline:
+`python .atl/test_descarga_v2.py` (48 tests, sin acceso a YouTube).
 
 ---
 Todo el contenido de `wiki/` es un aporte de resúmenes e intereses personales al público en general.
