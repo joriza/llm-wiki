@@ -1,4 +1,4 @@
-# WL-167 · «La mitad de la memoria que tengo debe ser un don que me dio Dios» — Alejandro Gardinetti (#TodoPasa, Urbana Play)
+# WL-167 · «La mitad de la memoria que tengo debe ser un don que me dio Dios» — Alejandro Gardinetti (TodoPasa, Urbana Play)
 ![Thumbnail](https://i.ytimg.com/vi/FWSgULNMHSQ/hqdefault.jpg)
 
 - **Fuente original**: `raw/general/2026-09-30-la-mitad-de-la-memoria-que-tengo-debe-ser-un-don-que-me-dio-dios-alejandro-grand.md`

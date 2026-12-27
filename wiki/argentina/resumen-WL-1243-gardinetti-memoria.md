@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Entrevista del programa #TodoPasa (Urbana Play) a **Alejandro Gardinetti**, humorista y actor, récordman del chiste breve (35 chistes en 2 minutos; en la peña Morfi hizo 37 en 2:54). Recorrido por su oficio, la memoria como materia prima del humorista y anécdotas de una vida de espectáculos; cierra con la clásica "metralleta" de chistes en formato de noticias.
+Entrevista del programa TodoPasa (Urbana Play) a **Alejandro Gardinetti**, humorista y actor, récordman del chiste breve (35 chistes en 2 minutos; en la peña Morfi hizo 37 en 2:54). Recorrido por su oficio, la memoria como materia prima del humorista y anécdotas de una vida de espectáculos; cierra con la clásica "metralleta" de chistes en formato de noticias.
 
 ## Conceptos clave
 
