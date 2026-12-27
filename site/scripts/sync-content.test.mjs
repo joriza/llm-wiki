@@ -73,6 +73,76 @@ test("sanitizeForbiddenReferences neutraliza enlaces y texto de las cuatro regla
   }
 })
 
+test("isForbiddenReference detecta referencias codificadas, mayúsculas y backslashes", () => {
+  const forbidden = [
+    "raw%2Finformatica/x.md",
+    "RAW%2Finformatica/x.md",
+    "RAW/informatica/x.md",
+    "LOG.MD",
+    "raw\\sub\\x.md",
+    "RAW\\SUB\\X.MD",
+    "&#114;aw/informatica/x.md",
+    "&#x72;aw/informatica/x.md",
+    "raw&sol;informatica/x.md",
+    "odd%2Ftasks%2Fx.md",
+    ".atl%2Ffetch_yt.py",
+  ]
+  for (const ref of forbidden) {
+    assert.equal(isForbiddenReference(ref), true, `referencia: ${ref}`)
+    assert.equal(isForbiddenReference(`ver ${ref} para detalle`), true, `texto: ${ref}`)
+  }
+})
+
+test("sanitizeForbiddenReferences neutraliza referencias codificadas y mayúsculas", () => {
+  const cases = [
+    ["raw%2Finformatica/x.md", "raw%2F"],
+    ["RAW/informatica/x.md", "RAW/"],
+    ["&#114;aw/informatica/x.md", "&#114;aw"],
+    ["raw&sol;informatica/x.md", "raw&sol;"],
+    ["log.md", "log.md"],
+    ["LOG.MD", "LOG.MD"],
+    ["raw\\sub\\x.md", "raw\\sub"],
+  ]
+  for (const [target, token] of cases) {
+    const mdLink = `[etiqueta](${target})`
+    const sanitizedLink = sanitizeForbiddenReferences(mdLink)
+    assert.equal(isForbiddenReference(sanitizedLink), false, `enlace ${token}`)
+    assert.equal(sanitizedLink, "etiqueta", `quita enlace ${token}`)
+
+    const mdText = `detalle en ${target} fin`
+    const sanitizedText = sanitizeForbiddenReferences(mdText)
+    assert.equal(isForbiddenReference(sanitizedText), false, `texto ${token}`)
+    assert.ok(!sanitizedText.includes(target), `neutraliza texto ${token}`)
+    assert.ok(sanitizedText.includes("[ruta interna]"), `marca texto ${token}`)
+  }
+})
+
+test("audit falla con referencias codificadas o mayúsculas", () => {
+  const cases = [
+    "raw%2Finformatica/x.md",
+    "RAW/informatica/x.md",
+    "&#114;aw/informatica/x.md",
+    "LOG.MD",
+    "raw\\sub\\x.md",
+  ]
+  for (const target of cases) {
+    for (const [kind, html] of [
+      ["enlace", `<html><body><a href="${target}">x</a></body></html>`],
+      ["texto", `<html><body><p>detalle en ${target} fin</p></body></html>`],
+    ]) {
+      const dir = tempDir()
+      try {
+        fs.writeFileSync(path.join(dir, "index.html"), html)
+        const r = runAudit(dir)
+        assert.notEqual(r.status, 0, `${kind} ${target} debió fallar`)
+        assert.match(r.stderr, /FUGA|audit/i, `${kind} ${target}`)
+      } finally {
+        fs.rmSync(dir, { recursive: true, force: true })
+      }
+    }
+  }
+})
+
 test("sanitizeForbiddenReferences conserva enlaces permitidos", () => {
   const ok = "[página](./general/otra-pagina)"
   assert.equal(sanitizeForbiddenReferences(ok), ok)

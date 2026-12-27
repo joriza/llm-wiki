@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 """Offline self-test for descarga_playlist.py v2 (stubs, zero YouTube access).
 
 Run:  python .atl/test_descarga_v2.py
@@ -53,6 +52,22 @@ def main():
 main()
 '''
 
+STUB_REQUESTS = '''# minimal requests stub for offline tests: real HTTP to local URLs via urllib
+import urllib.request
+
+
+class Response:
+    def __init__(self, body):
+        self.text = body
+
+
+def get(url, timeout=None, headers=None):
+    req = urllib.request.Request(url, headers=headers or {})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        body = resp.read().decode("utf-8", "replace")
+    return Response(body)
+'''
+
 STUB_FETCH = '''# stub fetch_yt for offline tests
 import os, sys
 vid = sys.argv[1]
@@ -85,6 +100,7 @@ def fresh_sandbox():
     shutil.copy(os.path.join(BASE, "yt_common.py"), os.path.join(atlx, "yt_common.py"))
     write(os.path.join(atlx, "fetch_yt.py"), STUB_FETCH)
     write(os.path.join(SANDBOX, "stubs", "yt_dlp.py"), STUB_YTDLP)
+    write(os.path.join(SANDBOX, "stubs", "requests.py"), STUB_REQUESTS)
     return atlx
 
 
@@ -114,7 +130,7 @@ def run(atlx, args, extra_env=None):
     env["GATE_JITTER_MAX"] = "0"
     env["GATE_DEFER_MIN"] = "5"
     env.pop("FYT_SOURCE", None)
-    env["EGRESS_URLS"] = "http://127.0.0.1:%d/ip" % PORT
+    env["EGRESS_URLS"] = f"http://127.0.0.1:{PORT}/ip"
     env.update(extra_env or {})
     return subprocess.run([PY, os.path.join(atlx, "descarga_playlist.py")] + args,
                           capture_output=True, text=True, encoding="utf-8",
@@ -164,7 +180,7 @@ def main():
             {"STUB_ENTRIES": entries2})
     dt = time.time() - t0
     check("T2 exit 0 second entry", r.returncode == 0, r.stdout + r.stderr)
-    check("T2 gate waited >= 3s", dt >= 3.0, "dt=%.1f" % dt)
+    check("T2 gate waited >= 3s", dt >= 3.0, f"dt={dt:.1f}")
     check("T2 second done", os.path.exists(os.path.join(atlx, "scratch", "t1", "bbb2.done")))
 
     # T3 listing cache hit (no re-list)
@@ -196,7 +212,7 @@ def main():
     r = run(atlx, ["plurl", "t6", "--one", "--no-probe", "--gate-floor", "0"],
             {"STUB_ENTRIES": json.dumps([{"id": "qq1", "title": "Q one"}]),
              "STUB_MAP": "qq1:429"})
-    check("T6 exit 4", r.returncode == 4, "rc=%d" % r.returncode)
+    check("T6 exit 4", r.returncode == 4, f"rc={r.returncode}")
     check("T6 TRAMO-CLOSED logged", "TRAMO-CLOSED" in read(os.path.join(atlx, "descarga-t6.log")))
     check("T6 salidas flagged", "| flagged |" in read(os.path.join(atlx, "salidas.md")))
 
@@ -207,26 +223,26 @@ def main():
     check("T7 first ok", r.returncode == 0, r.stdout + r.stderr)
     r = run(atlx, ["plurl", "t7", "--one", "--no-probe", "--gate-floor", "0", "--budget", "1"],
             {"STUB_ENTRIES": entries2})
-    check("T7 budget exit 3", r.returncode == 3, "rc=%d" % r.returncode)
+    check("T7 budget exit 3", r.returncode == 3, f"rc={r.returncode}")
     check("T7 BUDGET-REACHED logged", "BUDGET-REACHED" in read(os.path.join(atlx, "descarga-t7.log")))
 
     # T8 lock held -> exit 5
     atlx = fresh_sandbox()
-    write(os.path.join(atlx, "descarga.lock"), "%d %d\n" % (os.getpid(), int(time.time())))
+    write(os.path.join(atlx, "descarga.lock"), f"{os.getpid()} {int(time.time())}\n")
     r = run(atlx, ["plurl", "t8", "--one", "--no-probe", "--gate-floor", "0"],
             {"STUB_ENTRIES": entries2})
-    check("T8 lock exit 5", r.returncode == 5, "rc=%d" % r.returncode)
+    check("T8 lock exit 5", r.returncode == 5, f"rc={r.returncode}")
 
     # T9 mid-run route change -> fail-closed exit 6
     atlx = fresh_sandbox()
     IPState.seq = ["10.0.0.1", "10.0.0.99", "10.0.0.99"]
     IPState.idx = 0
-    six = json.dumps([{"id": "c%d" % k, "title": "C %d" % k} for k in range(1, 7)])
+    six = json.dumps([{"id": f"c{k}", "title": f"C {k}"} for k in range(1, 7)])
     r = run(atlx, ["plurl", "t9", "--no-probe", "--gate-floor", "0"],  # full mode, no --one
             {"STUB_ENTRIES": six})
     IPState.seq = ["10.0.0.1"]
     IPState.idx = 0
-    check("T9 ROUTE-CHANGED exit 6", r.returncode == 6, "rc=%d out=%s" % (r.returncode, r.stdout[-400:]))
+    check("T9 ROUTE-CHANGED exit 6", r.returncode == 6, f"rc={r.returncode} out={r.stdout[-400:]}")
     check("T9 ROUTE-CHANGED logged", "ROUTE-CHANGED" in read(os.path.join(atlx, "descarga-t9.log")))
 
     # T10 egress unreachable -> check failure != change, flow continues
@@ -241,7 +257,7 @@ def main():
     atlx = fresh_sandbox()
     r = run(atlx, ["plurl", "t11", "--one", "--no-probe", "--gate-floor", "0"],
             {"STUB_ENTRIES": entries2, "FYT_SOURCE": "203.0.113.99"})
-    check("T11 ROUTE-DEAD exit 6", r.returncode == 6, "rc=%d" % r.returncode)
+    check("T11 ROUTE-DEAD exit 6", r.returncode == 6, f"rc={r.returncode}")
 
     # T12 probe: ok exit validates and downloads; 429 probe -> fail-closed
     atlx = fresh_sandbox()
@@ -253,14 +269,14 @@ def main():
     r = run(atlx, ["plurl", "t12b", "--one", "--gate-floor", "0"],
             {"STUB_ENTRIES": json.dumps([{"id": "v2", "title": "V two"}]),
              "STUB_MAP": "mY-_RkYDRuM:429"})
-    check("T12 probe-429 exit 4", r.returncode == 4, "rc=%d" % r.returncode)
+    check("T12 probe-429 exit 4", r.returncode == 4, f"rc={r.returncode}")
 
     # T13 meta fail -> exit 8, pending re-pass
     atlx = fresh_sandbox()
     r = run(atlx, ["plurl", "t13", "--one", "--no-probe", "--gate-floor", "0"],
             {"STUB_ENTRIES": json.dumps([{"id": "m1", "title": "M one"}]),
              "STUB_META_FAIL": "1"})
-    check("T13 meta-fail exit 8", r.returncode == 8, "rc=%d" % r.returncode)
+    check("T13 meta-fail exit 8", r.returncode == 8, f"rc={r.returncode}")
     est = json.loads(read(os.path.join(atlx, "scratch", "t13", "estado.json")) or "{}")
     check("T13 estado meta-fail", est.get("m1", {}).get("status") == "meta-fail")
 
@@ -269,7 +285,7 @@ def main():
     r = run(atlx, ["plurl", "t14", "--no-probe", "--gate-floor", "0"],
             {"STUB_ENTRIES": json.dumps([{"id": "x1", "title": "X one"}, {"id": "x2", "title": "X two"}]),
              "STUB_MAP": "x1:transient,x2:transient"})
-    check("T14 abort exit 2", r.returncode == 2, "rc=%d" % r.returncode)
+    check("T14 abort exit 2", r.returncode == 2, f"rc={r.returncode}")
     check("T14 ABORT logged", "ABORT" in read(os.path.join(atlx, "descarga-t14.log")))
 
     # T15 defer gate -> exit 7 without downloading
@@ -278,7 +294,7 @@ def main():
           json.dumps({"egress": "10.0.0.1", "last_attempt": time.time(), "used": 0}))
     r = run(atlx, ["plurl", "t15", "--one", "--no-probe", "--defer-gate", "--gate-floor", "30"],
             {"STUB_ENTRIES": json.dumps([{"id": "d1", "title": "D one"}])})
-    check("T15 defer exit 7", r.returncode == 7, "rc=%d" % r.returncode)
+    check("T15 defer exit 7", r.returncode == 7, f"rc={r.returncode}")
     check("T15 no download on defer", not os.path.exists(os.path.join(atlx, "scratch", "t15", "d1.done")))
 
     # T16 gate-status reads without lock and without downloads
@@ -326,7 +342,7 @@ def main():
           r.stdout + r.stderr)
 
     srv.shutdown()
-    print("\n%d passed, %d failed" % (len(PASS), len(FAIL)))
+    print(f"\n{len(PASS)} passed, {len(FAIL)} failed")
     if FAIL:
         print("failed: " + ", ".join(FAIL))
         sys.exit(1)

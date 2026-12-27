@@ -24,12 +24,102 @@ const FORBIDDEN_REFERENCE_SOURCE = String.raw`(?<![a-z0-9_.-])(?:raw|odd)(?=[\\/
 const FORBIDDEN_TEST_RE = new RegExp(FORBIDDEN_REFERENCE_SOURCE, "i")
 const FORBIDDEN_GLOBAL_RE = new RegExp(FORBIDDEN_REFERENCE_SOURCE, "gi")
 
+const NAMED_ENTITIES = {
+  sol: "/",
+  amp: "&",
+  lt: "<",
+  gt: ">",
+  quot: '"',
+  apos: "'",
+}
+
+function transformWithMap(text, starts, ends, re, replacementFor) {
+  let out = ""
+  const outStarts = []
+  const outEnds = []
+  let last = 0
+  const copyRange = (from, to) => {
+    for (let i = from; i < to; i++) {
+      out += text[i]
+      outStarts.push(starts[i])
+      outEnds.push(ends[i])
+    }
+  }
+  for (const match of text.matchAll(re)) {
+    const idx = match.index
+    copyRange(last, idx)
+    const tokenEnd = idx + match[0].length - 1
+    const replacement = replacementFor(match)
+    if (replacement === null) {
+      copyRange(idx, tokenEnd + 1)
+    } else {
+      for (const ch of replacement) {
+        out += ch
+        outStarts.push(starts[idx])
+        outEnds.push(ends[tokenEnd])
+      }
+    }
+    last = tokenEnd + 1
+  }
+  copyRange(last, text.length)
+  return { text: out, starts: outStarts, ends: outEnds }
+}
+
+function decodeEntitiesOnce(state) {
+  const re = /&(?:#x([0-9a-f]+)|#(\d+)|(sol|amp|lt|gt|quot|apos));/gi
+  return transformWithMap(state.text, state.starts, state.ends, re, (m) => {
+    let code
+    if (m[1]) code = parseInt(m[1], 16)
+    else if (m[2]) code = parseInt(m[2], 10)
+    else if (m[3]) return NAMED_ENTITIES[m[3].toLowerCase()] ?? null
+    if (!Number.isInteger(code) || code < 0 || code > 0x10ffff) return null
+    if (code >= 0xd800 && code <= 0xdfff) return null
+    try {
+      return String.fromCodePoint(code)
+    } catch {
+      return null
+    }
+  })
+}
+
+function decodePercentOnce(state) {
+  const re = /(?:%[0-9a-f]{2})+/gi
+  return transformWithMap(state.text, state.starts, state.ends, re, (m) => {
+    try {
+      return decodeURIComponent(m[0])
+    } catch {
+      return null
+    }
+  })
+}
+
+// Decodifica percent-encoding y entidades HTML para evaluar las reglas sobre
+// el texto efectivamente visible al navegador, conservando el mapa al original.
+function decodeForMatching(value) {
+  let state = {
+    text: String(value ?? ""),
+    starts: Array.from({ length: String(value ?? "").length }, (_, i) => i),
+    ends: Array.from({ length: String(value ?? "").length }, (_, i) => i + 1),
+  }
+  for (let pass = 0; pass < 3; pass++) {
+    const before = state.text
+    state = decodeEntitiesOnce(state)
+    state = decodePercentOnce(state)
+    if (state.text === before) break
+  }
+  return {
+    decoded: state.text.replace(/\\/g, "/"),
+    starts: state.starts,
+    ends: state.ends,
+  }
+}
+
 export function isForbiddenReference(value) {
-  return FORBIDDEN_TEST_RE.test(String(value ?? ""))
+  return FORBIDDEN_TEST_RE.test(decodeForMatching(value).decoded)
 }
 
 function findForbiddenReferences(text) {
-  return String(text ?? "").match(FORBIDDEN_GLOBAL_RE) ?? []
+  return decodeForMatching(text).decoded.match(FORBIDDEN_GLOBAL_RE) ?? []
 }
 
 export function sanitizeForbiddenReferences(md) {
@@ -39,8 +129,21 @@ export function sanitizeForbiddenReferences(md) {
     if (isForbiddenReference(url)) return label
     return m
   })
-  // Neutraliza también menciones de rutas internas en texto suelto.
-  return withoutLinks.replace(FORBIDDEN_GLOBAL_RE, "[ruta interna]")
+  // Neutraliza también menciones de rutas internas en texto suelto, incluso
+  // codificadas (%2F, entidades HTML) o con mayúsculas/backslashes.
+  const { decoded, starts, ends } = decodeForMatching(withoutLinks)
+  const spans = []
+  for (const match of decoded.matchAll(FORBIDDEN_GLOBAL_RE)) {
+    const start = match.index
+    const end = start + match[0].length - 1
+    spans.push([starts[start], ends[end]])
+  }
+  let out = withoutLinks
+  for (let i = spans.length - 1; i >= 0; i--) {
+    const [start, end] = spans[i]
+    out = `${out.slice(0, start)}[ruta interna]${out.slice(end)}`
+  }
+  return out
 }
 
 // Alias histórico.
