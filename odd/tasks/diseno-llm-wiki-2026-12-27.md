@@ -44,3 +44,5 @@ L5: Correcciones post-verificación: D4/D5 (73de18c83), D2 (42551925e), D1 test 
 - Implementación: **completa** en rama `design/diseno-llm-wiki-2026-12-27` (sin push ni merge).
 - S1–S11 verificados; S12 (H11) solo documentado según el plan.
 - Pendiente: revisar/mergear la rama; `odd/tasks/revision-diseno-apd-scrap-2026-12-27-b.md` sigue borrado en el worktree por decisión previa del usuario.
+
+L6: H11 promovido a implementar por pedido explícito del usuario (rama `fix/h11-vaciar-ver-mas-tarde`, commit 2272c831a): `removeBatch` devuelve la lista de ítems removidos (null = HTTP roto), `removeResilient` concatena listas y saltea con `[]`, el bucle cuenta solo `done.length`. Smoke sin red: caso 1 ítem malo en lote de 4 → removidos a,c,d (salteado no cuenta); lote limpio → cuenta completa; `node --check` OK. Pendiente: prueba manual real en navegador si se reutiliza el script; merge a master a decisión del usuario.
