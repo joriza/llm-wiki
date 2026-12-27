@@ -67,6 +67,40 @@ test("devuelve exit 1 cuando hay un enlace roto inyectado", () => {
   assert.match(result.stdout, /no-existe/)
 })
 
+test("detecta enlaces internos cuando class va antes de href", () => {
+  const dir = makeTempDir()
+  writePage(
+    dir,
+    "index.html",
+    '<a class="internal tag-link" href="/roto">roto</a><a class="internal" href="/ok">ok</a>',
+  )
+  writePage(dir, "ok.html", "<p>ok</p>")
+
+  const result = runCheck(dir)
+
+  assert.equal(result.status, 1)
+  assert.match(result.stdout, /links internos verificados: 2/)
+  assert.match(result.stdout, /rotos: 1/)
+  assert.match(result.stdout, /roto/)
+})
+
+test("detecta enlaces internos con comillas simples y atributos en cualquier orden", () => {
+  const dir = makeTempDir()
+  writePage(
+    dir,
+    "index.html",
+    "<a class='internal tag-link' href='/roto-simple'>roto</a><a href='/ok-antes' class='internal'>ok</a>",
+  )
+  writePage(dir, "ok-antes.html", "<p>ok</p>")
+
+  const result = runCheck(dir)
+
+  assert.equal(result.status, 1)
+  assert.match(result.stdout, /links internos verificados: 2/)
+  assert.match(result.stdout, /rotos: 1/)
+  assert.match(result.stdout, /roto-simple/)
+})
+
 test("falla con mensaje claro si el directorio no existe", () => {
   const dir = path.join(makeTempDir(), "inexistente")
 

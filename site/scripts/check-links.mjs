@@ -23,10 +23,17 @@ const broken = new Map()
 let checked = 0
 for (const f of files) {
   const html = fs.readFileSync(f, "utf8")
-  const re = /<a[^>]*href="([^"]*)"[^>]*class="[^"]*internal/g
+  const re = /<a\b[^>]*>/gi
   let m
   while ((m = re.exec(html))) {
-    const href = m[1].split("#")[0].split("?")[0]
+    const tag = m[0]
+    const classMatch = /(?:^|\s)class\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(tag)
+    const classValue = classMatch?.[1] ?? classMatch?.[2] ?? ""
+    if (!/(?:^|\s)internal(?:\s|$)/.test(classValue)) continue
+    const hrefMatch = /(?:^|\s)href\s*=\s*(?:"([^"]*)"|'([^']*)')/i.exec(tag)
+    if (!hrefMatch) continue
+    const rawHref = hrefMatch[1] ?? hrefMatch[2] ?? ""
+    const href = rawHref.split("#")[0].split("?")[0]
     if (!href || href.startsWith("http")) continue
     checked++
     const t = href.startsWith("/")
