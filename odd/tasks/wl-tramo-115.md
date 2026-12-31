@@ -9,6 +9,7 @@ Ingesta de la playlist WL («Ver más tarde») tras refresh 2026-12-22: **49 ent
 - S3: Verificación de cabeza por el orquestador al cierre de cada relevo: head ID ≠ cache head → re-listar y arrancar desde la nueva cabeza (dedupe protege lo procesado).
 - S4: Flujo WL vigente: raw INTACTO → `raw/wl/tramo-115/`, resumen → `wiki/wl/tramo-115/resumen-WL<NNN>-*.md`, sidecar → `.atl/scratch/ingesta/`, thumbnail hotlink tras el H1, fila en `index.md`, línea en `log.md`, commit por fuente con `git add` POR ARCHIVO (nunca `-A`). Numeración desde WL-1280. Dominio definitivo «Previsto X/» (consolidación aplazada).
 - S5: División de trabajo (patrón tramo 114): el worker (`gentle-ai-worker`, esfuerzo low) ejecuta el bucle descarga→ingesta de SU relevo (runner `--one` por fuente; la puerta duerme en el worker) y escribe SOLO raws, resúmenes y sidecars; el orquestador verifica, aplica `index.md`/`log.md` y comitea por fuente.
+- S7: «Al finalizar relice consolidacion demorada» — pedido textual del usuario (2026-12-31): al cierre del relevo final, ejecutar la consolidación demorada del tramo 115 con el procedimiento estándar (precedentes: registros de consolidación del tramo 114 y tramos 98-100 en log.md): (1) migrar cada par raw+resumen de `wl/tramo-115/` a su dominio «Previsto X/» con `git mv`, corrigiendo la cita «Fuente original» del resumen y la ruta en la fila de index.md; (2) páginas de concepto/entidad únicas por umbral (≥3 fuentes o entidad con 2.ª fuente confirmada), sin duplicar contenido existente — enlazar con `[[...]]` a páginas ya vigentes; (3) cruces bidireccionales en los resúmenes núcleo; (4) actualizar overview.md y sintesis.md; (5) registrar todo en log.md y commitear por unidad.
 
 ## Tasks
 
@@ -19,8 +20,12 @@ Ingesta de la playlist WL («Ver más tarde») tras refresh 2026-12-22: **49 ent
 - T3 (S1-S5, worker, commit): Relevo 3 — 5 fuentes desde `TJmhzZXOmKI` (índice 12).
   - **COMPLETADO 2026-12-31** (worker, WARP, gate-floor 85, 0 429): WL-1290 TJmhzZXOmKI, WL-1291 6j7lRKSgwv8, WL-1292 lY2YMO845IM, WL-1293 ro3zWLnvxjY, WL-1294 DHmP59_G540. Cabeza futura: vXyeE_w-FMI (índice 17).
 - T4..T10 (S1-S5, worker, commit): Relevos 4..10 — 5 fuentes siguientes (sin pausa entre relevos; re-chequeo de cabeza).
-- T11 (S1-S5, worker, commit): Relevo final — restantes (46 = 9×5 + 1).
+  - **T9 COMPLETADO 2026-12-31** (worker, WARP 104.28.231.111, gate-floor 85, 0 429): WL-1320 qO3_Wc9XxNQ, WL-1321 Tx4u0gaeavQ, WL-1322 wheMjJKgVCQ, WL-1323 gD4DHaXtnis, WL-1324 zfUwSd6EOYk. Cabeza futura: 71u2J5m0d7A (índice 49/49).
+  - **T10 COMPLETADO 2026-12-31** (worker, WARP 104.28.231.111, gate-floor 85, 0 429): WL-1325 71u2J5m0d7A. Cache agotado: 0 pendientes (49/49 resueltas, 1 skip-nosubs).
+- T11: SIN CONTENIDO — quedaron exactamente 10 relevos (numeración absorbida por T4..T10 tras el skip de WL-1285).
 - T12 (S2): Cierre: lectura-tramo115.md, registro en log.md, estado y pendientes de consolidación.
+  - **COMPLETADO 2026-12-31** (orquestador): lectura-tramo115.md generada (45 entradas, 5 sidecars de formato viejo incorporados a mano), registro de cierre en log.md, commit de cierre. INGESTA DEL TRAMO 115 CERRADA: 45 útiles (WL-1280..1325, sin 1285 por skip) + 1 skip-nosubs (LJEDTwl37Ik), 0 429 en 10 relevos, salida WARP 104.28.231.111 estable todo el tramo.
+- T13 (S7, worker, commit): CONSOLIDACIÓN DEMORADA del tramo 115 (pedido del usuario al cierre): migración de los resúmenes a sus dominios definitivos, páginas de concepto/entidad por umbral, cruces, overview/sintesis, registro en log.md.
 
 ## Log
 
@@ -30,3 +35,4 @@ Ingesta de la playlist WL («Ver más tarde») tras refresh 2026-12-22: **49 ent
 - L4 (2026-12-22): 1er intento del relevo 1 cerrado por 429 en sonda de la salida 45.239.32.237 (flaggeada en salidas.md). El usuario rotó a WARP 104.28.231.111; relevo 1 relanzado con `--gate-floor 85` (régimen WARP).
 - L5 (2026-12-22, corrección del usuario): «Creo que no necesita esperar 5 min. WARP va rotando la ip cada cierto tiempo» → se elimina la pausa entre tramos (S1); el pacing mecánico del runner dentro del tramo se mantiene.
 - L6 (2026-12-31, pedido del usuario): «En cada relevo, verifique si warp ha cambiado la ip, para decidir si espera el tiempo antibaneo o no» → el orquestador chequea la IP pública antes de cada relevo (desde el relevo 4) y la compara con la anterior: IP nueva → registrar en `.atl/salidas.md`, sonda del runner manda, relevo con `--gate-floor 60` (base); IP sin cambio → `--gate-floor 85` (régimen WARP conservador). Sin esperas extra entre relevos en ningún caso; el cierre lo marca el 429 real.
+- L7 (2026-12-31, pedido del usuario): «Al finalizar relice consolidacion demorada» → agregado S7 y T13 (consolidación demorada del tramo 115 al cierre).
