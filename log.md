@@ -6669,3 +6669,6 @@ Fuente: 2p-PJpmxQdc (tramo 115). Entrevista a Mario Pergolini sobre el streaming
 
 ## [2026-12-31] ingesta | WL-1297 — Por Qué TODOS Odian a ARGENTINA? ()
 Fuente: 75DtmzCmDV8 (tramo 115). Por qué el mundo odia a la selección argentina: archivo de sospechas y de injusticias, provocaciones del plantel, casos de FIFA/VAR, pruebas falsas con IA y el sesgo de percepción. Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1298 — Por Qué TODOS Odian al CHIQUI TAPIA? (hay que reconocerle haber sostenido a Scaloni cuando casi todos se burlaban —sin eso Messi no tendría un Mundial—, pero se lo mide por cómo trata al resto del fútbol y está desaprobado.)
+Fuente: -K5xIdUu_E0 (tramo 115). Perfil crítico de Chiqui Tapia en la AFA: ascenso, abusos de poder, ataques de Milei/Macri/River y la gente, causas judiciales 2026 y la psicología del odio (monos de 2003). Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
