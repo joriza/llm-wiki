@@ -6627,3 +6627,6 @@ Fuente: WuupnafJWyo (29:44, es con subtítulos automáticos, pub 2026-12-20). Tr
 
 ## [2026-12-31] ingesta | WL-1282 — La tapa de Chernóbil sigue en pie. Debajo, el núcleo ya no está (Neurika)
 Fuente: 2Gik-21Pk4M (22:04, es con subtítulos automáticos, pub 2026-12-27). Tramo 115, relevo 1 — WL-1282, reconstrucción del reactor 4 desde la tapa Elena, búsqueda del combustible nuclear bajo el pozo, pata de elefante y corium, conato de fisiones de 1990, cuenta de toneladas faltantes y estado del arco de contención tras el dron de 2025. Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1283 — Un Solo Servidor de Netflix Mueve 400 Gbit/s Sin Usar Linux (El Inventor Sabelotodo)
+Fuente: tGMBop08PkU (13:44, es con subtítulos automáticos, pub 2026-12-28). Tramo 115, relevo 1 — WL-1283, FreeBSD en los servidores Open Connect de Netflix: cuello de botella de memoria en el cifrado, sendfile/núcleo/NIC hasta 400–800 Gbit/s, licencia permisiva, ZFS y jails, juicio AT&T-Berkeley y presencia en consolas y enrutadores. Previsto informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
