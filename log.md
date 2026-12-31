@@ -6621,3 +6621,6 @@ Creación de 10 páginas únicas por umbral (≥3 fuentes, ≥2 dominios, verifi
 
 ## [2026-12-31] ingesta | WL-1280 — ¿Cuántos años dura una memoria USB guardada sin usarla (Byte Oculto)
 Fuente: xrlTrTqFEOg (16:12, es con subtítulos automáticos, pub 2026-12-29). Tramo 115, relevo 1 — WL-1280, divulgación sobre retención de datos en memorias USB: fuga de electrones en celdas NAND, corrección de errores, degradación por uso y temperatura, chips falsos, discos duros que se traban y por qué conectar cada 6 meses no recarga las celdas (regrabar una vez al año). Previsto informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1281 — La Vida a -40°C Dentro del Tren Más Largo del Mundo (Parrilla Latina)
+Fuente: WuupnafJWyo (29:44, es con subtítulos automáticos, pub 2026-12-20). Tramo 115, relevo 1 — WL-1281, recorrido del tren Rossiya entre Moscú y Vladivostok (9.288 km, 7 días): revisoras, caldera/titán, vida a bordo, historia del Transiberiano y el lago Baikal congelado, oficio del inspector de ruedas con martillo y lectura de escarcha. Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
