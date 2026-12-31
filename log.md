@@ -6642,3 +6642,6 @@ Fuente: vSSnK3-FCdo (11:40, es con subtítulos automáticos, pub 2026-12-25). Tr
 
 ## [2026-12-31] ingesta | WL-1288 — Por qué Apple se negó a usar la tecla Control (Reviews Galácticos)
 Fuente: Lj-xZVsaQqo (26:36, es con subtítulos automáticos, pub 2026-12-25). Tramo 115, relevo 2 — WL-1288, historia de la tecla Command: Control y los teletipos ASCII, cortar/copiar/pegar en Xerox PARC y la Lisa, la prohibición de las manzanas en MacDraw (1983), el símbolo de Susan Kare, 21 años de manzana+⌘, NeXT, y los atajos de Control heredados de Emacs en macOS. Previsto historia-informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1289 — El MIT explica los 12 finales posibles para la IA (Species en Español)
+Fuente: -6UMl5HJusU (35:44, es con subtítulos manuales, pub 2026-12-23). Tramo 115, relevo 2 — WL-1289, recorrido por los 12 futuros de la superinteligencia de Max Tegmark (Life 3.0), con cifras de riesgo existencial (Ord, Hinton, Amodei, encuesta 1/6), críticas a las utopías optimistas y la propuesta de monitorizar la IA avanzada con tratados como las armas nucleares. Previsto ia-critica-y-fronteras/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
