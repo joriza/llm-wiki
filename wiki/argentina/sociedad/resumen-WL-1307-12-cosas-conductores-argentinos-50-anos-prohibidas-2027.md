@@ -30,4 +30,4 @@ Repaso práctico de 12 cambios y prohibiciones de tránsito que impactan a condu
 
 ## Relacionado
 
-- Encaja en [[argentina]] (sub-tema sociedad: regulación, trámites y actualidad) y cruza con [[desarrollo-personal]] (planificación de la vida práctica y trámites digitales).
+- Encaja en [[argentina]] (sub-tema sociedad: regulación, trámites y actualidad) y cruza con desarrollo-personal/ (planificación de la vida práctica y trámites digitales).

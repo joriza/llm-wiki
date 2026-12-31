@@ -22,4 +22,4 @@ Reconstrucción del caso Theranos y de Elizabeth Holmes, desde la promesa de cie
 
 ## Relacionado
 
-- Encaja en [[estafas-y-consumidor]] por el fraude corporativo y el daño al paciente; cruza con [[critica-tecnologica]] por el papel del relato mediático, el culto al fundador y la manipulación de la imagen.
+- Encaja en [[estafas-y-consumidor]] por el fraude corporativo y el daño al paciente; cruza con critica-tecnologica/ por el papel del relato mediático, el culto al fundador y la manipulación de la imagen.

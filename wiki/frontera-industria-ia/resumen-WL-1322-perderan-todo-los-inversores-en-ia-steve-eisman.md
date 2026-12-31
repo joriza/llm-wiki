@@ -22,3 +22,5 @@ Entrevista de Gustavo Entrala a Steve Eisman (el analista que anticipó las subp
 ## Relacionado
 
 - Encaja en `frontera-industria-ia/` por la economía de la IA, la financiación de centros de datos y el riesgo de burbuja; el patrocinio de HubSpot del vídeo quedó excluido de la síntesis.
+- Cruza con [[cadena-de-suministro-ia]] (concepto consolidado del tramo 115).
+- Ver también: [[gustavo-entrala]], [[burbuja-de-la-ia]].

@@ -21,3 +21,4 @@ Divulgación histórica sobre cómo se diseñaron el primer circuito integrado y
 ## Relacionado
 
 - Puente con [[historia-informatica]] y la línea de semiconductores; cruza con [[informatica-teoria]] por el diseño asistido y los formatos estándar.
+- Ver también: [[historia-de-la-tecnologia]].

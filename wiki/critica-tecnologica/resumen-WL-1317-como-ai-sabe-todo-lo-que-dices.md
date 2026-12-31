@@ -20,3 +20,4 @@ Programa de Platzi Live sobre la transcripción de voz en tiempo real y la graba
 ## Relacionado
 
 - Encaja en `critica-tecnologica/` (vigilancia, privacidad, poder y cultura) y cruza con `ia-uso-practico/`, `ia-media-generativa/` y `ia-critica-y-fronteras/`.
+- Ver también: [[platzi]].

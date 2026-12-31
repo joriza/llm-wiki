@@ -20,4 +20,4 @@ Ensayo de Café Kyoto sobre la inversión del horizonte temporal en la política
 
 ## Relacionado
 
-- Encaja en [[critica-tecnologica]] (poder, tecnología y política) y cruza con [[futuro-programacion]] y [[desarrollo-personal]] (horizonte, agencia y deseo).
+- Encaja en critica-tecnologica/ (poder, tecnología y política) y cruza con [[futuro-programacion]] y desarrollo-personal/ (horizonte, agencia y deseo).

@@ -23,3 +23,4 @@ Entrevista a Freddy Vega (cofundador y CEO de Platzi, autor de *Control*), que a
 ## Relacionado
 
 - Encaja en `futuro-programacion/` (oficio de programar, reemplazo, expectativas y educación) y cruza con `ia-critica-y-fronteras/`, `critica-tecnologica/` y `educacion-ia/`.
+- Ver también: [[platzi]].

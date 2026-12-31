@@ -18,4 +18,5 @@ Héctor de León explica por qué dejó de publicar cursos en Udemy y por qué m
 
 ## Relacionado
 
-- Encaja en [[critica-tecnologica]] (economía de plataformas y creadores) y cruza con [[ia-uso-practico]] y [[futuro-programacion]] (cursos de programación, aprendizaje con IA).
+- Encaja en critica-tecnologica/ (economía de plataformas y creadores) y cruza con [[ia-uso-practico]] y [[futuro-programacion]] (cursos de programación, aprendizaje con IA).
+- Ver también: [[hdeleon-clips]].

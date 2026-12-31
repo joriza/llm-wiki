@@ -28,3 +28,4 @@ Entrevista larga a Javier Alonso López, historiador, biblista y arqueólogo (25
 ## Relacionado
 
 - Encaja en `general/` (historias religiosas) y cruza con `historia-y-archivo/` por el método histórico-crítico y las fuentes.
+- Cruza con [[religiones-abrahamicas]] (concepto consolidado del tramo 115).

@@ -31,3 +31,4 @@ Comparación escena por escena de la historia de Moisés en la Torá (Éxodo) y 
 ## Relacionado
 
 - Encaja en el dominio general (religión) y cruza con argentina/historia por la historia de la Iglesia.
+- Cruza con [[religiones-abrahamicas]] (concepto consolidado del tramo 115).

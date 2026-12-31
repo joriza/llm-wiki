@@ -23,3 +23,5 @@ Ensayo que cruza dos historias de 2026 sobre IA sin responsabilidad: la crisis d
 ## Relacionado
 
 - Encaja en `ia-critica-y-fronteras/` (IA sin responsabilidad, industria y governance) y cruza con los dominios `frontera-industria-ia/` y `critica-tecnologica/`.
+- Cruza con [[responsabilidad-ia]] (concepto consolidado del tramo 115).
+- Ver también: [[el-bit-informado]].

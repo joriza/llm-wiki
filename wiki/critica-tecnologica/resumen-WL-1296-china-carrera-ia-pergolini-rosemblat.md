@@ -22,3 +22,4 @@ Entrevista de Pedro Rosemblat a Mario Pergolini en el Congreso Argentino de Digi
 ## Relacionado
 
 - Encaja en `critica-tecnologica/` (medios, plataformas, política digital) y cruza con [[ia-critica-y-fronteras]] por la disputa China-Occidente, y con [[futuro-programacion]] por la automatización.
+- Ver también: [[ia-china]].

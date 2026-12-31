@@ -26,3 +26,6 @@ Entrevista a Carlos Santana (DotCSV) en Supersónicos Anónimos sobre la IA en 2
 ## Relacionado
 
 - Encaja en [[ia-critica-y-fronteras]] (uso, límites, desalineación y seguridad); cruza con [[frontera-industria-ia]] (Anthropic, cómputo, SpaceX, Google), [[ia-uso-practico]] (comparativa de modelos, agentes y tokens) y [[educacion-ia]] (aulas y deberes con IA).
+- Cruza con [[responsabilidad-ia]] (concepto consolidado del tramo 115).
+- Cruza con [[cadena-de-suministro-ia]] (concepto consolidado del tramo 115).
+- Ver también: [[dot-csv-lab]].

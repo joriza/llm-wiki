@@ -21,3 +21,4 @@ Divulgación sobre la vida útil de una memoria USB guardada sin usar, desglosan
 ## Relacionado
 
 - Tema de preservación de datos y soportes; puente natural con [[informatica]] y la línea de hardware práctico.
+- Ver también: [[almacenamiento]] (durabilidad y retención de datos).

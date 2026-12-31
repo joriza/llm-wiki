@@ -26,3 +26,4 @@ Recorrido en diez diferencias entre católicos y ortodoxos (mismo Jesús, mismos
 ## Relacionado
 
 - Encaja en el dominio general (religión) y cruza con argentina/historia por la historia de la Iglesia.
+- Cruza con [[religiones-abrahamicas]] (concepto consolidado del tramo 115).

@@ -20,4 +20,5 @@ Ensayo de psicología práctica sobre por qué los hombres necesitan un taller p
 
 ## Relacionado
 
-- Encaja en [[desarrollo-personal]] (psicología aplicada, hábitos y bienestar) y cruza con [[taller-y-materiales]] (oficio y trabajo manual) y [[salud-fitness]] (bienestar masculino).
+- Encaja en desarrollo-personal/ (psicología aplicada, hábitos y bienestar) y cruza con [[taller-y-materiales]] (oficio y trabajo manual) y [[salud-fitness]] (bienestar masculino).
+- Ver también: [[taller-casero]].

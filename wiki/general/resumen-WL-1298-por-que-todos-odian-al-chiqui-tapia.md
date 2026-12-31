@@ -24,4 +24,4 @@ Perfil crítico de Claudio «Chiqui» Tapia, presidente de la AFA: su ascenso de
 
 ## Relacionado
 
-- Encaja en `general/` como ensayo deportivo; cruza con [[argentina]] por la política e institucionalidad nacional (Milei, Macri, justicia) y con [[critica-tecnologica]] por el uso de IA en el informe oficial.
+- Encaja en `general/` como ensayo deportivo; cruza con [[argentina]] por la política e institucionalidad nacional (Milei, Macri, justicia) y con critica-tecnologica/ por el uso de IA en el informe oficial.

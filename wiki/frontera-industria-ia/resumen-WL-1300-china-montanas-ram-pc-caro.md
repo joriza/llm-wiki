@@ -23,3 +23,5 @@ Explicación de la aparente paradoja de la memoria en 2026: en Huaqiangbei (Shen
 ## Relacionado
 
 - Encaja en [[frontera-industria-ia]] por la economía de la cadena de suministro de IA (HBM, DRAM, demanda de centros de datos); cruza con [[ia-local]] por el coste del hardware para PC.
+- Cruza con [[cadena-de-suministro-ia]] (concepto consolidado del tramo 115).
+- Ver también: [[burbuja-de-la-ia]], [[ia-china]].

@@ -19,4 +19,4 @@ Ensayo que usa la Edad Media y la Revolución Industrial como espejo para respon
 
 ## Relacionado
 
-- Encaja en [[critica-tecnologica]] (poder, captura tecnológica y crítica social); cruza con [[futuro-programacion]] (empleo, maldición de la inteligencia) y [[desarrollo-personal]] (agencia y acción colectiva).
+- Encaja en critica-tecnologica/ (poder, captura tecnológica y crítica social); cruza con [[futuro-programacion]] (empleo, maldición de la inteligencia) y desarrollo-personal/ (agencia y acción colectiva).

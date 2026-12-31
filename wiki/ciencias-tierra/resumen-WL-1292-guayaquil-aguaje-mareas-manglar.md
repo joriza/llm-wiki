@@ -23,4 +23,5 @@ Explicación del «aguaje» de Guayaquil: por qué una metrópoli de casi 3 mill
 
 ## Relacionado
 
-- Encaja en [[ciencias-tierra]] por el eje océano/estuario/clima; cruza con [[critica-tecnologica]] y con las líneas de adaptación urbana al cambio climático.
+- Encaja en [[ciencias-tierra]] por el eje océano/estuario/clima; cruza con critica-tecnologica/ y con las líneas de adaptación urbana al cambio climático.
+- Ver también: [[el-nino]].

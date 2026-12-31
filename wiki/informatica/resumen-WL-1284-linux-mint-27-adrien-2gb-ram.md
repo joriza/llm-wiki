@@ -22,3 +22,4 @@ Reseña práctica de Linux Mint 27 «Adrien» (diciembre de 2026): su requisito 
 ## Relacionado
 
 - Sistemas operativos y hardware antiguo; cruza con [[informatica]] y la línea de soberanía/software libre.
+- Ver también: [[el-bit-informado]].

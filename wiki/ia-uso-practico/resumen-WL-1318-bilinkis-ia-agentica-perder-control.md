@@ -22,3 +22,5 @@ Charla entre Marcelo Longobardi y Santiago Bilinkis sobre cómo pasar de usar la
 ## Relacionado
 
 - Encaja en `ia-uso-practico/` (uso práctico de IA agéntica, guías y asistentes) y cruza con `ia-critica-y-fronteras/`, `frontera-industria-ia/`, `critica-tecnologica/` y `desarrollo-personal/`.
+- Cruza con [[responsabilidad-ia]] (concepto consolidado del tramo 115).
+- Ver también: [[santiago-bilinkis]].
