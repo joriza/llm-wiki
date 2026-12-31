@@ -6624,3 +6624,6 @@ Fuente: xrlTrTqFEOg (16:12, es con subtítulos automáticos, pub 2026-12-29). Tr
 
 ## [2026-12-31] ingesta | WL-1281 — La Vida a -40°C Dentro del Tren Más Largo del Mundo (Parrilla Latina)
 Fuente: WuupnafJWyo (29:44, es con subtítulos automáticos, pub 2026-12-20). Tramo 115, relevo 1 — WL-1281, recorrido del tren Rossiya entre Moscú y Vladivostok (9.288 km, 7 días): revisoras, caldera/titán, vida a bordo, historia del Transiberiano y el lago Baikal congelado, oficio del inspector de ruedas con martillo y lectura de escarcha. Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1282 — La tapa de Chernóbil sigue en pie. Debajo, el núcleo ya no está (Neurika)
+Fuente: 2Gik-21Pk4M (22:04, es con subtítulos automáticos, pub 2026-12-27). Tramo 115, relevo 1 — WL-1282, reconstrucción del reactor 4 desde la tapa Elena, búsqueda del combustible nuclear bajo el pozo, pata de elefante y corium, conato de fisiones de 1990, cuenta de toneladas faltantes y estado del arco de contención tras el dron de 2025. Previsto ciencia-y-naturaleza/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
