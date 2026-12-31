@@ -6672,3 +6672,6 @@ Fuente: 75DtmzCmDV8 (tramo 115). Por qué el mundo odia a la selección argentin
 
 ## [2026-12-31] ingesta | WL-1298 — Por Qué TODOS Odian al CHIQUI TAPIA? (hay que reconocerle haber sostenido a Scaloni cuando casi todos se burlaban —sin eso Messi no tendría un Mundial—, pero se lo mide por cómo trata al resto del fútbol y está desaprobado.)
 Fuente: -K5xIdUu_E0 (tramo 115). Perfil crítico de Chiqui Tapia en la AFA: ascenso, abusos de poder, ataques de Milei/Macri/River y la gente, causas judiciales 2026 y la psicología del odio (monos de 2003). Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1299 — Cómo entrevisto desarrolladores en la era de la IA | Mis 3 filtros ()
+Fuente: 3Py7cvjDo-E (tramo 115). Jorge Cano explica sus 3 filtros de contratación en la era de la IA (comunicación, resolución de problemas, uso de IA) y por qué contrata solo juniors y seniors muy senior. Previsto futuro-programacion/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
