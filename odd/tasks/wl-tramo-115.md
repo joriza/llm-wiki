@@ -16,7 +16,9 @@ Ingesta de la playlist WL («Ver más tarde») tras refresh 2026-12-22: **49 ent
   - **COMPLETADO 2026-12-31** (worker, WARP 104.28.231.111, gate-floor 85, 0 skips, sin 429): WL-1280 xrlTrTqFEOg `19c75d744`, WL-1281 WuupnafJWyo `9e375a4c2`, WL-1282 2Gik-21Pk4M `dcaa89ec1`, WL-1283 tGMBop08PkU `685e32b11`, WL-1284 uQQvEI1Jj2o `eb7b72ddc` (commit por fuente con index/log en el mismo commit). Cabeza futura: LJEDTwl37Ik (índice 7; X7uYr-6cOww índice 6 ya procesada de tramo anterior). Incidencia: worker borró fuera de superficie `odd/tasks/revision-diseno-apd-scrap-2026-12-27-b.md` — restaurado por el orquestador; cache re-listado por el runner (más fresco que el del refresh inicial).
 - T2 (S1-S5, worker, commit): Relevo 2 — 5 fuentes desde `LJEDTwl37Ik` (índice 7).
   - **COMPLETADO 2026-12-31** (worker, WARP, gate-floor 85, 0 429): 4 resúmenes útiles + 1 SKIP definitivo — WL-1286 jYFaIcxeVUU, WL-1287 vSSnK3-FCdo, WL-1288 Lj-xZVsaQqo, WL-1289 -6UMl5HJusU; LJEDTwl37Ik (índice 7) SKIP-NO-SUBS (marcador `.no-subs`, sin número WL; WL-1285 queda sin asignar). Cabeza futura: TJmhzZXOmKI (índice 12).
-- T3..T10 (S1-S5, worker, commit): Relevos 3..10 — 5 fuentes siguientes (sin pausa entre relevos; re-chequeo de cabeza).
+- T3 (S1-S5, worker, commit): Relevo 3 — 5 fuentes desde `TJmhzZXOmKI` (índice 12).
+  - **COMPLETADO 2026-12-31** (worker, WARP, gate-floor 85, 0 429): WL-1290 TJmhzZXOmKI, WL-1291 6j7lRKSgwv8, WL-1292 lY2YMO845IM, WL-1293 ro3zWLnvxjY, WL-1294 DHmP59_G540. Cabeza futura: vXyeE_w-FMI (índice 17).
+- T4..T10 (S1-S5, worker, commit): Relevos 4..10 — 5 fuentes siguientes (sin pausa entre relevos; re-chequeo de cabeza).
 - T11 (S1-S5, worker, commit): Relevo final — restantes (46 = 9×5 + 1).
 - T12 (S2): Cierre: lectura-tramo115.md, registro en log.md, estado y pendientes de consolidación.
 
