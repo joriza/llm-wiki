@@ -6630,3 +6630,6 @@ Fuente: 2Gik-21Pk4M (22:04, es con subtítulos automáticos, pub 2026-12-27). Tr
 
 ## [2026-12-31] ingesta | WL-1283 — Un Solo Servidor de Netflix Mueve 400 Gbit/s Sin Usar Linux (El Inventor Sabelotodo)
 Fuente: tGMBop08PkU (13:44, es con subtítulos automáticos, pub 2026-12-28). Tramo 115, relevo 1 — WL-1283, FreeBSD en los servidores Open Connect de Netflix: cuello de botella de memoria en el cifrado, sendfile/núcleo/NIC hasta 400–800 Gbit/s, licencia permisiva, ZFS y jails, juicio AT&T-Berkeley y presencia en consolas y enrutadores. Previsto informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1284 — 2 GB de RAM! ¡Llegó el nuevo Linux Mint 27 Adrien y lo ejecuta todo! (El Bit Informado)
+Fuente: uQQvEI1Jj2o (26:47, es con subtítulos automáticos, pub 2026-12-28). Tramo 115, relevo 1 — WL-1284, reseña de Linux Mint 27 Adrien: peso en RAM, contexto de precios de RAM y fin de Windows 10, novedades (Cinnamon 6.8, Wayland, hibernación, apps propias), trampas de Secure Boot y del instalador nuevo, alternativas de software y estado del gaming con Proton. Previsto informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
