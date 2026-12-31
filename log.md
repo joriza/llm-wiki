@@ -6675,3 +6675,6 @@ Fuente: -K5xIdUu_E0 (tramo 115). Perfil crítico de Chiqui Tapia en la AFA: asce
 
 ## [2026-12-31] ingesta | WL-1299 — Cómo entrevisto desarrolladores en la era de la IA | Mis 3 filtros ()
 Fuente: 3Py7cvjDo-E (tramo 115). Jorge Cano explica sus 3 filtros de contratación en la era de la IA (comunicación, resolución de problemas, uso de IA) y por qué contrata solo juniors y seniors muy senior. Previsto futuro-programacion/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1300 — China Tiene Montañas De RAM Que Nadie Compra… Y Tu PC Sigue Carísimo (Radar China)
+Fuente: pQNX1nswuV0 (15:18, es con subtítulos automáticos, pub 2026-12-21). Tramo 115, relevo 5 — WL-1300, por qué en Shenzhen se remata la RAM mientras el PC sigue carísimo: caída del precio spot (DDR4 -14%, NAND -20% semanal) por presión de liquidez de revendedores frente a precios de contrato récord, el dominio de Samsung/SK Hynix/Micron en HBM para IA, el papel de CXMT/YTMC en China y previsiones de bajada recién en 2027-2028. Previsto frontera-industria-ia/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
