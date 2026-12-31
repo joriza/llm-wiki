@@ -22,5 +22,5 @@ Síntesis en once minutos de la historia de la programación: desde los cables d
 
 ## Relacionado
 
-- Encaja en [[historia-informatica]]; cruza con [[agentes-de-codigo]] y [[futuro-programacion]] por el tramo final sobre la IA que programa, y con [[informatica-teoria]] por los fundamentos.
+- Encaja en historia-informatica/; cruza con [[agentes-de-codigo]] y [[futuro-programacion]] por el tramo final sobre la IA que programa, y con [[informatica-teoria]] por los fundamentos.
 - Ver también: [[historia-lenguajes-programacion]].

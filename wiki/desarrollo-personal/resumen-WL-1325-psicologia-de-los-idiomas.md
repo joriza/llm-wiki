@@ -21,4 +21,4 @@ Video de divulgación sobre la psicología del aprendizaje de idiomas: desmonta 
 
 ## Relacionado
 
-- Encaja en `desarrollo-personal/` por la psicología aplicada del aprendizaje y la motivación; cruza con [[educacion-ia]] en el debate sobre talento, práctica e input.
+- Encaja en `desarrollo-personal/` por la psicología aplicada del aprendizaje y la motivación; cruza con educacion-ia/ en el debate sobre talento, práctica e input.

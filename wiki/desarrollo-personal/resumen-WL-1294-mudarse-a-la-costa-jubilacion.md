@@ -25,4 +25,4 @@ Consejo de un pescador jubilado del Partido de la Costa a quien piensa mudarse a
 
 ## Relacionado
 
-- Encaja en desarrollo-personal/ por la decisión vital y financiera de la jubilación; cruza con [[construccion-y-vivienda]] por servicios, mantenimiento y compra de vivienda y con [[argentina]] por los datos del Partido de la Costa.
+- Encaja en desarrollo-personal/ por la decisión vital y financiera de la jubilación; cruza con construccion-y-vivienda/ por servicios, mantenimiento y compra de vivienda y con [[argentina]] por los datos del Partido de la Costa.

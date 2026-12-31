@@ -21,7 +21,7 @@ Episodio extra de spicy4tuna (con Willy como anfitrión) con Carlos Santana (Dot
 
 ## Relacionado
 
-- Encaja en [[frontera-industria-ia]] (carrera geopolítica, Anthropic, cómputo, seguridad de modelos frontera); cruza con [[futuro-programacion]] (profesión y formación), [[agentes-de-codigo]] (protocolo/verificación y arneses) y [[ia-critica-y-fronteras]] (alineación y riesgos).
+- Encaja en frontera-industria-ia/ (carrera geopolítica, Anthropic, cómputo, seguridad de modelos frontera); cruza con [[futuro-programacion]] (profesión y formación), [[agentes-de-codigo]] (protocolo/verificación y arneses) y [[ia-critica-y-fronteras]] (alineación y riesgos).
 - Cruza con [[responsabilidad-ia]] (concepto consolidado del tramo 115).
 - Cruza con [[cadena-de-suministro-ia]] (concepto consolidado del tramo 115).
 - Ver también: [[dot-csv-lab]], [[burbuja-de-la-ia]].

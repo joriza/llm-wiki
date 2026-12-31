@@ -26,6 +26,6 @@ Recorrido por los 12 futuros posibles de la superinteligencia que Max Tegmark de
 
 ## Relacionado
 
-- Conecta con [[ia-critica-y-fronteras]], los debates de alineación y riesgo existencial del dominio; cruza con [[frontera-industria-ia]] por las cifras de Hinton, Amodei, Sutskever y Altman.
+- Conecta con [[ia-critica-y-fronteras]], los debates de alineación y riesgo existencial del dominio; cruza con frontera-industria-ia/ por las cifras de Hinton, Amodei, Sutskever y Altman.
 - Cruza con [[responsabilidad-ia]] (concepto consolidado del tramo 115).
 - Ver también: [[gobernanza-ia]].

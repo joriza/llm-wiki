@@ -26,6 +26,7 @@ Ingesta de la playlist WL («Ver más tarde») tras refresh 2026-12-22: **49 ent
 - T12 (S2): Cierre: lectura-tramo115.md, registro en log.md, estado y pendientes de consolidación.
   - **COMPLETADO 2026-12-31** (orquestador): lectura-tramo115.md generada (45 entradas, 5 sidecars de formato viejo incorporados a mano), registro de cierre en log.md, commit de cierre. INGESTA DEL TRAMO 115 CERRADA: 45 útiles (WL-1280..1325, sin 1285 por skip) + 1 skip-nosubs (LJEDTwl37Ik), 0 429 en 10 relevos, salida WARP 104.28.231.111 estable todo el tramo.
 - T13 (S7, worker, commit): CONSOLIDACIÓN DEMORADA del tramo 115 (pedido del usuario al cierre): migración de los resúmenes a sus dominios definitivos, páginas de concepto/entidad por umbral, cruces, overview/sintesis, registro en log.md.
+  - **COMPLETADO 2026-12-31** (worker): 45 pares migrados con git mv a sus 13 dominios definitivos (0 dudas, 0 dominios previstos corregidos); 3 páginas nuevas por umbral — [[religiones-abrahamicas]] (3), [[responsabilidad-ia]] (6), [[cadena-de-suministro-ia]] (5) —; cruces y enlaces a páginas vigentes en resúmenes núcleo; overview.md y sintesis.md refrescados; registro en log.md. Commits: 414676de2 (T13a), cfab88e51 (T13b), 455a2128d (T13c), commit de T13d/T13e. Verificado: 0 archivos en wl/tramo-115 (raw y wiki), 0 filas de index apuntando a wl/tramo-115, 0 filas rotas.
 
 ## Log
 

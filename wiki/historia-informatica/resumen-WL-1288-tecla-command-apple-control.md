@@ -24,4 +24,4 @@ Historia de por qué Apple usó Command en vez de Control para copiar/pegar y de
 
 ## Relacionado
 
-- Conecta con [[historia-informatica]], [[informatica-teoria]] (TTY/Unix) y la línea de interfaz de usuario.
+- Conecta con historia-informatica/, [[informatica-teoria]] (TTY/Unix) y la línea de interfaz de usuario.

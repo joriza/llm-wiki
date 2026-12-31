@@ -21,7 +21,7 @@ Mesa redonda de casi dos horas en el podcast Tengo un Plan (con John T. —divul
 
 ## Relacionado
 
-- Encaja en [[ia-critica-y-fronteras]] (riesgos, ciberseguridad, deepfakes, responsabilidad de agentes) y cruza con [[frontera-industria-ia]] (burbuja, Nvidia, datos de tokens), [[futuro-programacion]] (empleo y skills) y [[educacion-ia]] (escuela y IA).
+- Encaja en [[ia-critica-y-fronteras]] (riesgos, ciberseguridad, deepfakes, responsabilidad de agentes) y cruza con frontera-industria-ia/ (burbuja, Nvidia, datos de tokens), [[futuro-programacion]] (empleo y skills) y educacion-ia/ (escuela y IA).
 - Cruza con [[responsabilidad-ia]] (concepto consolidado del tramo 115).
 - Cruza con [[cadena-de-suministro-ia]] (concepto consolidado del tramo 115).
 - Ver también: [[burbuja-de-la-ia]].
