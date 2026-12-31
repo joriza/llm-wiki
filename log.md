@@ -6660,3 +6660,6 @@ Fuente: ro3zWLnvxjY (11:21, es-419 con subtítulos manuales, pub 2026-12-23). Tr
 
 ## [2026-12-31] ingesta | WL-1294 — ¿Vale la Pena Mudarse a la Costa al Jubilarse? Lo Que NADIE Te Cuenta (Don Tito de la Costa)
 Fuente: DHmP59_G540 (14:04, es con subtítulos automáticos, pub 2026-12-24). Tramo 115, relevo 3 — WL-1294, consejos de un pescador jubilado para mudarse a la costa tras jubilarse: crecimiento del Partido de la Costa, seis advertencias (estacionalidad, garrafa/pozo, salud lejos de Mar del Plata, pasajes, soledad y sal, costos y exenciones), comparación con censo 2022 (Monte Hermoso, Pinamar, Villa Gesell, Reta, Necochea) y prueba de alquiler de tres meses de invierno. Previsto desarrollo-personal/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1295 — Historias Innecesarias: Luca Prodan ()
+Fuente: vXyeE_w-FMI (tramo 115). Biografía de Luca Prodan (Sumo): Gordonstoun, heroína en Londres, llegada a las sierras de Córdoba, formación de Sumo, discos y muerte a los 34 años. Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
