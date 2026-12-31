@@ -6639,3 +6639,6 @@ Fuente: jYFaIcxeVUU (20:22, es con subtítulos automáticos, pub 2026-12-24). Tr
 
 ## [2026-12-31] ingesta | WL-1287 — 15 COSAS de los CAMIONES VIEJOS que solo un CAMIONERO ARGENTINO reconoce (Rubén Camionero)
 Fuente: vSSnK3-FCdo (11:40, es con subtítulos automáticos, pub 2026-12-25). Tramo 115, relevo 2 — WL-1287, repaso de 15 piezas y costumbres de los camiones argentinos clásicos con testimonios de camioneros: visera, volante sin hidráulica, ventilete, pare del gasolero, manija de arranque, varillas, doble marcha, lona, cocina rodante, leyendas del filete, escape Chajarí y las tres luces verdes (blancas desde 2017). Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1288 — Por qué Apple se negó a usar la tecla Control (Reviews Galácticos)
+Fuente: Lj-xZVsaQqo (26:36, es con subtítulos automáticos, pub 2026-12-25). Tramo 115, relevo 2 — WL-1288, historia de la tecla Command: Control y los teletipos ASCII, cortar/copiar/pegar en Xerox PARC y la Lisa, la prohibición de las manzanas en MacDraw (1983), el símbolo de Susan Kare, 21 años de manzana+⌘, NeXT, y los atajos de Control heredados de Emacs en macOS. Previsto historia-informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
