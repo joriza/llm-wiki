@@ -6663,3 +6663,6 @@ Fuente: DHmP59_G540 (14:04, es con subtítulos automáticos, pub 2026-12-24). Tr
 
 ## [2026-12-31] ingesta | WL-1295 — Historias Innecesarias: Luca Prodan ()
 Fuente: vXyeE_w-FMI (tramo 115). Biografía de Luca Prodan (Sumo): Gordonstoun, heroína en Londres, llegada a las sierras de Córdoba, formación de Sumo, discos y muerte a los 34 años. Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1296 — “CHINA VA A GANAR la CARRERA de la IA” | Mario PERGOLINI con Pedro ROSEMBLAT ()
+Fuente: 2p-PJpmxQdc (tramo 115). Entrevista a Mario Pergolini sobre el streaming argentino (Vorterix, negocios, comunidad, medios) y el futuro de la IA, China y la robótica. Previsto critica-tecnologica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
