@@ -6636,3 +6636,6 @@ Fuente: uQQvEI1Jj2o (26:47, es con subtítulos automáticos, pub 2026-12-28). Tr
 
 ## [2026-12-31] ingesta | WL-1286 — Cómo Lograron Diseñar el Primer Microchip Cuando no Existían Computadoras (Desarmando el Futuro)
 Fuente: jYFaIcxeVUU (20:22, es con subtítulos automáticos, pub 2026-12-24). Tramo 115, relevo 2 — WL-1286, cómo se diseñaron el primer circuito integrado y el primer microprocesador sin computadoras: Kilby/TI, proceso planar de Hoerni y Noyce, Rubylith y coordinatógrafo a 500×, y el Intel 4004 de Faggin y Shima (primer lote muerto por una máscara omitida). Previsto historia-informatica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1287 — 15 COSAS de los CAMIONES VIEJOS que solo un CAMIONERO ARGENTINO reconoce (Rubén Camionero)
+Fuente: vSSnK3-FCdo (11:40, es con subtítulos automáticos, pub 2026-12-25). Tramo 115, relevo 2 — WL-1287, repaso de 15 piezas y costumbres de los camiones argentinos clásicos con testimonios de camioneros: visera, volante sin hidráulica, ventilete, pare del gasolero, manija de arranque, varillas, doble marcha, lona, cocina rodante, leyendas del filete, escape Chajarí y las tres luces verdes (blancas desde 2017). Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
