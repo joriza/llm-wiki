@@ -6666,3 +6666,6 @@ Fuente: vXyeE_w-FMI (tramo 115). Biografía de Luca Prodan (Sumo): Gordonstoun, 
 
 ## [2026-12-31] ingesta | WL-1296 — “CHINA VA A GANAR la CARRERA de la IA” | Mario PERGOLINI con Pedro ROSEMBLAT ()
 Fuente: 2p-PJpmxQdc (tramo 115). Entrevista a Mario Pergolini sobre el streaming argentino (Vorterix, negocios, comunidad, medios) y el futuro de la IA, China y la robótica. Previsto critica-tecnologica/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
+
+## [2026-12-31] ingesta | WL-1297 — Por Qué TODOS Odian a ARGENTINA? ()
+Fuente: 75DtmzCmDV8 (tramo 115). Por qué el mundo odia a la selección argentina: archivo de sospechas y de injusticias, provocaciones del plantel, casos de FIFA/VAR, pruebas falsas con IA y el sesgo de percepción. Previsto general/. Raw en raw/wl/tramo-115/, resumen en wiki/wl/tramo-115/, fila en index.md. Consolidación aplazada.
